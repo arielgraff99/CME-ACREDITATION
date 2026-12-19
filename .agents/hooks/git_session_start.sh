@@ -21,6 +21,9 @@ STATUS_MSG="Git session start check completed."
 if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   BRANCH="$(git symbolic-ref --short HEAD 2>/dev/null || echo 'main')"
   if git remote get-url origin >/dev/null 2>&1; then
+    if ! git config --get remote.origin.fetch >/dev/null 2>&1; then
+      git config remote.origin.fetch '+refs/heads/*:refs/remotes/origin/*'
+    fi
     if git fetch origin --quiet 2>>"$LOG_FILE"; then
       if git show-ref --verify --quiet "refs/remotes/origin/${BRANCH}"; then
         if [ -z "$(git status --porcelain 2>/dev/null)" ]; then

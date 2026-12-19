@@ -42,6 +42,10 @@ if [ "$SHOULD_SYNC" = "yes" ] && cd "$REPO_ROOT" && git rev-parse --is-inside-wo
 
   # Push if ahead of origin (or if remote branch does not exist yet and we have a commit)
   if git rev-parse --verify HEAD >/dev/null 2>&1 && git remote get-url origin >/dev/null 2>&1; then
+    if ! git config --get remote.origin.fetch >/dev/null 2>&1; then
+      git config remote.origin.fetch '+refs/heads/*:refs/remotes/origin/*'
+    fi
+    git fetch origin --quiet 2>>"$LOG_FILE" || true
     if git show-ref --verify --quiet "refs/remotes/origin/${BRANCH}"; then
       AHEAD="$(git rev-list --count "origin/${BRANCH}..HEAD" 2>/dev/null || echo '0')"
       if [ "${AHEAD}" -gt 0 ]; then
