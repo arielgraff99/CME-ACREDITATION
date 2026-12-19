@@ -1,0 +1,19 @@
+{
+  "git-session-sync": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./hooks/git_session_start.sh",
+        "timeout": 30
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./hooks/git_session_end.sh",
+        "timeout": 60
+      }
+    ]
+  }
+}

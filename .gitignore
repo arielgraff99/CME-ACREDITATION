@@ -1,0 +1,54 @@
+# Secrets & environment variables (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Node / Web
+node_modules/
+.next/
+dist/
+build/
+.vite/
+
+# LaTeX / Quarto intermediate artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+.quarto/
+_freeze/
+
+# OS / Editor / Temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~
+.agents/hooks/*.log

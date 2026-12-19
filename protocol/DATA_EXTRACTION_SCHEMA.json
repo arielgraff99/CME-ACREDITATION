@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/arielgraff99/CME-ACREDITATION/protocol/DATA_EXTRACTION_SCHEMA.json",
+  "title": "CME Accreditation Systematic Review Data Extraction Record",
+  "description": "Prospective structured extraction schema for clinical, healthcare resource utilization, administrative/governance, and monetary/commercial outcomes of accredited CME/CPD/MOC.",
+  "type": "object",
+  "required": [
+    "study_id",
+    "citation",
+    "source_stream",
+    "translation",
+    "analytical_tiers",
+    "study_design",
+    "population",
+    "intervention",
+    "outcomes",
+    "funding_and_coi",
+    "quality_appraisal"
+  ],
+  "properties": {
+    "study_id": {
+      "type": "string",
+      "description": "Unique stable identifier (e.g., FirstAuthor_Year_ShortID)"
+    },
+    "citation": {
+      "type": "object",
+      "required": ["title", "authors", "year", "source_database"],
+      "properties": {
+        "title": { "type": "string" },
+        "authors": { "type": "array", "items": { "type": "string" } },
+        "year": { "type": "integer" },
+        "journal_or_outlet": { "type": "string" },
+        "doi": { "type": ["string", "null"] },
+        "pmid": { "type": ["string", "null"] },
+        "pmcid": { "type": ["string", "null"] },
+        "url": { "type": ["string", "null"] },
+        "source_database": { "type": "string" }
+      }
+    },
+    "source_stream": {
+      "type": "string",
+      "enum": [
+        "peer_reviewed_primary",
+        "working_paper_economics",
+        "hta_or_cea_registry",
+        "prior_systematic_review",
+        "grey_literature_accreditor_report"
+      ]
+    },
+    "translation": {
+      "type": "object",
+      "required": ["source_language", "translation_used"],
+      "properties": {
+        "source_language": { "type": "string" },
+        "translation_used": { "type": "boolean" },
+        "numeric_tables_verified_against_original": { "type": "boolean" }
+      }
+    },
+    "analytical_tiers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": ["tier_1_direct_accreditation", "tier_2_accredited_cme_impact", "tier_3_admin_monetary_structure"]
+      }
+    },
+    "study_design": {
+      "type": "object",
+      "required": ["design_category"],
+      "properties": {
+        "design_category": {
+          "type": "string",
+          "enum": [
+            "rct",
+            "cluster_rct",
+            "difference_in_differences",
+            "interrupted_time_series",
+            "regression_discontinuity",
+            "controlled_before_after",
+            "cohort",
+            "cross_sectional",
+            "economic_evaluation_cea_cua_cba",
+            "costing_or_budget_impact",
+            "financial_or_regulatory_audit",
+            "mixed_methods",
+            "systematic_review_or_meta_analysis"
+          ]
+        },
+        "follow_up_months": { "type": ["number", "null"] },
+        "era_bucket": { "type": "string", "enum": ["pre_2000", "2000_2014", "2015_present"] }
+      }
+    },
+    "population": {
+      "type": "object",
+      "required": ["professions", "country_or_region", "income_group"],
+      "properties": {
+        "professions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["physicians", "nurses_np", "pharmacists", "dentists", "allied_health", "interprofessional", "health_system_or_accreditor"]
+          }
+        },
+        "specialty": { "type": ["string", "null"] },
+        "country_or_region": { "type": "string" },
+        "income_group": { "type": "string", "enum": ["HIC", "LMIC", "global_mixed", "unspecified"] },
+        "n_clinicians": { "type": ["integer", "null"] },
+        "n_patients_or_encounters": { "type": ["integer", "null"] },
+        "n_providers_or_activities": { "type": ["integer", "null"] }
+      }
+    },
+    "intervention": {
+      "type": "object",
+      "required": ["program_type", "accrediting_body", "comparator"],
+      "properties": {
+        "program_type": {
+          "type": "string",
+          "enum": ["accredited_cme_credits", "accredited_cpd_ce", "moc_mol_recertification", "revalidation", "mandatory_cme_policy", "mixed"]
+        },
+        "accrediting_body": { "type": "string" },
+        "mandatory_vs_voluntary": { "type": "string", "enum": ["mandatory", "voluntary", "mixed", "unspecified"] },
+        "commercial_support_present": { "type": "string", "enum": ["yes", "no", "mixed", "unspecified"] },
+        "comparator": { "type": "string" }
+      }
+    },
+    "outcomes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["domain", "moore_level", "economic_perspective", "outcome_name", "direction_of_effect"],
+        "properties": {
+          "domain": {
+            "type": "string",
+            "enum": [
+              "domain_1_direct_patient_care",
+              "domain_2_resource_utilization_efficiency",
+              "domain_3_administrative_governance",
+              "domain_4_monetary_commercial"
+            ]
+          },
+          "moore_level": {
+            "type": "string",
+            "enum": ["L1_participation", "L2_satisfaction", "L3_knowledge", "L4_competence", "L5_performance", "L6_patient_health", "L7_community_health", "system_admin_economic_non_moore"]
+          },
+          "economic_perspective": {
+            "type": "string",
+            "enum": ["patient", "payer_health_system", "clinician_provider", "accreditor_regulator", "commercial_industry", "societal"]
+          },
+          "outcome_name": { "type": "string" },
+          "metric_type": { "type": ["string", "null"] },
+          "effect_estimate": { "type": ["number", "null"] },
+          "ci_lower": { "type": ["number", "null"] },
+          "ci_upper": { "type": ["number", "null"] },
+          "p_value": { "type": ["number", "null"] },
+          "currency_original": { "type": ["string", "null"] },
+          "price_year": { "type": ["integer", "null"] },
+          "value_2026_usd_ppp": { "type": ["number", "null"] },
+          "direction_of_effect": {
+            "type": "string",
+            "enum": ["benefit_favorable", "null_no_effect", "harm_or_unfavorable_cost", "mixed_unclear", "descriptive_financial_metric"]
+          },
+          "notes": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "funding_and_coi": {
+      "type": "object",
+      "required": ["funder_category", "accreditor_affiliated_authors"],
+      "properties": {
+        "funder_category": {
+          "type": "string",
+          "enum": ["public_academic_independent", "accrediting_body", "commercial_pharma_device", "commercial_cme_provider", "mixed", "unfunded", "not_reported"]
+        },
+        "accreditor_affiliated_authors": { "type": "boolean" },
+        "coi_notes": { "type": ["string", "null"] }
+      }
+    },
+    "quality_appraisal": {
+      "type": "object",
+      "required": ["instrument", "overall_rating"],
+      "properties": {
+        "instrument": {
+          "type": "string",
+          "enum": ["RoB_2", "ROBINS_I", "CHEERS_2022_ECOBIAS", "MMAT_2018", "AMSTAR_2", "grey_literature_AACODS"]
+        },
+        "overall_rating": { "type": "string" },
+        "domain_ratings": { "type": "object" }
+      }
+    }
+  }
+}
