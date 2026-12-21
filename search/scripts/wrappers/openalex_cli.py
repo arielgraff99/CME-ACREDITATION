@@ -67,7 +67,22 @@ def _fetch_api(full_url: str, max_retries: int) -> http_client.HttpResponse:
 
 def fetch_with_retry(url: str, params: dict[str, Any], api_key: str | None = None) -> dict[str, Any]:
   qs = urllib.parse.urlencode(params, doseq=True)
-  full_url = _build_url_with_api_key(f"{url}?{qs}" if qs else url, api_key)
+  full_url = f"{url}?{qs}" if qs else url
+  if api_key:
+    import subprocess, time
+    for attempt in range(MAX_RETRIES + 1):
+      r = subprocess.run(
+          ["curl", "-sS", "--fail-with-body", "-H", f"Authorization: Bearer {api_key}", "-H", "Accept: application/json", full_url],
+          capture_output=True,
+          text=True,
+          timeout=45,
+      )
+      if r.returncode == 0:
+        time.sleep(0.12)
+        return json.loads(r.stdout)
+      if PLAN_UPGRADE_ERROR.lower() in (r.stdout + r.stderr).lower() or attempt >= MAX_RETRIES:
+        raise RuntimeError(f"OpenAlex curl failed (rc={r.returncode}): {(r.stdout or r.stderr)[:400]}")
+      time.sleep(_retry_delay_secs(attempt))
   resp = _fetch_api(full_url, MAX_RETRIES)
   return resp.json()
 

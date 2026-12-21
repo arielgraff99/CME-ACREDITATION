@@ -1,0 +1,14 @@
+{
+  "database": "OpenAlex",
+  "interface": "OpenAlex REST API (via openalex_cli.py wrapper)",
+  "query_id": "openalex_4b_tiab",
+  "description": "Locked OpenAlex Query 4B (economics, licensing, administrative, commercial/monetary) with strict Boolean title_and_abstract.search",
+  "filter_expr": "title_and_abstract.search:(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR \"occupational licensing\") AND (accreditation OR mandatory OR recertification OR ACCME OR EACCME) AND (economic OR cost OR fee OR revenue OR \"commercial support\" OR \"pharmaceutical industry\" OR \"conflict of interest\" OR administrative OR governance OR efficiency OR expenditure)",
+  "verbatim_query": "(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR \"occupational licensing\") AND (accreditation OR mandatory OR recertification OR ACCME OR EACCME) AND (economic OR cost OR fee OR revenue OR \"commercial support\" OR \"pharmaceutical industry\" OR \"conflict of interest\" OR administrative OR governance OR efficiency OR expenditure)",
+  "utc_timestamp_start": "2026-12-21T19:17:40Z",
+  "utc_timestamp_end": "2026-12-21T19:18:20Z",
+  "total_hit_count": 1701,
+  "records_retrieved": 1701,
+  "raw_file": "search/raw/2026-12-21_openalex_4b_tiab.json",
+  "raw_file_sha256": "582b2916e1f037e83c8abb3eb204f7f4751a3dd7debbe0b3bdaa917da86cf9bf"
+}

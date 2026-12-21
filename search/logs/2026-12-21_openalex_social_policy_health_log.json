@@ -1,0 +1,14 @@
+{
+  "database": "OpenAlex",
+  "interface": "OpenAlex REST API (via openalex_cli.py wrapper)",
+  "query_id": "openalex_social_policy_health",
+  "description": "Exhaustive OpenAlex Social Sciences & Health Policy sweep scoped to healthcare CME/CPD/MOC + accreditation/economics",
+  "filter_expr": "primary_topic.field.id:33,title_and_abstract.search:(\"continuing medical education\" OR \"maintenance of certification\" OR \"physician revalidation\" OR \"medical recertification\" OR (\"continuing professional development\" AND (physician OR medical OR clinical OR nurse OR pharmacist OR healthcare))) AND (accreditation OR accredited OR mandatory OR recertification OR revalidation OR licensing OR regulatory OR cost OR economic OR commercial)",
+  "verbatim_query": "(\"continuing medical education\" OR \"maintenance of certification\" OR \"physician revalidation\" OR \"medical recertification\" OR (\"continuing professional development\" AND (physician OR medical OR clinical OR nurse OR pharmacist OR healthcare))) AND (accreditation OR accredited OR mandatory OR recertification OR revalidation OR licensing OR regulatory OR cost OR economic OR commercial)",
+  "utc_timestamp_start": "2026-12-21T19:21:32Z",
+  "utc_timestamp_end": "2026-12-21T19:22:17Z",
+  "total_hit_count": 2882,
+  "records_retrieved": 2882,
+  "raw_file": "search/raw/2026-12-21_openalex_social_policy_health.json",
+  "raw_file_sha256": "03d7b7254aff674288fb54794a91fba19b946582e4efe35c089c5c61b91c98ab"
+}

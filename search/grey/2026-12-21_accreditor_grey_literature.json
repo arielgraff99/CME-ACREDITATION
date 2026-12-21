@@ -1,0 +1,144 @@
+{
+  "stream": "grey_literature_accreditor_report",
+  "utc_timestamp": "2026-12-21T19:20:00Z",
+  "note": "Strictly separated from peer-reviewed database searches per PRISMA 2020 'other methods' arm and protocol/PRISMA_P_PROTOCOL.md §6. Appraised via AACODS.",
+  "records": [
+    {
+      "grey_id": "GREY_001",
+      "organization": "Accreditation Council for Continuing Medical Education (ACCME)",
+      "country_or_region": "United States",
+      "year": 2025,
+      "data_year": 2024,
+      "title": "ACCME Data Report: Evolving Impact in a Shifting Landscape – 2024 (27th Edition)",
+      "url": "https://accme.org/wp-content/uploads/2025/06/2024accmeannualdatareport1077_20250630-1.pdf",
+      "domains": ["domain_3_administrative_governance", "domain_4_monetary_commercial", "domain_1_direct_patient_care"],
+      "key_extracted_metrics": {
+        "total_income_usd": 3700000000,
+        "advertising_and_exhibits_usd": 725000000,
+        "commercial_support_yoy_change_pct": -5,
+        "activities_measuring_competence_n": 238333,
+        "activities_measuring_competence_pct": 95,
+        "activities_measuring_performance_n": 115915,
+        "activities_measuring_performance_pct": 46,
+        "performance_objective_n": 19484,
+        "performance_objective_pct_of_measured": 17,
+        "performance_subjective_n": 95835,
+        "activities_measuring_patient_health_n": 43807,
+        "activities_measuring_patient_health_pct": 18,
+        "patient_health_objective_n": 6500,
+        "patient_health_objective_pct_of_measured": 15,
+        "patient_health_subjective_n": 35292,
+        "patient_health_subjective_pct_of_measured": 81,
+        "activities_measuring_community_health_n": 19938
+      },
+      "aacods_notes": "Official self-reported accreditor census (high authority/coverage; potential institutional reporting bias — self-reported provider outcome classification without independent clinical verification)."
+    },
+    {
+      "grey_id": "GREY_002",
+      "organization": "Accreditation Council for Continuing Medical Education (ACCME)",
+      "country_or_region": "United States",
+      "year": 2024,
+      "data_year": 2023,
+      "title": "ACCME Data Report: Thriving Through Growth and Innovation – 2023",
+      "url": "https://accme.org/wp-content/uploads/2024/08/2023-ACCME-Annual-Data-Report-1045_20240815.pdf",
+      "domains": ["domain_4_monetary_commercial", "domain_3_administrative_governance"],
+      "key_extracted_metrics": {
+        "total_income_usd": 3536834032,
+        "commercial_support_usd": 858011204,
+        "commercial_support_share_pct": 24.3,
+        "advertising_and_exhibits_usd": 668343000
+      },
+      "aacods_notes": "Official accreditor financial census; confirms multi-billion USD enterprise with 24% direct commercial support plus $668M advertising/exhibits."
+    },
+    {
+      "grey_id": "GREY_003",
+      "organization": "Accreditation Council for Continuing Medical Education (ACCME)",
+      "country_or_region": "United States",
+      "year": 2020,
+      "data_year": 2019,
+      "title": "ACCME Data Report – 2019",
+      "url": "https://accme.org/wp-content/uploads/2024/08/872_2020-07-28_2019_Data_Report.pdf",
+      "domains": ["domain_4_monetary_commercial", "domain_3_administrative_governance"],
+      "key_extracted_metrics": {
+        "accredited_providers_n": 1724,
+        "total_income_usd_approx": 3000000000,
+        "registration_fees_share_pct": 55,
+        "commercial_support_share_pct": 25,
+        "advertising_exhibits_share_pct": 18,
+        "activities_without_commercial_support_pct": 92
+      },
+      "aacods_notes": "Pre-COVID baseline accreditor financial census enabling longitudinal 2019–2024 trend analysis."
+    },
+    {
+      "grey_id": "GREY_004",
+      "organization": "UK General Medical Council (GMC) / UMbRELLA Collaboration",
+      "country_or_region": "United Kingdom",
+      "year": 2018,
+      "data_year": 2017,
+      "title": "Evaluating the Regulatory Impact of Medical Revalidation (UMbRELLA Final Report)",
+      "url": "https://www.gmc-uk.org/-/media/documents/umbrella-report-final_pdf-74454378.pdf",
+      "domains": ["domain_1_direct_patient_care", "domain_3_administrative_governance", "domain_4_monetary_commercial"],
+      "key_extracted_metrics": {
+        "evaluation_scope": "First full 5-year cycle of mandatory UK medical revalidation",
+        "key_focus": "Independent academic consortium (UMbRELLA) commissioned by GMC evaluating appraisal, clinical governance, administrative workload, and patient-safety impact"
+      },
+      "aacods_notes": "Large-scale independent academic consortium evaluation commissioned by statutory regulator; high methodological transparency."
+    },
+    {
+      "grey_id": "GREY_005",
+      "organization": "Medical Board of Australia (AHPRA)",
+      "country_or_region": "Australia",
+      "year": 2015,
+      "data_year": 2015,
+      "title": "The Evidence and Options for Medical Revalidation in the Australian Context (and 2016 Expert Advisory Group Consultation)",
+      "url": "https://dcnz.org.nz/assets/Medical-Board-2015-Evidence-and-options-for-medical-revalidation.pdf",
+      "domains": ["domain_1_direct_patient_care", "domain_3_administrative_governance"],
+      "key_extracted_metrics": {
+        "key_focus": "Statutory evidence synthesis examining revalidation, strengthened CPD, administrative compliance workload, and potential reduction in clinical time available to patients"
+      },
+      "aacods_notes": "Statutory regulatory review and stakeholder consultation documenting compliance-workload trade-offs."
+    },
+    {
+      "grey_id": "GREY_006",
+      "organization": "Royal College of Physicians and Surgeons of Canada (RCPSC)",
+      "country_or_region": "Canada",
+      "year": 2026,
+      "data_year": 2026,
+      "title": "Maintenance of Certification (MOC) Program Guide 2026 & National Standard for Support of Accredited CPD Activities",
+      "url": "https://collegeroyal.ca/content/dam/document/cpd/moc-program-guide-e.pdf",
+      "domains": ["domain_3_administrative_governance", "domain_4_monetary_commercial"],
+      "key_extracted_metrics": {
+        "key_focus": "Canadian specialist MOC accreditation standards (Sections 1–3), COI/commercial-support firewalls, and mandatory credit reporting rules"
+      },
+      "aacods_notes": "Official Canadian national specialist regulatory/accreditation governance documentation."
+    },
+    {
+      "grey_id": "GREY_007",
+      "organization": "College of Family Physicians of Canada (CFPC)",
+      "country_or_region": "Canada",
+      "year": 2026,
+      "data_year": 2026,
+      "title": "Mainpro+ Program Requirements & Certification Education Standards",
+      "url": "https://www.cfpc.ca/en/education-professional-development/mainpro/mainpro-program-requirements",
+      "domains": ["domain_3_administrative_governance", "domain_4_monetary_commercial"],
+      "key_extracted_metrics": {
+        "key_focus": "Canadian family medicine CPD certification/accreditation standards, credit cycles, and administrative compliance requirements"
+      },
+      "aacods_notes": "Official national family-medicine accreditor governance documentation."
+    },
+    {
+      "grey_id": "GREY_008",
+      "organization": "European Accreditation Council for Continuing Medical Education (UEMS-EACCME)",
+      "country_or_region": "Europe (International)",
+      "year": 2026,
+      "data_year": 2026,
+      "title": "UEMS-EACCME Criteria for Accreditation of Live & E-Learning CME/CPD Events and 2026–2027 Provider Accreditation Framework",
+      "url": "https://eaccme.uems.eu/web/content/slide.slide/31/binary_content?download=true",
+      "domains": ["domain_3_administrative_governance", "domain_4_monetary_commercial"],
+      "key_extracted_metrics": {
+        "key_focus": "European ECMEC credit accreditation standards, mandatory needs-assessment/COI resolution/on-site audits, annual accreditation fee schedules, and mutual recognition agreements with AMA and RCPSC"
+      },
+      "aacods_notes": "Official pan-European accreditor governance and fee-structure documentation."
+    }
+  ]
+}

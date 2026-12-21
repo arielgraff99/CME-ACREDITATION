@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-21T18:44:52Z",
+  "utc_timestamp": "2026-12-21T19:22:22Z",
   "per_query_raw_counts": {
     "ctgov_t1": {
       "total_hits": 8,
@@ -21,9 +21,25 @@
       "total_hits": 11,
       "records_retrieved": 11
     },
+    "nber_via_openalex": {
+      "total_hits": 1,
+      "records_retrieved": 1
+    },
     "openalex_4a_tiab": {
       "total_hits": 698,
       "records_retrieved": 698
+    },
+    "openalex_4b_tiab": {
+      "total_hits": 1701,
+      "records_retrieved": 1701
+    },
+    "openalex_econ_finance_mgmt": {
+      "total_hits": 850,
+      "records_retrieved": 850
+    },
+    "openalex_social_policy_health": {
+      "total_hits": 2882,
+      "records_retrieved": 2882
     },
     "pubmed_1a": {
       "total_hits": 4558,
@@ -43,43 +59,50 @@
     }
   },
   "deduplication_stats": {
-    "total_raw_records_ingested": 5557,
-    "total_duplicates_removed": 263,
-    "total_unique_records": 5294,
+    "total_raw_records_ingested": 10991,
+    "total_duplicates_removed": 2067,
+    "total_unique_records": 8924,
     "duplicate_match_breakdown": {
-      "exact_doi": 154,
-      "fuzzy_title_same_year": 14,
-      "exact_normalized_title": 66,
-      "exact_pmid": 29
+      "exact_doi": 1366,
+      "fuzzy_title_same_year": 117,
+      "exact_normalized_title": 343,
+      "exact_pmid": 212,
+      "exact_openalex_id": 26,
+      "exact_pmcid": 3
     }
   },
-  "unique_records_with_abstract": 3678,
+  "unique_records_with_abstract": 6810,
   "unique_records_by_source_db": {
     "ClinicalTrials.gov": 9,
     "ERIC": 35,
-    "PubMed/MEDLINE": 4536,
+    "OpenAlex": 4810,
+    "PubMed/MEDLINE": 4535,
     "Europe PMC (OA)": 187,
-    "OpenAlex": 684,
-    "INAHTA HTA": 11
+    "INAHTA HTA": 11,
+    "NBER (via OpenAlex)": 1
   },
   "era_distribution": {
-    "2015_present": 1827,
-    "2000_2014": 2359,
-    "pre_2000": 1097,
-    "unspecified": 11
+    "2015_present": 3660,
+    "2000_2014": 3849,
+    "pre_2000": 1399,
+    "unspecified": 16
   },
   "top_languages": {
-    "unspecified": 4394,
-    "en": 671,
+    "en": 4478,
+    "unspecified": 4036,
     "eng": 186,
     "english": 34,
-    "fr": 2,
-    "de": 2,
-    "fre": 1,
-    "it": 1,
-    "ko": 1,
-    "no": 1,
-    "da": 1
+    "de": 31,
+    "es": 31,
+    "fr": 28,
+    "ru": 17,
+    "zh": 13,
+    "id": 12,
+    "th": 11,
+    "pt": 9,
+    "it": 8,
+    "uk": 7,
+    "ko": 6
   },
   "sentinel_recall_validation": [
     {
@@ -99,10 +122,10 @@
     },
     {
       "sentinel_category": "Gray / Holmboe \u2014 Maintenance of Certification (MOC) & clinical/cost outcomes",
-      "matches_found": 26,
+      "matches_found": 28,
       "sample_matches": [
         {
-          "record_id": "REC_00290",
+          "record_id": "REC_00291",
           "year": 2013,
           "title": "American Board of Medical Specialties Maintenance of Certification: theory and evidence regarding the current framework.",
           "source_dbs": [
@@ -111,18 +134,20 @@
           ]
         },
         {
-          "record_id": "REC_01161",
-          "year": 2008,
-          "title": "Self-assessment of practice performance: development of the ABIM Practice Improvement Module (PIM).",
+          "record_id": "REC_02929",
+          "year": 2013,
+          "title": "Maintenance of certification, revalidation, and professional self-regulation.",
           "source_dbs": [
+            "OpenAlex",
             "PubMed/MEDLINE"
           ]
         },
         {
-          "record_id": "REC_01369",
-          "year": 2016,
-          "title": "The ABMS MOC Part III Examination: Value, Concerns, and Alternative Formats.",
+          "record_id": "REC_03551",
+          "year": 2012,
+          "title": "Relationship of electronic medical knowledge resource use and practice characteristics with Internal Medicine Maintenanc",
           "source_dbs": [
+            "OpenAlex",
             "PubMed/MEDLINE"
           ]
         }
@@ -130,7 +155,7 @@
     },
     {
       "sentinel_category": "Commercial support / Pharma funding & CME bias",
-      "matches_found": 66,
+      "matches_found": 200,
       "sample_matches": [
         {
           "record_id": "REC_00013",
@@ -138,6 +163,7 @@
           "title": "Accreditation for learning and change: quality and improvement as the outcome.",
           "source_dbs": [
             "ERIC",
+            "OpenAlex",
             "PubMed/MEDLINE"
           ]
         },
@@ -155,6 +181,7 @@
           "title": "Interrater reliability to assure valid content in peer review of CME-accredited presentations.",
           "source_dbs": [
             "ERIC",
+            "OpenAlex",
             "PubMed/MEDLINE"
           ]
         }
@@ -162,7 +189,7 @@
     },
     {
       "sentinel_category": "Accredited vs non-accredited / Mandatory CME policy evaluations",
-      "matches_found": 67,
+      "matches_found": 96,
       "sample_matches": [
         {
           "record_id": "REC_00023",
@@ -170,6 +197,7 @@
           "title": "German ambulatory care physicians' perspectives on continuing medical education - a national survey.",
           "source_dbs": [
             "ERIC",
+            "OpenAlex",
             "PubMed/MEDLINE"
           ]
         },

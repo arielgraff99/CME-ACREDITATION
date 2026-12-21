@@ -1,0 +1,638 @@
+{
+  "description": "Locked Query 5C \u2014 NBER Working Papers indexed via OpenAlex source S2809516038",
+  "filter_expr": "primary_location.source.id:S2809516038,title_and_abstract.search:(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR (\"continuing education\" AND (physician OR doctor OR medical)))",
+  "verbatim_query": "(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR (\"continuing education\" AND (physician OR doctor OR medical)))",
+  "total_hits": 1,
+  "records": [
+    {
+      "id": "https://openalex.org/W2970013191",
+      "doi": "https://doi.org/10.3386/w26202",
+      "ids": {
+        "openalex": "https://openalex.org/W2970013191",
+        "doi": "https://doi.org/10.3386/w26202",
+        "mag": "2970013191"
+      },
+      "title": "When Technological Advance Meets Physician Learning in Drug Prescribing",
+      "display_name": "When Technological Advance Meets Physician Learning in Drug Prescribing",
+      "publication_year": 2019,
+      "publication_date": "2019-08-01",
+      "language": "en",
+      "type": "report",
+      "cited_by_count": 4,
+      "is_retracted": false,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://doi.org/10.3386/w26202",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.3386/w26202",
+        "doi": "https://doi.org/10.3386/w26202",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3386/w26202",
+        "pdf_url": "https://doi.org/10.3386/w26202",
+        "source": {
+          "id": "https://openalex.org/S2809516038",
+          "display_name": "National Bureau of Economic Research",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4322614461",
+          "host_organization_name": "National Bureau of Economic Research",
+          "host_organization_lineage": [
+            "https://openalex.org/P4322614461"
+          ],
+          "host_organization_lineage_names": [
+            "National Bureau of Economic Research"
+          ],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "National Bureau of Economic Research",
+        "raw_type": "report"
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10391",
+        "display_name": "Healthcare Policy and Management",
+        "score": 0.298799991607666,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2002",
+          "display_name": "Economics and Econometrics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/20",
+          "display_name": "Economics, Econometrics and Finance"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10391",
+          "display_name": "Healthcare Policy and Management",
+          "score": 0.298799991607666,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11792",
+          "display_name": "Pharmaceutical Economics and Policy",
+          "score": 0.11420000344514847,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10845",
+          "display_name": "Advanced Causal Inference Techniques",
+          "score": 0.09780000150203705,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2613",
+            "display_name": "Statistics and Probability"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/26",
+            "display_name": "Mathematics"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5004956940",
+            "display_name": "Domenico Depalo",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7395-1286",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7395-1286"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103737770",
+              "display_name": "Bank of Italy",
+              "ror": "https://ror.org/03v2nbx43",
+              "country_code": "IT",
+              "type": "other",
+              "lineage": [
+                "https://openalex.org/I103737770"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I116067653",
+              "display_name": "University of Rome Tor Vergata",
+              "ror": "https://ror.org/02p77k626",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I1321305853",
+              "display_name": "National Bureau of Economic Research",
+              "ror": "https://ror.org/04grmx538",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I1321305853"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405269261",
+              "display_name": "International Association for Applied Econometrics",
+              "ror": "https://ror.org/03kc7e272",
+              "country_code": "GB",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4405269261"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "GB",
+            "IT",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Domenico Depalo",
+          "raw_affiliation_strings": [
+            "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+            "Bank of Italy Via Nazionale 91 00184 Roma Italy",
+            "Commons CHP/PCOR",
+            "IAAE in Montreal,",
+            "Stanford University Stanford, CA 94305-6019",
+            "University of Rome Tor Vergata",
+            "Universit\u00e0 degli Studi di Roma \"Tor Vergata\" Via Columbia 00133 Roma Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+              "institution_ids": [
+                "https://openalex.org/I1321305853"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Bank of Italy Via Nazionale 91 00184 Roma Italy",
+              "institution_ids": [
+                "https://openalex.org/I103737770"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Commons CHP/PCOR",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "IAAE in Montreal,",
+              "institution_ids": [
+                "https://openalex.org/I4405269261"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Stanford University Stanford, CA 94305-6019",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Rome Tor Vergata",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Universit\u00e0 degli Studi di Roma \"Tor Vergata\" Via Columbia 00133 Roma Italy",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054865844",
+            "display_name": "Jay Bhattacharya",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3867-3174",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3867-3174"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103737770",
+              "display_name": "Bank of Italy",
+              "ror": "https://ror.org/03v2nbx43",
+              "country_code": "IT",
+              "type": "other",
+              "lineage": [
+                "https://openalex.org/I103737770"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I116067653",
+              "display_name": "University of Rome Tor Vergata",
+              "ror": "https://ror.org/02p77k626",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I1321305853",
+              "display_name": "National Bureau of Economic Research",
+              "ror": "https://ror.org/04grmx538",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I1321305853"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405269261",
+              "display_name": "International Association for Applied Econometrics",
+              "ror": "https://ror.org/03kc7e272",
+              "country_code": "GB",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4405269261"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "GB",
+            "IT",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jay Bhattacharya",
+          "raw_affiliation_strings": [
+            "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+            "Bank of Italy Via Nazionale 91 00184 Roma Italy",
+            "Commons CHP/PCOR",
+            "IAAE in Montreal,",
+            "Stanford University Stanford, CA 94305-6019",
+            "University of Rome Tor Vergata",
+            "Universit\u00e0 degli Studi di Roma \"Tor Vergata\" Via Columbia 00133 Roma Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+              "institution_ids": [
+                "https://openalex.org/I1321305853"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Bank of Italy Via Nazionale 91 00184 Roma Italy",
+              "institution_ids": [
+                "https://openalex.org/I103737770"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Commons CHP/PCOR",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "IAAE in Montreal,",
+              "institution_ids": [
+                "https://openalex.org/I4405269261"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Stanford University Stanford, CA 94305-6019",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Rome Tor Vergata",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Universit\u00e0 degli Studi di Roma \"Tor Vergata\" Via Columbia 00133 Roma Italy",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5077189057",
+            "display_name": "Vincenzo Atella",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3566-837X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3566-837X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103737770",
+              "display_name": "Bank of Italy",
+              "ror": "https://ror.org/03v2nbx43",
+              "country_code": "IT",
+              "type": "other",
+              "lineage": [
+                "https://openalex.org/I103737770"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I116067653",
+              "display_name": "University of Rome Tor Vergata",
+              "ror": "https://ror.org/02p77k626",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I1321305853",
+              "display_name": "National Bureau of Economic Research",
+              "ror": "https://ror.org/04grmx538",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I1321305853"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405269261",
+              "display_name": "International Association for Applied Econometrics",
+              "ror": "https://ror.org/03kc7e272",
+              "country_code": "GB",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4405269261"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "GB",
+            "IT",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vincenzo Atella",
+          "raw_affiliation_strings": [
+            "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+            "Bank of Italy Via Nazionale 91 00184 Roma Italy",
+            "Commons CHP/PCOR",
+            "IAAE in Montreal,",
+            "Stanford University Stanford, CA 94305-6019",
+            "University of Rome Tor Vergata",
+            "Universit\u00e0 degli Studi di Roma \"Tor Vergata\" Via Columbia 00133 Roma Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+              "institution_ids": [
+                "https://openalex.org/I1321305853"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Bank of Italy Via Nazionale 91 00184 Roma Italy",
+              "institution_ids": [
+                "https://openalex.org/I103737770"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Commons CHP/PCOR",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "IAAE in Montreal,",
+              "institution_ids": [
+                "https://openalex.org/I4405269261"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Stanford University Stanford, CA 94305-6019",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Rome Tor Vergata",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Universit\u00e0 degli Studi di Roma \"Tor Vergata\" Via Columbia 00133 Roma Italy",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5018743213",
+            "display_name": "Federico Belotti",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3169-0641",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3169-0641"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103737770",
+              "display_name": "Bank of Italy",
+              "ror": "https://ror.org/03v2nbx43",
+              "country_code": "IT",
+              "type": "other",
+              "lineage": [
+                "https://openalex.org/I103737770"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I116067653",
+              "display_name": "University of Rome Tor Vergata",
+              "ror": "https://ror.org/02p77k626",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I1321305853",
+              "display_name": "National Bureau of Economic Research",
+              "ror": "https://ror.org/04grmx538",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I1321305853"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405269261",
+              "display_name": "International Association for Applied Econometrics",
+              "ror": "https://ror.org/03kc7e272",
+              "country_code": "GB",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4405269261"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "GB",
+            "IT",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Federico Belotti",
+          "raw_affiliation_strings": [
+            "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+            "Bank of Italy Via Nazionale 91 00184 Roma Italy",
+            "Commons CHP/PCOR",
+            "IAAE in Montreal,",
+            "Stanford University Stanford, CA 94305-6019",
+            "University of Rome Tor Vergata",
+            "Universit\u00e0 degli Studi di Roma \"Tor Vergata\" Via Columbia 00133 Roma Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NATIONAL BUREAU OF ECONOMIC RESEARCH 1050 Massachusetts Avenue Cambridge, MA 02138",
+              "institution_ids": [
+                "https://openalex.org/I1321305853"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Bank of Italy Via Nazionale 91 00184 Roma Italy",
+              "institution_ids": [
+                "https://openalex.org/I103737770"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Commons CHP/PCOR",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "IAAE in Montreal,",
+              "institution_ids": [
+                "https://openalex.org/I4405269261"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Stanford University Stanford, CA 94305-6019",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Rome Tor Vergata",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Universit\u00e0 degli Studi di Roma \"Tor Vergata\" Via Columbia 00133 Roma Italy",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            }
+          ]
+        }
+      ],
+      "abstract": "The support for scientific investigation in biomedicine depends in part on the adoption of new knowledge into medical practice. We investigate how a technological advance, in the form of a large and influential 2010 randomized controlled study, changed physician practice in statin (a medication used to manage high cholesterol levels) prescribing. We analyze data representative of the Italian population for the period 2003-2014. Our analysis accounts for possible nonrandom sorting of patients into treatment. We show that both doctors and patients responded promptly to this technological shock, changing the mix of patients who received therapy, drug dosing, and frequency of testing for side effects, as well as patient adherence to therapy. The results show that investments in scientific knowledge can rapidly diffuse into practice in professions where continuing education is the norm."
+    }
+  ]
+}

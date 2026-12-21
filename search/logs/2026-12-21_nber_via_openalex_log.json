@@ -1,0 +1,14 @@
+{
+  "database": "OpenAlex",
+  "interface": "OpenAlex REST API (via openalex_cli.py wrapper)",
+  "query_id": "nber_via_openalex",
+  "description": "Locked Query 5C \u2014 NBER Working Papers indexed via OpenAlex source S2809516038",
+  "filter_expr": "primary_location.source.id:S2809516038,title_and_abstract.search:(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR (\"continuing education\" AND (physician OR doctor OR medical)))",
+  "verbatim_query": "(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR (\"continuing education\" AND (physician OR doctor OR medical)))",
+  "utc_timestamp_start": "2026-12-21T19:18:20Z",
+  "utc_timestamp_end": "2026-12-21T19:18:21Z",
+  "total_hit_count": 1,
+  "records_retrieved": 1,
+  "raw_file": "search/raw/2026-12-21_nber_via_openalex.json",
+  "raw_file_sha256": "1b8f2685f92829e71abd5735db10a7a6bba8f7c21069bc267577a60f19fee9dd"
+}
