@@ -1,0 +1,337 @@
+[
+  {
+    "study_id": "Antwi_2021_HRH",
+    "citation": {
+      "title": "Global accreditation practices for accelerated medically trained clinicians: a view of five countries.",
+      "authors": [
+        "Antwi J",
+        "Arkoh AA",
+        "Choge JK",
+        "Dibo TW",
+        "Mahmud A",
+        "Vankhuu E",
+        "Wanyama EK",
+        "McKinley DW"
+      ],
+      "year": 2021,
+      "journal_or_outlet": "Human resources for health",
+      "doi": "10.1186/s12960-021-00646-4",
+      "pmid": "34521441",
+      "pmcid": "PMC8438892",
+      "url": "https://europepmc.org/article/PMC/PMC8438892",
+      "source_database": "Europe PMC (OA)"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "allied_health",
+        "health_system_or_accreditor"
+      ],
+      "specialty": "accelerated medically trained clinicians (AMTCs: public health officers, IESO, physician assistants, clinical officers, medical assistants/AMOs, Baga Emch/feldshers)",
+      "country_or_region": "Ethiopia, Ghana, Kenya, Malaysia, and Mongolia",
+      "income_group": "LMIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "accredited_cpd_ce",
+      "accrediting_body": "National regulatory/government bodies: Ethiopia (regional health bureau/regulatory body; EFDA), Ghana (regulatory bodies; Medical and Dental Council), Kenya (Clinical Officers Council), Malaysia (Ministry of Health; Medical Assistants Board and Malaysian Qualifications Agency), Mongolia (National Center for Health Development of MoH; National Council for Educational Accreditation)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "Cross-country descriptive alignment against WHO National Health Workforce Accounts (NHWA) Module 3 accreditation indicators (3-01 to 3-09)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Countries meeting WHO NHWA Indicator 3-08 (Continuing professional development mandate / professional association)",
+        "metric_type": "count_of_countries_out_of_5",
+        "effect_estimate": 5,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Table 2 reports 'Yes' for all five countries (Ethiopia, Ghana, Kenya, Malaysia, Mongolia). Discussion explicitly states: 'In all five countries, continuing professional development is accredited and monitored.' Note Table 3 documents national in-service/CPD accreditation authorities for all five countries."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Countries meeting WHO NHWA Indicator 3-09 (CPD and specialization training)",
+        "metric_type": "count_of_countries_out_of_5",
+        "effect_estimate": 4,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Table 2 reports 'Yes' for Ethiopia, Ghana, Kenya, and Malaysia, and 'No' for Mongolia (pre-service feldsher training ended between 2012 and 2018 by Ministry of Health order; graduates pursue CPD mostly in public health/biostatistics/epidemiology). Malaysia also offers 6-12 month post-basic/advanced diploma specialty programmes."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Countries meeting core pre-service/accreditation WHO NHWA Indicators 3-01, 3-02, 3-03, 3-04, and 3-07",
+        "metric_type": "count_of_countries_out_of_5",
+        "effect_estimate": 5,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "All five countries coded 'Yes' for curriculum standards (3-01), accreditation mechanisms (3-02), social accountability standards (3-03), social accountability implementation (3-04), and agreement on accreditation standards (3-07). All five countries establish accreditation via government."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Countries fully meeting WHO NHWA Indicators 3-05 (social determinants of health) and 3-06 (interprofessional education)",
+        "metric_type": "count_of_countries_out_of_5",
+        "effect_estimate": 3,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "For both 3-05 and 3-06: Ethiopia, Ghana, and Kenya coded 'Yes'; Malaysia and Mongolia coded 'Partly'. Authors highlight social desirability bias and definitional ambiguity in NHWA Module 3 indicators."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Malaysia mandatory minimum CPD points required to renew Annually Practising Certificate (APC) for assistant medical officers/medical assistants",
+        "metric_type": "cpd_points_required",
+        "effect_estimate": 40,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Renewal of APC is completed online using the Business Licensing Electronic Support System. Note Kenya also requires minimum CPD points prior to license renewal (tracked manually via signed booklets since 2016 by the Clinical Officers Council; developing automated digital platform with the World Continuing Education Alliance [WCEA]), but the exact Kenyan point threshold is not reported."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Mongolia share of rural administrative units ('bags') served by active feldshers after phase-out of training",
+        "metric_type": "percentage",
+        "effect_estimate": 58,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Contextual workforce footprint: 2410 feldshers remain in active practice in Mongolia, covering 965 of 1668 bags (58%) in 2019 (up from 1539 bags in 2007), even though formal feldsher training ended between 2012 (Ulaanbaatar) and 2018 (Gobi-Altai)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "public_academic_independent",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Funding verbatim: 'Publication funding was provided by the Foundation for International Medical Education and Research (FAIMER).' Competing interests verbatim: 'The authors declare that they have no competing interests.' AFFILIATION AUDIT (verified via PubMed Central XML for PMC8438892): Despite declaring no competing interests, co-author Joseph Kiprop Choge lists affiliation Aff10 'Chair, Clinical Officers Council, Nairobi, Kenya' — the exact statutory accrediting and regulatory body for Kenyan clinical officers evaluated in Tables 2 and 3. Additionally, Danette Waller McKinley lists affiliation Aff8 'National Conference of Bar Examiners, Madison, WI United States of America' (a licensing/examination body), and co-authors represent national professional associations (Graduate Physician Assistants Association of Ghana [Arkoh], PAESO Ethiopia [Dibo], Kenya Clinical Officers Association [Wanyama])."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Low-to-moderate quality / High risk of self-report and selection bias (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "sampling_and_representativeness": "High risk of selection bias - convenience sample of World AMTC Network (WAN) members who volunteered to collaborate as co-authors; survey response rate and non-responding countries not reported.",
+        "measurement_and_social_desirability": "High risk - co-authors coded NHWA indicators for their own countries (including the Chair of Kenya's Clinical Officers Council), and authors themselves note indicators 'invite social desirability bias' and ambiguity (e.g., conflating CPD with specialty training).",
+        "data_triangulation": "Moderate - open-ended survey responses were supplemented by country-level document review when alignment with NHWA indicators was unclear.",
+        "confounding_and_outcomes": "Descriptive regulatory mapping only; no empirical compliance rates, administrative cost figures, accreditation fees, or clinical/patient outcomes reported."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00183",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00183_PMC8438892.txt",
+      "outcome_quotes": [
+        "3-08: Continuing professional development (Mandate for professional growth, professional association)YesYesYesYesYes",
+        "3-09: Continuing professional development and specialization training (Medical specialization, the scope of practice, levels of training)YesYesYesYesNo",
+        "Table 2 shows that all five countries indicate that there are national standards for accreditation of AMTCs (indicator 3–1), that accreditation mechanisms were in place (indicator 3–2), that there are socially accountable standards (indicator 3–3), and those socially accountable standards are effectively implemented (indicator 3–4). In these five countries, there was general agreement on standards (indicator 3–7) and continuing professional development (indicator 3–8).",
+        "Specifically, respondents reported that standards concerned with social determinants of health (indicator 3–5) were partly implemented in Malaysia and Mongolia. ... Responses varied regarding standards for interprofessional education (indicator 3–6). ... 3-05: Standards for social determinants of health (Community health component of the curriculum; scope of practice)YesYesYesPartlyPartly3-06: Standards for interprofessional education (Ethical issues and professionalism)YesYesYesPartlyPartly",
+        "Accordingly, they must earn a minimum of 40 CPD points as a prerequisite for renewing their Annually Practising Certificate (APC).",
+        "Currently, there are 2410 in active practice. According to the UNDP report, the number of the smallest administrative unit, bags increased: in 2007 there were 1539 bags, which increased to 1668 in 2019, of which only 965 bags (58%) were where feldshers were frontier health specialists providing health and medical services to rural area populations."
+      ]
+    }
+  },
+  {
+    "study_id": "Mwaka_2026_BMJOpen",
+    "citation": {
+      "title": "Capacity building for the ethical use and governance of artificial intelligence in health across Africa: a scoping review of training initiatives and gaps",
+      "authors": [
+        "Joseph Mwaka",
+        "Ronald Mulebeke",
+        "Racheal Dedibo",
+        "Jane Frank Nalubega",
+        "Collins Ankunda",
+        "Drake Musoki",
+        "Wandera Uthmaan Muluga",
+        "Jesca Nataliya",
+        "Justine Kirabo",
+        "Edrin Jjuuko",
+        "Yvonne Karamagi",
+        "Bella Imanzi",
+        "Sylvia Nabukenya"
+      ],
+      "year": 2026,
+      "journal_or_outlet": "BMJ Open",
+      "doi": "10.1136/bmjopen-2026-126405",
+      "pmid": "43139400",
+      "pmcid": "PMC13872174",
+      "url": "https://doi.org/10.1136/bmjopen-2026-126405",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "prior_systematic_review",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "systematic_review_or_meta_analysis",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "interprofessional",
+        "health_system_or_accreditor"
+      ],
+      "specialty": "AI ethics and governance (regulators, RECs, policymakers, frontline clinical/public health users, and training providers)",
+      "country_or_region": "African Union member states (55 countries; retrieved sources from Ghana, Nigeria, Uganda, Sudan, South Africa, Senegal, Ethiopia, Cameroon, Morocco)",
+      "income_group": "LMIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 19
+    },
+    "intervention": {
+      "program_type": "accredited_cpd_ce",
+      "accrediting_body": "None identified (scoping review charting presence/absence of accreditation and CPD recognition across African health AI ethics/governance training initiatives)",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "unspecified",
+      "comparator": "Descriptive synthesis mapping documented initiatives against predefined competency domains, Kirkpatrick hierarchy, accreditation/CPD recognition, and sustainability criteria (no comparator arm)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Included health AI ethics/governance training sources reporting accreditation or CPD recognition",
+        "metric_type": "count",
+        "effect_estimate": 0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "0 of 19 included unique sources (2015-2025 search window; retrieved sources published 2021-2025) reported accreditation or continuing professional development (CPD) recognition. Authors identify this near-total absence of accreditation/CPD recognition as a tractable lever for professional councils."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Included health AI ethics/governance training sources reporting dedicated sustained funding",
+        "metric_type": "count",
+        "effect_estimate": 0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "0 of 19 included sources reported sustained funding or a sustainability mechanism beyond open-access hosting. Also 0 sources reported equity features such as fee waivers, non-English language accessibility, or targeted inclusion of under-represented cadres."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Included training sources evaluated beyond Kirkpatrick learning level (behavior or results)",
+        "metric_type": "count",
+        "effect_estimate": 0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "0 of 19 sources assessed behavior-level or results-level outcomes (equivalent to Moore L5-L7). Even among the 6 structured training resources (Tier 2), none reported participant assessment with documented results or evaluation at any Kirkpatrick level."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Delivered and evaluated ethical AI training interventions (Tier 1) out of 19 unique included sources (1,247 records identified)",
+        "metric_type": "count",
+        "effect_estimate": 1,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "PRISMA-ScR scoping review (searched 14 March to 14 April 2026): 1247 records identified, 777 duplicates removed, 470 screened by title/abstract (428 excluded), 42 full texts assessed (22 excluded, 1 ahead-of-print duplicate removed), 19 unique sources included (1 Tier 1: 1-week classroom medical imaging AI module for students in Ghana evaluated at knowledge gain level; 18 Tier 2: 6 unevaluated structured resources + 12 needs/readiness/oversight capacity studies). Note: no primary source overlapped with accredited-CME trials; retain strictly for umbrella/contextual governance triangulation."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding verbatim: 'The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.' Competing interests (verified via PMC13872174 XML footnote): 'None declared.' Author affiliations (verified via PMC13872174 XML): all 13 authors are based at Ugandan academic/research institutions (Mildmay Research Centre Uganda, Mildmay Institute of Health Science, Mbarara University of Science and Technology Faculty of Medicine, Makerere University College of Health Sciences); no accreditor or commercial affiliations."
+    },
+    "quality_appraisal": {
+      "instrument": "AMSTAR_2",
+      "overall_rating": "Moderate quality / Transparent PRISMA-ScR scoping review (formal RoB not applicable per JBI guidance; AMSTAR-2 adapted) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "protocol_and_registration": "Strong - prospectively registered on OSF (23 September 2025, https://osf.io/d2rcm/) and protocol published in BMJ Open; three deviations transparently disclosed (retaining Tier 2 sources, deferring stakeholder consultation due to lack of dedicated funding).",
+        "search_strategy": "Strong-to-moderate - 7 bibliographic databases plus structured grey literature searched 14 March to 14 April 2026 with librarian input; however, English-language restriction excluded francophone/lusophone/arabic African initiatives, and authors note some device/training synonyms were omitted.",
+        "screening_and_extraction": "Strong - dual independent screening and charting in Covidence after 50-record pilot (Cohen's kappa = 0.8), third-reviewer adjudication; complete charted dataset deposited on OSF.",
+        "risk_of_bias_assessment": "Not performed - consistent with JBI/PRISMA-ScR scoping review methodology, though limits assessment of evidence certainty for the single evaluated study."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_01119",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_01119_PMC13872174.txt",
+      "outcome_quotes": [
+        "None reported accreditation, continuing professional development recognition, sustained funding or evaluation beyond the learning level.",
+        "Across this group, none reported accreditation or CPD recognition, participant assessment with documented results, dedicated sustained funding or evaluation at any Kirkpatrick level.",
+        "Evaluation was confined to the learning level of the Kirkpatrick hierarchy; no behaviour-level or results-level outcomes were assessed, and the ethics component formed one module within a broader technical curriculum rather than a dedicated ethics or governance programme.",
+        "Records identified from databases and grey literature (n=1247); duplicates removed (n=777); records screened by title and abstract (n=470); records excluded at title and abstract (n=428); reports sought for retrieval and assessed at full text (n=42); reports excluded at full text with documented reasons (n=22); reports meeting full-text inclusion criteria (n=20); duplicate record removed at this stage (n=1, ahead-of-print duplicate merged into its included counterpart) and unique sources included in the review (n=19: 1 tier 1, 18 tier 2)."
+      ]
+    }
+  }
+]

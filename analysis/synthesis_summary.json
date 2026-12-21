@@ -1,0 +1,308 @@
+{
+  "utc_timestamp": "2026-12-21T20:04:20Z",
+  "prisma_2020_counts": {
+    "db_raw_total": 10991,
+    "duplicates_removed": 2067,
+    "unique_screened": 8924,
+    "with_abstract": 6810,
+    "s1_excluded": 6236,
+    "s1_e1": 3390,
+    "s1_e2": 1783,
+    "s1_e3": 1063,
+    "s1_advanced": 2688,
+    "core_ad_total": 425,
+    "stratum_e": 921,
+    "no_abs_oa_check": 176,
+    "s2a_excluded": 1166,
+    "s2a_ft6": 929,
+    "s2a_ft4": 129,
+    "s2a_ft5": 64,
+    "s2a_ft3": 29,
+    "s2a_ft2": 15,
+    "s2a_remaining": 1522,
+    "oa_fulltexts_downloaded": 28,
+    "deep_reviewed_total": 63,
+    "deep_reviewed_db": 60,
+    "deferred_queue": 1462,
+    "deep_excluded_total": 20,
+    "deep_excl_summary": "FT2: 2 | FT4: 2 | FT5: 6 | FT6: 10",
+    "included_total": 43,
+    "inc_primary": 36,
+    "inc_sr": 6,
+    "inc_grey": 1,
+    "inc_ft": 22,
+    "inc_abs": 21,
+    "grey_reports_n": 8,
+    "grey_pdfs_n": 5,
+    "citation_chased_n": 3
+  },
+  "source_streams": {
+    "peer_reviewed_primary": 36,
+    "prior_systematic_review": 6,
+    "grey_literature_accreditor_report": 1
+  },
+  "evidence_gap_matrix": {
+    "counts_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        25,
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        3
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        95
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19
+      ]
+    ],
+    "domains": [
+      "domain_1_direct_patient_care",
+      "domain_2_resource_utilization_efficiency",
+      "domain_3_administrative_governance",
+      "domain_4_monetary_commercial"
+    ],
+    "levels": [
+      "L1_participation",
+      "L2_satisfaction",
+      "L3_knowledge",
+      "L4_competence",
+      "L5_performance",
+      "L6_patient_health",
+      "L7_community_health",
+      "system_admin_economic_non_moore"
+    ]
+  },
+  "swim_effect_directions": {
+    "domains": [
+      "domain_1_direct_patient_care",
+      "domain_2_resource_utilization_efficiency",
+      "domain_3_administrative_governance",
+      "domain_4_monetary_commercial"
+    ],
+    "categories": [
+      "benefit_favorable",
+      "null_no_effect",
+      "harm_or_unfavorable_cost",
+      "mixed_unclear",
+      "descriptive_financial_metric"
+    ],
+    "matrix": [
+      [
+        31,
+        8,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        18,
+        2,
+        27,
+        18,
+        33
+      ],
+      [
+        0,
+        3,
+        2,
+        2,
+        16
+      ]
+    ]
+  },
+  "accreditor_affiliation_stratification": {
+    "accreditor_affiliated": {
+      "null_no_effect": 7,
+      "benefit_favorable": 26,
+      "descriptive_financial_metric": 24,
+      "harm_or_unfavorable_cost": 6,
+      "mixed_unclear": 6
+    },
+    "independent_or_unspecified": {
+      "null_no_effect": 8,
+      "harm_or_unfavorable_cost": 24,
+      "benefit_favorable": 26,
+      "descriptive_financial_metric": 25,
+      "mixed_unclear": 15
+    }
+  },
+  "exploratory_coi_fisher_exact": {
+    "contingency_table": {
+      "accreditor_fav_vs_harm": [
+        26,
+        6
+      ],
+      "independent_fav_vs_harm": [
+        26,
+        24
+      ]
+    },
+    "odds_ratio": 4.0,
+    "p_value": 0.0096,
+    "caveat": "Exploratory descriptive test at the outcome level; outcomes are clustered within studies and not statistically independent."
+  },
+  "coi_figure_data": {
+    "domain_counts": {
+      "domain_1_direct_patient_care": {
+        "accreditor_affiliated": 5,
+        "independent_or_unspecified": 4
+      },
+      "domain_2_resource_utilization_efficiency": {
+        "accreditor_affiliated": 1,
+        "independent_or_unspecified": 2
+      },
+      "domain_3_administrative_governance": {
+        "accreditor_affiliated": 11,
+        "independent_or_unspecified": 17
+      },
+      "domain_4_monetary_commercial": {
+        "accreditor_affiliated": 2,
+        "independent_or_unspecified": 7
+      }
+    },
+    "outcome_direction_by_group": {
+      "Accreditor-Affiliated\nPrimary Studies": {
+        "benefit_favorable": 26,
+        "null_no_effect": 7,
+        "harm_or_unfavorable_cost": 6,
+        "mixed_unclear": 6,
+        "descriptive_financial_metric": 24
+      },
+      "Independent / Unspecified\nPrimary Studies": {
+        "benefit_favorable": 26,
+        "null_no_effect": 8,
+        "harm_or_unfavorable_cost": 24,
+        "mixed_unclear": 15,
+        "descriptive_financial_metric": 25
+      }
+    }
+  },
+  "meta_analysis_decision": {
+    "confirmatory_pooling_conducted": false,
+    "exploratory_sensitivity_pooling_conducted": true,
+    "rationale": "Per locked protocol \u00a79.1, confirmatory REML+HKSJ pooling requires k >= 3 independent studies within the same Tier and Outcome Domain measuring a comparable construct with valid variance estimates. In Domain 1 and Domain 2, effect constructs were too heterogeneous to pool. In Domain 3, three US specialty-board studies evaluated state license disciplinary actions (McDonald 2018 aHR 2.09; Sheth 2022 HR 2.34; Zhou 2018 HR 4.61); an exploratory sensitivity REML+HKSJ model yielded pooled HR 2.78 (Wald 95% CI 1.73\u20134.46), BUT with very high heterogeneity (I\u00b2=88.7%, \u03c4\u00b2=0.1559, Q=17.63, p=0.0001), HKSJ 95% CI crossing 1.0 (0.97\u20137.93), differing exposure contrasts/adjustments, and 3/3 (100%) specialty-board authorship. Therefore, no confirmatory pooled causal estimate is claimed.",
+    "exploratory_d3_reml_hksj": {
+      "k": 3,
+      "pooled_ratio": 2.776,
+      "ci95_hksj": [
+        0.971,
+        7.933
+      ],
+      "ci95_wald": [
+        1.729,
+        4.457
+      ],
+      "prediction_interval_95": [
+        0.008,
+        1011.638
+      ],
+      "tau2": 0.1559,
+      "Q": 17.63,
+      "p_Q": 0.0001,
+      "I2_pct": 88.7,
+      "studies": [
+        {
+          "label": "McDonald 2018 \u2014 ABIM IM (did not pass vs passed; aHR)",
+          "est": 2.09,
+          "lo": 1.83,
+          "hi": 2.39
+        },
+        {
+          "label": "Sheth 2022 \u2014 ABO Ophth (did not maintain vs maintained; HR)",
+          "est": 2.34,
+          "lo": 1.73,
+          "hi": 3.18
+        },
+        {
+          "label": "Zhou 2018 \u2014 ABA Anesth (did not complete vs completed; HR)",
+          "est": 4.61,
+          "lo": 3.27,
+          "hi": 6.51
+        }
+      ]
+    }
+  },
+  "d1_ratio_outcomes_n": 14,
+  "d3_hr_outcomes_n": 10,
+  "included_study_ids": [
+    "Gray_2014_REC05352",
+    "Sheth_2022_REC03236",
+    "Xu_2019_REC08623",
+    "Zhou_2018_REC03115",
+    "Holmboe_2008_REC05894",
+    "Simpkins_2007_REC06154",
+    "Sandhu_2015_REC03076",
+    "Dietze_2024_REC00245",
+    "Rayburn_2019_REC00942",
+    "Tabas_2011_REC00921",
+    "Kawczak_2009_REC00981",
+    "Quigg_2009_REC00024",
+    "Barnes_2007_REC00017",
+    "Fiks_2016_REC08689",
+    "Norcini_2022_BMJOpen",
+    "McMahon_2025_JCME",
+    "Vuguziga_2026_DHPS",
+    "Dale_2016_BMCFamPract",
+    "Liu_2024_FrontMed",
+    "Gutacker_2019_BMCMed",
+    "Walshe_2017_JRSM",
+    "Tazzyman_2019_RegulGov",
+    "Ruadze_2021_BMJOpen",
+    "Cheng_2023_CMEJ",
+    "Ballaram_2024_BMCMedEduc",
+    "PeYan_2026_ActaMedPhilipp",
+    "Morgan_2023_JMedRadiatSci",
+    "AlEssa_2026_REC00047",
+    "Carroll_2021_REC00071",
+    "Feldacker_2017_REC00159",
+    "Sapir_2015_REC00202",
+    "Brimmer_2009_REC00216",
+    "Sherman_2024_REC02879",
+    "Runacres_2024_REC03422",
+    "McDonald_2018_REC03574",
+    "Kole_2026_REC08203",
+    "Gray_2018_REC08674",
+    "AlKhuja_2026_REC00325",
+    "Lee_2007_REC03621",
+    "Kempen_2014_REC00985",
+    "Gosain_2011_REC01028",
+    "Antwi_2021_HRH",
+    "Mwaka_2026_BMJOpen"
+  ]
+}

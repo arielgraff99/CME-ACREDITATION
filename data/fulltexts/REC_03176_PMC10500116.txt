@@ -1,0 +1,218 @@
+# Australian medical radiation practitioners perspectives of continuing professional development: An online cross‐sectional study
+
+## Abstract
+AbstractIntroductionContinuing professional development (CPD) is mandatory for registered Australian medical radiation practitioners (MRPs) to maintain competence in their respective scopes of practice. The aim of this study was to explore MRPs attitudes, opinions and satisfaction towards CPD activities offered by the Australian Society of Medical Imaging and Radiation Therapy (ASMIRT).MethodsAn online cross‐sectional survey was emailed to 6398 ASMIRT members and included questions on: demographics, ASMIRT CPD activities, learning mode preferences, barriers and perceptions of CPD outcomes. Data were analysed using descriptive statistics and chi‐square tests.ResultsThe survey was completed by 1018 MRPs. While MRPs were satisfied with face‐to‐face CPD quality (n = 540, 58.1%) and provision (n = 492, 55.3%), they were dissatisfied with the quantity of online CPD activities (n = 577, 65.1%) delivered by ASMIRT. Online learning was the most preferred mode of CPD delivery (n = 749, 74.2%), followed by face‐to‐face (n = 643, 64.0%) and collaborative learning (n = 539, 53.4%). Younger participants (19–35 years) had positive opinions regarding ASMIRT CPD activities and outcomes. Access to professional development leave (PDL) supported achievement of mandatory CPD requirements (P < 0.001). Lack of time, lack of access and workload were the highest ranked barriers preventing CPD participation. Rural/remote MRPs were dissatisfied with availability (P = 0.023), access (P < 0.001) and adequacy of ASMIRT provided CPD (P < 0.01) and were more likely to encounter barriers to CPD participation (P < 0.001).ConclusionsMany MRPs experienced barriers which prevented them from participating in CPD. Provision of more online CPD activities by ASMIRT and access to PDL can assist. Future improvements will ensure MRPs remain motivated to engage in CPD to improve clinical skills, patient safety and health outcomes.Keywords: Continuing Professional Development (CPD), lifelong learning, medical imaging, nuclear medicine, online learning, professional education, radiation therapy
+
+## Abstract
+This large study (n = 1018) provides the most recent and comprehensive evaluation of medical radiation practitioners (MRP) attitudes, opinions and satisfaction towards CPD activities offered by the Australian Society of Medical Imaging and Radiation Therapy (ASMIRT), since the introduction of national registration. We explored the effect of location, age, qualification, discipline, and type of employment and workplace provider on MRPs opinions. We found rural/remote MRPs were dissatisfied with availability, access and adequacy of CPD, and were more likely to encounter barriers to CPD participation.
+
+
+## Introduction
+
+The medical radiation profession (medical imaging (MI), radiation therapy (RT) and nuclear medicine) continues to evolve due to rapid development of technology and expansion of knowledge. 1 , 2 At the time of graduation, no practitioner possesses all knowledge and skill needed for professional life. 3 With the half‐life of knowledge shown to vary between 2 and 5 years, 4 , 5 current proficiency provides no guarantee of future relevance. 3 Hence, continuing professional development (CPD) must continue throughout a professional's career, to assist health professionals to maintain competence which delivers benefits to the individual, the profession and the public.
+
+The Australian Society of Medical Imaging and Radiation Therapy (ASMIRT) implemented a CPD program in 1999. 3 The program included a platform to document CPD and enabled members to demonstrate their professional commitment and accountability. Included in this CPD program were varied and evolving educational opportunities in all areas of clinical practice, patient care, new technology implementation, management, education, research and policy development. 3
+
+Today, standards of practice are regulated by the Australian Health Practitioner Regulation Agency (Ahpra). In 2012, CPD became a mandatory requirement for registered medical radiation practitioners (MRP) in Australia. 6 All MRPs have a responsibility to identify, plan and implement ongoing professional development. 7
+
+With the introduction of mandated CPD, it is important to investigate and address the barriers which limit CPD participation, increasing the effectiveness of professional development and improving clinical practice. While previous studies have found MRPs are motivated to engage in CPD 8 , 9 ; lack of time, 5 , 8 , 9 , 10 , 11 access, 5 , 8 , 11 funding, 5 , 8 , 9 , 10 , 11 staff shortages, 9 , 11 employer attitude and support, 8 , 11 organisational culture, 5 workload, 10 lack of information 5 , 10 and other commitments 8 , 11 are the main deterrents to participating in CPD.
+
+Australian MRPs face many unique challenges in accessing CPD with approximately 30% of the population living in regional and remote areas, which account for most of Australia's land mass. 12 , 13 The main barriers to CPD participation for rural and remote MRPs are access, distance, and travel and accommodation expenses. 8 , 10 , 11 , 14 , 15 , 16
+
+Limited research exists on Australian MRPs attitudes towards CPD and satisfaction of the ASMIRT CPD program. In 2000, an initial review of 10% of participants (n = 19) enrolled in the pilot ASMIRT CPD program showed that it had supported their professional development needs. 17 Small quantitative studies evaluating the ASMIRT CPD program were conducted in 2010 8 and 2011. 10 Of survey respondents (n = 188) in the New South Wales (NSW) study, 59% indicated that the ASMIRT CPD program was effective and encouraged practitioners to undertake CPD, however the constraints experienced by radiographers could be addressed to increase participation in the program. 8 In Western Australia (WA), a similar survey was conducted where respondents (n = 192) suggested increasing accessibility and usability to improve the CPD program. Recommendations from this study highlight the need for a complete review of the ASMIRT CPD program to ensure relevancy to MRPs' expectations and needs. 10
+
+The aim of this study was to explore MRPs attitudes, opinions and satisfaction towards CPD activities offered by ASMIRT.
+
+
+## Methods
+
+
+## Design
+
+An explorative mixed methods study was conducted. Ethics approval was obtained from the Curtin University Human Research Ethics Committee (HRE2018‐0505). A cross‐sectional online survey was conducted in August 2018. Focus groups were also conducted (reported elsewhere).
+
+
+## Instrument
+
+The online survey (available from the corresponding author on request) was purpose built with input from an expert panel of clinical and academic representatives from each state and all MRP disciplines. The survey consisted of 58 questions, both quantitative and qualitative. This article presents data from the following survey sections; demographics (8 items), satisfaction of ASMIRT CPD events (13 items; 5‐point Likert), learning mode preferences (5 items; 5‐point Likert), perceptions of CPD outcomes (2 items; 5‐point Likert), barriers (3 items; 1 5‐point Likert, 1 categorical, 1 ranking) and professional development leave (PDL) (3 items; 2 categorical, 1 multiple response). All satisfaction, learning mode, CPD perceptions Likert scales and the barriers ranking question included a ‘not applicable’ option. Responses for these topics are summarised and only significant findings are reported. The focus of this article is the ASMIRT provided CPD activities and barriers, and overall attitudes and opinions of CPD. Data collected on CPD requirements, learning plans, lodgement system, appellations and audits have been reported to the ASMIRT Board.
+
+
+## Procedure
+
+An anonymous survey link that permitted each respondent to only complete it once was emailed to 6398 ASMIRT members (SurveyMonkey Inc.). Eligible participants included current voting members from all MRP disciplines who hold a recognised relevant qualification in Medical Radiation Science. Participants accessed the questions after reading the participant information sheet and consenting to participate at the beginning of the survey. Demographic questions and all quantitative survey items forced participants to respond before continuing. The survey remained open for 4 weeks.
+
+
+## Data analysis
+
+SPSS Statistics for Windows, version 24 (IBM Corp.) was used for data analysis. Participants who answered ‘not applicable’ to a question were not included in percentage calculations or statistical tests. Descriptive statistics were produced for all variables. One item required participants to rank, from most to least important, eight barriers; ranks were firstly reverse weighted (highest rank ‘1’ weighted ‘8’) and then the weighted average for each barrier was calculated. To facilitate demographic cross‐tabulations, variables with more than two categories or which had categories with comparatively small numbers were collapsed into two or more groups where it was logical to do so: age (19 to 35 years, 36 to 55 years, ≥56 years), discipline (RT, MI), highest qualification (undergraduate/other or postgraduate), location (city or rural/remote), service provider (public, private, both or other) and employment (full‐time, part‐time/casual, other). The age groupings were chosen to approximately represent the ages of demographic generational cohorts at the time of data collection, that is Generations Z and Y (Millennials) (aged ≤35 years), Generation X (36 to 55 years) and Baby Boomer generation (≥56 years). 18 Likert scale responses (5‐point) were collapsed to binary variables, for example very satisfied/satisfied or not, strongly agreed/agreed or not, and most preferred/preferred or not. The item ‘How easily do you achieve your CPD requirements each triennium?’ was recoded to a 3‐point variable (very easy/easy, neither easy nor difficult, difficult/very difficult) to explore any associations for participants who answered at both ends of the scale. Three‐point scales, that is yes, no, unsure were collapsed to binary variables, for example yes or no/unsure. Chi‐square (χ2) tests compared participants' collapsed survey responses (the degrees of freedom [df] are shown in significant tests where df >1) and within significant chi‐square tests, post hoc z‐tests compared column proportions to determine which group comparisons were significantly different. Values of P < 0.05 were deemed to be statistically significant.
+
+
+## Results
+
+A total of 1165 MRPs consented (response rate 18.2%). Responses from 1018 participants (87.4% completion rate) who completed the survey were included in the analysis. The majority of participants took less than 30 min to complete the survey (IQ25 = 11.8 min; IQ75 = 27.3 min). The highest proportion of ‘not applicable’ responses were for ‘adequate rural CPD activities’ (37.2%) and ‘poor internet access/reliability’ (23.4%), the lowest proportions were for ‘my CPD is focused on activities that improve patient safety and health outcomes’ (0.5%) and ‘my CPD maintains my professionalism and competence to practice’ (0.1%).
+
+
+## Demographics
+
+Demographics are summarised in Table 1.
+
+
+[TABLE Table 1: Participant demographic characteristics.]
+
+Participant demographic characteristics.
+
+Medical Imaging includes radiography, sonography, nuclear medicine and mammography.
+
+n = 1017 due to missing response; only survey question without forced response.
+
+Other includes maternity leave, not working, full time postgraduate student and retired.
+
+
+## Satisfaction of ASMIRT CPD
+
+Overall, participants were satisfied with the quality of CPD activities which enhanced knowledge and work skills (Fig. 1A). Participants aged 19–35 years were more satisfied with quality (χ2 = 16.82, df = 2, P < 0.001), expectations met (χ2 = 11.55, df = 2, P = 0.003), learning needs met (χ2 = 10.74, df = 2, P = 0.005) and relevance (χ2 = 11.25, df = 2, P = 0.004).
+
+MRPs satisfaction with the (a) quality of ASMIRT provided CPD activities, (b) availability of ASMIRT provided CPD activities and (c) access and adequacy of ASMIRT provided CPD activities. † Aged 19–35 years** or, †† aged ≥56 years were satisfied* compared with 36–55 years. § Full‐time (adequate weekend item**; adequate rural item*) or §§ full‐time and ‘other’ employed** were satisfied compared with part‐time/casual. Part‐time/casual were not satisfied compared with ‡ full‐time** or ‡‡ ‘other’ type of employment*. # City location* or ¶ Radiation Therapists** satisfied. ## Rural/remote location not satisfied**. *0.01 ≤ P < 0.05, **P < 0.01.
+
+Attendees of ASMIRT provided face‐to‐face CPD activities (including the national conference and state branch events such as meetings, seminars and student paper presentations) were satisfied; however, participants were less satisfied with online CPD activities (Fig. 1B). Participants aged 56 and older (χ2 = 7.36, df = 2, P = 0.025), in a city location (χ2 = 5.14, P = 0.023) and RTs (χ2 = 9.40, P = 0.002) were more satisfied with the quantity of face‐to‐face CPD activities. Part‐time/casual participants were not satisfied with the provision (χ2 = 7.52, df = 2, P = 0.023) or quantity (χ2 = 15.15, df = 2, P < 0.001) of online CPD activities.
+
+Participants were comparatively less satisfied with accessibility (Fig. 1C). Rural/remote participants were not satisfied with accessibility and location of CPD activities (χ2 = 48.94, P < 0.001), adequate weekend CPD activities (χ2 = 8.79, P = 0.003) and adequate rural CPD activities (χ2 = 9.70, P = 0.002). Participants aged 56 and older (χ2 = 7.80, df = 2, P = 0.020) and RTs (χ2 = 8.53, P = 0.003) were more satisfied with the accessibility and location of CPD activities. Full‐time participants were more satisfied with the adequacy of weekend (χ2 = 13.34, df = 2, P = 0.001), weeknight (χ2 = 16.16, df = 2, P < 0.001) and rural CPD activities (χ2 = 7.72, df = 2, P = 0.021).
+
+
+## Preferred learning mode
+
+Online learning was the most preferred learning mode (Fig. 2A). Demographic characteristics that significantly impacted MRPs preferred learning modes were age, baseline qualification, highest academic qualification, workplace location, workplace provider and current employment.
+
+MRPs (a) preferred learning mode for CPD activities, (b) perception of CPD outcomes and (c) ease of achieving CPD requirements. Learning mode preferred by: § Postgraduate qualified** or, ## rural/remote location (online item*; distant learning item**) or ¶¶ Radiation Therapists**. † Aged 19–35 years preferred compared with both other age groups**. ‡ Aged ≥56 years preferred compared with 19–35 years*. # Full‐time or ‘other’ employed preferred compared with part‐time/casual**. ¶ Public provider, or both public and private, preferred compared with private provider**. Learning mode not preferred by: §§ Undergraduate/other qualified* or, ‡‡ aged ≥56 years** compared with both other age groups. †† Aged 19–35 years agreed compared with ≥56 years*. a Significant demographic cross‐tabulations** outlined in Table 2. *0.01 ≤ P < 0.05, **P < 0.01.
+
+Online learning was most preferred by participants in a rural/remote location (χ2 = 5.53, P = 0.019), aged ≤55 years (χ2 = 21.61, df = 2, P < 0.001) and with a postgraduate qualification (χ2 = 11.18, P = 0.001).
+
+Distant learning was most preferred by participants in a rural/remote location (χ2 = 11.26, P = 0.001), aged ≤55 years (χ2 = 17.95, df = 2, P < 0.001) and with a postgraduate qualification (χ2 = 7.06, P = 0.008). Distant learning was not preferred by participants who were aged ≥56 years (χ2 = 17.95, df = 2, P < 0.001).
+
+Face‐to‐face learning was most preferred by participants working at a public provider or both a private and public provider (χ2 = 17.04, df = 3, P = 0.001) and RTs (χ2 = 7.88, P = 0.005).
+
+Collaborative learning was most preferred by participants aged ≥56 years (χ2 = 8.64, df = 2, P = 0.013) and RTs (χ2 = 8.39, P = 0.004).
+
+Problem‐based learning was most preferred by participants aged ≤35 years (χ2 = 36.93, df = 2, P < 0.001), RTs (χ2 = 14.21, P < 0.001), working full‐time or ‘other’ employment (χ2 = 23.00, df = 2, P < 0.001) and with a postgraduate qualification (χ2 = 5.90, P = 0.015). Problem‐based learning was not preferred by participants who were undergraduate/other qualified (χ2 = 5.90, P < 0.015).
+
+
+## Perceptions of CPD Outcomes
+
+Participants agreed that CPD maintained their professionalism and competence to practice (82.2%) and their CPD focused on activities that improved patient safety and health outcomes (76.1%) (Fig. 2B). More younger participants aged ≤35 years agreed their CPD focussed on activities that improved patient safety and health outcomes (χ2 = 7.87, df = 2, P = 0.020).
+
+
+## Barriers
+
+More than half (51.8%) of participants found it easy to achieve their CPD requirements each triennium (Fig. 2C).
+
+Table 2 summarises demographics which significantly impact MRPs ability to achieve their CPD requirements. Workplace provider was associated with difficulty to achieve CPD requirements, whereas it was easier for those with access to PDL, postgraduate qualifications, RTs and those working full‐time.
+
+
+[TABLE Table 2: Demographics which significantly impact MRPs ability to achieve their CPD requirements.]
+
+Demographics which significantly impact MRPs ability to achieve their CPD requirements.
+
+Note: a,bWithin each chi‐square test, different notation shows the demographic intergroup comparisons which are significantly different (P < 0.05,post hoc z‐tests) at the scale point/column, that is a significantly different from b, n.s. not significantly different from other groups at the scale point/column.
+
+*0.01 ≤ P < 0.05, **P < 0.01.
+
+Barriers preventing participation in CPD were experienced by 47.9% of participants. Participants who encountered barriers were asked to rank 8 barriers in order (Fig. 3). Lack of time was the highest ranked barrier, followed by lack of access. Rural/remote (68.2% rural/remote vs 57.2% city, χ2 = 37.64, P < 0.001) and participants aged 36 to 55 years (50.6% 36–55 years vs 40.4% ≥56 years, χ2 = 8.20, df = 2, P = 0.017) encountered barriers.
+
+Weighted average ranking of barriers preventing CPD participation (n = 491). Ranks are reverse weighted, that is highest rank given largest weight.
+
+
+## Professional development leave
+
+Only 41.6% (n = 423) of participants had access to PDL through their workplace; 58.5% (n = 595) did not/were unsure whether they had PDL access. Type of workplace provider, base qualification, highest academic qualification and current employment were predictors of whether a participant had PDL. Participants who worked at a public provider were significantly more likely to have PDL (60.9%) compared to those that worked at an ‘other’ provider (48.4%), both public and private (37.1%) or private provider (26.4%) (χ2 = 105.18, df = 3, P < 0.001); significantly more participants who worked at an ‘other’ provider had PDL (48.4%) compared to participants who worked at a private provider (26.4%) (χ2 = 105.18, df = 3, P < 0.001). A greater proportion of RTs (63.3% RTs vs 38.1% MIs, χ2 = 31.38, P < 0.001), participants holding a postgraduate qualification (48.9% postgraduate vs 37.5% undergraduate/other, χ2 = 12.60, P < 0.001) and full‐time participants (49.2% full‐time vs 31.1% part‐time/casual, χ2 = 33.38, df = 2, P < 0.001) had access to PDL.
+
+Activities most frequently undertaken with PDL are shown in Figure 4.
+
+Activities undertaken on professional development leave (PDL) (n = 424). Participants were able to select multiple activities.
+
+It was noted that most participants (74.1%, n = 754) were not required to demonstrate current CPD at their yearly workplace performance management reviews. Participants working at a public provider (34.8% public vs 19.8% private, χ2 = 24.83, df = 3, P < 0.001) and older participants aged ≥56 years (32.5% ≥56 years vs 20.9% 19–35 years, χ2 = 9.63, df = 2, P = 0.008) were more likely to be required to demonstrate their CPD each year.
+
+
+## Discussion
+
+ASMIRT plays a vital role in providing professional development to MRPs. This large study provides the most recent and comprehensive evaluation of ASMIRT provided CPD and MRP opinions of CPD since the introduction of national registration. Study participants reflected the general Australian MRP population, compared with the Aphra registrant demographics 19 and rural/remote distribution from the same period. 12 Overall, participants were satisfied with the quality and provision of face‐to‐face ASMIRT CPD events and were dissatisfied with the quantity of online CPD opportunities, as the preferred mode of delivery. MRPs identified lack of time, lack of access and workload as barriers to CPD participation, which were consistent with previous research. 8 , 10 Rural/remote MRPs were dissatisfied with availability, access and adequacy of ASMIRT provided CPD, and were more likely to encounter barriers to CPD participation. Access to PDL supported achievement of mandatory CPD requirements for participants working at a public or ‘other’ provider, RTs, working full‐time and those that hold a postgraduate qualification.
+
+While many demographic variables had varying impact, participant age provided a key predictor of MRPs attitudes, opinions and satisfaction towards CPD. Generations Z and Y (19 to 35 years) MRPs were more satisfied with the quality of ASMIRT provided CPD activities and were more likely to focus on CPD activities that improve patient safety and health outcomes. Generation X (36 to 55 years) MRPs were more likely to encounter barriers to participating in CPD. Whereas Baby Boomer (≥56 years) MRPs were more satisfied with the provision of face‐to‐face CPD activities, preferred to collaborate with others and were not keen to engage with online and distant learning. These generational differences can be attributed to career stages, 20 private lives 20 and technological advancements. 18 With Generations Z and Y making up the largest cohort of MRPs in Australia, 19 it is crucial that CPD activities are tailored according to the needs of the different age groups or generational cohorts.
+
+The importance of CPD access for rural allied health professionals and improved recruitment, retention and job satisfaction has been explored. 16 , 21 The inability to engage in CPD correlated to lack of job satisfaction, professional isolation, a decrease of confidence in clinical skills and intention to leave a rural workplace. 21 , 22 , 23 Rural/remote MRPs face unique professional challenges highlighted by their dissatisfaction with the adequacy of ASMIRT provided CPD activities and that lack of access was their highest ranked barrier to participating in CPD. This study's finding is consistent with international studies 11 , 14 and Lee et al. 8 who found lack of access was the main constraint for rural NSW radiographers compared with metropolitan counterparts whose barrier was lack of time. Distance and expenses (travel and accommodation) have previously been identified as the most common barriers to CPD participation for rural/remote MRPs. 10 , 15 , 16 Addressing these issues through increased opportunities for engagement in CPD can minimise professional isolation, enhance quality improvement, and support staff recruitment and retention. 16 ASMIRT may consider the introduction of support scholarships to assist rural/remote MRPs attend conferences and educational events. Utilisation of improved technology to deliver online CPD can potentially reduce isolation and improve retention in the rural setting. 21
+
+In this study undertaken pre‐COVID‐19, online learning was the most preferred mode of CPD delivery overall. Further, online and distant learning was preferred by rural/remote and younger participants. Rural/remote MRPs are more likely to undertake online learning compared to their metropolitan counterparts. 15 Marshall et al. 24 found that European radiographers preferred a combination of paper and internet‐based CPD learning and concluded that increased online activities would improve participation. Internet‐based CPD addresses accessibility issues such as geographical location and timing. Distance education can provide cost‐effective, equitable access to CPD. 16 However, to fully meet rural/remote MRP's CPD needs, it should also include interactive and collaborative learning. 16
+
+Through lockdowns, travel restrictions and border closures characteristic of the COVID‐19 global pandemic, the utilisation of online CPD flourished. 15 , 25 , 26 , 27 Online CPD provides additional opportunities to learn. It reduces the access barrier allowing equity, diversity and inclusion regardless of financial status, family obligations or geographical location. Further benefits of online CPD include saving time, 28 , 29 money 28 and resources, 28 increased international collaboration and participation, 25 , 29 and lower carbon footprint. 27 While face‐to‐face events were favoured pre‐COVID‐19, some evidence is emerging that the preference for future CPD events prefer continuing the online format. 27 , 30 It is too early to ascertain MRP preferences in a post‐pandemic world and warrants further investigation.
+
+The importance of workplace support for CPD has been identified, including workplace training, time during work hours, financial or leave provision and positive CPD culture. 8 , 9 , 10 , 11 , 15 , 31 , 32 Lack of professional development opportunities is a common reason MRPs consider leaving their current workplace. 31 , 33 The type of workplace provider has a significant impact on CPD support, with public service providers providing more CPD opportunities, 15 , 31 dedicated time 15 , 32 and financial support 15 compared with private providers. Similarly, participants working at private providers in this study were more likely to encounter difficulties meeting their CPD requirements. Furthermore, participants at public providers had greater access to PDL and found it easier to achieve their CPD requirements. A study of Australian nurses found that nurses working in public hospitals were more likely to have their CPD paid for by their employer compared to their privately employed counterparts. 34 A linear relationship exists between employer payment and the value placed on ongoing education and professional growth. 34 Australian healthcare professionals employed in the public sector have CPD entitlements enabling access to paid leave and/or an allowance based on their pay award, whereas this may not be available to those in the private sector. 35 This warrants further investigation in MRP professions.
+
+Professional development and learning need plans are an integral part of career development underpinned by workplace support. 36 While CPD is not a requirement of yearly workplace performance management reviews, the addition of this element may encourage more MRPs to participate in CPD. 36 Tools such as a career planning model developed by Eddy et al. 37 may assist with the formulation of a professional development plan designed to focus CPD to career aspirations. While the results of this study found greater demonstration of CPD by employees of public providers and the Baby Boomer generation, limited literature exists evaluating the effectiveness of performance appraisals on increased CPD participation in the medical radiation professions.
+
+There is little research investigating the impact of MRPs' access to PDL, or ‘study leave’, on participation in CPD. This study found that participants with access to PDL were likely to easily achieve their CPD requirements. Yet only two fifths of participants had access to PDL which is comparable to another study 15 where half of respondents were able to undertake CPD during dedicated time within work hours. Employers can strongly influence participation in CPD, not only through the development of organisational culture that encourages positive attitudes towards CPD, but also by providing support through study leave and financial assistance. 8 , 10 Henwood et al. 11 found that radiographic managers are key to encourage and support CPD participation and can positively influence the profession's culture towards CPD. Many MRPs were unsure if they had access to PDL, highlighting that MRPs should be made aware of available workplace supports. 15 Employer support is therefore critical if the barriers to CPD participation outlined above are to be overcome. 15
+
+The most common CPD activities undertaken on PDL were attendances at conferences, workshops, seminars and participation in training and courses. Other Australian studies have explored general uptake of CPD activities with similar results. 10 , 15 , 17 While this study did not explicitly explore CPD undertaken during work hours, it is evident that MRPs place a strong emphasis on learning in their workplace and would prefer to undertake CPD within dedicated time during work hours. 9 , 10 , 14 , 38
+
+There is very limited literature investigating the differences in CPD attitudes, opinions and satisfaction between the medical radiation disciplines. This study identified significant differences between the RT and MI professions, with RTs more likely to easily achieve their CPD requirements and have access to PDL compared to their MI counterparts. Shanahan et al. 32 speculated that RTs have more workplace support, with RTs more likely to have protected time for CPD during work hours. They reasoned that Australian Government interventions in 2005, following the 2002 Radiation Oncology Inquiry Baume Report, 39 enabled the investment of increased funding to reduce staff shortages and improve professional development for RTs. The continued impact of this funding, as well as raising the importance of CPD within RT, may linger today within workplace practices and culture. Traditionally RTs have had access to a variety of CPD through workplaces including CPD meetings, journal clubs, peer‐reviewed chart rounds, in‐service sessions, training, research updates and team meetings. 40
+
+The introduction of mandatory CPD created contentious debate at the time, with discussion that it may negatively impact learning, 1 perceived benefit and motivation to undertake CPD. 14 , 38 This study, however, has demonstrated strong agreeance regarding the outcome of CPD, with participants asserting that CPD maintains professionalism and competence to practice. This study has shown that mandated CPD requirements have not had a negative effect on MRPs perception of CPD. Australian MRPs appear to accept CPD as part of professional life following the introduction of national regulation and are motivated to seek out professional development focused on improving patient safety and health outcomes.
+
+
+## Implications
+
+Further improvements to increase the availability of online CPD will assist all MRPs. Especially MRPs in rural/remote locations, and those that require on‐demand learning due to workload and other commitments such as family, carer responsibilities and part‐time work. There were only two online CPD events offered annually in 2018 and 2019. In 2020, ASMIRT adapted to the COVID‐19 pandemic, running most events in the virtual environment. In 2021, the national conference was virtual, and 45 online and 13 face‐to‐face or hybrid (both face‐to‐face and online) CPD events were delivered. ASMIRT's recent adoption of the virtual environment for CPD delivery (online and hybrid) has created opportunities to engage individuals who may not have previously participated. Further investigation of these modes of CPD delivery is recommended.
+
+
+## Recommendation
+
+Workplaces could improve communication regarding support available so that employees are aware of CPD opportunities and associated entitlements. This could include providing information packs for new employees as well as reminders at staff meetings or via email. Managers may consider the inclusion of CPD during performance appraisal reviews to ensure ongoing professional development requirements are met providing career development and investment. Organisations that do not currently offer CPD entitlements may wish to consider future inclusion to improve recruitment and retention.
+
+
+## Limitations
+
+Incomplete data from 147 participants could not be included for data analysis. The partial responses were possibly due to the survey length and required completion time. 41 While the response rate was low, it was reasonable given that online surveys have a lower response rate than other survey methods. 42 Due to the online data collection method, there may have been an inclusion bias for participants who have proficiency, access or preference for an online environment, which may have influenced the findings related to online CPD. Future studies should use shorter surveys, 41 , 42 with reminders sent to commence and complete unfinished surveys. 42
+
+Given the time lapse since this study was conducted, it is acknowledged that the delivery of CPD offerings, face‐to‐face versus online, has now changed. A repeat of this survey will provide additional insight into any definitive changes to MRPs attitudes, opinions and satisfaction towards CPD activities offered by ASMIRT.
+
+
+## Conclusion
+
+ASMIRT continues to have a strong commitment to CPD, providing professional development opportunities to MRPs at all stages of their careers. This study presents a review of ASMIRT's CPD program. Future evaluation needs to be conducted regularly to ensure ASMIRT's CPD program remains suitable and of high educational value. Many MRPs experienced barriers which prevented them from participating in CPD. ASMIRT could provide more online and distance education CPD activities, that are not time or location restrictive, as well as support scholarships for rural/remote MRPs CPD event attendance. Workplaces can also assist by providing access to PDL, which may improve recruitment and retention of staff, especially in rural/remote areas. By understanding MRPs attitudes, opinions and satisfaction of CPD, future improvements will ensure that MRPs remain motivated to engage in professional development to improve clinical skills, patient safety and health outcomes.
+
+
+## Funding Information
+
+The authors acknowledge funding support from the Australian Society of Medical Imaging and Radiation Therapy (ASMIRT) for distribution of the survey and data analysis.
+
+
+## Conflict of Interest Statement
+
+Tanya Morgan and Min Ku are employed by the Australian Society of Medical Imaging and Radiation Therapy (ASMIRT) and are involved in running the CPD program. Georgia Halkett is an ASMIRT Board Member. Melissa Berg has no affiliation with ASMIRT and conducted the data analysis and manuscript preparation.
+
+
+## Ethics Approval
+
+Ethics approval was obtained from the Curtin University Human Research Ethics Committee (HRE2018‐0505).
+
+
+## Acknowledgements
+
+The authors acknowledge funding support from the Australian Society of Medical Imaging and Radiation Therapy (ASMIRT) for distribution of the survey and data analysis. We thank all the practitioners who participated and provided their valuable time and feedback in the quest for CPD excellence.
+
+
+## Data Availability Statement
+
+Due to the nature of this research, participants of this study did not agree for their data to be shared publicly, so supporting data is not available.
+
+
+## References
+
+
+## Associated Data
+
+
+## Data Availability Statement
+
+Due to the nature of this research, participants of this study did not agree for their data to be shared publicly, so supporting data is not available.
+
+## [notes]
+Received 2022 Jun 6; Accepted 2023 May 16; Issue date 2023 Sep.

@@ -2,41 +2,35 @@
 
 A **prospective systematic literature review and meta-analysis (or structured evidence synthesis)** evaluating the empirical impact of **Continuing Medical Education (CME) / Continuing Professional Development (CPD) / Maintenance of Certification (MOC) accreditation** across clinical, health-economic, administrative/governance, and financial domains.
 
-## Prospective Registration & Audit Status
+## Prospective Registration & Execution Status
 
-- **Protocol Status:** `LOCKED PROSPECTIVELY — ZERO SEARCHES EXECUTED`
-- **GitHub Prospective Lock Tag:** `v0.1.0-protocol-locked`
-- **Cryptographic Integrity Manifest:** [`protocol/PROTOCOL_SHA256.txt`](protocol/PROTOCOL_SHA256.txt)
-- **PROSPERO Registration:** Pending user submission via [`protocol/PROSPERO_REGISTRATION_FORM.md`](protocol/PROSPERO_REGISTRATION_FORM.md)
-- **OSF Registries (Timestamped Registration):** Registered (`4ec8h`, `2026-12-21T11:05:09Z`) — https://osf.io/4ec8h/ (archived snapshot & DOI `10.17605/OSF.IO/4EC8H`)
+- **Protocol Status:** `LOCKED PROSPECTIVELY` (tag `v0.1.0-protocol-locked`, SHA-256 `7/7 OK`; post-lock pre-search Amendment #1 in [`protocol/AMENDMENTS.md`](protocol/AMENDMENTS.md))
+- **OSF Registries (Timestamped Registration):** Registered (`4ec8h`, `2026-12-21T11:05:09Z`) — https://osf.io/4ec8h/
+- **PROSPERO Registration Packet:** Ready for manual upload at [`protocol/exports/CME_Accreditation_Protocol_v1.1_PROSPERO.pdf`](protocol/exports/CME_Accreditation_Protocol_v1.1_PROSPERO.pdf) (`CRD42026...` ID pending)
+- **Wave 1+2 Search & Screening:** `10,991` raw → `8,924` unique (`6,810` with abstracts) → `2,688` passed blinded Stage 1 → `1,522` passed Stage 2A triage (`425` core Strata A–D, `921` Stratum E, `176` no-abstract OA check)
+- **Deep Extraction & Validation:** `63` evaluated (`60` DB + `3` citation-chased UMbRELLA; `20` excluded) → **`43` validated studies (`199` outcomes)**; `0` validation errors, `0` retractions; OpenAlex `raw_affiliation_strings` COI audit caught **9 additional board/ACCME affiliations** (`17/43 = 39.5%` overall)
+- **Separated Official Grey Literature:** `8` cataloged, **`5` official PDFs archived & extracted** (ACCME `2019`/`2023`/`2024`, MBA Australia `2015`, RCPSC `2026`)
+- **Synthesis, Figures & Manuscript Draft v1.0:**
+  - **PRISMA 2020 Draft PDF (24 pages):** [`manuscript/CME_Accreditation_Systematic_Review_v1.0.pdf`](manuscript/CME_Accreditation_Systematic_Review_v1.0.pdf) ([build script](manuscript/build_manuscript_pdf.py))
+  - **Master Datasets:** [`data/included_studies_master.csv`](data/included_studies_master.csv), [`data/included_studies_master.json`](data/included_studies_master.json), [`data/excluded_deep_review_master.csv`](data/excluded_deep_review_master.csv)
+  - **COI Audit & Reconciliation Log:** [`data/coi_openalex_audit.json`](data/coi_openalex_audit.json), [`data/extraction_reconciliation_log.csv`](data/extraction_reconciliation_log.csv)
+  - **Synthesis Summary & 7 Figures (PNG/PDF):** [`analysis/synthesis_summary.json`](analysis/synthesis_summary.json), [`analysis/figures/`](analysis/figures/)
+- **Pending Human PI Sign-Off Gates:** See [`screening/HUMAN_PI_VERIFICATION_GUIDE.md`](screening/HUMAN_PI_VERIFICATION_GUIDE.md) (blinded `n=100` Stage 1 calibration scoring, institutional full-text PDFs for `21` abstract-only studies, two-reviewer RoB verification, PROSPERO `CRD` ID, optional EconLit/Embase/Scopus exports).
 
-> **Prospective Proof Rule:** No database searches may be executed until the protocol commit and `v0.1.0-protocol-locked` release tag exist on GitHub (and external PROSPERO/OSF registration is completed as desired). All subsequent search runs will log exact UTC timestamps and raw queries under `search/logs/`, proving every search occurred *after* the locked protocol.
+> **Prospective Proof Rule:** All searches ran *after* `v0.1.0-protocol-locked` and OSF `4ec8h`. Every search run logs exact UTC timestamps, endpoints, verbatim queries, and raw hit counts under `search/logs/`. Locked files under `protocol/` remain cryptographically untouched (`sha256sum -c protocol/PROTOCOL_SHA256.txt` → 7/7 `OK`).
 
 ## Repository Structure
 
 ```text
 CME-ACREDITATION/
 ├── AGENTS.md                           # Workspace rules (Git sync & prospective integrity)
-├── .agents/
-│   ├── hooks.json                      # SessionStart (git pull) & Stop (git commit/push) hooks
-│   └── hooks/
-│       ├── git_session_start.sh
-│       └── git_session_end.sh
-├── protocol/                           # LOCKED prospective protocol & registry packets
-│   ├── PRISMA_P_PROTOCOL.md            # Full PRISMA-P 2015 systematic review protocol
-│   ├── PRISMA_P_CHECKLIST.md           # Complete 17-item PRISMA-P 2015 checklist
-│   ├── SEARCH_STRATEGIES.md            # Verbatim biomedical, economic, education & grey queries
-│   ├── SCREENING_CRITERIA.md           # Operational Title/Abstract & Full-Text screening rules
-│   ├── DATA_EXTRACTION_SCHEMA.json     # Strict JSON Schema for reproducible extraction
-│   ├── PROSPERO_REGISTRATION_FORM.md   # Copy-paste ready PROSPERO submission packet
-│   ├── OSF_REGISTRATION_FORM.md        # Copy-paste ready OSF Generalized SR Registration packet
-│   ├── AMENDMENTS.md                   # Post-lock amendment audit log
-│   └── PROTOCOL_SHA256.txt             # SHA-256 cryptographic checksums of all locked files
-├── search/logs/                        # Timestamped database search logs (empty at lock)
-├── screening/                          # Deduplicated records & screening decisions (empty at lock)
-├── data/                               # Structured extracted study datasets (empty at lock)
-├── analysis/                           # Python/Quarto meta-analysis & SWiM scripts (empty at lock)
-└── manuscript/                         # PRISMA 2020 manuscript & figures (empty at lock)
+├── .agents/                            # SessionStart (git pull) & Stop (git commit/push) hooks
+├── protocol/                           # LOCKED prospective protocol, Amendment #1 & PROSPERO PDF
+├── search/                             # Wave 1+2 logs, raw JSONs, wrappers & separated grey PDFs
+├── screening/                          # Dedup, Stage 1 blinded, Stage 2A triage, calibration & PI guide
+├── data/                               # OA full texts, 6 batches, master CSV/JSON, COI & reconciliation logs
+├── analysis/                           # Reproducible synthesis script, JSON summary & 7 PNG/PDF figures
+└── manuscript/                         # PRISMA 2020 Draft v1.0 Markdown, build script & 24-page PDF
 ```
 
 ## Research Scope Summary

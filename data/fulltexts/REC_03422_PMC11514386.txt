@@ -1,0 +1,159 @@
+# Evolving Maintenance of Certification in Canada: A Collaborative Journey
+
+## Abstract
+ABSTRACTContinuous professional development (CPD) is crucial for physicians to maintain and enhance their skills. In response to the changing context of CPD and health care, this study applied a design thinking approach to transform and modernise the Royal College of Physicians and Surgeons of Canada’s Maintenance of Certification (MOC) Program. A member-wide survey and co-design sessions with physicians, CPD leaders, and patient representatives were conducted, emphasising the importance of their insights and experiences. The data revealed key themes for the programme such as fostering meaningful learning, addressing barriers to CPD, supporting collaboration, and responding to the need for modern, flexible CPD delivery methods. Using “empathy”, “define”, “ideate”, “prototype”, and “test” phases, we continuously refined the MOC framework of CPD activities based on comprehensive user experiences and needs insights. The revised framework was iteratively prototyped and validated to ensure it was user-friendly and aligned with professional and regulatory requirements. The findings underscore the effectiveness of the design thinking approach in creating a dynamic, responsive MOC framework that supports CPD and meets the evolving needs of medical professionals. This approach not only demonstrates the effectiveness of design thinking but also the importance of engaging users in the development process, making them feel valued and integral to the transformation of the MOC Program.KEYWORDS: CME, CPD, MOC, life-long learning, codesign, design thinking, recertification
+
+
+## Background
+
+In recent years, the landscape of Continuing Professional Development (CPD) has shifted dramatically, necessitating innovative approaches to ensure medical professionals continue to meet the evolving demands of healthcare. The Royal College of Physicians and Surgeons of Canada has historically adapted its Maintenance of Certification (MOC) Program to support specialists in maintaining and demonstrating their ongoing competence. Despite these efforts, recurring feedback from participants indicated that, though streamlined, previous iterations did not adequately address individual learning needs or impact practice meaningfully [1]. This manuscript aims to describe and evaluate the co-design approach adopted to reform the MOC Program, detailing how this participatory process directly influenced the development of a more responsive and flexible CPD framework. To our knowledge, this process has not been used to design a maintenance of certification program elsewhere.
+
+The introduction of MOCOMP in 1988 and its evolution into MOC by 2001 represented significant strides in structured CPD [2,3]. However, by continuous feedback, the Royal College recognised that the existing framework was often perceived as a bureaucratic “credit counting exercise” rather than a substantive educational experience [1]. This perception and insights from a 2018 comprehensive needs assessment that highlighted the desire for more relevant and impactful learning experiences set the stage for a radical rethink of the MOC Program. The co-design approach, employed extensively in other fields for fostering deep engagement and innovative solutions, was chosen to address these challenges [4,5]. This process was intended to redesign the MOC framework and closely align it with its members’ real-world needs and experiences, thereby enhancing the overall effectiveness of CPD activities.
+
+Internationally, CPD systems vary widely, reflecting diverse cultural and regulatory environments. For example, in Japan, managed by the Japanese Medical Association (JMA), the emphasis has been on increasing physician participation and tailoring educational content to speciality needs, highlighting challenges with engagement and relevancy [6]. Similarly, other East and Southeast Asian countries display a spectrum of CPD structures, often lacking the standardised accreditation processes found in Western systems, such as those of Canada [6,7]. Unlike the mandatory nature of Canada’s MOC, participation in CPD in Japan and other parts of Asia is not always linked to licensure, showcasing significant differences in CPD’s integration into medical practice [6,7].
+
+In this article, we detail the methodologies employed in this process, the results of our efforts, and a discussion on the broader implications of applying co-design into maintenance of certification programmes.
+
+
+## Methods
+
+To comprehensively revamp the Maintenance of Certification (MOC) Program, the Royal College conducted a thorough needs assessment in 2018 that leveraged multiple data sources, including a member-wide survey, previous findings from FMRAC, FMEC-CPD, insights from the Taskforce, and direct conversations with CPD leaders and members [8,9]. This multi-faceted approach ensured a deep understanding of the existing gaps and challenges within the MOC framework, laying the foundational justification for employing a co-design strategy.
+
+
+## Empathy Phase
+
+The Royal College initiated the co-design process by issuing a call for participation to its members, particularly those who had previously expressed concerns with the existing framework. The recruitment strategy aimed to ensure a diverse and representative sample of the general membership, spanning various specialities and career stages. Co-design sessions were held with members, other interested healthcare parties, CPD leaders, and patient representatives. Co-designers were defined as people committed to improving CPD and wishing to improve the current framework. Each interested co-designer was asked to invite 6 to 8 colleagues interested in participating in these sessions in a snowball modality according to the co-design approach. In a true co-design approach, many people were involved in the project as it passed from empathy to testing. Trained Royal College staff facilitated co-design sessions using a standardised protocol for discussion and data collection. Ninety minutes were allotted for each group discussion, and participants were asked to consent to video recording and transcription when they attended the sessions. These sessions focused on gathering detailed insights into the members’ needs, experiences, and desires regarding CPD and their current approaches to maintaining and evolving competencies. This phase was crucial for identifying the real-world challenges and aspirations of the participants, which directly informed the subsequent stages of the co-design process.
+
+
+## Define Phase
+
+The Royal College staff meticulously analysed the data from the empathy sessions using a rigorous coding process. Themes were identified through a consensus approach, where disagreements were resolved through discussion and, if necessary, consultation with additional subject matter experts. This analysis helped establish the guiding principles for the modernisation of the MOC framework, ensuring that the redesign was grounded in actual member feedback and identified needs.
+
+
+## Ideate Phase
+
+With the guiding principles established, brainstorming sessions were conducted to explore potential modifications to the MOC framework. These sessions included team members, subject matter experts from medical regulatory associations, and College of Family Physicians of Canada representatives. Supported by evidence from relevant CPD and adult learning publications, this phase focused on developing actionable ideas for framework enhancements that were both innovative and aligned with established educational practices [10,11].
+
+
+## Prototype Phase
+
+The ideas generated during the ideate phase were translated into multiple versions of a prototype MOC framework. Each iteration was developed to reflect new activities, categories, and credit allocations, ensuring that the framework remained dynamic and responsive to the evolving needs of the medical community. This iterative development process was guided by continuous feedback from various partners, including testing in real-world scenarios to gauge practicality and effectiveness.
+
+
+## Test Phase
+
+The final prototypes were rigorously tested through multiple rounds of evaluation, involving feedback from the initial co-design participants and a wider group of partners. This testing phase was essential for refining the framework based on user experience, with adjustments made to enhance usability, relevance, and compliance with professional and regulatory requirements. Testing included a call for comments with use cases so co-designers could employ the framework and provide feedback and improvements. The Royal College governance committees reviewed and validated each iteration, with the most promising version approved for the initial launch.
+
+
+## Results
+
+Co-design sessions were held from February to June 2021. A total of 40 co-design sessions with physicians were facilitated. Participants in the facilitated sessions were distributed across career stages (early- late) and the whole spectrum of specialities the Royal College supports. To be inclusive, we had a specific facilitated call with rural physicians. It is important to emphasise that the co-design approach values the snowballing effect versus the strict control of participants. Additionally, interested parties (Fellows, CPD providers, etc.) were invited to and did share this initiative widely with their communities of practice, such as at conferences and on social media; at one point, we had hundreds of comments on Facebook pages. Therefore, the exact number of participants involved in the co-design process is impossible to determine, though participation in the process was robust according to the process of the methodology.
+
+
+## Themes Identified From Co-Design Sessions
+
+The co-design sessions, generated a rich trove of data that crystallised into five main themes, each highlighting critical areas for improvement:
+
+Meaningful Learning: Participants emphasised the need for CPD activities that are directly applicable and beneficial to their current professional contexts. Quotes such as “Most important learning is sometimes taught by the patient” and “CPD should be embedded in physicians’ practice” illustrated this theme vividly.
+
+Barriers: This theme captured the challenges physicians face in accessing and engaging with CPD, including geographic limitations, time constraints, and the complexity of the framework’s requirements. Feedback such as “CPD seems to be removed from day-to-day practice” highlighted these issues.
+
+Collaboration: The importance of interactive and cooperative learning was stressed, with participants valuing peer-to-peer interactions and shared experiences as crucial learning elements. Examples include “Team-based CPD is most meaningful” and “Encourage peer-to-peer feedback when learning new procedures for credit”.
+
+Patient and Physician Care: There was a strong call for integrating CPD with patient care outcomes and physician wellness, with suggestions like “Mandate CPD involving physician wellness” and “Make the MOC framework about improving patient outcomes”.
+
+Format and Technology: Participants advocated for modern, accessible, and flexible CPD delivery methods to cater to various learning styles, as evidenced by comments like “Why is claiming credits so complicated?” and “CPD that is bite-sized, practical, on the go should be counted”.
+
+
+## Impact of Themes on MOC Program Revision
+
+The identified themes directly informed the redesign of the MOC framework. Each theme contributed to the development of specific framework components designed to address the highlighted issues:
+
+Meaningful Learning led to the inclusion of more practical, hands-on CPD activities that are closely related to everyday medical practice.
+
+Barriers influenced the simplification of credit reporting and the introduction of more flexible learning formats to accommodate various professional circumstances.
+
+Collaboration prompted the creation of more community-driven learning opportunities and platforms for collaborative professional development.
+
+Patient and Physician Care resulted in the integration of wellness and patient outcome-focused activities into the CPD offerings.
+
+Format and Technology drove the adoption of digital tools and platforms to make CPD more accessible and easier to integrate into daily routines.
+
+The guiding principles for modernising the MOC framework based on the identified themes included: 1. Learning driven by members’ needs in meeting their professional role within their context, including CQI as a key learning activity; 2. Alignment with the principles for adult learning, 3. Accredited learning, when possible, 4. Learning activities co-created with members of the target audience, and 5. MOC changes will be reviewed with a continuous quality improvement (CQI) lens for the framework, avoiding the 10–13-year review cycles and evolving the programme based on emerging themes and needs. This gives us a robust improvement approach to keep the framework fit for the future.
+
+During the ideation phase, ideas like “social media”, “coaching”, “peer network”, “CQI”, “fellowships”, and “wellness” were collated into the framework. We prototyped a framework that maintained its three sections but now included more activities, recognised quality improvement activities for credits, enabled choice and recognised the meaningful learning physicians are doing, supports the habit of reflecting to assist physicians in translating new learning into action and practice change; and automates, streamlines, and reduces credit reporting burden. Participation in this programme remains mandatory for admission to and renewal of Fellowship in the Royal College and for the use of the designation of Fellow of the Royal College. All active Fellows are automatically registered and required to meet all MOC requirements. Many Canadian Medical Regulatory Authorities also require participation in a programme such as MOC to maintain licensure.
+
+As per the design thinking approach, the prototype was sent for validation with members approximately six times over six months, warranting more reviews and edits on language, definitions, reflection questions, and credit weight until it was ready to be widely tested.
+
+Two subject matter experts created user cases spanning simple (using only section 1) to complex (with credits to be claimed on all three sections). In general, the results from participating members were that the framework was easy to use and straightforward, and the weight of credits seemed adequate. The user scenarios also allowed members to learn about multiple credit claims for one activity.
+
+
+## Discussion
+
+The comprehensive needs assessment conducted in 2018 revealed significant gaps in the existing MOC Program, particularly in its relevance and impact on the daily practice of medical professionals. The feedback underscored the necessity for a CPD framework that was not only flexible but also directly aligned with the evolving educational requirements and expectations of the Medical Regulatory Authorities.
+
+To truly succeed, innovation must decisively deliver on three critical aspects: effective solutions (viability), minimal risks or costs associated with the change (feasibility), and creating value for the users and community (usability), in this case, Fellows and Medical Regulatory Authorities [13].
+
+When you want something meaningful, useful, and appreciated, you should consider the user the central element of the creation. Co-design is invaluable for engaging partners when developing a policy or programme [5].
+
+The adoption of a co-design approach in revising the Maintenance of Certification Program represents a significant departure from traditional CPD development methodologies. This process not only engaged a wide array of partners, including physicians, CPD leaders, and patient representatives, but also leveraged their collective insights to drive meaningful changes in the CPD framework. This collaborative journey underscores the potential of co-design to create educational strategies that are more aligned with the needs and expectations of end users.
+
+
+## Advantages of the Co-Design Process
+
+The co-design approach facilitated a deep understanding of the specific needs and challenges faced by medical professionals in their continuing education. This method proved advantageous in several key areas:
+
+Enhanced Relevance and Engagement: By involving users in the development process, the redesigned MOC Program is perceived as more relevant and engaging, addressing specific user concerns and suggestions.
+
+Innovation through Collaboration: Collaborative discussions during the co-design sessions sparked innovative ideas that may not have emerged through more traditional, top-down approaches.
+
+Community Building: The process fostered a sense of community and shared purpose among participants, which can enhance the overall commitment to and effectiveness of the CPD activities.
+
+A co-design process is cyclical and iterative, it is not a linear process as we are used to in medical education. According to Tim Brown, once one understands the process, one is not bound to take a series of linear steps [12].
+
+Co-design processes have been used in business and engineering for a few decades. The method provides an innovative view and approach to solving issues that are important to our members. This process is starting to be used to develop shared CPD activities with great success and engagement, providing a clear understanding of the need for these processes in healthcare [13].
+
+
+## Challenges and Limitations
+
+While the co-design process offers numerous benefits, it is not without its challenges:
+
+Time and Resource Intensive: The process requires significant time and resources to manage effectively, from planning and conducting sessions to analysing data and implementing feedback.
+
+Potential for Selection Bias: The snowball sampling method used for recruitment could lead to overrepresenting more proactive and engaged individuals, possibly skewing the results and not fully representing the broader community’s needs.
+
+
+## Feasibility and Generalizability
+
+Applying a co-design approach to other CPD programmes or educational reforms should be considered carefully. While highly beneficial, this approach requires a conducive environment, sufficient resources, and a commitment to iterative development. It is important to overstate that this is not a one and done process, and effectively done, takes years to provide a useful programme for launch. While we followed the co-design process, it was uniquely adapted to the Royal College and its members, in this instance we suggest potential applicability in similar settings, but adaptations may be necessary based on specific contextual factors.
+
+
+## Reflection on Co-Design and Future Directions
+
+The results from this co-design process highlight the importance of ongoing evaluation and adaptation. As the MOC Program is implemented and used, continuous feedback mechanisms will be crucial to ensure that the framework remains responsive to the evolving needs of the medical community. Future research should focus on assessing the long-term impact of the redesigned MOC Program on professional practice and patient care outcomes, providing a comprehensive understanding of its effectiveness.
+
+
+## Conclusion
+
+As best practice, the new MOC framework demonstrates that active participation and engagement from the thinking to development stages of such frameworks benefit from a collaborative approach with physicians, users, patient partners, associations, and regulatory bodies while seeking to support physician well-being at a system level.
+
+
+## Acknowledgments
+
+We want to thank all the Fellows, partners and staff of the Royal College involved in this process.
+
+
+## Disclosure Statement
+
+All the authors disclose they were full-time staff or contractors with the Royal College of Physicians and Surgeons of Canada when this process occurred. No external funding was used for this process.
+
+
+## Author Contributions Statement
+
+RSC was involved in the conception stage. RSC, KR, CG, JG, FW, KM, LF, and SVA were involved in the design and testing stage. KR, JG, and SVA were involved in the analysis and interpretation of data. SVA was involved in drafting the paper and revising the intellectual content. GL was involved in the design and revision of intellectual content. All authors have approved the version to be published and agree to be accountable for all aspects of the work.
+
+
+## References
+
+## [notes]
+Received 2024 Jun 2; Accepted 2024 Oct 21; Collection date 2024.

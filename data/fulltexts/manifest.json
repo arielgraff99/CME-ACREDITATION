@@ -1,0 +1,79 @@
+{
+  "REC_08676": {
+    "record_id": "REC_08676",
+    "pmcid": "PMC9058798",
+    "stratum": "Stratum_A_Tier1_Direct_resolved_pmid",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9058798/fullTextXML",
+    "file": "data/fulltexts/REC_08676_PMC9058798.txt",
+    "chars": 33552,
+    "sha256": "7148da8ea0edeb5cd8134e09c36d9fa6140022eb6cf4da683c0313bf78f6476a",
+    "utc_timestamp": "2026-12-21T19:48:18Z"
+  },
+  "REC_06065": {
+    "record_id": "REC_06065",
+    "pmcid": "PMC4955125",
+    "stratum": "Stratum_A_Tier1_Direct_resolved_pmid",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4955125/fullTextXML",
+    "file": "data/fulltexts/REC_06065_PMC4955125.txt",
+    "chars": 33739,
+    "sha256": "93374e6017fe855250252e085dd3609e6fca225f6cb8c39c0a29879d3eb3d155",
+    "utc_timestamp": "2026-12-21T19:48:36Z"
+  },
+  "REC_00046": {
+    "record_id": "REC_00046",
+    "pmcid": "PMC12587789",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12587789/fullTextXML",
+    "file": "data/fulltexts/REC_00046_PMC12587789.txt",
+    "chars": 21619,
+    "sha256": "e4acfc74de58421e6b6c648b649ef931a33b444858efa4d9054bd93c53f9a05a",
+    "utc_timestamp": "2026-12-21T19:49:36Z"
+  },
+  "REC_00077": {
+    "record_id": "REC_00077",
+    "pmcid": "PMC13676289",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13676289/fullTextXML",
+    "file": "data/fulltexts/REC_00077_PMC13676289.txt",
+    "chars": 48721,
+    "sha256": "f5860357bba5ae830595d789e00dc61fed76d057b9e12c97f7f073ffc7fc08c1",
+    "utc_timestamp": "2026-12-21T19:49:47Z"
+  },
+  "CH_UMBR_1": {
+    "record_id": "CH_UMBR_1",
+    "pmcid": "PMC6371486",
+    "stratum": "citation_chased_from_GREY_004_UMbRELLA",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6371486/fullTextXML",
+    "file": "data/fulltexts/CH_UMBR_1_PMC6371486.txt",
+    "chars": 40887,
+    "sha256": "2c1137dfbc2e35bba08b30c84c1119819731ff81ef134f06fe076019f79ef374",
+    "utc_timestamp": "2026-12-21T19:50:00Z"
+  },
+  "CH_UMBR_2": {
+    "record_id": "CH_UMBR_2",
+    "pmcid": "PMC5298426",
+    "stratum": "citation_chased_from_GREY_004_UMbRELLA",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5298426/fullTextXML",
+    "file": "data/fulltexts/CH_UMBR_2_PMC5298426.txt",
+    "chars": 22323,
+    "sha256": "247b442b5d23aff6fb0f7e487c3277f7b1472b8a6f40a5038cdce960ad1dfe5b",
+    "utc_timestamp": "2026-12-21T19:50:10Z"
+  },
+  "CH_UMBR_3": {
+    "record_id": "CH_UMBR_3",
+    "pmcid": "PMC7357781",
+    "stratum": "citation_chased_from_GREY_004_UMbRELLA",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7357781/fullTextXML",
+    "file": "data/fulltexts/CH_UMBR_3_PMC7357781.txt",
+    "chars": 59534,
+    "sha256": "29665114c401d90178844a9d8b679a7d69448f63f77ea93e6a67c7dbae6c6da7",
+    "utc_timestamp": "2026-12-21T19:50:24Z"
+  }
+}

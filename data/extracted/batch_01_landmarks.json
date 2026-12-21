@@ -1,0 +1,1803 @@
+[
+  {
+    "study_id": "Gray_2014_REC05352",
+    "citation": {
+      "title": "Association between imposition of a Maintenance of Certification requirement and ambulatory care-sensitive hospitalizations and health care costs.",
+      "authors": [
+        "Gray BM",
+        "Vandergrift JL",
+        "Johnston MM",
+        "Reschovsky JD",
+        "Lynn LA",
+        "Holmboe ES",
+        "McCullough JS",
+        "Lipner RS"
+      ],
+      "year": 2014,
+      "journal_or_outlet": "JAMA",
+      "doi": "10.1001/jama.2014.12716",
+      "pmid": "25490325",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25490325/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation"
+    ],
+    "study_design": {
+      "design_category": "difference_in_differences",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "general internal medicine",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Internal Medicine (ABIM)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "ABIM-certified general internists initially certified in 1989 and grandfathered out of the MOC requirement (n = 974; 69 830 Medicare beneficiaries)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Cohort difference in growth of annual ambulatory care-sensitive hospitalizations (ACSHs) per 1000 beneficiaries",
+        "metric_type": "difference_in_differences_rate_per_1000",
+        "effect_estimate": 0.1,
+        "ci_lower": -1.7,
+        "ci_upper": 1.9,
+        "p_value": 0.92,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Abstract reports cohorts separately (totals not printed verbatim): MOC-required n = 956 internists (84 215 beneficiaries) vs MOC-grandfathered n = 974 internists (69 830 beneficiaries). Pre-MOC (1999-2000) ACSHs/1000: 37.9 vs 37.0; post-MOC (2002-2005): 61.8 vs 61.4."
+      },
+      {
+        "domain": "domain_2_resource_utilization_efficiency",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Cohort difference in annual per-beneficiary health care cost growth (USD, adjusted to 2013 dollars)",
+        "metric_type": "difference_in_differences_annual_cost_usd",
+        "effect_estimate": -167,
+        "ci_lower": -270.5,
+        "ci_upper": -63.5,
+        "p_value": 0.002,
+        "currency_original": "USD",
+        "price_year": 2013,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Adjusted to 2013 dollars; reported as 2.5% of overall mean cost. Pre-MOC annual per-beneficiary cost: $5157 (MOC-required) vs $5133 (MOC-grandfathered); post-MOC: $7633 vs $7793."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"Accreditation Council for Graduate Medical Education, Chicago, Illinois; American Board of Internal Medicine, Philadelphia, Pennsylvania\". Funding category left unchanged pending full-text COI statement.]"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_05352",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "The MOC requirement was not statistically associated with cohort differences in the growth of the annual ACSH rate (per 1000 beneficiaries, 0.1 [95% CI, -1.7 to 1.9]; P = .92), but was associated with a cohort difference in the annual, per-beneficiary cost growth of -$167 (95% CI, -$270.5 to -$63.5; P = .002; 2.5% of overall mean cost).",
+        "Other outcomes included health care cost measures (adjusted to 2013 dollars). RESULTS: Annual incidence of ACSHs (per 1000 beneficiaries) increased from the pre-MOC period (37.9 for MOC-required beneficiaries vs 37.0 for MOC-grandfathered beneficiaries) to the post-MOC period (61.8 for MOC-required beneficiaries vs 61.4 for MOC-grandfathered beneficiaries) for both cohorts, as did annual per-beneficiary health care costs (pre-MOC period, $5157 for MOC-required beneficiaries vs $5133 for MOC-grandfathered beneficiaries; post-MOC period, $7633 for MOC-required beneficiaries vs $7793 for MOC-grandfathered beneficiaries). The MOC requirement was not statistically associated with cohort differences in the growth of the annual ACSH rate (per 1000 beneficiaries, 0.1 [95% CI, -1.7 to 1.9]; P = .92), but was associated with a cohort difference in the annual, per-beneficiary cost growth of -$167 (95% CI, -$270.5 to -$63.5; P = .002; 2.5% of overall mean cost)."
+      ]
+    }
+  },
+  {
+    "study_id": "Sheth_2022_REC03236",
+    "citation": {
+      "title": "Relationship Between the American Board of Ophthalmology Maintenance of Certification Program and Actions Against the Medical License.",
+      "authors": [
+        "Bhavna P. Sheth",
+        "Sarah D. Schnabel",
+        "Beth Ann Comber",
+        "Brian Martin",
+        "Meghan McGowan",
+        "George B. Bartley"
+      ],
+      "year": 2022,
+      "journal_or_outlet": "American Journal of Ophthalmology",
+      "doi": "10.1016/j.ajo.2022.11.001",
+      "pmid": "36370838",
+      "pmcid": null,
+      "url": "https://doi.org/10.1016/j.ajo.2022.11.001",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cohort",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "ophthalmology",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 9111,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Ophthalmology (ABO)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "Ophthalmologists initially certified 1992-2012 with time-limited certificates who did not maintain board certification (n = 1038; 11.4%)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Risk of disciplinary action against medical license (did not maintain vs maintained board certification)",
+        "metric_type": "hazard_ratio",
+        "effect_estimate": 2.34,
+        "ci_lower": 1.73,
+        "ci_upper": 3.18,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Of 9111 ophthalmologists certified 1992-2012, 8073 (88.6%) maintained and 1038 (11.4%) did not maintain certification; 234 total license actions identified. HR = 2.34 reflects higher risk among non-maintainers relative to maintainers (favorable direction for maintaining certification). Exact p-value not reported in abstract."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Severity of disciplinary actions against medical license (lapsed vs maintained certification)",
+        "metric_type": "chi_square",
+        "effect_estimate": 9.21,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Reported as p <.01 (inequality only; exact p-value not stated in abstract). Ophthalmologists with a lapse in certification had higher severity of disciplinary actions."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Abstract notes: 'Publication of this article is sponsored by the American Ophthalmological Society.' Study funding and author affiliations not stated in abstract; pending full-text check. [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"American Board of Ophthalmology (S.D.S., B.A.C., B.M., M.M., G.B.B .); Department of Ophthalmology (G.B.B.), Mayo Clinic, Rochester, Minnesota, USA\". Funding category left unchanged pending full-text COI statement.]"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_03236",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "Of 9111 ophthalmologists who earned initial board certification between 1992 and 2012, 8073 (88.6%) maintained their certification and 1038 (11.4%) did not maintain their certification. A total of 234 license actions were identified in the study group. Among ophthalmologists who did not maintain board certification, the risk of a license action was more than 2 times that of those who maintained board certification (hazard ratio = 2.34, 95% CI=1.73-3.18).",
+        "Ophthalmologists who had a lapse in their certification had a higher severity of disciplinary actions (χ2 = 9.21, p <.01) than ophthalmologists who maintained their certification."
+      ]
+    }
+  },
+  {
+    "study_id": "Xu_2019_REC08623",
+    "citation": {
+      "title": "Association Between Board Certification, Maintenance of Certification, and Surgical Complications in the United States.",
+      "authors": [
+        "Xu T",
+        "Mehta A",
+        "Park A",
+        "Makary MA",
+        "Price DW"
+      ],
+      "year": 2019,
+      "journal_or_outlet": "American journal of medical quality : the official journal of the American College of Medical Quality",
+      "doi": "10.1177/1062860618822752",
+      "pmid": "30654617",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30654617/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation"
+    ],
+    "study_design": {
+      "design_category": "cohort",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "surgery (orthopedics, general surgery, urology, neurosurgery)",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 14598,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "unspecified",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "unspecified",
+      "comparator": "Surgeons not board-certified or not completing MOC requirements"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "Surgical complication rates associated with completion of MOC (orthopedic surgery and urology)",
+        "metric_type": null,
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "National Medicare claims (2009-2013): 1.9 million elective procedures (exact integer count not stated in abstract) across 8 elective procedures by 14 598 surgeons (64% orthopedics, 17% general surgery, 11% urology, 7% neurosurgery). Numeric estimate for MOC completion not reported in abstract."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "Odds of being an outlier surgeon (highest decile of complication rates) for board-certified vs non-certified surgeons",
+        "metric_type": "odds_ratio",
+        "effect_estimate": 0.79,
+        "ci_lower": 0.66,
+        "ci_upper": 0.94,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Initial board certification (distinct from MOC completion). Exact p-value not stated in abstract."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"American Board of Medical Specialties, Chicago, IL\". Funding category left unchanged pending full-text COI statement.]"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_08623",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "The analysis included 1.9 million procedures performed by 14 598 surgeons (64% orthopedics, 17% general surgery, 11% urology, 7% neurosurgery). Board-certified surgeons were less likely to be outliers (odds ratio 0.79 [0.66-0.94]). However, completion of MOC was not associated with differences in complication rates in orthopedic surgery or urology.",
+        "Board-certified surgeons were less likely to be outliers (odds ratio 0.79 [0.66-0.94])."
+      ]
+    }
+  },
+  {
+    "study_id": "Zhou_2018_REC03115",
+    "citation": {
+      "title": "Association between Performance in a Maintenance of Certification Program and Disciplinary Actions against the Medical Licenses of Anesthesiologists.",
+      "authors": [
+        "Yan Zhou",
+        "Huaping Sun",
+        "Alex Macario",
+        "Mark T. Keegan",
+        "Andrew J. Patterson",
+        "Mohammed M. Minhaj",
+        "Ting Wang",
+        "Ann E. Harman",
+        "David O. Warner"
+      ],
+      "year": 2018,
+      "journal_or_outlet": "Anesthesiology",
+      "doi": "10.1097/aln.0000000000002326",
+      "pmid": "29965814",
+      "pmcid": null,
+      "url": "https://doi.org/10.1097/aln.0000000000002326",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cohort",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "anesthesiology",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 15486,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Anesthesiology (ABA)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "Non-time-limited certificates (1994-1999) vs time-limited certificates requiring MOC (2000-2005); non-participation vs voluntary MOC participation; completing vs not completing MOC within 10 yr"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Postcertification prejudicial license actions: non-time-limited (1994-1999) vs time-limited MOC-required (2000-2005) cohort",
+        "metric_type": "hazard_ratio",
+        "effect_estimate": 1.15,
+        "ci_lower": 0.95,
+        "ci_upper": 1.39,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Cumulative incidence of license actions was 3.8% (587 of 15,486). HR compares non-time-limited cohort with time-limited cohort; introduction of time-limited certificates in 2000 was not associated with a significant change."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Postcertification prejudicial license actions: voluntary MOC participation vs non-participation within non-time-limited cohort",
+        "metric_type": "hazard_ratio",
+        "effect_estimate": 0.6,
+        "ci_lower": 0.38,
+        "ci_upper": 0.94,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Within the non-time-limited cohort, 10% (n = 953) voluntarily participated in MOC."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Postcertification prejudicial license actions: not completing vs completing MOC within 10 yr in time-limited cohort",
+        "metric_type": "hazard_ratio",
+        "effect_estimate": 4.61,
+        "ci_lower": 3.27,
+        "ci_upper": 6.51,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Within the time-limited cohort, 90% (n = 5,329) completed MOC within 10 yr; n = 588 did not complete. HR = 4.61 reflects higher risk among non-completers vs completers (favorable association for meeting MOC requirements)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"Address correspondence to Dr. Sun: The American Board of Anesthesiology, 4208 Six Forks Road, Suite 1500, Raleigh, North Carolina 27609. . Information on purcha; From the American Board of Anesthesiology, Raleigh, North Carolina (Y.Z., H.S., A.M., M.T.K., A.J.P., T.W., A.E.H., D.O.W.) Department of Anesthesiology, Periop; From the American Board of Anesthesiology, Raleigh, North Carolina (Y.Z., H.S., A.M., M.T.K., A.J.P., T.W., A.E.H., D.O.W.); Department of Anesthesiology, Perio\". Funding category left unchanged pending full-text COI statement.]"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_03115",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "The cumulative incidence of license actions was 3.8% (587 of 15,486). The incidence did not significantly differ after time-limited certificates were introduced (hazard ratio = 1.15; 95% CI, 0.95 to 1.39; for non-time-limited cohort compared with time-limited cohort).",
+        "In the non-time-limited cohort, 10% (n = 953) voluntarily participated in maintenance of certification. Maintenance of certification participation was associated with a lower incidence of license actions (hazard ratio = 0.60; 95% CI, 0.38 to 0.94).",
+        "In the time-limited cohort, 90% (n = 5,329) completed maintenance of certification requirements within 10 yr of certificate issuance. Not completing maintenance of certification requirements (n = 588) was associated with a higher incidence of license actions (hazard ratio = 4.61; 95% CI, 3.27 to 6.51)."
+      ]
+    }
+  },
+  {
+    "study_id": "Holmboe_2008_REC05894",
+    "citation": {
+      "title": "Association between maintenance of certification examination scores and quality of care for medicare beneficiaries.",
+      "authors": [
+        "Holmboe ES",
+        "Wang Y",
+        "Meehan TP",
+        "Tate JP",
+        "Ho SY",
+        "Starkey KS",
+        "Lipner RS"
+      ],
+      "year": 2008,
+      "journal_or_outlet": "Archives of internal medicine",
+      "doi": "10.1001/archinte.168.13.1396",
+      "pmid": "18625919",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18625919/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_2_accredited_cme_impact"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "general internal medicine",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Internal Medicine (ABIM)",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "unspecified",
+      "comparator": "General internists scoring in the lowest quartile on the ABIM MOC examination"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Diabetes care composite process measure (HbA1c testing, lipid testing, retinal screening): top vs lowest MOC exam quartile",
+        "metric_type": "odds_ratio",
+        "effect_estimate": 1.17,
+        "ci_lower": 1.07,
+        "ci_upper": 1.27,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Medicare patients; hierarchical generalized linear models adjusted for panel size, visit frequency, patient comorbidity/age/ethnicity, and physician training/practice type. Sample sizes not reported in abstract."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Mammography screening: top vs lowest MOC exam quartile",
+        "metric_type": "odds_ratio",
+        "effect_estimate": 1.14,
+        "ci_lower": 1.08,
+        "ci_upper": 1.21,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Adjusted hierarchical generalized linear model; sample sizes and exact p-value not reported in abstract."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Lipid testing in patients with cardiovascular disease: top vs lowest MOC exam quartile",
+        "metric_type": "odds_ratio",
+        "effect_estimate": 1.0,
+        "ci_lower": 0.91,
+        "ci_upper": 1.1,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "No significant difference among exam score quartiles. Sample sizes and exact p-value not reported in abstract."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"American Board of Internal Medicine, 510 Walnut St, Ste 1700, Philadelphia, PA 19106, USA. eholmboe@abim.org\". Funding category left unchanged pending full-text COI statement.]"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_05894",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "Physicians scoring in the top quartile were more likely to perform processes of care for diabetes (composite measure odds ratio [OR], 1.17; 95% confidence interval [CI], 1.07-1.27) and mammography screening (OR, 1.14; 95% CI, 1.08-1.21) than physicians in the lowest physician quartile, even after adjustment for multiple factors.",
+        "Physicians scoring in the top quartile were more likely to perform processes of care for diabetes (composite measure odds ratio [OR], 1.17; 95% confidence interval [CI], 1.07-1.27) and mammography screening (OR, 1.14; 95% CI, 1.08-1.21) than physicians in the lowest physician quartile, even after adjustment for multiple factors.",
+        "There was no significant difference among the groups in lipid testing of patients with cardiovascular disease (OR, 1.00; 95% CI, 0.91-1.10)."
+      ]
+    }
+  },
+  {
+    "study_id": "Simpkins_2007_REC06154",
+    "citation": {
+      "title": "Improving asthma care through recertification: a cluster randomized trial.",
+      "authors": [
+        "Simpkins J",
+        "Divine G",
+        "Wang M",
+        "Holmboe E",
+        "Pladevall M",
+        "Williams LK"
+      ],
+      "year": 2007,
+      "journal_or_outlet": "Archives of internal medicine",
+      "doi": null,
+      "pmid": "17998498",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17998498/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_2_accredited_cme_impact"
+    ],
+    "study_design": {
+      "design_category": "cluster_rct",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "internal medicine",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Internal Medicine (ABIM)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "Control group (8 practices, 21 internists) not assigned to complete the asthma practice improvement module (PIM)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_2_resource_utilization_efficiency",
+        "moore_level": "L5_performance",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Inhaled corticosteroid (ICS) prescription fill rate after postintervention asthma visit (primary outcome)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 1.0,
+        "ci_lower": 0.64,
+        "ci_upper": 1.56,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Abstract reports group counts separately (totals not printed verbatim): 8 practices (19 internists) intervention vs 8 practices (21 internists) control. Patient count not stated in abstract."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Receipt of a written asthma action plan (secondary outcome)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.67,
+        "ci_lower": 0.48,
+        "ci_upper": 0.93,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Patients seen by intervention-group physicians were less likely to receive a written asthma action plan."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Discussion of potential asthma triggers (secondary outcome)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 1.62,
+        "ci_lower": 1.08,
+        "ci_upper": 2.42,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Per-protocol analysis supported this association."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "Self-reported asthma severity measures (secondary outcome)",
+        "metric_type": "unadjusted_p_value_only",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.03,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Lower self-reported asthma severity measures in intervention group (unadjusted P = .03); effect size not reported in abstract. Per-protocol analysis supported this association."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "RoB_2",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_06154",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "Eight practices (19 internists) were randomized to the intervention group and 8 practices (21 internists) to the control group. For the primary outcome, ICS fill rates, patients seen by intervention group physicians were not more likely to fill an ICS prescription in the postintervention period than patients seen by control group physicians (adjusted odd ratio [AOR], 1.00; 95% confidence interval [CI], 0.64-1.56).",
+        "Patients seen for asthma by intervention group physicians were less likely to receive a written action plan than patients seen by control group physicians (AOR, 0.67; 95% CI, 0.48-0.93);",
+        "however, they were more likely to discuss potential asthma triggers (AOR, 1.62; 95% CI, 1.08-2.42)",
+        "and had lower self-reported asthma severity measures (unadjusted P = .03)."
+      ]
+    }
+  },
+  {
+    "study_id": "Sandhu_2015_REC03076",
+    "citation": {
+      "title": "A Cost Analysis of the American Board of Internal Medicine's Maintenance-of-Certification Program.",
+      "authors": [
+        "Alexander T. Sandhu",
+        "R. Adams Dudley",
+        "Dhruv S. Kazi"
+      ],
+      "year": 2015,
+      "journal_or_outlet": "Annals of Internal Medicine",
+      "doi": "10.7326/m15-1011",
+      "pmid": "26216046",
+      "pmcid": null,
+      "url": "https://doi.org/10.7326/m15-1011",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "costing_or_budget_impact",
+      "follow_up_months": 120,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "internal medicine and subspecialties (all ABIM-certified U.S. physicians)",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Internal Medicine (ABIM)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "2013 version of the ABIM MOC program (\"2013 MOC\")"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "societal",
+        "outcome_name": "Average 10-year 2015 ABIM MOC cost per internist (testing fees plus physician time costs, USD)",
+        "metric_type": "mean_10yr_cost_usd_per_physician",
+        "effect_estimate": 23607,
+        "ci_lower": 5380,
+        "ci_upper": 66383,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Range: $16 725 (general internists) to $40 495 (hematologists-oncologists). Time costs account for 90% of MOC costs. Price year not stated in abstract; pending full-text verification."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "societal",
+        "outcome_name": "Cumulative 10-year total cost of 2015 ABIM MOC (USD billions)",
+        "metric_type": "total_10yr_cost_usd_billions",
+        "effect_estimate": 5.7,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Time horizon 10 years (2015 to 2024). Reported verbatim as $5.7 billion. Price year not stated in abstract."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "societal",
+        "outcome_name": "Incremental 10-year cost of 2015 MOC vs 2013 MOC (USD billions)",
+        "metric_type": "incremental_10yr_cost_usd_billions",
+        "effect_estimate": 1.2,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Reported verbatim as '$1.2 billion more than 2013 MOC'. Price year not stated in abstract."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Cumulative 10-year physician time cost for 2015 ABIM MOC (USD billions)",
+        "metric_type": "total_10yr_time_cost_usd_billions",
+        "effect_estimate": 5.1,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Resulting from 32.7 million physician-hours spent on MOC over 10 years. Price year not stated in abstract."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Cumulative 10-year testing costs / ABIM fees for 2015 MOC (USD millions)",
+        "metric_type": "total_10yr_fees_usd_millions",
+        "effect_estimate": 561,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Reported verbatim as '$561 million in testing costs'. Price year not stated in abstract."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "public_academic_independent",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "PRIMARY FUNDING SOURCE stated in abstract: University of California, San Francisco, and the U.S. Department of Veterans Affairs. Author affiliation not stated in abstract; pending full-text check."
+    },
+    "quality_appraisal": {
+      "instrument": "CHEERS_2022_ECOBIAS",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_03076",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "Internists will incur an average of $23 607 (95% CI, $5380 to $66 383) in MOC costs over 10 years, ranging from $16 725 for general internists to $40 495 for hematologists-oncologists. Time costs account for 90% of MOC costs.",
+        "Cumulatively, 2015 MOC will cost $5.7 billion over 10 years, $1.2 billion more than 2013 MOC.",
+        "Cumulatively, 2015 MOC will cost $5.7 billion over 10 years, $1.2 billion more than 2013 MOC.",
+        "This includes $5.1 billion in time costs (resulting from 32.7 million physician-hours spent on MOC) and $561 million in testing costs.",
+        "This includes $5.1 billion in time costs (resulting from 32.7 million physician-hours spent on MOC) and $561 million in testing costs."
+      ]
+    }
+  },
+  {
+    "study_id": "Dietze_2024_REC00245",
+    "citation": {
+      "title": "Considering the Cost-Effectiveness of Accredited Continuing Medical Education: A Landscape Analysis of Economic Concepts in Continuing Medical Education Research.",
+      "authors": [
+        "Derek T. Dietze",
+        "Jeff Frimpter"
+      ],
+      "year": 2024,
+      "journal_or_outlet": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1097/ceh.0000000000000577",
+      "pmid": "39330999",
+      "pmcid": null,
+      "url": "https://doi.org/10.1097/ceh.0000000000000577",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "prior_systematic_review",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_2_accredited_cme_impact",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "systematic_review_or_meta_analysis",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "interprofessional"
+      ],
+      "specialty": null,
+      "country_or_region": "global (English-language literature)",
+      "income_group": "unspecified",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "unspecified",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "unspecified",
+      "comparator": "None (landscape review of cost and cost-effectiveness concepts in accredited CME literature)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "societal",
+        "outcome_name": "Share of included accredited CME economic records addressing educational intervention costs only (Concept 1 only)",
+        "metric_type": "percentage",
+        "effect_estimate": 84,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Single-reviewer literature review (English language, PubMed + gray literature, 10-year lookback from March 10, 2023): 668 PubMed records screened -> 125 (19%) full-text -> 25 (20%) accepted; 7 of 351 (2%) gray literature sources accepted (32 included records total). Most common rejection reason: not an accredited activity. 27 of 32 (84%) related to Concept 1 only."
+      },
+      {
+        "domain": "domain_2_resource_utilization_efficiency",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Share of included records addressing impact of education on health care costs only (Concept 2 only)",
+        "metric_type": "percentage",
+        "effect_estimate": 9,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "3 of 32 (9%) records related to Concept 2 only."
+      },
+      {
+        "domain": "domain_2_resource_utilization_efficiency",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "societal",
+        "outcome_name": "Share of included records addressing both educational costs and health care cost impact (Concepts 1 and 2)",
+        "metric_type": "percentage",
+        "effect_estimate": 6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "2 of 32 (6%) records related to both Concepts 1 and 2."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "societal",
+        "outcome_name": "Share of included records mentioning costs without supporting data",
+        "metric_type": "percentage",
+        "effect_estimate": 59,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "n = 19 of 32 (59%) mentioned costs without supporting data."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "AMSTAR_2",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_00245",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "A total of 668 database records were screened, 125 (19%) underwent full-text review, and 25 of 125 (20%) were accepted; 7 of 351 (2%) gray literature sources were accepted for a total of 32 included records. The most common reason for rejection was not being an accredited activity. Of the 32 records, 27 (84%) were related to Concept 1 only, 3 (9%) to Concept 2 only, and 2 (6%) to both Concepts 1 and 2.",
+        "Of the 32 records, 27 (84%) were related to Concept 1 only, 3 (9%) to Concept 2 only, and 2 (6%) to both Concepts 1 and 2.",
+        "Of the 32 records, 27 (84%) were related to Concept 1 only, 3 (9%) to Concept 2 only, and 2 (6%) to both Concepts 1 and 2.",
+        "Approximately half (n = 19, 59%) mentioned costs without supporting data."
+      ]
+    }
+  },
+  {
+    "study_id": "Rayburn_2019_REC00942",
+    "citation": {
+      "title": "Comparison of Continuing Medical Education at U.S. Medical Schools and Other Accredited Organizations: A 20-Year Analysis.",
+      "authors": [
+        "William F. Rayburn",
+        "Kate Regnier",
+        "Graham T. McMahon"
+      ],
+      "year": 2019,
+      "journal_or_outlet": "Academic Medicine",
+      "doi": "10.1097/acm.0000000000003043",
+      "pmid": "31626001",
+      "pmcid": null,
+      "url": "https://doi.org/10.1097/acm.0000000000003043",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "financial_or_regulatory_audit",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "health_system_or_accreditor"
+      ],
+      "specialty": null,
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "Accreditation Council for Continuing Medical Education (ACCME)",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "yes",
+      "comparator": "All other ACCME-accredited organization types (1998-2017)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Median annual CME income per U.S. M.D.-granting medical school in 2017 (USD millions)",
+        "metric_type": "median_annual_income_usd_millions",
+        "effect_estimate": 1.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": 2017,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "IQR: $0.2 million - $2.9 million (IQR not placed in ci_lower/ci_upper). Data self-reported annually to ACCME between 1998 and 2017; total medical school count not reported in abstract (18%-19% of all ACCME-accredited organizations)."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Share of 2017 U.S. medical school CME income from registration fees",
+        "metric_type": "percentage",
+        "effect_estimate": 44,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": 2017,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Self-reported ACCME 2017 data."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "commercial_industry",
+        "outcome_name": "Share of 2017 U.S. medical school CME income from commercial support",
+        "metric_type": "percentage",
+        "effect_estimate": 39,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": 2017,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Self-reported ACCME 2017 data."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "commercial_industry",
+        "outcome_name": "Share of 2017 U.S. medical school CME income from advertising and exhibits",
+        "metric_type": "percentage",
+        "effect_estimate": 14,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": 2017,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Self-reported ACCME 2017 data."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Median annual accredited CME activities generated per U.S. medical school in 2017",
+        "metric_type": "median_count",
+        "effect_estimate": 132,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "IQR: 66-266; 44% courses and 31% regularly scheduled series (RSS). Median learner interactions: 29,824 (IQR: 8,464-46,255)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"Data: All data are from the Accreditation Council for Continuing Medical Education and are used with permission. Additional data can be accessed at http://www.a; G.T. McMahonis president and chief executive officer, Accreditation Council for Continuing Medical Education, Chicago, Illinois; ORCID:; K. Regnieris executive vice president, Accreditation Council for Continuing Medical Education, Chicago, Illinois; W.F. Rayburnis distinguished professor and associate dean, Continuing Medical Education and Professional Development, University of New Mexico School of Medicin; should be addressed to Graham T. McMahon, Accreditation Council for CME, 401 North Michigan Ave., Suite 1850, Chicago, IL 60611\". Funding category left unchanged pending full-text COI statement.]"
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_00942",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "In 2017, each school reported a median annual income of $1.0 million (IQR: $0.2 million - $2.9 million) from CME activities, comprising 44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits.",
+        "In 2017, each school reported a median annual income of $1.0 million (IQR: $0.2 million - $2.9 million) from CME activities, comprising 44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits.",
+        "In 2017, each school reported a median annual income of $1.0 million (IQR: $0.2 million - $2.9 million) from CME activities, comprising 44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits.",
+        "In 2017, each school reported a median annual income of $1.0 million (IQR: $0.2 million - $2.9 million) from CME activities, comprising 44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits.",
+        "In 2017, each school generated a median of 132 activities (interquartile range [IQR]: 66-266), of which 44% were courses and 31% were regularly scheduled series (RSS), and a median of 29,824 learner interactions (IQR: 8,464-46,255)."
+      ]
+    }
+  },
+  {
+    "study_id": "Tabas_2011_REC00921",
+    "citation": {
+      "title": "Clinician attitudes about commercial support of continuing medical education: results of a detailed survey.",
+      "authors": [
+        "Jeffrey A. Tabas",
+        "Christy Boscardin",
+        "Donna M. Jacobsen",
+        "Michael Alan Steinman",
+        "Paul A. Volberding",
+        "Robert B. Baron"
+      ],
+      "year": 2011,
+      "journal_or_outlet": "Archives of Internal Medicine",
+      "doi": "10.1001/archinternmed.2011.179",
+      "pmid": "21555662",
+      "pmcid": null,
+      "url": "https://doi.org/10.1001/archinternmed.2011.179",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "interprofessional"
+      ],
+      "specialty": null,
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 770,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 5
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "unspecified",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "unspecified",
+      "comparator": "None (cross-sectional survey; compares willingness to pay among participants perceiving vs not perceiving commercial bias)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Respondents believing commercial support introduces bias in CME",
+        "metric_type": "percentage",
+        "effect_estimate": 88,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Questionnaire delivered to 1347 participants at 5 live CME activities; 770 respondents (57% response rate). Greater amounts of commercial support perceived as introducing greater risk of bias."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Respondents supporting elimination of commercial support from CME activities",
+        "metric_type": "percentage",
+        "effect_estimate": 15,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "770 respondents (57% response rate of 1347 surveyed)."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Respondents willing to pay increased registration fees to decrease or eliminate commercial support",
+        "metric_type": "percentage",
+        "effect_estimate": 42,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Participants perceiving bias more frequently agreed to increase registration fees (reported as '2- to 3-fold odds ratio', exact point estimate not stated in abstract)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_00921",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "Of the 770 respondents (a 57% response rate), most (88%) believed that commercial support introduces bias, with greater amounts of support introducing greater risk of bias.",
+        "Only 15%, however, supported elimination of commercial support from CME activities, and less than half (42%) were willing to pay increased registration fees to decrease or eliminate commercial support.",
+        "Only 15%, however, supported elimination of commercial support from CME activities, and less than half (42%) were willing to pay increased registration fees to decrease or eliminate commercial support."
+      ]
+    }
+  },
+  {
+    "study_id": "Kawczak_2009_REC00981",
+    "citation": {
+      "title": "The effect of industry support on participants' perceptions of bias in continuing medical education.",
+      "authors": [
+        "Steven Kawczak",
+        "William P. Carey",
+        "Rocío López",
+        "Donna Jackman"
+      ],
+      "year": 2009,
+      "journal_or_outlet": "Academic Medicine",
+      "doi": "10.1097/acm.0b013e3181c42f80",
+      "pmid": "20042829",
+      "pmcid": null,
+      "url": "https://doi.org/10.1097/acm.0b013e3181c42f80",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "interprofessional"
+      ],
+      "specialty": "multispecialty",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 95429,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 346
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "Accreditation Council for Continuing Medical Education (ACCME)",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "mixed",
+      "comparator": "No commercial support (149 activities) vs single-source (79) vs multiple-source (118) commercial support"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "L2_satisfaction",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Mean percentage of participants answering 'yes' that activity was satisfactorily free from commercial bias (overall)",
+        "metric_type": "percentage",
+        "effect_estimate": 98.4,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Range: 97.3% to 99.2% across 346 CME activities (95,429 participants in 2007; median 276 participants/activity, range 1 to 3,080). Four-point scale rating 'excellent' or 'good': mean 97.2% (range 95.8% to 99.3%). Authors describe as prospective analysis of CME activity database."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "L2_satisfaction",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Activities deemed free from commercial bias: no commercial support (149 activities)",
+        "metric_type": "percentage",
+        "effect_estimate": 98,
+        "ci_lower": 97.3,
+        "ci_upper": 98.8,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "None of the comparisons across funding groups showed statistically significant differences (exact p-value not reported in abstract)."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "L2_satisfaction",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Activities deemed free from commercial bias: single-source commercial support (79 activities)",
+        "metric_type": "percentage",
+        "effect_estimate": 98.5,
+        "ci_lower": 97.5,
+        "ci_upper": 99.5,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "No statistically significant difference vs no commercial support (exact p-value not reported in abstract)."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "L2_satisfaction",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Activities deemed free from commercial bias: multiple-source commercial support (118 activities)",
+        "metric_type": "percentage",
+        "effect_estimate": 98.3,
+        "ci_lower": 97.4,
+        "ci_upper": 99.1,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "No statistically significant difference vs no commercial support (exact p-value not reported in abstract)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_00981",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "When asked the yes/no question, \"Overall, was this activity satisfactorily free from commercial bias?\" 97.3% to 99.2% (mean: 98.4%) of participants answered \"yes.\"",
+        "When analyzed by type of funding relative to commercial support--none (149), single source (79), or multiple source (118)--activities were deemed to be free of commercial bias by 98% (95% CI: 97.3, 98.8), 98.5% (97.5, 99.5), and 98.3% (97.4, 99.1) of participants, respectively. None of the comparisons showed statistically significant differences.",
+        "When analyzed by type of funding relative to commercial support--none (149), single source (79), or multiple source (118)--activities were deemed to be free of commercial bias by 98% (95% CI: 97.3, 98.8), 98.5% (97.5, 99.5), and 98.3% (97.4, 99.1) of participants, respectively. None of the comparisons showed statistically significant differences.",
+        "When analyzed by type of funding relative to commercial support--none (149), single source (79), or multiple source (118)--activities were deemed to be free of commercial bias by 98% (95% CI: 97.3, 98.8), 98.5% (97.5, 99.5), and 98.3% (97.4, 99.1) of participants, respectively. None of the comparisons showed statistically significant differences."
+      ]
+    }
+  },
+  {
+    "study_id": "Quigg_2009_REC00024",
+    "citation": {
+      "title": "Interrater reliability to assure valid content in peer review of CME-accredited presentations.",
+      "authors": [
+        "Quigg, Mark",
+        "Lado, Fred A."
+      ],
+      "year": 2009,
+      "journal_or_outlet": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1002/chp.20042",
+      "pmid": "19998446",
+      "pmcid": null,
+      "url": "https://eric.ed.gov/?id=EJ868310",
+      "source_database": "ERIC"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "neurology (epilepsy)",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 12,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 1
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "Accreditation Council for Continuing Medical Education (ACCME)",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "unspecified",
+      "comparator": "None (interrater reliability audit of standardized 29-slide PowerPoint lecture with embedded defects)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Interrater reliability (multirater, multilevel kappa) for number of content/COI defects per slide in ACCME peer review",
+        "metric_type": "kappa",
+        "effect_estimate": 0.115,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Of 14 reviewers, 12 returned completed surveys (86%) evaluating a 29-slide lecture across 9 defect categories including COI/commercial bias, 1-sided data, misapplied data, and non-FDA-approved use. Authors conclude poor reliability; no individual category achieved kappa greater than 0.38."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Mean defects identified per slide",
+        "metric_type": "mean_count_per_slide",
+        "effect_estimate": 1.6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Reported as mean ± SD: 1.6 ± 1.1 defects/slide."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_00024",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "The interrater kappa equaled 0.115 (poor reliability) for number of defects/slides. No individual categories achieved kappa greater than 0.38.",
+        "Of 14 reviewers, 12 returned completed surveys (86%) identifying a mean plus or minus standard deviation 1.6 plus or minus 1.1 defects/slide."
+      ]
+    }
+  },
+  {
+    "study_id": "Barnes_2007_REC00017",
+    "citation": {
+      "title": "A risk stratification tool to assess commercial influences on continuing medical education.",
+      "authors": [
+        "Barnes, Barbara E.",
+        "Cole, Jeanne G.",
+        "King, Catherine Thomas",
+        "Zukowski, Rebecca",
+        "Allgier-Baker, Tracy",
+        "Rubio, Doris McGartland",
+        "Thorndyke, Luanne E."
+      ],
+      "year": 2007,
+      "journal_or_outlet": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1002/chp.143",
+      "pmid": "18085603",
+      "pmcid": null,
+      "url": "https://eric.ed.gov/?id=EJ783067",
+      "source_database": "ERIC"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "health_system_or_accreditor"
+      ],
+      "specialty": null,
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "unspecified",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "unspecified",
+      "comparator": "Expert assignment of standardized CME cases to four commercial-influence risk categories without the 12-item CACME tool"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Intraclass correlation of 12-item CACME commercial-influence risk stratification tool across cases",
+        "metric_type": "intraclass_correlation",
+        "effect_estimate": 0.9,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Sample sizes (number of CME professionals and standardized cases) not stated in abstract."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Interrater reliability of 12-item CACME commercial-influence risk stratification tool",
+        "metric_type": "percentage",
+        "effect_estimate": 94,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Reported verbatim as 'interrater reliability (94%)'."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Spearman correlation between risk assessment with and without the tool",
+        "metric_type": "spearman_rho",
+        "effect_estimate": 0.93,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Reported as 'p less than 0.01' (inequality only; exact p-value not reported in abstract)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Weighted kappa between risk assessment with and without the tool",
+        "metric_type": "weighted_kappa",
+        "effect_estimate": 0.59,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Reported verbatim as 'weighted kappa, 0.59'."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_00017",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59).",
+        "Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59).",
+        "Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59).",
+        "Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59)."
+      ]
+    }
+  },
+  {
+    "study_id": "Fiks_2016_REC08689",
+    "citation": {
+      "title": "Improving HPV Vaccination Rates Using Maintenance-of-Certification Requirements.",
+      "authors": [
+        "Fiks AG",
+        "Luan X",
+        "Mayne SL"
+      ],
+      "year": 2016,
+      "journal_or_outlet": "Pediatrics",
+      "doi": "10.1542/peds.2015-0675",
+      "pmid": "26908681",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26908681/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_2_accredited_cme_impact",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "controlled_before_after",
+      "follow_up_months": 12,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "primary care pediatrics",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 27,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 11
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Pediatrics (ABP)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "200 nonparticipating clinicians evaluated with statistical process control charts"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Increase in captured HPV vaccination opportunities: dose 1 at preventive visits (percentage points vs nonparticipants)",
+        "metric_type": "percentage_point_difference",
+        "effect_estimate": 5.7,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "27 participating pediatricians from 11 practices vs 200 nonparticipants (adolescents 11 to <18 years old). Statistically significant increase reported; CIs and exact p-values not stated in abstract. No significant differences for other doses."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Increase in captured HPV vaccination opportunities: dose 1 at acute visits (percentage points vs nonparticipants)",
+        "metric_type": "percentage_point_difference",
+        "effect_estimate": 0.7,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Statistically significant increase reported; CIs and exact p-values not stated in abstract."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Increase in captured HPV vaccination opportunities: dose 2 at acute visits (percentage points vs nonparticipants)",
+        "metric_type": "percentage_point_difference",
+        "effect_estimate": 5.6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Statistically significant increase reported; CIs and exact p-values not stated in abstract."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Estimated MOC Part IV program cost per participating pediatrician (USD)",
+        "metric_type": "cost_usd_per_participant",
+        "effect_estimate": 662,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Price year not stated in abstract; pending full-text verification."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "L2_satisfaction",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Participating pediatricians reporting effort to participate was warranted",
+        "metric_type": "percentage",
+        "effect_estimate": 96,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Abstract also notes 'half would not have joined the project without the MOC requirement.'"
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_08689",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "MOC participants significantly increased their captured opportunities relative to nonparticipating clinicians by 5.7 percentage points for HPV dose 1 at preventive visits and by 0.7 and 5.6 percentage points for doses 1 and 2, respectively, at acute visits. There were no significant differences for other doses.",
+        "MOC participants significantly increased their captured opportunities relative to nonparticipating clinicians by 5.7 percentage points for HPV dose 1 at preventive visits and by 0.7 and 5.6 percentage points for doses 1 and 2, respectively, at acute visits.",
+        "MOC participants significantly increased their captured opportunities relative to nonparticipating clinicians by 5.7 percentage points for HPV dose 1 at preventive visits and by 0.7 and 5.6 percentage points for doses 1 and 2, respectively, at acute visits.",
+        "The estimated program cost was $662/participant.",
+        "Of the participating pediatricians, 96% felt the effort to participate was warranted, and half would not have joined the project without the MOC requirement."
+      ]
+    }
+  }
+]

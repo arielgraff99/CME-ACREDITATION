@@ -1,0 +1,82 @@
+[
+  {
+    "record_id": "REC_00068",
+    "title": "Empowering Continuing Medical Education (CME) in India: leveraging Kern's instructional design model.",
+    "authors": [
+      "Govindarajan S",
+      "Rajaragupathy S"
+    ],
+    "year": 2024,
+    "doi": "10.1186/s12909-024-06212-5",
+    "pmcid": "PMC11520460",
+    "ft_code": "FT5_SURROGATE_ONLY_L1_L4",
+    "reason": "Evaluated a single 4-hour online CME program (with medical council credit hours) on Entrustable Professional Activities (EPAs) for MD Biochemistry faculty and residents in India (152 registrations across 80 medical schools: 52 professors/associate professors, 46 assistant professors/senior residents, 39 junior residents). Reports exclusively Moore's Levels 1-4 surrogate outcomes: participation/registrations (L1), satisfaction feedback (L2; Table 2 numeric rows omitted from parsed .txt), 10-MCQ pre/post knowledge test (mean 3.78 ± 1.79 before vs 5.06 ± 1.96 after, p < 0.001; L3), and self-reported confidence/knowledge (L3/L4). Contains no Tier 1 accredited-vs-non-accredited comparison and no Domain 1 (patient care), Domain 2 (resource utilization/cost), Domain 3 (administrative/governance/regulatory metrics), or Domain 4 (monetary/commercial) data."
+  },
+  {
+    "record_id": "REC_00082",
+    "title": "National Continuing Professional Development (CPD) training needs of pharmacists in Ethiopia.",
+    "authors": [
+      "Tamiru H",
+      "Huluka SA",
+      "Negash B",
+      "Hailu K",
+      "Mekonen ZT"
+    ],
+    "year": 2023,
+    "doi": "10.1186/s12960-023-00873-x",
+    "pmcid": "PMC10631163",
+    "ft_code": "FT4_NOT_ACCREDITED_EXPOSURE",
+    "reason": "Pre-implementation cross-sectional CPD training needs assessment survey of Ethiopian pharmacists (N = 634/640; 99.06% response rate) conducted July 20 to August 20, 2021. Although Background notes Ethiopia's Ministry of Health integrated CPD into mandatory health re-licensing in 2019, the study does not evaluate any accredited CME/CPD/CE/MOC/revalidation program, compliance rate, cost, or policy outcome. Primary outcomes are preferred CPD topics (Pharmaceutical Logistics and Pharmacy Administration 36.4% [230/632], Pharmacotherapy 17.1% [108/632], Leadership/Governance 13.0% [82/632]), preferred delivery modes (off-site face-to-face 59.2%, hybrid 54.8%, on-site on-job 45.5%), and preferred learning domains (skill-based 48%, knowledge-based 42%, attitude-based 10%). Note for human PI check: reports two general barriers to lifelong learning (absence of IT infrastructure/computer literacy 60.6%; absence of standards of practice and a performance monitoring system 50.6%), which could be revisited if broader pre-implementation barrier surveys are desired as contextual Tier 3 evidence."
+  },
+  {
+    "record_id": "REC_00123",
+    "title": "Characteristics of Individuals Who Chose to Participate in a Preceptor Continuing Professional Development Program.",
+    "authors": [
+      "Shah S",
+      "Chojnacki R",
+      "Meyer J",
+      "Margolis A"
+    ],
+    "year": 2020,
+    "doi": "10.3390/pharmacy8030121",
+    "pmcid": "PMC7557380",
+    "ft_code": "FT5_SURROGATE_ONLY_L1_L4",
+    "reason": "Secondary administrative database analysis of N = 1,200 pharmacy preceptors at the University of Wisconsin-Madison School of Pharmacy eligible for a voluntary online clinical-teaching CPD module offering 0.75 CE credits. All primary empirical outcomes measure Moore's Level 1 participation/completion and demographic predictors to inform program advertisement targeting: overall completion 473/1200 (39%), female vs male (43%, +10% absolute, p < 0.001), residency-trained vs non-residency (45% vs 37%, p = 0.011 abstract / p = 0.01 text), graduate degree vs none (26% vs 40%, p = 0.01), time since licensure (p = 0.12), and APPE/IPPE student volume (median 4 vs 2 APPE students, p < 0.001). Tables 1-3 are omitted from the parsed .txt file. No primary Tier 1 comparison or Domain 1-4 outcome is evaluated. CITATION-CHASING FLAG: Discussion cites parent study Margolis et al. [7] for secondary data showing 90% of completers claimed CE credit and 68% completion among 175 preceptors whose health system mandated the program vs 35% at other employers (p < 0.001); retrieve ref [7] for potential primary inclusion."
+  },
+  {
+    "record_id": "REC_00167",
+    "title": "2470. The Effect of Information–Motivation–Behavioral Skills Model-Based Continuing Medical Education on Pediatric Influenza Immunization Uptake: A Randomized, Controlled Trial",
+    "authors": [
+      "Fisher W",
+      "Yaremko J",
+      "Brown V",
+      "Garfield H",
+      "Rampakakis E",
+      "Boikos C",
+      "Mansi J"
+    ],
+    "year": 2018,
+    "doi": null,
+    "pmcid": "PMC6255354",
+    "ft_code": "FT2_DUPLICATE_OR_ABSTRACT",
+    "reason": "IDWeek 2018 conference abstract (Open Forum Infectious Diseases; Session 252, October 6, 2018; pub_type 'Abstract'; full text file is 3,073 bytes / 11 lines) lacking full methodology, exact immunization rates, event counts, 95% confidence intervals, randomization details, and accrediting body name (reports only approximate '~30% more likely', '1.5 times higher', and '~20% more likely' for aTIV; P = 0.007 and P < 0.001 across 68 HCPs / 628 visits in Ontario, Canada). Also duplicate PMCID (PMC6255354) of REC_01074. Note substantial commercial COI disclosed in abstract: all 7 authors disclose Seqirus ties (2 employees [Boikos, Mansi — latter shareholder], 1 independent contractor, 4 investigators/consultants/speakers) evaluating uptake including Seqirus's adjuvanted trivalent inactivated influenza vaccine (aTIV). Flag for citation chasing to verify if a peer-reviewed full article was subsequently published."
+  },
+  {
+    "record_id": "REC_01074",
+    "title": "The Effect of Information–Motivation–Behavioral Skills Model-Based Continuing Medical Education on Pediatric Influenza Immunization Uptake: A Randomized, Controlled Trial",
+    "authors": [
+      "William A. Fisher",
+      "John Yaremko",
+      "Vivien Brown",
+      "Hartley Garfield",
+      "Emmanuouil Rampakakis",
+      "Constantina Boikos",
+      "James A. Mansi"
+    ],
+    "year": 2018,
+    "doi": "10.1093/ofid/ofy210.2123",
+    "pmcid": "PMC6255354",
+    "ft_code": "FT2_DUPLICATE_OR_ABSTRACT",
+    "reason": "Exact duplicate of REC_00167 (identical PMCID PMC6255354, byte-for-byte identical full-text file data/fulltexts/REC_01074_PMC6255354.txt vs REC_00167_PMC6255354.txt). Also itself a conference abstract (pub_type 'conference-abstract', Open Forum Infectious Diseases, IDWeek 2018) lacking extractable exact rates, event counts, 95% CIs, full methods, and accrediting body identity. All 7 authors disclose Seqirus employment, shareholder, contractor, consulting, or speaker ties."
+  }
+]

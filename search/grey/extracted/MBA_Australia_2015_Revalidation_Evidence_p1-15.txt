@@ -1,0 +1,514 @@
+
+
+===== PAGE 1 =====
+The evidence and options 
+for medical revalidation 
+in the Australian context 
+Final Report 
+ 
+Dr Julian Archer, Miss Rebecca Pitt, Dr Suzanne Nunn, Dr 
+Sam Regan de Bere 
+10/07/2015
+
+===== PAGE 2 =====
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Funded by the Medical Board of Australia. 
+The views expressed in this report are those of the participants and the authors and do not 
+necessarily reflect those of the Medical Board of Australia.
+
+===== PAGE 3 =====
+2 
+ 
+Table of Contents 
+Table of figures .......................................................................................................................... 5 
+Table of tables ............................................................................................................................ 5 
+Table of abbreviations and acronyms ........................................................................................ 6 
+Executive summary .................................................................................................................... 7 
+1. Background .................................................................................................................... 7 
+2. Aims and Objectives ....................................................................................................... 7 
+3. Methods ......................................................................................................................... 7 
+4. Results & Discussion ...................................................................................................... 8 
+5. Conclusion .................................................................................................................... 12 
+1. Introduction ..................................................................................................................... 14 
+Research aim: ................................................................................................................... 15 
+Research objectives: ........................................................................................................ 15 
+2. Background ...................................................................................................................... 15 
+3. Methodology .................................................................................................................... 16 
+Conceptual framework: ................................................................................................... 16 
+3.1 Methods ......................................................................................................................... 19 
+Step 1 - Narrative literature review (RQs 1 -2) ................................................................ 19 
+Step 2 - Case study explorations. ..................................................................................... 20 
+Step 3 - Tertiary literature review RQ3 ............................................................................ 21 
+Step 4 - Narrative literature review RQ4 ......................................................................... 22 
+Step 5 - Principle identification/model development RQ 5 ............................................. 23 
+Step 6 - Mapping of collated evidence to Good Medical Practice: A code of conduct for 
+Australian doctor’s framework RQ6 ................................................................................ 23 
+Step 7 - Model development and evaluation RQ6 .......................................................... 23 
+4. Results .................................................................................................................................. 23
+
+===== PAGE 4 =====
+3 
+ 
+Step 1: Narrative Literature Review .................................................................................... 23 
+Step 2: Case study exploration ............................................................................................ 24 
+United Kingdom ............................................................................................................... 25 
+Canada ............................................................................................................................. 25 
+New Zealand .................................................................................................................... 26 
+USA ................................................................................................................................... 27 
+Germany ........................................................................................................................... 28 
+Netherlands...................................................................................................................... 29 
+Belgium ............................................................................................................................ 30 
+Revalidation across the globe .......................................................................................... 30 
+Step 3: tertiary review of revalidation activities ................................................................. 33 
+4.2. CME/CPD ................................................................................................................... 33 
+4.2.1 CME/CPD delivery ................................................................................................... 33 
+4.2.2 CME/CPD online delivery ........................................................................................ 34 
+4.2.3 CME/CPD target ...................................................................................................... 35 
+4.3 Self-directed learning ................................................................................................. 36 
+4.4 Audit and feedback .................................................................................................... 36 
+4.5 Multi Source Feedback (MSF) .................................................................................... 36 
+4.6 Appraisal .................................................................................................................... 38 
+4.7 Review of Complaints ................................................................................................ 38 
+Summary of Step 3 findings ............................................................................................. 39 
+Step 4: Narrative literature review (RQ4) ............................................................................ 42 
+Step 5: Principle identification ............................................................................................. 44 
+Clarity of purpose:................................................................................................................ 45 
+Facilitation:........................................................................................................................... 46 
+Consideration of target groups: ........................................................................................... 46
+
+===== PAGE 5 =====
+4 
+ 
+Resource provision:.............................................................................................................. 47 
+Adoption of a multi-dimensional and quality controlled approach: ................................... 47 
+Patients and the public as the focus: ................................................................................... 47 
+Step 6: Model development .................................................................................................... 48 
+Model A ................................................................................................................................ 50 
+Advantages:...................................................................................................................... 50 
+Limitations: ...................................................................................................................... 51 
+Model B ................................................................................................................................ 52 
+Advantages:...................................................................................................................... 52 
+Limitations: ...................................................................................................................... 54 
+Model C ................................................................................................................................ 54 
+Advantages:...................................................................................................................... 55 
+Limitations: ...................................................................................................................... 56 
+Step 7: Evaluation of revalidation operationalisation ............................................................. 59 
+Process evaluation ............................................................................................................... 59 
+Outcome evaluation ............................................................................................................ 63 
+Trialist approach .................................................................................................................. 64 
+Stepped wedge cluster randomised trial (SW) ................................................................ 64 
+Survival analysis ............................................................................................................... 65 
+5. Conclusion ............................................................................................................................ 66 
+References ............................................................................................................................... 67 
+Appendices ............................................................................................................................... 75 
+Appendix 1: United Nations Very High Human Development Country Programme 2013.. 75 
+Appendix 2: Narrative literature review summary exploring medical regulation 
+internationally ...................................................................................................................... 77 
+Appendix 3: Case Study Explorations .................................................................................. 79
+
+===== PAGE 6 =====
+5 
+ 
+United Kingdom ............................................................................................................... 79 
+Canada ............................................................................................................................. 81 
+New Zealand .................................................................................................................... 84 
+USA ................................................................................................................................... 86 
+Germany ........................................................................................................................... 88 
+Netherlands...................................................................................................................... 90 
+Belgium ............................................................................................................................ 91 
+Appendix 4: Good Medical Practice: a code of conduct for doctors in Australia Mapping 
+exercise ................................................................................................................................ 93 
+Appendix 5: Number of Good Medical Practice components fulfilled Models A-C. ........... 96 
+ 
+Table of figures  
+Figure 1: Stepwise approach corresponding to research questions identified and relevant 
+actions ...................................................................................................................................... 17 
+Figure 2 Activity theory model ................................................................................................. 19 
+Figure 3: Summary of tertiary review findings. ....................................................................... 41 
+Figure 4 Identified revalidation principle network .................................................................. 45 
+Figure 5: Dual approach to model development ..................................................................... 48 
+Figure 6: Revalidation international literature and activity evidence base ............................ 49 
+Figure 7: Visual summary of proposed models ....................................................................... 58 
+Figure 8: Visual summary of proposed evaluation work streams and accompanying process 
+evaluation questions. ............................................................................................................... 62 
+Table of tables 
+Table 1: Search terms used to conduct tertiary review .......................................................... 21 
+Table 2: Inclusion and exclusion criteria .................................................................................. 22 
+Table 3: Revalidation across the globe .................................................................................... 32 
+Table 4: Medical Practitioners registrant data MBA ............................................................... 53
+
+===== PAGE 7 =====
+6 
+ 
+Table of abbreviations and acronyms 
+ABMS American Board of Medical Speciality 
+AHPRA Australian Health Practitioner Regulation Agency 
+AMC 
+CAMERA 
+ 
+CME 
+CPD 
+FMRAC 
+FSMB 
+GMC 
+GMP 
+ITS 
+KNMG 
+MBA 
+MCNZ 
+MOC 
+MOL 
+MSF 
+RQ 
+SE 
+Australian Medical Council 
+Collaboration for the Advancement of Medical Education Research 
+and Assessment 
+Continuing medical education 
+Continuing professional development 
+Federation of Medical Regulatory Authorities of Canada 
+Federation of State Medical Boards 
+General Medical Council 
+Good Medical Practice: A code of conduct for Australian doctors 
+Interrupted time series 
+Royal Dutch Medical Association 
+Medical Board of Australia 
+Medical Council of New Zealand 
+Maintenance of Certification 
+Maintenance of Licensure 
+Multi source feedback 
+Research questions 
+Spaced Education 
+SI 
+SMB 
+SW 
+Supporting information 
+State Medical Board 
+Stepped wedge trial design 
+VHHD Very High Human Development Countries
+
+===== PAGE 8 =====
+7 
+ 
+Executive summary 
+1. Background 
+Medical regulation is a complex intervention designed to safeguard patient care, raise 
+professional standards and promote community confidence. Responding to the evolution of 
+doctor-patient relationships and increasing drive for accountability, medical regulators are 
+beginning to adopt a continuous evaluative process to ensure that registered doctors are 
+both up to date and fit to practise. Revalidation (a form of medical regulation operating in 
+the UK) and its wider activities have been shown to demonstrate positive results across 
+several medical related domains including the maintenance of public trust, enhanced 
+patient care, physician behaviour and clinical outcomes. As a result, the Medical Board of 
+Australia (MBA) has commissioned the Collaboration for the Advancement of Medical 
+Education Research and Assessment (CAMERA) at Plymouth University Peninsula Schools of 
+Medicine and Dentistry (UK) to explore the international processes and evidence base for 
+revalidation in order to inform their discussions about the possible structures, design and 
+role for medical revalidation in Australia. 
+2. Aims and Objectives 
+The aim of the study was to understand the international evidence base for revalidation, its 
+associated activities and effective combinations in order to inform three possible models of 
+revalidation applicable to the Australian context. The specific research objectives were to: 
+1. Establish the existing evidence base for the validity of revalidation or similar in 
+countries comparable to Australia. 
+2. Identify best practice and any gaps in current knowledge surrounding revalidation 
+processes. 
+3. Identify the underlying principles for revalidation development and implementation. 
+4. Develop three models for consideration including associated evaluation frameworks. 
+3. Methods 
+The research adopted a mixed method approach underpinned by a logical step wise 
+process. The seven interrelated research steps and their corresponding methodologies 
+were: 
+ Step 1: A narrative literature review of 49 very high human development countries 
+as assessed by the United Nations Very High Human Development Country 
+Programme (VHHD - 2013) to provide an international evidence base of revalidation 
+or similar programmes and their accompanying activities. 
+ Step 2: Case study development of seven countries based on their close proximity to 
+Australia’s rank within the VHHD programme and their approaches to revalidation. 
+ Step 3: Tertiary review of existing literature to establish what evidence there is that 
+revalidation activities are effective, or not, in supporting safe practice.
+
+===== PAGE 9 =====
+8 
+ 
+ Step 4: A narrative literature review exploring the evidence that combining 
+revalidation activities supports, or not, safe practice, professional standards and 
+community confidence. 
+ Step 5: Identification of underlying principles arising from steps 1-4. 
+ Steps 6-7: Revalidation model development; mapping of collated evidence from all 
+previous steps to Good Medical Practice: A code of conduct for Australian doctors 
+(GMP) to embed proposed models in the Australian context and development of 
+evaluation programmes underpinned by Activity Theory as the conceptual 
+framework to help explore the dynamic activity of revalidation, its related sub-
+components, communities, and interactions over time. 
+4. Results & Discussion 
+Step 1 – Literature review of 49 VHHD countries: Despite global interest in the use of 
+revalidation, there remains a lack of unified agreement surrounding its definition, 
+mechanisms and appropriate design. Continuing medical education (CME)/continuing 
+professional development (CPD) is the most frequently used method to inform ongoing 
+professional development and medical regulation. The vast majority of countries reviewed 
+(69%) engage in mandatory CME/CPD using a credit point system (1 credit typically equating 
+to 1 hour) that typically operates over a three or five year period requiring an average of 40-
+50 annual credits. The intensity, design and activities of these cycles differ substantially 
+depending on the wider geographical and political landscape in which they reside. 
+Step 2 – Case study development: The majority of the case studies reviewed (UK, Canada, 
+New Zealand, USA, Germany, the Netherlands, Belgium) use peer review and/or clinical 
+audit as an additional form of medical regulation. All countries recognise eLearning/distance 
+learning as a valid form of regulation. New Zealand, the Netherlands and Belgium outline a 
+minimum number of consultation/practice hours as part of their revalidation criteria. Few 
+countries (the UK and Canada) make a conscious effort to review patient complaints. 
+Canada also randomly selects doctors who have been in independent (private) practice for 
+more than five years and/or older physicians (70+) to undergo peer assessment 
+representing a uniquely targeted approach to revalidation. The use of a high stakes 
+examination appears to be unique to the USA. Belgium was the only case study reviewed 
+that offers a financial incentive for revalidation engagement. 
+Step 3 – Tertiary review of existing revalidation activity literature: Revalidation and its 
+associated activities have been shown to encourage beneficial professional changes to 
+varying levels of effectiveness. CME/CPD has been shown to be effective at encouraging 
+long term developments in physician attributes including knowledge, attitudes and 
+communication skills. These changes are further enhanced when CME/CPD is interactive, 
+targeted for small groups of physicians within the same discipline, utilises repetitive 
+exposures and offers dynamic/live media use. Online CME/CPD has been shown to be 
+equally as effective, if not more, than live CME/CPD in terms of improving physician
+
+===== PAGE 10 =====
+9 
+ 
+knowledge, skill competence and clinical decision-making offering a series of additional 
+advantages. Appraisals are reported to be the single most important activity to encourage 
+change in physician performance posing significant beneficial outcomes including increased 
+motivation, career development and job satisfaction. Multi-source feedback (MSF) has also 
+been shown to encourage substantial improvements across a range of non-clinical domains 
+including interpersonal skills, communication and professionalism. These changes can be 
+further enhanced if the feedback is facilitated, such as through appraisal, contains narrative 
+comments and the facilitator is deemed credible by the physician in question. Consideration 
+is required surrounding potential feedback bias and number of patient/colleague 
+questionnaires required to achieve sufficient reliability. Patient complaints are an important 
+driver in patient safety that can help identify ‘at risk’ physicians. Organisations and 
+physicians alike need to value patient input in order for these to be effective. Clinical audit 
+has been shown to be effective although this conclusion is not unanimous with 
+organisational failings (e.g. poor management, lack of support) reported to be the most 
+cited reason behind ineffective implementation. However, clinical audits can be effective 
+when organisational failings are addressed; health professionals are not performing well to 
+begin with; audits are facilitated and conducted by a respected/familiar supervisor or 
+colleague with clear targets identified. The central location of self-directed learning and 
+assumed ability of physicians to accurately determine their own learning needs is not well 
+supported by the literature. There is evidence to suggest an inverse relationship between 
+knowledge/performance and number of years since certification/registration. Interactive 
+CME/CPD, appraisal, review of patient complaints and MSF are the most well supported 
+revalidation activities.  
+Step 4 – Literature review of revalidation activity combinations: In line with established 
+principles of adult learning theory, there is strong evidence to suggest using a multitude of 
+educational techniques that foster interactivity and engage in facilitated feedback is most 
+beneficial. Evidence suggests this is most effectively achieved through ‘blended learning’ – a 
+hybrid model of learning where traditional methods of education (e.g. face to face 
+CME/CPD) and more modern techniques (typically online learning) are combined. Blended 
+learning has been shown to be both an effective and attractive form of learning across 
+numerous populations with demonstrated abilities to enhance knowledge retention and 
+significantly alter clinical behaviours and intentions. The literature therefore concludes that 
+no singular approach to medical regulation works best under all circumstances. Creativity 
+and diversity are therefore required. These conclusions strongly resonate in the Australian 
+context and the current learning preferences of their medical professionals. More research 
+is needed to identify which aspects of the educational activities and types of combinations 
+are most effective for regulatory purposes as these conclusions are currently absent in the 
+revalidation literature.
+
+===== PAGE 11 =====
+10 
+ 
+Step 5 - Principle identification: Six key principles were identified that underpin effective 
+revalidation implementation, development, and evaluation on the basis of the evidence 
+reviewed:  
+1. Clarity of purpose 
+2. Facilitation 
+3. Consideration of target groups 
+4. Resource provision 
+5. Multi-dimensional, interactive and quality controlled approach 
+6. Patients and the public involvement/focus 
+These should not be viewed as independent or exclusive but rather operating as a 
+collaborative network in pursuit of a common goal i.e. revalidation. 
+Steps 6-7 - Model development and evaluation: The step-wise approach adopted throughout 
+this research enabled the development of a robust evidence base to inform the proposal of 
+three revalidation models. The mapping of collated evidence to the GMP provided a 
+‘curriculum’ for desired medical practice in the Australian context helping to secure the 
+programmes content validity. The mapping exercise demonstrated that whilst the most 
+commonly used revalidation activities could cover all key aspects of the Australian GMP, no 
+singular activity could achieve this alone. As a result, each of the three models presented 
+(Model A-C) varies in its intended purpose (formative, summative or mixed), number/type 
+of activities used, intensity, and proposed exposure. Each model is designed on the basis of 
+the international evidence base of revalidation activities, their effective combinations, 
+identification of underlying principles and outcome of the GMP mapping exercise. Below is a 
+brief synopsis of each model proposed, their limitations and advantages. 
+- Model A –represents a low level model of revalidation operated entirely online. 
+Running over a period of five years, (duration typically adopted on a global scale) 
+doctors would be required to produce an annual online portfolio/supporting 
+information evidencing: participation in mandatory self-directed CME and MSF. 
+These would both need to be signed off by a line manager or equivalent profession 
+or professional body once a year with the fifth signature needed to achieve a 
+recommendation for revalidation approval. Engagement in this model would be cost 
+effective, potentially available nationwide provided internet access was available, 
+easy to administer and relatively easy to assimilate into daily workloads. It would 
+demonstrate that doctors are up to date but not necessarily fit to practise providing 
+a single regulatory response. There is a strong reliance on internet access, limited 
+opportunities for reflective and collaborative learning and missed opportunities to 
+target ‘at risk’ physicians (e.g. 60+ or in independent practice for 5 years or more).
+
+===== PAGE 12 =====
+11 
+ 
+The heavy reliance on self-directed CME may also prevent beneficial development. In 
+regards to conforming to the GMP code, model A would assess seven components 
+offering limited levels of content validity. 
+ 
+- Model B –would also operate over a five year period seeking to resolve the 
+deficiencies identified in model A. Doctors would be required to present an online 
+portfolio/supporting information detailing: engagement in directed CME (no self-
+directed option), facilitated online learning, bi-annual appraisals for targeted groups 
+(physicians aged 60+ or those in independent (private) practice for five years or 
+more) and participation in MSF from a specified number of patients and colleagues. 
+A revalidation appraisal would be undertaken for all doctors every fifth year. Model 
+B has the opportunity to assess 16 components of the GMP framework, provide 
+enhanced MSF opportunities and engage in bi-annual appraisals for specific groups. 
+There remains a limited opportunity for reflective practice, a lack of regular 
+appraisals for all Australian doctors and the development of potential hostility 
+surrounding exclusively directed CME. 
+ 
+- Model C – finally model C comprises of both formative and summative components. 
+Model C ensures doctors are both up to date and fit to practise representing a dual 
+approach to revalidation. Doctors would be required to evidence: engagement in 
+self-directed and directed interactive (minimum level of 25%) CME, facilitated online 
+learning, blended learning, annual appraisals, participation in MSF with 
+accompanying facilitated feedback and a review of patient complaints. Similar to the 
+other models presented, model C would operate over a five year cycle with every 5th 
+appraisal acting as a revalidation recommendation. Model C rectifies the vast 
+majority of concerns raised in the previous two models. Possible hostility and lack of 
+effective development arising from CME are addressed by combining both self-
+directed and directed CME. Doctors would therefore be required to attend a core of 
+similar CME events providing continuity but would maintain freedom amongst their 
+CME choices beyond this. Blended learning (where traditional methods of teaching 
+are combined with more modern options) will help to incorporate the vast majority 
+of learning preferences identified in the Australian context and close the current gap 
+between evidence and practice given its demonstrated ability to improve knowledge 
+retention and physician performance. All physicians would engage in annual 
+appraisals providing valuable reflective practice opportunities and would therefore 
+be in receipt of the full benefits of facilitated appraisals/feedback. A review of 
+patient complaints would provide an additional layer of reflective practice and 
+ensure that the patient voice was both heard and acknowledged. Although 
+difficulties in fully implementing Model C in the Australian context are acknowledged 
+given the high percentage of private physicians, Model C offers the best model of
+
+===== PAGE 13 =====
+12 
+ 
+revalidation informed by the current evidence base and is most likely to assure both 
+safe, and overtime, better practice to the betterment of patients. 
+In terms of evaluation, Australia currently has no formal revalidation system in place and 
+therefore presents a unique opportunity to prospectively evaluate any new revalidation 
+model helping to develop revalidation related ‘impact’ evidence that may address some of 
+the identified gaps in the current literature. Three evaluation programmes (process 
+evaluation, outcome evaluation and trialist approaches) are discussed although several 
+considerations including the intended purpose of revalidation (formative, summative or 
+mixed), proposed design and piloting level will need to be made before any evaluation can 
+begin. Whilst a trialist approach (measuring identified variables/outcomes prior to and 
+following an intervention with a control group) could be considered, it presents numerous 
+challenges including accurate randomisation and controlling for the many variables present 
+in a medical profession population and intervention implementation of this size and 
+complexity. A process or outcome evaluation may therefore be more feasible. A process 
+evaluation that involves multiple mixed-method work streams is proposed to identify the 
+central processes at work and address the basic question of whether the intended aims and 
+purposes of revalidation are being effectively executed. However, a process evaluation is 
+limited in that it cannot provide evidence of ‘impact’ beyond the process stage. This could 
+be somewhat addressed by incorporating an outcome evaluation that seeks to assess the 
+effectiveness of a specific intervention by exploring measures that change, or not, over time 
+before, during and after the implementation of the intervention (revalidation). This 
+approach establishes correlations but struggles to establish causation between the 
+intervention and the chosen outcome measure(s). 
+In terms of delivery of revalidation, a stepped wedge design is one proposed approach given 
+its pragmatic design capable of addressing the need for robust scientific evaluation with 
+political, ethical and logistical constraints that often accompany any intervention 
+implementation of this scale. Over a series of time, one randomised cluster or group of 
+clusters move from the control to the intervention until all identified clusters have been 
+exposed to the intervention. Data collection is therefore continuous throughout the 
+duration of exposure so each cluster presents observations under both control and 
+intervention conditions. This design could be used in any of the three evaluative 
+programmes. Given the unique opportunity Australia presents, this methodology should be 
+given serious consideration if Australia wishes to inform the revalidation evidence base 
+whilst simultaneously developing its own robust revalidation programme. The proposed 
+evaluations would require further development once a model or hybrid model had been 
+selected. 
+5. Conclusion 
+In conclusion, medical revalidation is a complex intervention that requires ongoing 
+consideration, development and evaluation. The evidence reviewed indicates that
+
+===== PAGE 14 =====
+13 
+ 
+revalidation and its associated activities should be interactive, multi-dimensional and utilise 
+a number of learning techniques that are both relevant and attractive to its users.The 
+intended aims, purpose and criteria of revalidation need to be clearly articulated at an early 
+stage of development to avoid unnecessary confusion and keep revalidation activities 
+relevant to the intended outcomes. Appraisal, blended learning, patient complaints, 
+CME/CPD and MSF are the most well supported revalidation activities in terms of 
+developing both safe, and over, time better practise. Beyond this, a clear line of 
+communication between all stakeholders involved is central to the successful development, 
+implementation and evaluation of any such complex intervention and will help to ensure 
+that a collaborative network united in the pursuit of a common goal i.e. revalidation is both 
+developed and maintained. Model C is presented as potentially the most effective method 
+of revalidation although the challenges of implementing this model fully in the Australian 
+context are acknowledged. We conclude that an outcome evaluation using a step-wedged 
+design to support implementation is likely to be the best approach to evaluation. 
+It is hoped that the evidence reviewed, principles identified and proposed revalidation 
+models/evaluations provide a robust foundation for future revalidation discussions, policy 
+developments and implementation in Australia.
+
+===== PAGE 15 =====
+14 
+ 
+1. Introduction 
+Historical registers have traditionally been used as an accepted form of medical regulation 
+designed to safeguard patient care, the medical profession and its sub-specialties. However, 
+following a recent shift in doctor-patient relationships and an increasing drive for 
+accountability [1-3], medical regulation is beginning to explore the ongoing medical 
+standards of these registers through a continuous evaluative process.  
+Although desirable, there remains a significant lack of unified agreement surrounding the 
+appropriate design, form and definition of medical regulation. For the purpose of this 
+report, revalidation and its associated activities will be used to refer to an ongoing 
+evaluative process of medical regulation. 
+Following its mandatory implementation in the UK (2012[4]), emerging evidence suggests 
+revalidation (a process designed to assess ‘on a regular basis whether a doctor is up to date 
+and fit to practice [5]’) and its related activities has the potential to encourage significant 
+beneficial changes including enhanced medical care, physician competence and patient trust 
+[6-13].  
+Although discussions surrounding the possible implementation of revalidation in Australia 
+have been ongoing since at least 1999 [14], Australian medical regulation currently requires 
+doctors to register with the MBA on the Register of Medical Practitioners and/or the 
+Specialist Register depending on their qualifications and necessary fellowship/relationship 
+with a Royal Australian College. During each period of registration (12 months) doctors are 
+required to fulfil the MBA’s continuing professional development (CPD) requirements, 
+representing a traditional approach to medical regulation that is perhaps out of date in 
+comparison to other well developed countries e.g. UK, Canada and the USA.  
+Although implementing revalidation has, and will likely continue to attract some criticism 
+[15-17] as witnessed in other countries (e.g. USA [18] and the UK [19]), the potential 
+benefits of such an approach for all communities involved are worthy of further exploration.  
+As a result, the Medical Board of Australia (MBA) alongside the Australian Health 
+Practitioner Regulation Agency (AHPRA) has commissioned the Collaboration for the 
+Advancement of Medical Education, Research and Assessment (CAMERA) at Plymouth

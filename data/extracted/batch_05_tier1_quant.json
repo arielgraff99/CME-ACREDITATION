@@ -1,0 +1,1147 @@
+[
+  {
+    "study_id": "McDonald_2018_REC03574",
+    "citation": {
+      "title": "The American Board of Internal Medicine Maintenance of Certification Examination and State Medical Board Disciplinary Actions: a Population Cohort Study.",
+      "authors": [
+        "Furman S. McDonald",
+        "Lauren M. Duhigg",
+        "Gerald K. Arnold",
+        "Ruth M. Hafer",
+        "Rebecca S. Lipner"
+      ],
+      "year": 2018,
+      "journal_or_outlet": "Journal of General Internal Medicine",
+      "doi": "10.1007/s11606-018-4376-z",
+      "pmid": "29516388",
+      "pmcid": "6082195",
+      "url": "https://doi.org/10.1007/s11606-018-4376-z",
+      "source_database": "OpenAlex; PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation"
+    ],
+    "study_design": {
+      "design_category": "cohort",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "General internal medicine",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 47971,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Internal Medicine (ABIM)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "General internists certified 1990-2003 who did not pass vs passed the ABIM IM MOC examination within 10 years of initial certification; adjusted also for state medical board CME requirements"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Risk of state medical board disciplinary action: did not pass vs passed ABIM IM MOC exam within 10-year requirement window",
+        "metric_type": "adjusted_HR",
+        "effect_estimate": 2.09,
+        "ci_lower": 1.83,
+        "ci_upper": 2.39,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Adjusted HR 2.09 (95% CI 1.83 to 2.39) compares physicians who did NOT pass the IM MOC exam within 10 years against those who passed, indicating lower disciplinary risk among passers (adjusted for training, certification, demographic, and regulatory variables including state CME requirements)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Risk of state medical board disciplinary action by state medical board CME requirements",
+        "metric_type": "adjusted_HR",
+        "effect_estimate": 1.02,
+        "ci_lower": 0.94,
+        "ci_upper": 1.16,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Disciplinary actions did not vary by state CME requirements."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Trend in state medical board disciplinary actions with increasing ABIM IM MOC examination scores",
+        "metric_type": "kendall_tau_b",
+        "effect_estimate": -0.98,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.001,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Abstract reports p < 0.001 (threshold recorded as 0.001); negative tau-b denotes declining disciplinary actions with increasing MOC examination scores."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Severity of disciplinary actions among disciplined physicians (passing vs not passing IM MOC exam within 10-year window)",
+        "metric_type": null,
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Qualitative statement only in abstract; specific severity counts, effect size, and p-value pending full-text review."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Author affiliation not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"American Board of Internal Medicine, Philadelphia, PA, USA\". Funding category left unchanged pending full-text COI statement.]"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_03574",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "The risk for discipline among physicians who did not pass the IM MOC examination within the 10 year requirement window was more than double than that of those who did pass the examination (adjusted HR 2.09; 95% CI, 1.83 to 2.39).",
+        "Disciplinary actions did not vary by state CME requirements (adjusted HR 1.02; 95% CI, 0.94 to 1.16)",
+        "declined with increasing MOC examination scores (Kendall's tau-b coefficient = - 0.98 for trend, p < 0.001).",
+        "Among disciplined physicians, actions were less severe among those passing the IM MOC examination within the 10-year requirement window than among those who did not pass the examination."
+      ]
+    }
+  },
+  {
+    "study_id": "Kole_2026_REC08203",
+    "citation": {
+      "title": "Impact of Maintenance of Certification in Radiation Oncology on Utilization and Medicare Costs.",
+      "authors": [
+        "Kole TP",
+        "Heuer A"
+      ],
+      "year": 2026,
+      "journal_or_outlet": "Academic radiology",
+      "doi": "10.1016/j.acra.2026.04.031",
+      "pmid": "42140782",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42140782/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "Radiation oncology",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Radiology (ABR)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "Radiation oncologists participating vs not participating in ABR MOC (2022 CMS Medicare Part B Public Use File); time-limited vs lifetime certificate holders for participation rate"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "MOC participation rate among time-limited ABR radiation oncology diplomates",
+        "metric_type": "percent",
+        "effect_estimate": 98.7,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Retrospective linkage of 2022 CMS Medicare Part B Public Use File to ABR certification and MOC status."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Voluntary MOC participation rate among lifetime ABR radiation oncology certificate holders",
+        "metric_type": "percent",
+        "effect_estimate": 9.3,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Low voluntary uptake among lifetime certificate holders compared with time-limited diplomates (98.7%)."
+      },
+      {
+        "domain": "domain_2_resource_utilization_efficiency",
+        "moore_level": "L5_performance",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Utilization of advanced radiation therapy techniques (IMRT and SBRT), MOC participants vs nonparticipants",
+        "metric_type": null,
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Qualitative abstract statement: MOC participants more frequently used IMRT and SBRT; exact rates, effect size, CI, and p-value not stated in abstract."
+      },
+      {
+        "domain": "domain_2_resource_utilization_efficiency",
+        "moore_level": "L5_performance",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Mean treatment duration index (TDI), MOC participants vs nonparticipants",
+        "metric_type": "mean_comparison",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Mean TDI 2.9 for MOC participants vs 3.3 for nonparticipants (shorter treatment courses). Authors explicitly note TDI is a practice-level surrogate derived from professional treatment-management billing codes, not a direct measure of delivered fractions. CI and p-value not reported in abstract."
+      },
+      {
+        "domain": "domain_2_resource_utilization_efficiency",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Multivariable Medicare professional costs per physician, MOC participants vs nonparticipants",
+        "metric_type": "usd_per_physician",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": 2022,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Non-significant lower Medicare professional costs per physician for MOC participants: $107,000 vs $113,000 (2022 CMS Medicare Part B Public Use File). Difference, CI, and exact p-value not reported in abstract."
+      },
+      {
+        "domain": "domain_2_resource_utilization_efficiency",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Multivariable Medicare costs per radiation treatment course, MOC participants vs nonparticipants",
+        "metric_type": "percent_difference",
+        "effect_estimate": -10.31,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": 2022,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Abstract reports significantly lower (-10.31%) Medicare costs per radiation treatment course for MOC participants in multivariable analysis (2022 CMS Medicare Part B Public Use File); CI and exact p-value not reported in abstract."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_08203",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "Nearly all (98.7%) time-limited ABR radiation oncology diplomates identified participated in MOC",
+        "whereas 9.3% of lifetime certificate holders voluntarily participated.",
+        "MOC participants more frequently used advanced radiation techniques including intensity modulated radiation therapy (IMRT) and stereotactic body radiation therapy.",
+        "Mean TDI was lower for MOC participants vs nonparticipants (2.9 vs 3.3).",
+        "Multivariable analysis demonstrated non-significant lower Medicare professional costs per physician for MOC participants ($107,000 vs $113,000)",
+        "and significantly lower (-10.31%) Medicare costs per radiation treatment course."
+      ]
+    }
+  },
+  {
+    "study_id": "Gray_2018_REC08674",
+    "citation": {
+      "title": "Associations Between American Board of Internal Medicine Maintenance of Certification Status and Performance on a Set of Healthcare Effectiveness Data and Information Set (HEDIS) Process Measures.",
+      "authors": [
+        "Gray B",
+        "Vandergrift J",
+        "Landon B",
+        "Reschovsky J",
+        "Lipner R"
+      ],
+      "year": 2018,
+      "journal_or_outlet": "Annals of internal medicine",
+      "doi": "10.7326/m16-2643",
+      "pmid": "29893788",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29893788/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation"
+    ],
+    "study_design": {
+      "design_category": "cohort",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "General internal medicine",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 1260,
+      "n_patients_or_encounters": 85931,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Internal Medicine (ABIM)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "General internists initially certified in 1991 who maintained certification from 1991 to 2012 (n=786) vs those who did not (n=474); HEDIS measures evaluated 2009-2012 in fee-for-service Medicare"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Semiannual hemoglobin A1c testing among HEDIS-eligible diabetic Medicare patients (maintained vs did not maintain ABIM certification)",
+        "metric_type": "regression_adjusted_percentage_point_difference",
+        "effect_estimate": 4.2,
+        "ci_lower": 2.0,
+        "ci_upper": 6.5,
+        "p_value": 0.001,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Mean annual percentage: 58.4% (maintained) vs 54.4% (did not maintain). Abstract reports P < 0.001 (threshold recorded as 0.001)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Annual LDL cholesterol measurement among HEDIS-eligible diabetic Medicare patients (maintained vs did not maintain ABIM certification)",
+        "metric_type": "regression_adjusted_percentage_point_difference",
+        "effect_estimate": 2.3,
+        "ci_lower": 0.6,
+        "ci_upper": 4.1,
+        "p_value": 0.008,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "83.1% (maintained) vs 80.5% (did not maintain)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Composite meeting all 3 HEDIS diabetic standards (maintained vs did not maintain ABIM certification)",
+        "metric_type": "regression_adjusted_percentage_point_difference",
+        "effect_estimate": 3.1,
+        "ci_lower": 0.5,
+        "ci_upper": 5.7,
+        "p_value": 0.019,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "46.0% (maintained) vs 41.6% (did not maintain)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Biennial eye examinations among HEDIS-eligible diabetic Medicare patients (maintained vs did not maintain ABIM certification)",
+        "metric_type": "regression_adjusted_percentage_point_difference",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.112,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Statistically insignificant regression-adjusted difference; raw percentages, point estimate, and CI not reported in abstract."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "LDL cholesterol testing in patients with coronary heart disease (maintained vs did not maintain ABIM certification)",
+        "metric_type": "regression_adjusted_percentage_point_difference",
+        "effect_estimate": 1.7,
+        "ci_lower": 0.2,
+        "ci_upper": 3.3,
+        "p_value": 0.032,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "79.4% (maintained) vs 77.4% (did not maintain)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Biennial mammography (maintained vs did not maintain ABIM certification)",
+        "metric_type": "regression_adjusted_percentage_point_difference",
+        "effect_estimate": 4.6,
+        "ci_lower": 2.9,
+        "ci_upper": 6.3,
+        "p_value": 0.001,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "72.0% (maintained) vs 67.8% (did not maintain). Abstract reports P < 0.001 (threshold recorded as 0.001)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "accrediting_body",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "PRIMARY FUNDING SOURCE explicitly reported in abstract: American Board of Internal Medicine. Individual author affiliations not stated in abstract; pending full-text check. [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"American Board of Internal Medicine, Philadelphia, Pennsylvania (B.G., J.V., R.L.)\". Funding category left unchanged pending full-text COI statement.]"
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_08674",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "The mean annual percentage of HEDIS-eligible diabetic patients who completed semiannual hemoglobin A1c testing was 58.4% among physicians who maintained certification and 54.4% among those who did not (regression-adjusted difference, 4.2 percentage points [95% CI, 2.0 to 6.5 percentage points]; P < 0.001).",
+        "Diabetic patients of physicians who maintained certification more frequently met the annual standard for low-density lipoprotein (LDL) cholesterol measurement (83.1% vs. 80.5%; regression-adjusted difference, 2.3 percentage points [CI, 0.6 to 4.1 percentage points]; P = 0.008)",
+        "and all 3 diabetic standards (46.0% vs. 41.6%; regression-adjusted difference, 3.1 percentage points [CI, 0.5 to 5.7 percentage points]; P = 0.019).",
+        "The regression-adjusted difference in biennial eye examinations was statistically insignificant (P = 0.112).",
+        "Measures for LDL cholesterol testing in patients with coronary heart disease and biennial mammography were also met more frequently among physicians who maintained certification (79.4% vs. 77.4% and 72.0% vs. 67.8%, respectively), with regression-adjusted differences of 1.7 percentage points (CI, 0.2 to 3.3 percentage points; P = 0.032)",
+        "and 4.6 percentage points (CI, 2.9 to 6.3 percentage points; P < 0.001), respectively."
+      ]
+    }
+  },
+  {
+    "study_id": "AlKhuja_2026_REC00325",
+    "citation": {
+      "title": "Which Links Have Been Tested? An Evidence Map of Continuing Education and Continuing Professional Development for Pharmacists and Pharmacy Technicians",
+      "authors": [
+        "Lama AlKhuja",
+        "Mohamed Alali",
+        "Nabil Zary"
+      ],
+      "year": 2026,
+      "journal_or_outlet": "Preprints.org",
+      "doi": "10.20944/preprints202608.1862.v1",
+      "pmid": null,
+      "pmcid": null,
+      "url": "https://doi.org/10.20944/preprints202608.1862.v1",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "prior_systematic_review",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_2_accredited_cme_impact",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "systematic_review_or_meta_analysis",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "pharmacists",
+        "allied_health"
+      ],
+      "specialty": "Pharmacists and pharmacy technicians",
+      "country_or_region": "Global",
+      "income_group": "global_mixed",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 359
+    },
+    "intervention": {
+      "program_type": "accredited_cpd_ce",
+      "accrediting_body": "Multiple pharmacy regulators (global evidence map)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "CPD cycle vs accrual-based CE, different CE formats, and mandatory vs voluntary/removed requirements across mapped PubMed studies"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Total individual studies included in evidence map (from 1,145 retrieved, 743 unique, 724 eligible for screening)",
+        "metric_type": "count_studies",
+        "effect_estimate": 359,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Preprint evidence map of PubMed (eight structured queries retrieving 1,145 records, 743 unique, 724 eligible for screening). 201 (56.0%) of 359 studies were published after 2020. Screening and extraction used a language model in a single step, with design and outcome coding verified by a single author."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of mapped studies using single-time-point survey design",
+        "metric_type": "percent_of_included_studies",
+        "effect_estimate": 35.9,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "129 studies (35.9%)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of mapped studies using single-group before-and-after design",
+        "metric_type": "percent_of_included_studies",
+        "effect_estimate": 17.5,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "63 studies (17.5%)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of mapped studies including a comparison group",
+        "metric_type": "percent_reported_verbatim",
+        "effect_estimate": 4.6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "12 studies (4.6% reported verbatim in preprint abstract; note denominator discrepancy pending full-text check). Of these 12 comparative studies, 6 were randomized trials."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "L3_knowledge",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Share of mapped studies measuring knowledge, skills, and attitudes",
+        "metric_type": "percent_of_included_studies",
+        "effect_estimate": 44.8,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "161 studies (44.8%)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "L5_performance",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Share of mapped studies examining behavior change",
+        "metric_type": "percent_of_included_studies",
+        "effect_estimate": 14.5,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "52 studies (14.5%)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "Share of mapped studies assessing patient or system outcomes",
+        "metric_type": "percent_of_included_studies",
+        "effect_estimate": 0.8,
+        "ci_lower": 0.3,
+        "ci_upper": 2.4,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "3 studies (0.8%, 95% CI 0.3 to 2.4). All three were uncontrolled, and no controlled study measured outcomes beyond behavior."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Number of comparative studies evaluating the CPD cycle itself (vs comparing CE formats)",
+        "metric_type": "count_studies",
+        "effect_estimate": 4,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Only 4 of the 12 comparative studies considered the cycle itself; the remaining 8 compared different continuing education formats."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Number of studies evaluating impact of introducing, removing, or varying a mandate/requirement against any outcome",
+        "metric_type": "count_studies",
+        "effect_estimate": 0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Evidence gap: zero studies tested introducing, removing, or varying a requirement against any outcome."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Concordance between CPD engagement review and external competence review (single register study)",
+        "metric_type": null,
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "One study independently measured engagement and competence over a single register; every pharmacist who failed the external competence review had previously passed the engagement review (sample sizes not stated in abstract)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Strongest positive evidence comparing CPD cycle vs accrual-based education",
+        "metric_type": null,
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Relies on self-reported behavior from a single unblinded trial involving 100 pharmacists (reported across three papers), with effects diminishing over three years. No pharmacy trial directly compared these approaches against patient outcomes."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "AMSTAR_2",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_00325",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "Following an extensive search and a detailed audit, 359 studies met the inclusion criteria, of which 201 (56.0%) were published after 2020.",
+        "The majority were surveys conducted at a single time point (129, 35.9%)",
+        "or evaluations of a single group before and after an intervention (63, 17.5%).",
+        "Only 12 studies (4.6%) included a comparison group, of which six were randomized trials.",
+        "Outcome measurements mainly focused on knowledge, skills, and attitudes (161, 44.8%).",
+        "Fifty-two studies (14.5%) examined behavior change,",
+        "and just 3 (0.8%, 95% CI 0.3 to 2.4) assessed patient or system outcomes. All three were uncontrolled, and no controlled study measured outcomes beyond behavior.",
+        "Only 4 of the 12 comparative studies considered the cycle itself; the remaining 8 compared different continuing education formats.",
+        "No study evaluated the impact of introducing, removing, or varying a requirement against any outcome.",
+        "One study independently measured engagement and competence over a single register and found that every pharmacist who failed the external competence review had previously passed the engagement review.",
+        "This conclusion relies on self-reported behavior from a single, unblinded trial involving 100 pharmacists, reported across three papers, with effects diminishing over three years. No pharmacy trial has directly compared these approaches against patient outcomes"
+      ]
+    }
+  },
+  {
+    "study_id": "Lee_2007_REC03621",
+    "citation": {
+      "title": "What should physicians know about hypertension? The implicit knowledge requirements in the maintenance of certification self-assessment module.",
+      "authors": [
+        "Amy L. Lee",
+        "Andrea E. Gordon",
+        "Allen F. Shaughnessy"
+      ],
+      "year": 2007,
+      "journal_or_outlet": "PubMed",
+      "doi": null,
+      "pmid": "17401773",
+      "pmcid": null,
+      "url": "https://openalex.org/W2161245229",
+      "source_database": "OpenAlex; PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "financial_or_regulatory_audit",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "Family medicine (hypertension MOC module content)",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 60
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Family Medicine (ABFM)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "No external comparator; content-validity and relevance audit of 60 questions (213 specific knowledge items) in ABFM Hypertension Self-assessment Module (SAM) version 2.20.03"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Proportion of ABFM Hypertension SAM knowledge items focused on therapy (of 213 items across 60 questions)",
+        "metric_type": "percent",
+        "effect_estimate": 71,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Of therapy-related items, safety/tolerability and effectiveness were evenly split (47.1% each); remaining items addressed nondrug therapy. Note: content audit of board assessment items, not learner test scores."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Number of ABFM Hypertension SAM items evaluating relative cost of treatment or cost-effectiveness",
+        "metric_type": "count_items",
+        "effect_estimate": 0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Zero of 213 items evaluated knowledge of relative treatment cost or cost-effectiveness."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Proportion of ABFM Hypertension SAM items testing knowledge commonly needed in typical family medicine practice",
+        "metric_type": "percent",
+        "effect_estimate": 70,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "70% commonly needed in family medicine practice; abstract concludes 30% of tested knowledge content was neither important nor commonly needed in patient care."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation not stated in abstract; pending full-text check"
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_03621",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "The 60 questions represented 213 specific items of knowledge. Most (71%) of the items on the SAM focused on therapy, with the remainder evaluating knowledge of diagnosis issues or general knowledge. Of the therapy-related items, the items were evenly split between knowledge of safety/tolerability and knowledge of effectiveness (47.1% each).",
+        "No items evaluated knowledge of the relative cost of treatment or cost-effectiveness.",
+        "With regard to the relevance of the tested information, only 70% of the items test knowledge that would be commonly needed in the practice of family medicine."
+      ]
+    }
+  },
+  {
+    "study_id": "Kempen_2014_REC00985",
+    "citation": {
+      "title": "Maintenance of Certification and Licensure: Regulatory Capture of Medicine",
+      "authors": [
+        "Paul Martin Kempen"
+      ],
+      "year": 2014,
+      "journal_or_outlet": "Anesthesia & Analgesia",
+      "doi": "10.1213/ane.0000000000000061",
+      "pmid": "24842183",
+      "pmcid": null,
+      "url": "https://doi.org/10.1213/ane.0000000000000061",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "financial_or_regulatory_audit",
+      "follow_up_months": 12,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "All licensed physicians (Ohio State Medical Board FY2011)",
+      "country_or_region": "United States (Ohio)",
+      "income_group": "HIC",
+      "n_clinicians": 42000,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "State Medical Board of Ohio / FSMB MOL / ABMS MOC (contextual regulatory audit)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "No MOC-vs-non-MOC comparator; author-conducted FOIA review of FY2011 State Medical Board of Ohio disciplinary actions embedded within an opinion/commentary article opposing MOC/MOL"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Total FY2011 Ohio State Medical Board disciplinary actions (denominator >42,000 licensed physicians)",
+        "metric_type": "count",
+        "effect_estimate": 182,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Embedded in a polemical essay opposing MOC/MOL; denominator stated verbatim as '>42,000 licensed physicians in Ohio' (recorded in n_clinicians as 42000). Note: latter portion of OpenAlex abstract text contains garbled reconstruction artifacts; only uncorrupted FOIA audit paragraph extracted. Secondary unverified figures cited separately in text include 2007 CME gross receipts of $2.5 billion and 2011 ABMS IRS 990 cumulative board income of $374 million (not extracted as primary outcomes)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of FY2011 Ohio disciplinary actions attributed to alcohol or substance abuse",
+        "metric_type": "percent",
+        "effect_estimate": 48,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Not stratified by MOC/CME status."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of FY2011 Ohio disciplinary actions attributed to criminal actions",
+        "metric_type": "percent",
+        "effect_estimate": 17,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Not stratified by MOC/CME status."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of FY2011 Ohio disciplinary actions attributed to bootstrap (referral) actions from other state boards",
+        "metric_type": "percent",
+        "effect_estimate": 7,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Not stratified by MOC/CME status."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Rate of disciplined physicians classified by author as actually incompetent among all >42,000 licensed Ohio physicians (FY2011 FOIA)",
+        "metric_type": "percent",
+        "effect_estimate": 0.005,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "FOIA returned 6 records from 5 physicians for incompetency (1 retired, 3 sexual boundaries, 1 left state after 2 lawsuits/license cycle); author concluded only 2 were actually incompetent (0.005%). High risk of interpretive bias; embedded in advocacy essay."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Author affiliation not stated in abstract; pending full-text check (author describes being a foreign-trained anesthesiologist certified in 1989 and recertified in 2005 opposing MOC/MOL mandates)."
+    },
+    "quality_appraisal": {
+      "instrument": "grey_literature_AACODS",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_00985",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "With 182 disciplinary actions from >42,000 licensed physicians in Ohio, incompetency remained clearly a rare instigating problem.",
+        "overwhelmingly due to alcohol or substance abuse (48%),",
+        "criminal actions (17%),",
+        "or bootstrap (referral) actions from other state boards (7%).",
+        "When I specifically requested under the Freedom of Information Act all documents from the Medical Board’s fiscal year 2011 that documented any issue of incompetency, I was forwarded 6 records from 5 physicians. One doctor was retired (all information was protected). Three doctors had problems with “sexual boundaries.” One left the state and remained in active neurosurgical practice after reaching “state threshold of 2 lawsuits/license cycle.” With 182 disciplinary actions from >42,000 licensed physicians in Ohio, incompetency remained clearly a rare instigating problem. Review of the records indicated that only 2 of these disciplined physicians were actually incompetent among all licensed physicians, an incompetency rate of 0.005%."
+      ]
+    }
+  },
+  {
+    "study_id": "Gosain_2011_REC01028",
+    "citation": {
+      "title": "Maintenance of Certification in Plastic Surgery: Is There Anything in It for Me?",
+      "authors": [
+        "Arun Kumar Gosain",
+        "Keith E. Brandt",
+        "R. Barrett Noone",
+        "Terry M. Cullison"
+      ],
+      "year": 2011,
+      "journal_or_outlet": "Plastic & Reconstructive Surgery",
+      "doi": "10.1097/prs.0b013e3182268d5d",
+      "pmid": "21921774",
+      "pmcid": null,
+      "url": "https://doi.org/10.1097/prs.0b013e3182268d5d",
+      "source_database": "OpenAlex; PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "financial_or_regulatory_audit",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "Plastic surgery",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 3391,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Plastic Surgery (ABPS)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "Lifetime certificate holders (voluntary MOC) vs time-limited certificate holders (required MOC) in ABPS Maintenance of Certification in Plastic Surgery (Jan 1, 2008 to mid-March 2011)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Plastic surgeons participating in ABPS MOC practice assessment component (Jan 1, 2008 through mid-March 2011)",
+        "metric_type": "count",
+        "effect_estimate": 2413,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Editorial presenting primary ABPS MOC administrative participation data (acknowledged access provided by ABPS directors). Verbatim text reports 3,391 plastic surgeons (71 percent) with active ABPS certificates and 2,413 participating in the practice assessment component over 3 years after inception."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Proportion of ABPS MOC cohort holding lifetime certificates (voluntary participation) vs required participation",
+        "metric_type": "percent",
+        "effect_estimate": 5,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "169 (5 percent) hold lifetime certificates (voluntary) and 3,222 (95 percent) are required to participate to maintain certification (note: 169 + 3,222 = 3,391, matching the active-certificate denominator rather than 2,413; verify in full text)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of ABPS MOC practice assessment participants selecting cosmetic or comprehensive modules",
+        "metric_type": "percent",
+        "effect_estimate": 85,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Remaining 15 percent used hand or craniomaxillofacial modules."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Concentration of tracer procedure selection in ABPS MOC practice assessment modules",
+        "metric_type": "percent_top_two_procedures",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Augmentation mammaplasty constituted 28 percent and reduction mammaplasty 24 percent of totals. Other tracer procedures such as genioplasty and secondary cleft nasal deformity had fewer than five participants, limiting benchmarking reliability."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Author affiliation not stated in abstract; pending full-text check. Corresponding author address listed at Case Western Reserve University / University Hospitals of Cleveland; acknowledgments thank ABPS directors for access to MOC process data. [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"Cleveland, Ohio; St. Louis, Mo.; and Philadelphia, Pa. From the Department of Plastic Surgery, Case Western Reserve University; the Division of Plastic and Reco; the American Board of Plastic Surgery, Inc\". Funding category left unchanged pending full-text COI statement.]"
+    },
+    "quality_appraisal": {
+      "instrument": "grey_literature_AACODS",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_01028",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": null,
+      "outcome_quotes": [
+        "Of the 3391 plastic surgeons (71 percent) with active certificates by the American Board of Plastic Surgery, 2413 have participated in the practice assessment component of Maintenance of Certification 3 years after the inception of the program (January 1, 2008, through mid March of 2011).",
+        "Of these participants, only 169 (5 percent) hold lifetime certificates by the American Board of Plastic Surgery and participation is thereby voluntary; the remaining 3222 (95 percent) are required to participate in Maintenance of Certification to maintain certification by the American Board of Plastic Surgery.",
+        "Eighty-five percent of those who have participated in Maintenance of Certification have used the cosmetic or comprehensive modules, and the remaining 15 percent have used the hand or craniomaxillofacial modules (Fig. 2).",
+        "Augmentation mammaplasty and reduction mammaplasty are the most commonly used tracer procedures, constituting 28 percent and 24 percent of the totals, respectively (Table 1)."
+      ]
+    }
+  }
+]

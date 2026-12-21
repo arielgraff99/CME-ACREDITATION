@@ -1,0 +1,569 @@
+{
+  "REC_00285": {
+    "record_id": "REC_00285",
+    "pmcid": "PMC5753313",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5753313/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:37Z"
+  },
+  "REC_03283": {
+    "record_id": "REC_03283",
+    "pmcid": "PMC5753319",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5753319/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:30Z"
+  },
+  "REC_03574": {
+    "record_id": "REC_03574",
+    "pmcid": "PMC6082195",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6082195/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:31Z"
+  },
+  "REC_03551": {
+    "record_id": "REC_03551",
+    "pmcid": "PMC3403143",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3403143/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:34Z"
+  },
+  "REC_01048": {
+    "record_id": "REC_01048",
+    "pmcid": "PMC4415094",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4415094/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:40Z"
+  },
+  "REC_01614": {
+    "record_id": "REC_01614",
+    "pmcid": "PMC1479799",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1479799/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:46Z"
+  },
+  "REC_00253": {
+    "record_id": "REC_00253",
+    "pmcid": "PMC1229227",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1229227/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:48Z"
+  },
+  "REC_04273": {
+    "record_id": "REC_04273",
+    "pmcid": "PMC5753312",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5753312/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:43Z"
+  },
+  "REC_04859": {
+    "record_id": "REC_04859",
+    "pmcid": "PMC3773123",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3773123/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:42Z"
+  },
+  "REC_04454": {
+    "record_id": "REC_04454",
+    "pmcid": "PMC6467013",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6467013/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:50:52Z"
+  },
+  "REC_03674": {
+    "record_id": "REC_03674",
+    "pmcid": "PMC10967174",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10967174/fullTextXML",
+    "file": "data/fulltexts/REC_03674_PMC10967174.txt",
+    "chars": 51274,
+    "sha256": "eab4275efae8301972b1e9f2e19ddb287ce031c01d54abb41d02d4bae59cdd9f",
+    "utc_timestamp": "2026-12-21T19:51:02Z"
+  },
+  "REC_00084": {
+    "record_id": "REC_00084",
+    "pmcid": "PMC8704972",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8704972/fullTextXML",
+    "file": "data/fulltexts/REC_00084_PMC8704972.txt",
+    "chars": 38191,
+    "sha256": "39ea0ccda55313014ecdb43350403f0d4a31359cd4a1c48664546b4be86f2a34",
+    "utc_timestamp": "2026-12-21T19:51:04Z"
+  },
+  "REC_03138": {
+    "record_id": "REC_03138",
+    "pmcid": "PMC1884376",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1884376/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:51:07Z"
+  },
+  "REC_00045": {
+    "record_id": "REC_00045",
+    "pmcid": "PMC13689803",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13689803/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:51:17Z"
+  },
+  "REC_00056": {
+    "record_id": "REC_00056",
+    "pmcid": "PMC13199785",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13199785/fullTextXML",
+    "file": "data/fulltexts/REC_00056_PMC13199785.txt",
+    "chars": 59989,
+    "sha256": "ea267453496007ebce18ee24b652cfff6765fa658b41991d0612fd31db5317bf",
+    "utc_timestamp": "2026-12-21T19:51:27Z"
+  },
+  "REC_03422": {
+    "record_id": "REC_03422",
+    "pmcid": "PMC11514386",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11514386/fullTextXML",
+    "file": "data/fulltexts/REC_03422_PMC11514386.txt",
+    "chars": 20754,
+    "sha256": "a9962797b5b8bea582fcafd85e30c44ff0b8188242f6db03de55e2958629c3aa",
+    "utc_timestamp": "2026-12-21T19:51:29Z"
+  },
+  "REC_00106": {
+    "record_id": "REC_00106",
+    "pmcid": "PMC10324177",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10324177/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:51:32Z"
+  },
+  "REC_00163": {
+    "record_id": "REC_00163",
+    "pmcid": "PMC10723687",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10723687/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:51:43Z"
+  },
+  "REC_04420": {
+    "record_id": "REC_04420",
+    "pmcid": "PMC9900372",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9900372/fullTextXML",
+    "file": "data/fulltexts/REC_04420_PMC9900372.txt",
+    "chars": 42639,
+    "sha256": "e0a4529a99cec6ce2fbee849d2b5d0df4842af9efc209d129952ac0c88196a91",
+    "utc_timestamp": "2026-12-21T19:51:30Z"
+  },
+  "REC_00110": {
+    "record_id": "REC_00110",
+    "pmcid": "PMC8969396",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8969396/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:51:54Z"
+  },
+  "REC_00112": {
+    "record_id": "REC_00112",
+    "pmcid": "PMC9861912",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9861912/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:51:55Z"
+  },
+  "REC_00071": {
+    "record_id": "REC_00071",
+    "pmcid": "PMC8424971",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8424971/fullTextXML",
+    "file": "data/fulltexts/REC_00071_PMC8424971.txt",
+    "chars": 32787,
+    "sha256": "c5113cea685db8edc8cede20838175b851bb83862b98c690faa2228bd4dc0b5b",
+    "utc_timestamp": "2026-12-21T19:51:36Z"
+  },
+  "REC_00167": {
+    "record_id": "REC_00167",
+    "pmcid": "PMC6255354",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6255354/fullTextXML",
+    "file": "data/fulltexts/REC_00167_PMC6255354.txt",
+    "chars": 3059,
+    "sha256": "bc0f05b386931852fb5d06678bd1979c9e2ec249712889d035f8d08777888923",
+    "utc_timestamp": "2026-12-21T19:51:40Z"
+  },
+  "REC_01074": {
+    "record_id": "REC_01074",
+    "pmcid": "PMC6255354",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6255354/fullTextXML",
+    "file": "data/fulltexts/REC_01074_PMC6255354.txt",
+    "chars": 3059,
+    "sha256": "bc0f05b386931852fb5d06678bd1979c9e2ec249712889d035f8d08777888923",
+    "utc_timestamp": "2026-12-21T19:51:44Z"
+  },
+  "REC_00135": {
+    "record_id": "REC_00135",
+    "pmcid": "PMC4977592",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4977592/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:52:08Z"
+  },
+  "REC_03599": {
+    "record_id": "REC_03599",
+    "pmcid": "PMC3327628",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3327628/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:52:09Z"
+  },
+  "REC_01052": {
+    "record_id": "REC_01052",
+    "pmcid": "PMC13545217",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13545217/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:52:20Z"
+  },
+  "REC_00066": {
+    "record_id": "REC_00066",
+    "pmcid": "PMC11327639",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11327639/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:52:21Z"
+  },
+  "REC_03176": {
+    "record_id": "REC_03176",
+    "pmcid": "PMC10500116",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10500116/fullTextXML",
+    "file": "data/fulltexts/REC_03176_PMC10500116.txt",
+    "chars": 35762,
+    "sha256": "bf7f3b889565b50374765cdd48433b773c21d2b4a9f9eb1036f95fd83dfcb3d5",
+    "utc_timestamp": "2026-12-21T19:52:15Z"
+  },
+  "REC_00427": {
+    "record_id": "REC_00427",
+    "pmcid": "PMC7204365",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7204365/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:52:35Z"
+  },
+  "REC_00509": {
+    "record_id": "REC_00509",
+    "pmcid": "PMC7780705",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7780705/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:52:41Z"
+  },
+  "REC_00229": {
+    "record_id": "REC_00229",
+    "pmcid": "PMC2601041",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2601041/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:52:45Z"
+  },
+  "REC_02911": {
+    "record_id": "REC_02911",
+    "pmcid": "PMC34560",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC34560/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:52:46Z"
+  },
+  "REC_02879": {
+    "record_id": "REC_02879",
+    "pmcid": "PMC11164035",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11164035/fullTextXML",
+    "file": "data/fulltexts/REC_02879_PMC11164035.txt",
+    "chars": 47756,
+    "sha256": "cebe0252e8d773cb2853d3abeb3d0c62782139ca14eb9f95b55918791be959a7",
+    "utc_timestamp": "2026-12-21T19:53:00Z"
+  },
+  "REC_00949": {
+    "record_id": "REC_00949",
+    "pmcid": "PMC6921165",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6921165/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:53:06Z"
+  },
+  "REC_00159": {
+    "record_id": "REC_00159",
+    "pmcid": "PMC5645103",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5645103/fullTextXML",
+    "file": "data/fulltexts/REC_00159_PMC5645103.txt",
+    "chars": 35734,
+    "sha256": "44063495a8f7a4cfe5c7b668090b6a462618bf76b7e85d822e1cfa72e52497ed",
+    "utc_timestamp": "2026-12-21T19:53:11Z"
+  },
+  "REC_00215": {
+    "record_id": "REC_00215",
+    "pmcid": "PMC5843056",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5843056/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:53:11Z"
+  },
+  "REC_04204": {
+    "record_id": "REC_04204",
+    "pmcid": "PMC4838739",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4838739/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:53:25Z"
+  },
+  "REC_00202": {
+    "record_id": "REC_00202",
+    "pmcid": "PMC4883265",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4883265/fullTextXML",
+    "file": "data/fulltexts/REC_00202_PMC4883265.txt",
+    "chars": 28309,
+    "sha256": "72c1bbd194e3b298cd7b861f75093a00d48fa8aad03fa989f16b288a46b1d958",
+    "utc_timestamp": "2026-12-21T19:53:29Z"
+  },
+  "REC_00145": {
+    "record_id": "REC_00145",
+    "pmcid": "PMC4134625",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4134625/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:53:36Z"
+  },
+  "REC_00047": {
+    "record_id": "REC_00047",
+    "pmcid": "PMC13088709",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13088709/fullTextXML",
+    "file": "data/fulltexts/REC_00047_PMC13088709.txt",
+    "chars": 28366,
+    "sha256": "cd463089b6e40afb9ee854ba4ce56b19b3941928106f58ff054c4a5fe6cd59ad",
+    "utc_timestamp": "2026-12-21T19:53:21Z"
+  },
+  "REC_00076": {
+    "record_id": "REC_00076",
+    "pmcid": "PMC13263616",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13263616/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:53:47Z"
+  },
+  "REC_01038": {
+    "record_id": "REC_01038",
+    "pmcid": "PMC13224430",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13224430/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:53:51Z"
+  },
+  "REC_00054": {
+    "record_id": "REC_00054",
+    "pmcid": "PMC12231314",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12231314/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:53:55Z"
+  },
+  "REC_00060": {
+    "record_id": "REC_00060",
+    "pmcid": "PMC12533324",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12533324/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:02Z"
+  },
+  "REC_03618": {
+    "record_id": "REC_03618",
+    "pmcid": "PMC12513097",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12513097/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:12Z"
+  },
+  "REC_00072": {
+    "record_id": "REC_00072",
+    "pmcid": "PMC11294499",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11294499/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:16Z"
+  },
+  "REC_00328": {
+    "record_id": "REC_00328",
+    "pmcid": "PMC10513227",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10513227/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:20Z"
+  },
+  "REC_00410": {
+    "record_id": "REC_00410",
+    "pmcid": "PMC10353690",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10353690/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:26Z"
+  },
+  "REC_00431": {
+    "record_id": "REC_00431",
+    "pmcid": "PMC10211351",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10211351/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:37Z"
+  },
+  "REC_00384": {
+    "record_id": "REC_00384",
+    "pmcid": "PMC9296055",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9296055/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:41Z"
+  },
+  "REC_00210": {
+    "record_id": "REC_00210",
+    "pmcid": "PMC6393949",
+    "stratum": "Stratum_B_Tier2_Clinical_Resource",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6393949/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:46Z"
+  },
+  "REC_03034": {
+    "record_id": "REC_03034",
+    "pmcid": "PMC3653659",
+    "stratum": "Stratum_A_Tier1_Direct",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:The read operation timed out",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3653659/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:51Z"
+  },
+  "REC_00970": {
+    "record_id": "REC_00970",
+    "pmcid": "PMC2801075",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "UNAVAILABLE",
+    "detail": "ERR:HTTP Error 500: ",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2801075/fullTextXML",
+    "utc_timestamp": "2026-12-21T19:54:44Z"
+  },
+  "REC_00068": {
+    "record_id": "REC_00068",
+    "pmcid": "PMC11520460",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11520460/fullTextXML",
+    "file": "data/fulltexts/REC_00068_PMC11520460.txt",
+    "chars": 26262,
+    "sha256": "986edd736b3db257e76354cea5a0f3fd3c7cd94cdc388d2839bbf960a7ff0d36",
+    "utc_timestamp": "2026-12-21T19:54:48Z"
+  },
+  "REC_00082": {
+    "record_id": "REC_00082",
+    "pmcid": "PMC10631163",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10631163/fullTextXML",
+    "file": "data/fulltexts/REC_00082_PMC10631163.txt",
+    "chars": 24768,
+    "sha256": "6323bd119360535a20f73d3d6bdabc07d79183336079a512d9c7e3db6bc90c08",
+    "utc_timestamp": "2026-12-21T19:54:52Z"
+  },
+  "REC_00183": {
+    "record_id": "REC_00183",
+    "pmcid": "PMC8438892",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8438892/fullTextXML",
+    "file": "data/fulltexts/REC_00183_PMC8438892.txt",
+    "chars": 30216,
+    "sha256": "e98b4a6f00fb16964868a7646f7b329f4b2801d1a660d9c83206848a18f79102",
+    "utc_timestamp": "2026-12-21T19:54:51Z"
+  },
+  "REC_00123": {
+    "record_id": "REC_00123",
+    "pmcid": "PMC7557380",
+    "stratum": "Stratum_C_Tier3_Admin_Monetary",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7557380/fullTextXML",
+    "file": "data/fulltexts/REC_00123_PMC7557380.txt",
+    "chars": 23234,
+    "sha256": "5baf08830ad80897a26bdab710514ca42d3b16b4ff291c1c8b1d3d3f358faf57",
+    "utc_timestamp": "2026-12-21T19:54:54Z"
+  },
+  "REC_01119": {
+    "record_id": "REC_01119",
+    "pmcid": "PMC13872174",
+    "stratum": "Stratum_D_Prior_SR",
+    "status": "OK",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13872174/fullTextXML",
+    "file": "data/fulltexts/REC_01119_PMC13872174.txt",
+    "chars": 26940,
+    "sha256": "e9478924a9fd108d8088d412a5d108ab2adfc5064961f519fd399680fa5c1dbe",
+    "utc_timestamp": "2026-12-21T19:55:15Z"
+  }
+}

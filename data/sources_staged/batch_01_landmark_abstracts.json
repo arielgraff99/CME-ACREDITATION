@@ -1,0 +1,340 @@
+[
+  {
+    "record_id": "REC_05352",
+    "title": "Association between imposition of a Maintenance of Certification requirement and ambulatory care-sensitive hospitalizations and health care costs.",
+    "authors": [
+      "Gray BM",
+      "Vandergrift JL",
+      "Johnston MM",
+      "Reschovsky JD",
+      "Lynn LA",
+      "Holmboe ES",
+      "McCullough JS",
+      "Lipner RS"
+    ],
+    "year": 2014,
+    "journal": "JAMA",
+    "doi": "10.1001/jama.2014.12716",
+    "pmid": "25490325",
+    "pmcid": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25490325/",
+    "language": null,
+    "source_dbs": [
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "IMPORTANCE: In 1990, the American Board of Internal Medicine (ABIM) ended lifelong certification by initiating a 10-year Maintenance of Certification (MOC) program that first took effect in 2000. Despite the importance of this change, there has been limited research examining associations between the MOC requirement and patient outcomes.\nOBJECTIVE: To measure associations between the original ABIM MOC requirement and outcomes of care.\nDESIGN, SETTING, AND PARTICIPANTS: Quasi-experimental comparison between outcomes for Medicare beneficiaries treated in 2001 by 2 groups of ABIM-certified internal medicine physicians (general internists). One group (n\u2009=\u2009956), initially certified in 1991, was required to fulfill the MOC program in 2001 (MOC-required) and treated 84\u2009215 beneficiaries in the sample; the other group (n\u2009=\u2009974), initially certified in 1989, was grandfathered out of the MOC requirement (MOC-grandfathered) and treated 69\u2009830 similar beneficiaries in the sample. We compared differences in outcomes for the beneficiary cohort treated by the MOC-required general internists before (1999-2000) and after (2002-2005) they were required to complete MOC, using the beneficiary cohort treated by the MOC-grandfathered general internists as the control.\nMAIN OUTCOMES AND MEASURES: Quality measures were ambulatory care-sensitive hospitalizations (ACSHs), measured using prevention quality indicators. Ambulatory care-sensitive hospitalizations are hospitalizations triggered by conditions thought to be potentially preventable through better access to and quality of outpatient care. Other outcomes included health care cost measures (adjusted to 2013 dollars).\nRESULTS: Annual incidence of ACSHs (per 1000 beneficiaries) increased from the pre-MOC period (37.9 for MOC-required beneficiaries vs 37.0 for MOC-grandfathered beneficiaries) to the post-MOC period (61.8 for MOC-required beneficiaries vs 61.4 for MOC-grandfathered beneficiaries) for both cohorts, as did annual per-beneficiary health care costs (pre-MOC period, $5157 for MOC-required beneficiaries vs $5133 for MOC-grandfathered beneficiaries; post-MOC period, $7633 for MOC-required beneficiaries vs $7793 for MOC-grandfathered beneficiaries). The MOC requirement was not statistically associated with cohort differences in the growth of the annual ACSH rate (per 1000 beneficiaries, 0.1 [95% CI, -1.7 to 1.9]; P\u2009=\u2009.92), but was associated with a cohort difference in the annual, per-beneficiary cost growth of -$167 (95% CI, -$270.5 to -$63.5; P\u2009=\u2009.002; 2.5% of overall mean cost).\nCONCLUSION AND RELEVANCE: Imposition of the MOC requirement was not associated with a difference in the increase in ACSHs but was associated with a small reduction in the growth differences of costs for a cohort of Medicare beneficiaries."
+  },
+  {
+    "record_id": "REC_03236",
+    "title": "Relationship Between the American Board of Ophthalmology Maintenance of Certification Program and Actions Against the Medical License.",
+    "authors": [
+      "Bhavna P. Sheth",
+      "Sarah D. Schnabel",
+      "Beth Ann Comber",
+      "Brian Martin",
+      "Meghan McGowan",
+      "George B. Bartley"
+    ],
+    "year": 2022,
+    "journal": "American Journal of Ophthalmology",
+    "doi": "10.1016/j.ajo.2022.11.001",
+    "pmid": "36370838",
+    "pmcid": null,
+    "url": "https://doi.org/10.1016/j.ajo.2022.11.001",
+    "language": "en",
+    "source_dbs": [
+      "OpenAlex",
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "PURPOSE: To evaluate the likelihood of disciplinary actions against medical licenses of ophthalmologists who maintained board certification through successful completion of the American Board of Ophthalmology Maintenance of Certification program compared with ophthalmologists who did not maintain certification.\nMETHODS: This was a retrospective cohort study of ophthalmologists certified by the American Board of Ophthalmology from 1992 to 2012 with time-limited certificates. Rates and severity of disciplinary actions against medical licenses were analyzed among ophthalmologists who did and did not maintain certification.\nRESULTS: Of 9111 ophthalmologists who earned initial board certification between 1992 and 2012, 8073 (88.6%) maintained their certification and 1038 (11.4%) did not maintain their certification. A total of 234 license actions were identified in the study group. Among ophthalmologists who did not maintain board certification, the risk of a license action was more than 2 times that of those who maintained board certification (hazard ratio\u00a0=\u00a02.34, 95% CI=1.73-3.18). License actions were significantly higher in men than in women (hazard ratio = 2.02, 95% CI=1.43-2.86). Ophthalmologists who had a lapse in their certification had a higher severity of disciplinary actions (\u03c72\u00a0=\u00a09.21, p <.01) than ophthalmologists who maintained their certification.\nCONCLUSIONS: This study supports prior literature in other specialties demonstrating a higher risk of disciplinary licensure actions in physicians who did not maintain board certification as compared with those who did. Physicians who did not maintain certification were also more likely to have actions against their license reflecting a higher severity violation. NOTE: Publication of this article is sponsored by the American Ophthalmological Society."
+  },
+  {
+    "record_id": "REC_08623",
+    "title": "Association Between Board Certification, Maintenance of Certification, and Surgical Complications in the United States.",
+    "authors": [
+      "Xu T",
+      "Mehta A",
+      "Park A",
+      "Makary MA",
+      "Price DW"
+    ],
+    "year": 2019,
+    "journal": "American journal of medical quality : the official journal of the American College of Medical Quality",
+    "doi": "10.1177/1062860618822752",
+    "pmid": "30654617",
+    "pmcid": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30654617/",
+    "language": null,
+    "source_dbs": [
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "Physician credentialing processes aim to improve patient safety and quality, but little research has examined their direct relationship with surgical outcomes. Using national Medicare claims for 2009 to 2013, the authors studied the association between board certification and completion of Maintenance of Certification (MOC) requirements and surgeon rates of complications for 8 elective procedures. Exemplar surgeons were defined as those in the lowest decile of complication rates, and outlier surgeons were those in the highest decile. The analysis included 1.9 million procedures performed by 14 598 surgeons (64% orthopedics, 17% general surgery, 11% urology, 7% neurosurgery). Board-certified surgeons were less likely to be outliers (odds ratio 0.79 [0.66-0.94]). However, completion of MOC was not associated with differences in complication rates in orthopedic surgery or urology. Incorporating additional assessment methods into MOC, such as video evaluation of technical skills, retraining on state-of-the-art care, and peer review, may facilitate further improvements in surgical quality."
+  },
+  {
+    "record_id": "REC_03115",
+    "title": "Association between Performance in a Maintenance of Certification Program and Disciplinary Actions against the Medical Licenses of Anesthesiologists.",
+    "authors": [
+      "Yan Zhou",
+      "Huaping Sun",
+      "Alex Macario",
+      "Mark T. Keegan",
+      "Andrew J. Patterson",
+      "Mohammed M. Minhaj",
+      "Ting Wang",
+      "Ann E. Harman",
+      "David O. Warner"
+    ],
+    "year": 2018,
+    "journal": "Anesthesiology",
+    "doi": "10.1097/aln.0000000000002326",
+    "pmid": "29965814",
+    "pmcid": null,
+    "url": "https://doi.org/10.1097/aln.0000000000002326",
+    "language": "en",
+    "source_dbs": [
+      "OpenAlex",
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "WHAT WE ALREADY KNOW ABOUT THIS TOPIC: WHAT THIS ARTICLE TELLS US THAT IS NEW: BACKGROUND:: In 2000, the American Board of Anesthesiology (Raleigh, North Carolina) began issuing time-limited certificates requiring renewal every 10 yr through a maintenance of certification program. This study investigated the association between performance in this program and disciplinary actions against medical licenses. METHODS: The incidence of postcertification prejudicial license actions was compared (1) between anesthesiologists certified between 1994 and 1999 (non-time-limited certificates not requiring maintenance of certification) and those certified between 2000 and 2005 (time-limited certificates requiring maintenance of certification); (2) within the non-time-limited cohort, between those who did and did not voluntarily participate in maintenance of certification; and (3) within the time-limited cohort, between those who did and did not complete maintenance of certification requirements within 10 yr. RESULTS: The cumulative incidence of license actions was 3.8% (587 of 15,486). The incidence did not significantly differ after time-limited certificates were introduced (hazard ratio = 1.15; 95% CI, 0.95 to 1.39; for non-time-limited cohort compared with time-limited cohort). In the non-time-limited cohort, 10% (n = 953) voluntarily participated in maintenance of certification. Maintenance of certification participation was associated with a lower incidence of license actions (hazard ratio = 0.60; 95% CI, 0.38 to 0.94). In the time-limited cohort, 90% (n = 5,329) completed maintenance of certification requirements within 10 yr of certificate issuance. Not completing maintenance of certification requirements (n = 588) was associated with a higher incidence of license actions (hazard ratio = 4.61; 95% CI, 3.27 to 6.51). CONCLUSIONS: These findings suggest that meeting maintenance of certification requirements is associated with a lower likelihood of being disciplined by a state licensing agency. The introduction of time-limited certificates in 2000 was not associated with a significant change in the rate of license actions."
+  },
+  {
+    "record_id": "REC_05894",
+    "title": "Association between maintenance of certification examination scores and quality of care for medicare beneficiaries.",
+    "authors": [
+      "Holmboe ES",
+      "Wang Y",
+      "Meehan TP",
+      "Tate JP",
+      "Ho SY",
+      "Starkey KS",
+      "Lipner RS"
+    ],
+    "year": 2008,
+    "journal": "Archives of internal medicine",
+    "doi": "10.1001/archinte.168.13.1396",
+    "pmid": "18625919",
+    "pmcid": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18625919/",
+    "language": null,
+    "source_dbs": [
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "BACKGROUND: The relationship between physicians' cognitive skill and the delivery of evidence-based processes of care is not well characterized.Therefore, we set out to determine associations between general internists' performance on the American Board of Internal Medicine maintenance of certification examination and the receipt of important processes of care by Medicare patients.\nMETHODS: Physicians were grouped into quartiles based on their performance on the American Board of Internal Medicine examination. Hierarchical generalized linear models examined associations between examination scores and the receipt of processes of care by Medicare patients. The main outcome measures were the associations between diabetes care, using a composite measure of hemoglobin A(1c), and lipid testing and retinal screening, mammography, and lipid testing in patients with cardiovascular disease and the physician's performance on the American Board of Internal Medicine examination, adjusted for the number of Medicare patients with diabetes and cardiovascular disease in a physician's practice panel; frequency of visits; patient comorbidity, age, and ethnicity; and physician training history and type of practice.\nRESULTS: Physicians scoring in the top quartile were more likely to perform processes of care for diabetes (composite measure odds ratio [OR], 1.17; 95% confidence interval [CI], 1.07-1.27) and mammography screening (OR, 1.14; 95% CI, 1.08-1.21) than physicians in the lowest physician quartile, even after adjustment for multiple factors. There was no significant difference among the groups in lipid testing of patients with cardiovascular disease (OR, 1.00; 95% CI, 0.91-1.10).\nCONCLUSION: Our findings suggest that physician cognitive skills, as measured by a maintenance of certification examination, are associated with higher rates of processes of care for Medicare patients."
+  },
+  {
+    "record_id": "REC_06154",
+    "title": "Improving asthma care through recertification: a cluster randomized trial.",
+    "authors": [
+      "Simpkins J",
+      "Divine G",
+      "Wang M",
+      "Holmboe E",
+      "Pladevall M",
+      "Williams LK"
+    ],
+    "year": 2007,
+    "journal": "Archives of internal medicine",
+    "doi": null,
+    "pmid": "17998498",
+    "pmcid": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17998498/",
+    "language": null,
+    "source_dbs": [
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "BACKGROUND: As part of recertification, the American Board of Internal Medicine requires its diplomats to complete at least 1 practice improvement module (PIM). We assessed whether completing an asthma-specific PIM resulted in improved patient outcomes.\nMETHODS: Practices were the unit of randomization in this cluster randomized trial. Physicians in the intervention group were asked to complete the PIM through its planning phase. The primary outcome was the dispensing of an inhaled corticosteroid (ICS) after a postintervention visit for asthma. Secondary outcomes included patient reported processes of care, asthma-related heath care use, and asthma severity. Analyses were adjusted for baseline rates at the cluster-level as well as for individual sociodemographic characteristics.\nRESULTS: Eight practices (19 internists) were randomized to the intervention group and 8 practices (21 internists) to the control group. For the primary outcome, ICS fill rates, patients seen by intervention group physicians were not more likely to fill an ICS prescription in the postintervention period than patients seen by control group physicians (adjusted odd ratio [AOR], 1.00; 95% confidence interval [CI], 0.64-1.56). Patients seen for asthma by intervention group physicians were less likely to receive a written action plan than patients seen by control group physicians (AOR, 0.67; 95% CI, 0.48-0.93); however, they were more likely to discuss potential asthma triggers (AOR, 1.62; 95% CI, 1.08-2.42) and had lower self-reported asthma severity measures (unadjusted P = .03). Per-protocol analysis supported the latter 2 associations.\nCONCLUSION: A PIM designed to improve asthma care did not improve filling of ICS prescriptions but may have lessened asthma severity through an increased discussion of asthma triggers."
+  },
+  {
+    "record_id": "REC_03076",
+    "title": "A Cost Analysis of the American Board of Internal Medicine's Maintenance-of-Certification Program.",
+    "authors": [
+      "Alexander T. Sandhu",
+      "R. Adams Dudley",
+      "Dhruv S. Kazi"
+    ],
+    "year": 2015,
+    "journal": "Annals of Internal Medicine",
+    "doi": "10.7326/m15-1011",
+    "pmid": "26216046",
+    "pmcid": null,
+    "url": "https://doi.org/10.7326/m15-1011",
+    "language": "en",
+    "source_dbs": [
+      "OpenAlex",
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "BACKGROUND: In 2014, the American Board of Internal Medicine (ABIM) substantially increased the requirements and fees for its maintenance-of-certification (MOC) program. Faced with mounting criticism, the ABIM suspended certain content requirements in February 2015 but retained the increased fees and number of modules. An objective appraisal of the cost of MOC would help inform upcoming consultations about MOC reform. OBJECTIVE: To estimate the total cost of the 2015 version of the MOC program (\"2015 MOC\") and the incremental cost relative to the 2013 version (\"2013 MOC\"). DESIGN: Decision analytic model. DATA SOURCES: Published literature. TARGET POPULATION: All ABIM-certified U.S. physicians. TIME HORIZON: 10 years (2015 to 2024). PERSPECTIVE: Societal. INTERVENTION: 2015 MOC. OUTCOME MEASURES: Testing costs (ABIM fees) and time costs (monetary value of physician time). RESULTS OF BASE-CASE ANALYSIS: Internists will incur an average of $23 607 (95% CI, $5380 to $66 383) in MOC costs over 10 years, ranging from $16 725 for general internists to $40 495 for hematologists-oncologists. Time costs account for 90% of MOC costs. Cumulatively, 2015 MOC will cost $5.7 billion over 10 years, $1.2 billion more than 2013 MOC. This includes $5.1 billion in time costs (resulting from 32.7 million physician-hours spent on MOC) and $561 million in testing costs. RESULTS OF SENSITIVITY ANALYSIS: Costs are sensitive to time spent on MOC and MOC credits obtainable from current continuing education activities. LIMITATION: Precise estimates of time required for MOC are not available. CONCLUSION: The ABIM MOC program will generate considerable costs, predominantly due to demands on physician time. A rigorous evaluation of its effect on clinical and economic outcomes is warranted to balance potential gains in health care quality and efficiency against the high costs identified in this study. PRIMARY FUNDING SOURCE: University of California, San Francisco, and the U.S. Department of Veterans Affairs."
+  },
+  {
+    "record_id": "REC_00245",
+    "title": "Considering the Cost-Effectiveness of Accredited Continuing Medical Education: A Landscape Analysis of Economic Concepts in Continuing Medical Education Research.",
+    "authors": [
+      "Derek T. Dietze",
+      "Jeff Frimpter"
+    ],
+    "year": 2024,
+    "journal": "Journal of Continuing Education in the Health Professions",
+    "doi": "10.1097/ceh.0000000000000577",
+    "pmid": "39330999",
+    "pmcid": null,
+    "url": "https://doi.org/10.1097/ceh.0000000000000577",
+    "language": "en",
+    "source_dbs": [
+      "OpenAlex",
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "INTRODUCTION: In health care, cost-effectiveness analysis evaluates changes in health outcomes as a function of costs. The cost-effectiveness of continuing professional development for health care providers has not been historically well characterized despite substantial investment. This literature review identified publications considering the costs and cost-effectiveness of accredited continuing medical education activities. METHODS: Searches were conducted for English language records in PubMed and the gray literature using a 10-year lookback period from March 10, 2023. Search terms included concepts related to continuing medical education, cost, effect, and utilization. One reviewer conducted title/abstract screening, full-text review, and data extraction, with direction and adjudication of search and screening concepts provided by the lead advisor. Publications were categorized as related to costs of an educational intervention (Concept 1) and/or the impact of education on health care costs (Concept 2). Results were summarized using descriptive statistics. RESULTS: A total of 668 database records were screened, 125 (19%) underwent full-text review, and 25 of 125 (20%) were accepted; 7 of 351 (2%) gray literature sources were accepted for a total of 32 included records. The most common reason for rejection was not being an accredited activity. Of the 32 records, 27 (84%) were related to Concept 1 only, 3 (9%) to Concept 2 only, and 2 (6%) to both Concepts 1 and 2. Approximately half (n = 19, 59%) mentioned costs without supporting data. DISCUSSION: These findings show that considerations of cost and cost-effectiveness are rare in the accredited continuing medical education literature, which may limit how the value of continuing medical education is characterized."
+  },
+  {
+    "record_id": "REC_00942",
+    "title": "Comparison of Continuing Medical Education at U.S. Medical Schools and Other Accredited Organizations: A 20-Year Analysis.",
+    "authors": [
+      "William F. Rayburn",
+      "Kate Regnier",
+      "Graham T. McMahon"
+    ],
+    "year": 2019,
+    "journal": "Academic Medicine",
+    "doi": "10.1097/acm.0000000000003043",
+    "pmid": "31626001",
+    "pmcid": null,
+    "url": "https://doi.org/10.1097/acm.0000000000003043",
+    "language": "en",
+    "source_dbs": [
+      "OpenAlex",
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "PURPOSE: To describe a long-term overview of accredited continuing medical education (CME) at M.D.-granting medical schools in the United States. METHOD: Self-reported data about type, duration, and numbers of learner participants of accredited CME activities and income for CME units from each medical school were compiled annually by the Accreditation Council for Continuing Medical Education (ACCME) between 1998 and 2017. Comparisons were made with data from all other ACCME-accredited organizations. RESULTS: Between 1998 and 2017, medical schools represented 18%-19% of all ACCME-accredited organizations. CME activities, hours of instruction, learner participants, and income increased gradually until reaching the highest levels between 2008 and 2011 before remaining constant. In 2017, each school generated a median of 132 activities (interquartile range [IQR]: 66-266), of which 44% were courses and 31% were regularly scheduled series (RSS), and a median of 29,824 learner interactions (IQR: 8,464-46,255). Total income rose gradually until 2010 before declining. In 2017, each school reported a median annual income of $1.0 million (IQR: $0.2 million - $2.9 million) from CME activities, comprising 44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits. Compared with other accredited organization types, medical schools generally developed more RSS activities and proportionally fewer interprofessional and online activities. CONCLUSIONS: While medical schools represent less than 20% of all ACCME-accredited organizations, their role is pivotal and their influence far-reaching. For medical schools to fulfill their responsibility as education leaders, they need to prioritize support for CME offices and faculty development and implement new approaches to teaching and learning."
+  },
+  {
+    "record_id": "REC_00921",
+    "title": "Clinician attitudes about commercial support of continuing medical education: results of a detailed survey.",
+    "authors": [
+      "Jeffrey A. Tabas",
+      "Christy Boscardin",
+      "Donna M. Jacobsen",
+      "Michael Alan Steinman",
+      "Paul A. Volberding",
+      "Robert B. Baron"
+    ],
+    "year": 2011,
+    "journal": "Archives of Internal Medicine",
+    "doi": "10.1001/archinternmed.2011.179",
+    "pmid": "21555662",
+    "pmcid": null,
+    "url": "https://doi.org/10.1001/archinternmed.2011.179",
+    "language": "en",
+    "source_dbs": [
+      "OpenAlex",
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "BACKGROUND: Pharmaceutical and medical device company funding supports up to 60% of accredited continuing medical education (CME) costs in the United States. Some have proposed measures to limit the size, scope, and potential influence of commercial support for CME activities. We sought to determine whether participants at CME activities perceive that commercial support introduces bias, whether this is affected by the amount or type of support, and whether they would be willing to accept higher fees or fewer amenities to decrease the need for such funding. METHODS: We delivered a structured questionnaire to 1347 participants at a series of 5 live CME activities about the impact of commercial support on bias and their willingness to pay additional amounts to eliminate the need for commercial support. RESULTS: Of the 770 respondents (a 57% response rate), most (88%) believed that commercial support introduces bias, with greater amounts of support introducing greater risk of bias. Only 15%, however, supported elimination of commercial support from CME activities, and less than half (42%) were willing to pay increased registration fees to decrease or eliminate commercial support. Participants who perceived bias from commercial support more frequently agreed to increase registration fees to decrease such support (2- to 3-fold odds ratio). Participants greatly underestimated the costs of ancillary activities, such as food, as well as the degree of support actually provided by commercial funding. CONCLUSION: Although the medical professionals responding to this survey were concerned about bias introduced from commercial funding of CME, many were not willing to pay higher fees to offset or eliminate such funding sources."
+  },
+  {
+    "record_id": "REC_00981",
+    "title": "The effect of industry support on participants' perceptions of bias in continuing medical education.",
+    "authors": [
+      "Steven Kawczak",
+      "William P. Carey",
+      "Roc\u00edo L\u00f3pez",
+      "Donna Jackman"
+    ],
+    "year": 2009,
+    "journal": "Academic Medicine",
+    "doi": "10.1097/acm.0b013e3181c42f80",
+    "pmid": "20042829",
+    "pmcid": null,
+    "url": "https://doi.org/10.1097/acm.0b013e3181c42f80",
+    "language": "en",
+    "source_dbs": [
+      "OpenAlex",
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "PURPOSE: To obtain prospective evidence of whether industry support of continuing medical education (CME) affects perceptions of commercial bias in CME activities. METHOD: The authors analyzed information from the CME activity database (346 CME activities of numerous types; 95,429 participants in 2007) of a large, multispecialty academic medical center to determine whether a relationship existed among the degree of perceived bias, the type of CME activity, and the presence or absence of commercial support. RESULTS: Participants per activity ranged from 1 to 3,080 (median: 276). When asked the yes/no question, \"Overall, was this activity satisfactorily free from commercial bias?\" 97.3% to 99.2% (mean: 98.4%) of participants answered \"yes.\" In responding on a four-point scale to the request, \"Please rate the degree to which this activity met the Accreditation Council for Continuing Medical Education requirement that CME activities must be free of commercial bias for or against a specific product,\" 95.8% to 99.3% (mean: 97.2%) of participants answered \"excellent\" or \"good.\" When analyzed by type of funding relative to commercial support--none (149), single source (79), or multiple source (118)--activities were deemed to be free of commercial bias by 98% (95% CI: 97.3, 98.8), 98.5% (97.5, 99.5), and 98.3% (97.4, 99.1) of participants, respectively. None of the comparisons showed statistically significant differences. CONCLUSIONS: This large, prospective analysis found no evidence that commercial support results in perceived bias in CME activities. Bias level seem quite low for all types of CME activities and is not significantly higher when commercial support is present."
+  },
+  {
+    "record_id": "REC_00024",
+    "title": "Interrater reliability to assure valid content in peer review of CME-accredited presentations.",
+    "authors": [
+      "Quigg, Mark",
+      "Lado, Fred A."
+    ],
+    "year": 2009,
+    "journal": "Journal of Continuing Education in the Health Professions",
+    "doi": "10.1002/chp.20042",
+    "pmid": "19998446",
+    "pmcid": null,
+    "url": "https://eric.ed.gov/?id=EJ868310",
+    "language": "English",
+    "source_dbs": [
+      "ERIC",
+      "OpenAlex",
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "Introduction: The Accreditation Council for Continuing Medical Education (ACCME) provides guidelines for continuing medical education (CME) materials to mitigate problems in the independence or validity of content in certified activities; however, the process of peer review of materials appears largely unstudied and the reproducibility of peer-review audits for ACCME accreditation and designation of American Medical Association Category 1 CreditTM is unknown. Methods: Categories of presentation defects were constructed from discussions of the CME committee of the American Epilepsy Society: (1) insufficient citation, (2) poor formatting, (3) nonacknowledgment of non-FDA-approved use, (4) misapplied data, (5) 1-sided data, (6) self- or institutional promotion, (7) conflict of interest/commercial bias, (8) other, or (9) no defect. A PowerPoint lecture (n = 29 slides) suitable for presentation to general neurologists was purposefully created with the above defects. A multirater, multilevel kappa statistic was determined from the number and category of defects. Results: Of 14 reviewers, 12 returned completed surveys (86%) identifying a mean plus or minus standard deviation 1.6 plus or minus 1.1 defects/slide. The interrater kappa equaled 0.115 (poor reliability) for number of defects/slides. No individual categories achieved kappa greater than 0.38. Discussion: Interrater reliability on the rating of durable materials used in subspecialty CME was poor. Guidelines for CME appropriate content are too subjective to be applied reliably by raters knowledgeable in their specialty field but relatively untrained in the specifics of CME requirements. The process of peer review of CME materials would be aided by education of physicians on validation of materials appropriate for CME. (Contains 1 table and 1 figure.)"
+  },
+  {
+    "record_id": "REC_00017",
+    "title": "A risk stratification tool to assess commercial influences on continuing medical education.",
+    "authors": [
+      "Barnes, Barbara E.",
+      "Cole, Jeanne G.",
+      "King, Catherine Thomas",
+      "Zukowski, Rebecca",
+      "Allgier-Baker, Tracy",
+      "Rubio, Doris McGartland",
+      "Thorndyke, Luanne E."
+    ],
+    "year": 2007,
+    "journal": "Journal of Continuing Education in the Health Professions",
+    "doi": "10.1002/chp.143",
+    "pmid": "18085603",
+    "pmcid": null,
+    "url": "https://eric.ed.gov/?id=EJ783067",
+    "language": "English",
+    "source_dbs": [
+      "ERIC",
+      "OpenAlex",
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "Introduction: Heightened concerns about industry influence on continuing medical education (CME) have prompted tighter controls on the management of commercial funding and conflict of interest. As a result, CME providers must closely monitor their activities and intervene if bias or noncompliance with accreditation standards is likely. Potential for industry influence can be difficult to assess at a stage in the planning process when mitigation strategies can assure balance and content validity. Few tools exist to aid providers in this regard. Methods: A 12-item instrument was designed to assess risk for commercial influence on CME. To determine reliability and validity, a cohort of experienced CME professionals applied the tool to standardized \"cases\" representing CME activities in the early stages of planning. Results were compared with the experts' assignment of the same cases to one of four risk categories. A survey of study participants was conducted to ascertain usefulness and potential applications of the tool. Results: Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59). Participants found the tool easy to use and of potential benefit to their CME office. Discussion: The Consortium for Academic Continuing Medical Education (CACME) risk stratification tool can help CME providers identify activities that must be closely monitored for potential industry influence, remain aware of factors that place programming at risk for noncompliance with accreditation standards, and substantiate the allocation of resources by the CME office. (Contains 1 figure, 2 tables and 2 notes.)"
+  },
+  {
+    "record_id": "REC_08689",
+    "title": "Improving HPV Vaccination Rates Using Maintenance-of-Certification Requirements.",
+    "authors": [
+      "Fiks AG",
+      "Luan X",
+      "Mayne SL"
+    ],
+    "year": 2016,
+    "journal": "Pediatrics",
+    "doi": "10.1542/peds.2015-0675",
+    "pmid": "26908681",
+    "pmcid": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26908681/",
+    "language": null,
+    "source_dbs": [
+      "PubMed/MEDLINE"
+    ],
+    "abstract": "BACKGROUND: Many pediatricians are now required to participate in American Board of Pediatrics Maintenance of Certification (MOC) Part IV programs focused on improving health care quality, but the benefits of participation are unproven.\nMETHODS: Twenty-seven primary care pediatricians from 11 primary care practices participated in a 1-year MOC program for human papillomavirus (HPV) vaccine. Participants received education and electronic health record (EHR)-generated performance feedback reports with their rates of captured HPV immunization opportunities (dose given at eligible visit) and those of peers. In each of 3 cycles, clinicians collectively identified a goal for improvement. Rates of captured opportunities among adolescents 11 to <18 years old were tabulated, and statistical process control charts were created to evaluate changes over time among participants compared with 200 nonparticipants. Provider perceptions of the program and time invested were recorded via survey.\nRESULTS: Participating clinicians missed fewer opportunities for HPV vaccination than nonparticipants. MOC participants significantly increased their captured opportunities relative to nonparticipating clinicians by 5.7 percentage points for HPV dose 1 at preventive visits and by 0.7 and 5.6 percentage points for doses 1 and 2, respectively, at acute visits. There were no significant differences for other doses. The estimated program cost was $662/participant. Of the participating pediatricians, 96% felt the effort to participate was warranted, and half would not have joined the project without the MOC requirement.\nCONCLUSIONS: Participation in MOC Part IV improved vaccination at modest cost and with high pediatrician satisfaction, demonstrating benefits of the program that may help to inform future initiatives."
+  },
+  {
+    "record_id": "REC_00270",
+    "title": "Mandatory Continuing Education for Opioid Prescribers",
+    "authors": [
+      "Renee C.B. Manworren"
+    ],
+    "year": 2013,
+    "journal": "Pain Medicine",
+    "doi": "10.1111/pme.12285_3",
+    "pmid": null,
+    "pmcid": null,
+    "url": "https://doi.org/10.1111/pme.12285_3",
+    "language": "en",
+    "source_dbs": [
+      "OpenAlex"
+    ],
+    "abstract": "Continuing education (CE) should be mandatory for opioid prescribers. Three trends support this position. First, the amount of time devoted to educating health care professionals to assess and treat pain is disproportionally low in comparison to the prevalence of pain across the lifespan. Severe pain is common. Over 100 million U.S. adults suffer from chronic pain [1]; and everyone is at risk for acute pain from illness or injury. Pain is a common reason for seeking health care services, taking medications, and missing work or school. Pain affects quality of life, physical and mental functioning, and results in significant financial burden for affected individuals, families, employers, and the nation [2]. Yet, pain receives insufficient attention in virtually all phases of health care education. On average, 11 hours are spent teaching about pain in medical schools [3]. After completing primary care residency training in specialties for which pain management is essential, half of respondents reported feeling only \u201csomewhat prepared\u201d to counsel patients about pain, with 27% \u201csomewhat\u201d or \u201cvery unprepared.\u201d Surveys of primary care providers, including physicians, nurse practitioners, and physician assistants, reveal most feel inadequately prepared and uncomfortable providing pain care [4,5]. Once entrenched in professional practice, time for educational opportunities is limited. CE does not guarantee desired changes in practice; but CE is necessary to update knowledge and competency. CE initiatives, such as Pain Resource Nurse programs, have demonstrated improvement in knowledge and attitudes about pain and improved patient satisfaction with pain control [6]. Similarly, a continuing education workshop for family practitioners was found to improve clinical outcomes and satisfaction among patients with low back pain [7]. However, improvements from such initiatives are diluted by continued entry of health care professionals into practice with inadequate preparation for managing pain and ongoing lack of pain care competency by the majority of health care providers caring for the majority of health care consumers. Second, accreditation of CE programs and their associated conflict of interest (COI) disclosure policies help learners differentiate evidence-based educational material from product promotion and marketing. Most CE offerings are provided by organizations accredited by the Accreditation Council for Continuing Medical Education (ACCME), the American Nurses Credentialing Center (ANCC), the American Psychological Association (APA), and the Accreditation Council for Pharmacy Education (ACPE). Each accrediting body requires stringent adherence to COI policies, disclosures, and conflict resolution processes. A recent brochure for a pain conference clarified that non-CE events are \u201cproduct theaters\u201d\u2014their purpose is to provide information about new products or new uses for existing products [8]. This distinction allows the \u201cbuyer\u201d of pain management education to \u201cbe aware\u201d of CE offerings that are designed to provide evidence-based information versus non-CE events that are promotional. Third, the dramatic increased prevalence of opioid use, diversion, addiction, and opioid-related deaths necessitates dissemination of new knowledge to prescribers. Pain management specialists have reassured patients, families, and health care professionals that less than 1% of individuals treated for acute pain become addicted to opioids. This conclusion and belief was supported by two classic studies of hospitalized patients [9,10]. However, as opioid prescription has become more common, addiction has, too. From 1992 until 2001, treatment admission rates for opioid addiction doubled [11]. An estimated 6% to 15% of Americans are currently addicted to drugs. The FDA recently enacted voluntary CE for prescribers as a Risk Evaluation and Mitigation Strategy for long-acting and extended release opioids [12]. This is insufficient. Immediate release and ER/LA opioid prescriptions written by caring health care professionals are being misused and diverted for unauthorized and illegal sale and use. Therefore, opioid prescribers need new knowledge. Specifically, competency in opioid risk assessment and monitoring for opioid diversion, misuse, abuse, and addiction is required. The Institute of Medicine found that \u201cEducation is a central part of the necessary cultural transformation of the approach to pain\u201d [2]. One recommendation for Relieving Pain in America was CE for health care professionals, including education regarding opioid prescribing [2]. Given the current status of pain knowledge, pain prevalence, and opioid use, abuse, diversion and adverse outcomes, I support mandatory CE for opioid prescribers."
+  }
+]

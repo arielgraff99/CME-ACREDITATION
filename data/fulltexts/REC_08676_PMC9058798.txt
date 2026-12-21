@@ -1,0 +1,235 @@
+# Associations between initial American Board of Internal Medicine certification and maintenance of certification status of attending physicians and in-hospital mortality of patients with acute myocardial infarction or congestive heart failure: a retrospective cohort study of hospitalisations in Pennsylvania, USA
+
+## Abstract
+AbstractObjectiveTo determine whether internists’ initial specialty certification and the maintenance of that certification (MOC) is associated with lower in-hospital mortality for their patients with acute myocardial infarction (AMI) or congestive heart failure (CHF).DesignRetrospective cohort study of hospitalisations in Pennsylvania, USA, from 2012 to 2017.SettingAll hospitals in Pennsylvania.ParticipantsAll 184 115 hospitalisations for primary diagnoses of AMI or CHF where the attending physician was a self-designated internist.Primary outcome measureIn-hospital mortality.ResultsOf the 2575 physicians, 2238 had initial certification and 820 were eligible for MOC. After controlling for patient demographics and clinical characteristics, hospital-level factors and physicians’ demographic and medical school characteristics, both initial certification and MOC were associated with lower mortality. The adjusted OR for initial certification was 0.835 (95% CI 0.756 to 0.922; p<0.001). Patients cared for by physicians with initial certification had a 15.87% decrease in mortality compared with those cared for by non-certified physicians (mortality rate difference of 5.09 per 1000 patients; 95% CI 2.12 to 8.05; p<0.001). The adjusted OR for MOC was 0.804 (95% CI 0.697 to 0.926; p=0.003). Patients cared for by physicians who completed MOC had an 18.91% decrease in mortality compared with those cared for by MOC lapsed physicians (mortality rate difference of 6.22 per 1000 patients; 95% CI 2.0 to 10.4; p=0.004).ConclusionsInitial certification was associated with lower mortality for AMI or CHF. Moreover, for patients whose physicians had initial certification, an additional advantage was associated with its maintenance.Keywords: education & training (see medical education & training), quality in health care, internal medicine
+
+
+## Strengths and limitations of this study
+
+The study is based on a sizeable number of patients and physicians and extensive sensitivity analyses were conducted.
+
+This is a retrospective observational study and cannot establish causality.
+
+Unmeasured institutional effects may have influenced the results, but a hospital fixed effect analysis significantly reduced this possibility.
+
+Despite our inclusion of a standard set of covariates for both patients and physicians, there might be other unobserved factors that were potentially confounding.
+
+Our work is based on only two primary diagnoses in one state in the USA so broader sampling is needed to increase the generalisability of the results.
+
+
+## Introduction
+
+Initial certification in internal medicine has been offered by the American Board of Internal Medicine (ABIM) since its establishment in 1936. These certificates were of unlimited duration until 1990, when ABIM restricted their validity to 10 years and introduced a recertification or maintenance of certification (MOC) programme.1 Board certification in internal medicine seeks to recognise physicians who have demonstrated that they have the knowledge, skills and attitudes to provide excellent patient care.2 Given this mission, it is reasonable to expect an association between initial board certification, MOC and patient outcomes. There is some evidence of this kind for initial certification but less for MOC. This retrospective observational study seeks to test whether such relationships exist.
+
+The requirements for initial certification in internal medicine have changed over time, but they have been broadly similar since the oral examination was discontinued in 1970. Candidates must have graduated from a US medical school or been certified by the Educational Commission for Foreign Medical Graduates (ECFMG), satisfactorily completed accredited training, have an unrestricted licence to practise medicine and perform successfully on the certifying examination. There has been more variability in the MOC programme over time, but the programme has basically required initial certification, an unrestricted licence to practise medicine, some form of educational experience and successful performance on an assessment.
+
+There is considerable evidence that initial board certification and educational markers of performance are associated.3–5 While this form of evidence is important for building an argument for the validity of the certificate, it would fall short of the appropriate expectations of patients and physicians if certification were not also associated with the quality of care provided in practice. In this regard, there is reasonable evidence of a relationship with clinical care. For instance, there are several studies showing that certification is positively associated with the process of care provided to patients and their outcomes, while being negatively associated with disciplinary actions by state licensing boards.6–10 One aim of this study is to gather additional validity evidence based on the association between initial certification and patient outcomes.
+
+Although it is a newer process, there is evidence of the relationship between MOC and educational markers of performance as well.11 Nevertheless MOC is a controversial programme, and evidence of a relationship with clinical care is essential.12–14 On this front, studies have demonstrated a positive association of MOC with process of care measures15 16 and negative associations with diagnostic errors,17 healthcare cost18 and state licensing board disciplinary actions.19–23 However, there is little evidence speaking to the relationship between MOC and patient outcomes. Consequently, the second aim of this study is to determine whether such an association exists for those physicians who already have initial certification and are choosing to maintain it by taking ongoing assessments over the course of their careers.
+
+To achieve our two aims, we analysed all the hospitalisations for acute myocardial infarction (AMI) or congestive heart failure (CHF) in the state of Pennsylvania for a 6-year period starting in 2012. We limited our focus to the patients of self-identified internists. Included in our study was the initial certification status of the attending physicians, whether they were eligible for MOC, and whether they maintained this status. The outcome measure was in-hospital mortality and we controlled for characteristics of patients and hospitals as well as other physician characteristics.
+
+
+## Methods
+
+The Strengthening the Reporting of Observational Studies in Epidemiology reporting guidelines were followed for the study.24
+
+
+## Sources of the data
+
+Data for this study were drawn from the records of the Pennsylvania Health Care Cost Containment Council (PHC4), the American Medical Association (AMA) Physician Masterfile, the ABIM and the ECFMG.
+
+In Pennsylvania, all hospitals (both public and private) are required to send data to PHC4 each time a patient is discharged. Included are patient demographics, primary and secondary diagnoses, discharge status, hospital and the attending physician. The attending physician is identified by the hospital as the individual who has overall responsibility for the medical care and treatment of the patient. Validation and editing processes are applied to the data by PHC4 and hospitals can correct the information. In this study, hospitalisations with a principal diagnosis of AMI or CHF from 1 January 2012 to 31 December 2017 were available for analysis. AMI and CHF were chosen because they occur in sufficient volume and are often used to judge quality of care.25–27
+
+The AMA Physician Masterfile contains information on practising physicians in the USA. For this study, we limited the analysis to self-identified general internists who were the attending physicians for patients with AMI and/or CHF in the PHC4 database (we explored the inclusion of self-designated hospitalists as well but not all are internists, and the group was too small (n=60) for analysis). The initial certification status of the self-designated internists, their eligibility for MOC, their initial subspecialty certifications, as well as whether they retained their certification, if eligible, were available from the files of the ABIM. In addition, an indication of whether the physician was an international medical school graduate (IMG) was available from the ECFMG.
+
+
+## Data elements
+
+From our data sources, we extracted patient age, sex, race, ethnicity, principal and secondary diagnoses, year of admission, discharge status and hospital. For the attending physicians, we knew whether they were US medical graduates (USMGs) or international medical school graduates (IMGs), whether they had initial certification in internal medicine, their sex, age, and year of initial certification, the year they were due for MOC and whether they maintained their certification.
+
+From the data for patients, we calculated a modified version of the Charlson Comorbidity Index.28 This offered a measure of the severity of illness of the patients in the study. We also combined data for race and ethnicity to a single variable, where white, non-Hispanic patients were in one group and all others were in another. We did this because some of the subgroups were too small for reasonable analysis. Finally, we ascertained whether the patient died while in the hospital based on their discharge status.
+
+For the hospitals in the study, we developed two measures. The first was an indicator of whether the hospital was in a rural county by reference to a list maintained by the Pennsylvania Office of Rural Health.29 The second, an indicator of institutional experience, was a count of the number of patients with AMI or CHF treated by study physicians in the hospital.
+
+
+## Physicians
+
+Figure 1 presents a flow diagram that identifies the physicians included in the study. From the group of all self-identified internists who were attending physicians to patients in the PHC4 data, we eliminated those who were certified in internal medicine but had a subspecialty certificate as well (n=431) and those who did not care for patients with AMI or CHF (n=274). To determine if initial certification was associated with better patient outcomes, we compared the in-hospital mortality of the patients whose attending physician had initial certification (n=2238) with those who did not (n=428).
+
+Flow diagram of the physicians in the study. AMI, acute myocardial infarction; CHF, congestive heart failure; MOC, maintenance of certification.
+
+To address the question of whether MOC was associated with better patient outcomes, we eliminated from the 2238 physicians with initial certification those who were certified prior to 1990 or were within 10 years of initial certification at the end of the study (ie, by 31 December 2017). The remaining 820 physicians were MOC eligible for some or all the time between 1 January 2012 and 31 December 2017.
+
+During the period of study, a physician’s status may have changed from year to year for a variety of reasons. For example, some physicians may have allowed their certification to lapse but restored it at a later point in time, while others may have been within 10 years of initial certification for part of the study (eg, they acquired initial certification in 2005 and were not eligible for MOC until 2015). Consequently, we determined the status of the physician in the year they treated the patient, and in figure 1 we present physician-years (ie, the number of years physicians were eligible for MOC) as well as the number of physicians.
+
+
+## Analysis
+
+Descriptive statistics were calculated for the hospitalisations and institutions, both for the total patient population and for the subpopulation treated by the MOC group. To determine the adjusted relationship between initial certification and patient mortality, we applied a multivariable logistic regression model which was adjusted for (1) the comorbidity index, (2) the condition (with CHF as the reference), (3) patient age, (4) patient sex (with female as the reference), (5) patient race/ethnicity (with white/non-Hispanic as the reference), (6) whether the physician was an IMG (with USMG as the reference), (7) physician sex (with male as the reference), (8) physician age, (9) hospital location (with non-rural as the reference), and (10) the number of hospitalisations in the institution for AMI or CHF. We applied a similar model to determine the adjusted relationship between MOC and patient mortality. Generalised estimating equations (Stata V.14, StataCorp) were applied to adjust for the clustering of patients within physicians and physicians within hospitals. We used the margins function to simulate the percentage point change in mortality if patients who were cared for by never-certified internists had instead been cared for by ever-certified internists. We did the same for patients who were cared for by internists who did not maintain their certification versus those who had been cared for by internists who maintained their certification.
+
+
+## Sensitivity analyses
+
+Although we included hospital volume and location in our analyses, it is possible that additional unmeasured institutional characteristics, such as on-site percutaneous coronary intervention or coronary artery bypass graft surgery, might influence the findings. To rule out these and other unknown potential institutional confounds, we also ran a hospital fixed effect regression model to control the effect of all hospital-level factors.
+
+Likewise, in our models we controlled for condition (AMI vs CHF) but it is possible that the findings could be driven primarily by one or the other. Consequently, we conducted separate analyses for AMI and CHF.
+
+In preliminary analyses we found that there was a significant difference in age between the white non-Hispanic patients (mean=76.3, SD=13.0) and other patients (mean=65.8, SD=14.6). Consequently, we included the interaction of age and race/ethnicity in our multivariate models. Other interactions were tested but not included since they did not alter the interpretation of the results. Likewise, we tested whether a non-linear version of age might be more appropriate, but again it did not make an appreciable difference.
+
+
+## Patient and public involvement
+
+No patients were involved.
+
+
+## Results
+
+
+## Initial certification
+
+There were 184 155 hospitalisations for AMI or CHF in the study with an average of 71.5 per physician. The attending physicians for 160 236 hospitalisations had initial certification. The mean age of the physicians for these hospitalisations was 44.5 (SD=10.0) and 27.0% of them were managed by women (sex was missing for 771 (0.5%) hospitalisations). The attending physicians for the remaining 23 879 hospitalisations did not have initial certification, the mean age of the physicians for these hospitalisations was 52.8 (SD=12.3) and 21.1% of them were managed by women (sex was missing for 235 (1%) hospitalisations).
+
+Table 1 presents the characteristics of the hospitalisations and facilities broken down by whether the attending physician achieved initial certification or was never certified. The patients of the doctors who achieved initial certification were slightly younger and slightly less likely to be female (49.2% vs 50.2%) than the patients of the doctors who were never certified. The difference between groups in terms of race/ethnicity was not statistically significant. As a group, a slightly lower proportion of the patients of the certified doctors had a primary diagnosis of AMI (26% vs 27.5%) and they had slightly fewer comorbid conditions (1.012 vs 0.953). The raw mortalities of the patients of certified doctors were lower (2.6% vs 3.4%).
+
+
+[TABLE Table 1: Characteristics of the patients and hospitals by attending physician certification status]
+
+Characteristics of the patients and hospitals by attending physician certification status
+
+Most hospitalisations were in facilities located in non-rural settings (76%). However, a smaller proportion of the hospitalisations of the initially certified group were in rural counties (23.3% vs 28.1%). In addition, the hospitalisations of the initially certified group were in hospitals with higher volume (5.89 vs 4.41).
+
+Table 2 shows the results of the multivariable generalized estimating equations (GEE) analysis which incorporates characteristics of the patients, physicians and facilities. After adjustment, initial certification was associated with lower mortality. The adjusted OR was 0.835 (95% CI 0.756 to 0.922; p<0.001). Patients cared for by physicians with initial certification had a 15.87% decrease in mortality compared with those cared for by non-certified physicians (mortality rate difference of 5.09 per 1000 patients; 95% CI 2.12 to 8.05; p<0.001).
+
+
+[TABLE Table 2: Estimated adjusted ORs with 95% CI for in-hospital mortality for patients of all physicians]
+
+Estimated adjusted ORs with 95% CI for in-hospital mortality for patients of all physicians
+
+USMG, US medical graduate.
+
+In the hospital fixed effect sensitivity analysis which incorporates the same patient and physician characteristics and controls for all hospital-level factors, the adjusted OR for initial certification was 0.826 (95% CI 0.754 to 0.905; p<0.001) (online supplemental table 1). In the sensitivity analysis which models patients with AMI and CHF separately, the adjusted OR for initial certification was 0.827 (95% CI 0.715 to 0.957; p=0.01) for the AMI model and 0.842 (95% CI 0.747 to 0.95; p<0.01) for CHF model (online supplemental table 2). Whether using GEE or hospital fixed effect or fitting patients with AMI and CHF in one combined model or two separate models, all analyses indicate that after adjustment, initial certification was associated with lower mortality and the adjusted ORs were similar across different models.
+
+bmjopen-2021-055558supp001.pdf
+
+
+## Maintenance of certification
+
+The attending physicians for 40 468 hospitalisations maintained their certification. The mean age of the physicians for these hospitalisations was 49.8 (SD=6.2), and 22.5% of them were managed by women (sex was missing for 284 hospitalisations). The attending physicians for the remaining 13 996 hospitalisations were eligible for MOC but did not maintain it, the mean age of the physicians for these hospitalisations was 52.6 (SD=6.3) and 23.0% of them were managed by women (no missing data).
+
+Table 3 presents the characteristics of the hospitalisations and facilities for attending physicians who had achieved initial certification and were eligible for MOC, broken into two groups depending on whether the physician had maintained his/her certification in the year the patient was treated.
+
+
+[TABLE Table 3: Characteristics of the patients by attending physician certification status for those MOC eligible]
+
+Characteristics of the patients by attending physician certification status for those MOC eligible
+
+MOC, maintenance of certification.
+
+The patients of the doctors who maintained their certification were slightly younger and more often male (50.3% vs 48.9%) than the patients of the doctors who did not. Moreover, a greater proportion of non-white/Hispanic patients were cared for by physicians who maintained their certification (16.1% vs 13.4%). There was not a statistically significant difference between groups of patients in terms of their primary diagnosis and the patients of doctors who maintained their certification had slightly more comorbid conditions. The raw mortalities of the patients of doctors who maintained their certification were lower (2.6% vs 3.4%).
+
+Again, most hospitalisations were in facilities located in non-rural settings (77%). There was not a statistically significant difference in hospital location between the patients of the doctors who maintained their certification and those who did not. The hospitalisations of doctors who maintained certification were in facilities with higher volume (5.82 vs 5.11).
+
+Table 4 shows the results of the multivariable GEE analysis which incorporates characteristics of the patients, physicians and facilities. After adjustment, MOC was associated with lower mortality. The adjusted OR was 0.804 (95% CI 0.697 to 0.926; p=0.003). Patients cared for by physicians who completed MOC had an 18.91% decrease in mortality compared with those cared for by MOC lapsed physicians (mortality rate difference of 6.22 per 1000 patients; 95% CI 2.0 to 10.4; p=0.004).
+
+
+[TABLE Table 4: Estimated adjusted ORs with 95% CI for in-hospital mortality for patients of physicians eligible for MOC]
+
+Estimated adjusted ORs with 95% CI for in-hospital mortality for patients of physicians eligible for MOC
+
+MOC, maintenance of certification; USMG, US medical graduate.
+
+In the hospital fixed effect sensitivity analysis which incorporates the same patient and physician characteristics and controls for all hospital-level factors, the adjusted OR for MOC was 0.794 (95% CI 0.695 to 0.908; p<0.01) (online supplemental table 3). In the sensitivity analysis which models patients with AMI and CHF separately, the adjusted OR for MOC was 0.853 (95% CI 0.678 to 1.074; p=0.18) for the AMI model and 0.777 (95% CI 0.66 to 0.915; p<0.01) for the CHF model (online supplemental table 4). Both the main GEE analysis and sensitivity analyses indicate that after adjustment, MOC was associated with lower mortality and the adjusted ORs were similar across different models, except for AMI model. Due to the small sample size, the adjusted OR, even though it was of similar magnitude, was not statistically significant.
+
+
+## Discussion
+
+The first aim of this study was to ascertain whether there was an association between the initial certification status of attending physicians and the in-hospital mortality of their patients with AMI or CHF. After adjustment for physician, patient and hospital characteristics, initial certification was associated with a 15.87% decrease in in-hospital mortality. These findings are consistent with others reported in the literature.30 31
+
+For our analysis of MOC, we focused only on physicians who had initial certification and eliminated those who were certified prior to 1990 or within 10 years of completing training at the end of the study. After adjustment, the MOC status of these physicians was associated with an 18.91% decrease in in-hospital mortality. This adds patient outcomes to the literature on the association of MOC with disciplinary actions and process of care measures.15–23
+
+Initial certification assesses the medical knowledge and judgement needed for independent practice and MOC assesses whether physicians remain current throughout their careers. Thus, we propose that the mechanism for the associations we found is that physicians with greater medical knowledge and better medical judgement are, as a group, providing better care which results in improved outcomes, including decreased mortality. Our findings are concordant with other studies associating increased medical knowledge with better care as demonstrated by process measures, costs, state medical board disciplinary actions and specifically diagnostic knowledge as measured by MOC with emergency department visits, hospitalisations and death.8–10 15–18 21 32
+
+The magnitude of the associations we found is clinically significant. In fact, the relative decrease in mortality associated with certification and MOC is similar in magnitude to those observed for the use of aspirin in AMI (23%) and for the decrease in all-cause mortality when aspirin is used for the secondary prevention of cardiovascular and cerebrovascular events (18%).33 34 Ours is an observational study and we are not claiming causality based on our results alone; however, given our hypothesised mechanism, it is plausible that physicians who are staying current in medical knowledge and practice may be more likely to practise in accordance with the best available evidence thus mediating better outcomes.
+
+We found that increased physician age was associated with increased patient mortality. Lending credence to our model is that our finding is concordant with many studies that have demonstrated negative associations of age with educational and patient-relevant outcomes.3 35 36 Based on our proposed mechanism, it is plausible that increased age, and in particular time from completion of medical training, may make staying current in knowledge and practice more challenging.37 38 Regrettably, age is not modifiable, but medical knowledge is. Our study showed that, controlling for age, those physicians who stayed current as evidenced by MOC had better patient outcomes.39
+
+Of course, our work has the limitations associated with retrospective observational studies. By definition, such studies alone are unable to establish causality. However, for prediction or prognosis investigations, cohort studies are appropriate, and the hospital fixed effect analysis significantly reduced the possibility of unmeasured institutional differences. Despite our inclusion of a standard set of covariates for both patients (age, race, sex and primary and comorbid conditions) and physicians (age, sex, IMG status), there might be other unobserved factors that were potentially confounding. For instance, we did not have access to clinical data for the studied conditions (eg, left ventricular ejection fraction or B-type natriuretic peptide concentrations). However, we have no reason to believe these would vary consistently by physicians’ certification status and the measure we used incorporates a broad range of potential morbidities specific to AMI and CHF.
+
+Finally, our work is based on two primary diagnoses in one state in the USA and we could not include cardiologists because there were too few for appropriate analysis. However, Pennsylvania is the fifth most populous state in the USA with a population exceeding 13 million spread across a large, geographically diverse area with both urban and rural communities. Notably, our findings are concordant with studies associating lower mortality in hospitals with more board-certified cardiologists in Japan where board certification also requires a periodic test of medical knowledge consistent with the mechanism we have proposed.40 Nonetheless, broader sampling across US states and other countries with other disciplines and other diagnoses would increase confidence in the generalisability of our results.
+
+Our study raises questions which could serve as the focus of future work as additional data become available. For instance, we had to exclude cardiologists and physicians certified prior to 1990 from our MOC analyses; yet it is important to know if initial certification without continued maintenance has similar associations with care outcomes among these physicians. Our study is based on hospital care and there are many conditions that are primarily managed in the outpatient setting now that may lend themselves to similar analyses if data sets are available to assess them. Finally, there are several studies demonstrating an association with patient outcomes not just based on whether a physician passed the initial certification or MOC examination, but on how well they performed on the examination (ie, score).17 21 32 41 42 If a similar association (ie, a ‘dose effect’) existed with decreased mortality in a population like ours, it would lend further evidence to the underlying medical knowledge of the physician as a factor contributing to these improved outcomes.
+
+Despite the limitations of our study and the opportunities for future investigations, we demonstrated a clear relationship between initial certification and mortality. Moreover, for patients whose physicians had initial certification, there was an additional associated advantage if they maintained it. At this point, it is unknown whether this advantage is related to the educational aspects of the programme, the assessment component or both. Future work is needed to address this issue. Regardless of mechanism, the successful engagement of general internists with MOC is associated with lower in-hospital mortality in their patients with AMI or CHF.
+
+
+## Supplementary Material
+
+
+## Reviewer comments
+
+
+## Author's
+manuscript
+
+
+## Footnotes
+
+Contributors: JJN, WW, JB, FM, and RSL take full responsibility for the work, had access to the data, and controlled the decision to publish. JJN, WW, JB, FM and RSL made substantial contributions to the conception and design of the work. JJN, WW, JB, FM and RSL made substantial contributions to the acquisition, analysis or interpretation of data for the work. JJN drafted the paper. JJN, WW, JB, FM and RSL revised the paper critically for important intellectual content. JJN, WW, JB, FM and RSL gave final approval of the version to be published. JJN, WW, JB, FM and RSL agree to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved.
+
+Funding: The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.
+
+Competing interests: WW, FM and RSL are paid employees of the American Board of Internal Medicine.
+
+Patient and public involvement: Patients and/or the public were not involved in the design, or conduct, or reporting, or dissemination plans of this research.
+
+Provenance and peer review: Not commissioned; externally peer reviewed.
+
+Supplemental material: This content has been supplied by the author(s). It has not been vetted by BMJ Publishing Group Limited (BMJ) and may not have been peer-reviewed. Any opinions or recommendations discussed are solely those of the author(s) and are not endorsed by BMJ. BMJ disclaims all liability and responsibility arising from any reliance placed on the content. Where the content includes any translated material, BMJ does not warrant the accuracy and reliability of the translations (including but not limited to local regulations, clinical guidelines, terminology, drug names and drug dosages), and is not responsible for any error and/or omissions arising from translation and adaptation or otherwise.
+
+
+## Data availability statement
+
+Data may be obtained from a third party and are not publicly available. The data are from the files of the Pennsylvania Health Care Cost Containment Council, the American Board of Internal Medicine, the Educational Commission for Foreign Medical Graduates and the American Medical Association.
+
+
+## Ethics statements
+
+
+## Patient consent for publication
+
+Not required.
+
+
+## Ethics approval
+
+The Institutional Review Board at Advarra approved this study as exempt (Pro00031598).
+
+
+## References
+
+
+## Associated Data
+
+
+## Supplementary Materials
+
+bmjopen-2021-055558supp001.pdf
+
+
+## Reviewer comments
+
+
+## Author's
+manuscript
+
+
+## Data Availability Statement
+
+Data may be obtained from a third party and are not publicly available. The data are from the files of the Pennsylvania Health Care Cost Containment Council, the American Board of Internal Medicine, the Educational Commission for Foreign Medical Graduates and the American Medical Association.
+
+## [fn-group]
+Contributors: JJN, WW, JB, FM, and RSL take full responsibility for the work, had access to the data, and controlled the decision to publish. JJN, WW, JB, FM and RSL made substantial contributions to the conception and design of the work. JJN, WW, JB, FM and RSL made substantial contributions to the acquisition, analysis or interpretation of data for the work. JJN drafted the paper. JJN, WW, JB, FM and RSL revised the paper critically for important intellectual content. JJN, WW, JB, FM and RSL gave final approval of the version to be published. JJN, WW, JB, FM and RSL agree to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved.Funding: The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.Competing interests: WW, FM and RSL are paid employees of the American Board of Internal Medicine.Patient and public involvement: Patients and/or the public were not involved in the design, or conduct, or reporting, or dissemination plans of this research.Provenance and peer review: Not commissioned; externally peer reviewed.Supplemental material: This content has been supplied by the author(s). It has not been vetted by BMJ Publishing Group Limited (BMJ) and may not have been peer-reviewed. Any opinions or recommendations discussed are solely those of the author(s) and are not endorsed by BMJ. BMJ disclaims all liability and responsibility arising from any reliance placed on the content. Where the content includes any translated material, BMJ does not warrant the accuracy and reliability of the translations (including but not limited to local regulations, clinical guidelines, terminology, drug names and drug dosages), and is not responsible for any error and/or omissions arising from translation and adaptation or otherwise.
+
+## [notes]
+Series informationOriginal researchReceived 2021 Jul 17; Accepted 2022 Mar 23; Collection date 2022.

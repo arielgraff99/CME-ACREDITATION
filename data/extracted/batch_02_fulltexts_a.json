@@ -1,0 +1,1001 @@
+[
+  {
+    "study_id": "Norcini_2022_BMJOpen",
+    "citation": {
+      "title": "Associations between initial American Board of Internal Medicine certification and maintenance of certification status of attending physicians and in-hospital mortality of patients with acute myocardial infarction or congestive heart failure: a retrospective cohort study of hospitalisations in Pennsylvania, USA.",
+      "authors": [
+        "Norcini JJ",
+        "Weng W",
+        "Boulet J",
+        "McDonald F",
+        "Lipner RS"
+      ],
+      "year": 2022,
+      "journal_or_outlet": "BMJ open",
+      "doi": "10.1136/bmjopen-2021-055558",
+      "pmid": "35470191",
+      "pmcid": "PMC9058798",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35470191/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation"
+    ],
+    "study_design": {
+      "design_category": "cohort",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "general internal medicine",
+      "country_or_region": "Pennsylvania, USA",
+      "income_group": "HIC",
+      "n_clinicians": 2575,
+      "n_patients_or_encounters": 184115,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "American Board of Internal Medicine (ABIM)",
+      "mandatory_vs_voluntary": "voluntary",
+      "commercial_support_present": "unspecified",
+      "comparator": "MOC lapsed physicians (among initially certified, MOC-eligible general internists) and non-certified general internists (for initial certification analysis)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality for AMI or CHF: MOC completed vs MOC lapsed (main adjusted GEE model)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.804,
+        "ci_lower": 0.697,
+        "ci_upper": 0.926,
+        "p_value": 0.003,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "820 MOC-eligible physicians; 40,468 hospitalisations with MOC maintained vs 13,996 with MOC lapsed; raw mortality 2.6% vs 3.4%; 18.91% relative decrease in mortality. Study period 2012-2017 (admission-to-discharge follow-up). Note minor physician-count discrepancy in source paper: Abstract states 2575 physicians (2238 certified), whereas Methods text states n=2238 certified and n=428 not certified (sum 2666)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality rate reduction per 1,000 patients: MOC completed vs MOC lapsed",
+        "metric_type": "mortality_rate_difference_reduction_per_1000",
+        "effect_estimate": 6.22,
+        "ci_lower": 2.0,
+        "ci_upper": 10.4,
+        "p_value": 0.004,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Verbatim magnitude reported as a mortality rate difference (decrease) of 6.22 per 1000 patients (95% CI 2.0 to 10.4; p=0.004)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality: MOC completed vs MOC lapsed (hospital fixed-effect sensitivity analysis)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.794,
+        "ci_lower": 0.695,
+        "ci_upper": 0.908,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Text reports p<0.01 (not exact p-value). Controls for all time-invariant hospital-level factors."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality: MOC completed vs MOC lapsed (AMI subgroup sensitivity analysis)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.853,
+        "ci_lower": 0.678,
+        "ci_upper": 1.074,
+        "p_value": 0.18,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Not statistically significant; authors note small sample size in AMI-only MOC subgroup."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality: MOC completed vs MOC lapsed (CHF subgroup sensitivity analysis)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.777,
+        "ci_lower": 0.66,
+        "ci_upper": 0.915,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Text reports p<0.01 (not exact p-value)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality for AMI or CHF: initial ABIM certification vs non-certified (main adjusted GEE model)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.835,
+        "ci_lower": 0.756,
+        "ci_upper": 0.922,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Text reports p<0.001 (not exact p-value). 160,236 hospitalisations with initially certified physicians vs 23,879 with never-certified physicians (sum = 184,115; note typo '184 155' in Results line 91 vs '184 115' in Abstract). Raw mortality 2.6% vs 3.4%; 15.87% relative decrease in mortality."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality rate reduction per 1,000 patients: initial ABIM certification vs non-certified",
+        "metric_type": "mortality_rate_difference_reduction_per_1000",
+        "effect_estimate": 5.09,
+        "ci_lower": 2.12,
+        "ci_upper": 8.05,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Text reports p<0.001 (not exact p-value). Verbatim magnitude reported as mortality rate difference (decrease) of 5.09 per 1000 patients."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality: initial ABIM certification vs non-certified (hospital fixed-effect sensitivity analysis)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.826,
+        "ci_lower": 0.754,
+        "ci_upper": 0.905,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Text reports p<0.001 (not exact p-value)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality: initial ABIM certification vs non-certified (AMI subgroup)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.827,
+        "ci_lower": 0.715,
+        "ci_upper": 0.957,
+        "p_value": 0.01,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Separate AMI-only model."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "In-hospital mortality: initial ABIM certification vs non-certified (CHF subgroup)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.842,
+        "ci_lower": 0.747,
+        "ci_upper": 0.95,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Separate CHF-only model; text reports p<0.01."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Funding verbatim: 'The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.' Competing interests verbatim: 'WW, FM and RSL are paid employees of the American Board of Internal Medicine.' (3 of 5 authors are employees of the certifying/MOC body being evaluated; JJN and JB affiliated with FAIMER). Raw data obtained from PHC4, ABIM, ECFMG, and AMA; not publicly available."
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Serious risk of bias (ROBINS-I) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "D1_confounding": "Serious - observational design lacks clinical severity covariates (e.g., LVEF, BNP, PCI/CABG access at patient level) and cannot rule out physician self-selection into MOC; hospital fixed effects mitigate institutional-level confounding only.",
+        "D2_selection_of_participants": "Moderate - excludes subspecialists (n=431), pre-1990 grandfathered certificates, and early-career physicians from MOC analysis; minor discrepancy in abstract (2575 physicians) vs text counts (2238 + 428 = 2666).",
+        "D3_classification_of_interventions": "Low - objective linkage to ABIM certification/MOC records updated year-by-year.",
+        "D4_deviations_from_intended_interventions": "Low - retrospective administrative cohort tracking actual annual certification status.",
+        "D5_missing_data": "Low - mandatory statewide PHC4 discharge reporting; minor missing physician sex (0.5%-1.0%).",
+        "D6_measurement_of_outcomes": "Low - objective in-hospital mortality discharge status.",
+        "D7_selection_of_reported_result": "Moderate - no pre-registered protocol cited; 3/5 authors are paid ABIM employees evaluating ABIM's own certification/MOC program; cannot disentangle educational vs assessment components; minor typo '184 155' vs '184 115'."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_08676",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_08676_PMC9058798.txt",
+      "outcome_quotes": [
+        "The adjusted OR for MOC was 0.804 (95% CI 0.697 to 0.926; p=0.003). Patients cared for by physicians who completed MOC had an 18.91% decrease in mortality compared with those cared for by MOC lapsed physicians (mortality rate difference of 6.22 per 1000 patients; 95% CI 2.0 to 10.4; p=0.004).",
+        "Patients cared for by physicians who completed MOC had an 18.91% decrease in mortality compared with those cared for by MOC lapsed physicians (mortality rate difference of 6.22 per 1000 patients; 95% CI 2.0 to 10.4; p=0.004).",
+        "In the hospital fixed effect sensitivity analysis which incorporates the same patient and physician characteristics and controls for all hospital-level factors, the adjusted OR for MOC was 0.794 (95% CI 0.695 to 0.908; p<0.01) (online supplemental table 3).",
+        "In the sensitivity analysis which models patients with AMI and CHF separately, the adjusted OR for MOC was 0.853 (95% CI 0.678 to 1.074; p=0.18) for the AMI model and 0.777 (95% CI 0.66 to 0.915; p<0.01) for the CHF model (online supplemental table 4).",
+        "In the sensitivity analysis which models patients with AMI and CHF separately, the adjusted OR for MOC was 0.853 (95% CI 0.678 to 1.074; p=0.18) for the AMI model and 0.777 (95% CI 0.66 to 0.915; p<0.01) for the CHF model (online supplemental table 4).",
+        "The adjusted OR for initial certification was 0.835 (95% CI 0.756 to 0.922; p<0.001). Patients cared for by physicians with initial certification had a 15.87% decrease in mortality compared with those cared for by non-certified physicians (mortality rate difference of 5.09 per 1000 patients; 95% CI 2.12 to 8.05; p<0.001).",
+        "Patients cared for by physicians with initial certification had a 15.87% decrease in mortality compared with those cared for by non-certified physicians (mortality rate difference of 5.09 per 1000 patients; 95% CI 2.12 to 8.05; p<0.001).",
+        "In the hospital fixed effect sensitivity analysis which incorporates the same patient and physician characteristics and controls for all hospital-level factors, the adjusted OR for initial certification was 0.826 (95% CI 0.754 to 0.905; p<0.001) (online supplemental table 1).",
+        "In the sensitivity analysis which models patients with AMI and CHF separately, the adjusted OR for initial certification was 0.827 (95% CI 0.715 to 0.957; p=0.01) for the AMI model and 0.842 (95% CI 0.747 to 0.95; p<0.01) for CHF model (online supplemental table 2).",
+        "In the sensitivity analysis which models patients with AMI and CHF separately, the adjusted OR for initial certification was 0.827 (95% CI 0.715 to 0.957; p=0.01) for the AMI model and 0.842 (95% CI 0.747 to 0.95; p<0.01) for CHF model (online supplemental table 2)."
+      ]
+    }
+  },
+  {
+    "study_id": "McMahon_2025_JCME",
+    "citation": {
+      "title": "Accredited Continuing Medical Education Delivers: Evidence of Value, Trust, and Impact Across the Healthcare System.",
+      "authors": [
+        "McMahon GT"
+      ],
+      "year": 2025,
+      "journal_or_outlet": "Journal of CME",
+      "doi": "10.1080/28338073.2025.2584927",
+      "pmid": "41199897",
+      "pmcid": "PMC12587789",
+      "url": "https://europepmc.org/article/PMC/PMC12587789",
+      "source_database": "Europe PMC (OA); OpenAlex; PubMed/MEDLINE"
+    },
+    "source_stream": "grey_literature_accreditor_report",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "financial_or_regulatory_audit",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "health_system_or_accreditor"
+      ],
+      "specialty": null,
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 230000
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "Accreditation Council for Continuing Medical Education (ACCME)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "mixed",
+      "comparator": "None (descriptive accreditor-authored synthesis of 2024 ACCME Data Report, 2025 CPD/CE Workforce Survey, and 2017-2022 Commendation data)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Total reported income of ACCME-accredited CME enterprise (2024, USD billions)",
+        "metric_type": "total_income_usd_billions",
+        "effect_estimate": 3.7,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": 2024,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Secondary summary of 2024 ACCME Data Report [1] (reported as '$3.7 billion in 2024'). Note system scale: 'some 1,550 accredited providers' (Abstract) / 'More than 1,600 accredited organisations' (Conclusion), 'over 230,000 educational activities each year' (over 113,000 IPCE)."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "commercial_industry",
+        "outcome_name": "Advertising and exhibit revenue in ACCME-accredited CME (2024, USD millions)",
+        "metric_type": "advertising_exhibit_revenue_usd_millions",
+        "effect_estimate": 725,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": 2024,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Reported verbatim as 'exceeded $725 million, an 8% increase' [1]. Note also: registration fees accounted for 55% of total income; commercial support declined 5% year over year."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "commercial_industry",
+        "outcome_name": "Proportion of ACCME-accredited activities receiving any industry commercial support (2024)",
+        "metric_type": "percentage",
+        "effect_estimate": 7,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": 2024,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Verbatim: 'Only 7% of all educational activities receive any support from industry'. Share of total dollars from commercial support not stated in this paper."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Registration fees as share of total ACCME-accredited CME income (2024)",
+        "metric_type": "percentage",
+        "effect_estimate": 55,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": 2024,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Secondary summary of 2024 ACCME Data Report [1]."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of ACCME activities measuring patient health outcomes (2024, self-reported)",
+        "metric_type": "percentage",
+        "effect_estimate": 18,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": 2024,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Self-reported by providers in 2024 ACCME Data Report [1]: 95% measured competence, 46% performance, 18% patient health (nearly 44,000 activities), and 8% community/population health (20,000 activities). Measurement claims are not independently audited in this article."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Accreditation with Commendation achievement rate among applicants (2017-2022)",
+        "metric_type": "percentage",
+        "effect_estimate": 40,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "40% of 122 applicants (within 1,053 total accreditation decisions, 2017-2022) [14]. Of commended providers, 62% documented improvements in clinician performance, 48% in healthcare quality, and 31% in patient or community health."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "CPD/CE workforce retention intent (2025 CPD/CE Workforce Survey, n=524 respondents)",
+        "metric_type": "percentage",
+        "effect_estimate": 86,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": 2025,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Preliminary findings of survey conducted by ACCME and collaborating organisations (n=524 respondents; estimated ~6,000 workforce in US) [9]."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "accrediting_body",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "CRITICAL COI DISCREPANCY: Article Disclosure Statement verbatim reads: 'No potential conflict of interest was reported by the author(s).' However, Europe PMC and OpenAlex bibliographic metadata confirm the sole author (Graham T. McMahon) is affiliated with 'Accreditation Council for Continuing Medical Education, Chicago, IL, USA.' — the accrediting body whose revenue, commendation criteria, integrity firewall, and impact the article evaluates and advocates for. No funding statement appears in the full-text file."
+    },
+    "quality_appraisal": {
+      "instrument": "grey_literature_AACODS",
+      "overall_rating": "Low objectivity / High risk of accreditor self-promotion bias (AACODS) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "Authority": "High institutional authority (ACCME sole author citing ACCME Data Report), but zero author independence.",
+        "Accuracy": "Low-moderate - secondary descriptive numbers cited without underlying raw tables, denominators for several percentages, or methods/search strategy; minor internal discrepancy ('1,550 accredited providers' in Abstract vs 'More than 1,600' in Conclusion); secondary clinical citations (e.g., remedial CME OR 0.6 [13]) not independently appraised here.",
+        "Coverage": "Selective - narrative advocacy synthesis highlighting favorable evidence; omits critical independent studies on accreditation burden, cost, or null/negative outcomes.",
+        "Objectivity": "Very low - sole author affiliated with ACCME (unreported in Disclosure Statement, which states 'No potential conflict of interest was reported by the author(s).').",
+        "Date": "Current (2025 publication citing 2024 ACCME Data Report and 2025 Workforce Survey).",
+        "Significance": "High contextual/benchmark value for US accredited CME enterprise scale, revenue mix, and accreditation-body self-reported outcome metrics."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00046",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00046_PMC12587789.txt",
+      "outcome_quotes": [
+        "The 2024 ACCME Data Report describes a system that is both stable and dynamic, with total reported income of $3.7 billion in 2024, reflecting ongoing institutional investment in education that advances clinician performance and patient care.",
+        "While commercial support declined modestly (5% year over year), registration fees accounted for 55% of total income and advertising and exhibit revenue exceeded $725 million, an 8% increase [1].",
+        "Only 7% of all educational activities receive any support from industry, a falling figure that represents increasing separation of accredited CME from the activities of the pharmaceutical industry and device manufacturers.",
+        "While commercial support declined modestly (5% year over year), registration fees accounted for 55% of total income and advertising and exhibit revenue exceeded $725 million, an 8% increase [1].",
+        "In 2024, 95% measured learner competence, 46% measured performance, 18% measured patient health, and 8% measured community or population health [1].",
+        "Between 2017 and 2022, 40% of 122 applicants achieved commendation [14]. Of these, 62% documented improvements in clinician performance, 48% in healthcare quality, and 31% in patient or community health",
+        "Preliminary findings from the 2025 CPD/CE Workforce Survey, conducted by ACCME and collaborating organisations, show that among 524 respondents, they reported net continuing growth in staff and recruitment, that most program leaders have more than 15 years of experience, and 86% plan to remain in the field."
+      ]
+    }
+  },
+  {
+    "study_id": "Vuguziga_2026_DHPS",
+    "citation": {
+      "title": "Regulatory and Accreditation Systems and Their Association With Health Workforce and Healthcare Quality in Low- and Middle-Income Countries: A Systematic Review and Policy Analysis.",
+      "authors": [
+        "Vuguziga T",
+        "Ziraba A"
+      ],
+      "year": 2026,
+      "journal_or_outlet": "Drug, healthcare and patient safety",
+      "doi": "10.2147/dhps.s629712",
+      "pmid": "42893291",
+      "pmcid": "PMC13676289",
+      "url": "https://europepmc.org/article/PMC/PMC13676289",
+      "source_database": "Europe PMC (OA); OpenAlex; PubMed/MEDLINE"
+    },
+    "source_stream": "prior_systematic_review",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "systematic_review_or_meta_analysis",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "health_system_or_accreditor"
+      ],
+      "specialty": null,
+      "country_or_region": "Low- and middle-income countries (LMICs; MENA n=12 incl. 7 Iran, SSA n=6, East/South Asia n=4, Latin America n=1, multi-country n=12)",
+      "income_group": "LMIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 35
+    },
+    "intervention": {
+      "program_type": "mixed",
+      "accrediting_body": "Various national/international LMIC regulatory and accreditation bodies (primarily hospital/facility accreditation)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "Narrative synthesis across 3 evidence streams (21 primary studies, 7 evidence syntheses, 7 policy/programme analyses); no meta-analysis"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "LMIC evidence gap: included sources evaluating licensing exams, relicensing, CPD requirements, or disciplinary systems",
+        "metric_type": "study_count",
+        "effect_estimate": 0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Of 35 included sources (from 1,243 screened records, Jan 2010-Mar 2026): 32 addressed health facility accreditation, 2 addressed medical education accreditation, and 1 addressed individual health professional regulation. Zero evaluated licensing examinations, relicensing or CPD requirements, or disciplinary systems in an LMIC."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Sources reporting institutional structure/process outcomes (governance, documentation, QA)",
+        "metric_type": "study_count",
+        "effect_estimate": 24,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "24 of 35 included sources concentrated on institutional structures/processes (standardized procedures, documentation, internal QA, governance); recurrent barriers included inadequate financing, assessor shortages, fragmented governance, weak enforcement, and documentation burden/decoupling. Supportive/graduated follow-up performed better than enforcement-only mandates."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "Primary LMIC studies evaluating patient outcomes of accreditation/regulation (divergent/mixed)",
+        "metric_type": "study_count",
+        "effect_estimate": 1,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "4 of 35 sources addressed patient outcomes, of which only 1 was a primary LMIC study (controlled ITS in Mexico finding no improvement in effectiveness/efficiency/safety indicators and an association with increased hospital mortality, ref 57); the other 3 were reviews drawing largely on HIC data. The only other primary impact evaluation (Indonesia, ref 54) measured audited hospital performance domains and favored accredited hospitals."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "unfunded",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Funding verbatim: 'The authors received no specific funding for this work.' Reflexivity verbatim: 'The first author is employed by a national health professions regulatory council in an LMIC, and the review includes a source describing that country’s hospital accreditation programme.13' Bibliographic metadata (Europe PMC/OpenAlex) confirm first author Thadee Vuguziga is affiliated with 'Rwanda Medical and Dental Council, Kigali, Rwanda' (plus Kampala International University). Transparently disclosed and mitigated via second independent reviewer (AZ)."
+    },
+    "quality_appraisal": {
+      "instrument": "AMSTAR_2",
+      "overall_rating": "Critically low confidence (AMSTAR 2) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "protocol_and_amendments": "Flawed (critical domain) - no pre-registered protocol reported; eligibility criteria were revised post hoc after peer review to add LMIC rule (excluding 3 HIC studies) and formally define 3 evidence streams.",
+        "search_strategy": "Partially inadequate (critical domain) - English-language only, 4 databases (PubMed, Scopus, Web of Science, Google Scholar); likely missed francophone/lusophone LMIC literature; Google Scholar not fully reproducible.",
+        "study_selection_and_extraction": "Moderate limitation - single reviewer (TV) screened records with AZ screening only a sample; inter-reviewer agreement not quantified; extraction checked by AZ.",
+        "risk_of_bias_appraisal": "Applied design-specific tools (CASP, NOS, QuADS, AMSTAR 2, AACODS), though numeric High/Moderate/Low cell counts are missing/blank in the parsed .txt Table 2 extract.",
+        "synthesis_appropriateness": "Appropriate narrative SWiM synthesis avoiding meta-analysis and double-counting of evidence syntheses; heavy geographic concentration (7/35 Iran, 32/35 facility accreditation)."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00077",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00077_PMC13676289.txt",
+      "outcome_quotes": [
+        "Thirty-two sources concerned accreditation or standards programmes for hospitals and other health facilities. Two addressed accreditation of medical education,23,58 and one addressed regulation of individual health professionals.51 No included source evaluated licensing examinations, relicensing or CPD requirements, or disciplinary systems in an LMIC.",
+        "Evidence was concentrated at the level of institutional processes (24 sources), where accreditation was associated with standardized procedures, documentation, internal quality assurance and governance structures. Few sources measured workforce-level outcomes (n = 3), and associations with clinical quality were mixed: the two primary impact evaluations reported divergent results.",
+        "Of the four addressing patient outcomes, only one was a primary LMIC study;57 the other three were reviews that drew largely on HIC data.17–19"
+      ]
+    }
+  },
+  {
+    "study_id": "Dale_2016_BMCFamPract",
+    "citation": {
+      "title": "The general practitioner workforce crisis in England: a qualitative study of how appraisal and revalidation are contributing to intentions to leave practice.",
+      "authors": [
+        "Dale J",
+        "Potter R",
+        "Owen K",
+        "Leach J"
+      ],
+      "year": 2016,
+      "journal_or_outlet": "BMC family practice",
+      "doi": "10.1186/s12875-016-0489-9",
+      "pmid": "27439982",
+      "pmcid": "PMC4955125",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27439982/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "mixed_methods",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "general practice (primary care)",
+      "country_or_region": "West Midlands, England, UK",
+      "income_group": "HIC",
+      "n_clinicians": 42,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "revalidation",
+      "accrediting_body": "General Medical Council (GMC) / NHS England",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "Descriptive comparison of GPs providing appraisal/revalidation free-text comments (n=42) vs full West Midlands GP workforce survey (n=1,192)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "GPs intending to leave within 5 years citing appraisal/revalidation as 'very important' or 'important' (prior main survey [2] context)",
+        "metric_type": "percentage",
+        "effect_estimate": 28.6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "From main West Midlands GP survey (n=1,192; 488 [41.9%] intending to leave within 5 years) cited in Background/Abstract: 17.9% rated revalidation 'very important' and 10.7% 'important' (combined 28.6%)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Intention to leave/retire within 5 years among GPs commenting on appraisal/revalidation (n=42 subsample)",
+        "metric_type": "percentage",
+        "effect_estimate": 72.2,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "72.2% (26 of 36 responding) vs 41.9% (488 of 1,164 responding) in the full survey. Commenters were older (76.2% vs 46.2% aged >=50 years), more experienced (80.0% vs 48.0% >20 years), more often locums (17.1% vs 4.8%), and 63.3% vs 14.9% rated revalidation 'very important' in leaving."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Perceived bureaucratic burden, low educational validity, distress, and workforce exit push (qualitative themes)",
+        "metric_type": "qualitative_theme",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "42 of 455 free-text respondents (9.2%) commented on appraisal/revalidation (Dec 2014-Jan 2015). Key themes: bureaucratic/time-consuming ('a week's work on it this year'), tick-box exercise with little educational value or patient protection, inflexibility disadvantaging part-time/locum/portfolio GPs, emotional distress/low morale, and 'final straw' pushing early retirement. Zero positive/countering comments."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "mixed",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding verbatim: 'Royal College of General Practitioners Midland Faculty' and 'Health Education West Midlands' (professional college faculty + public NHS health education body). Authors affiliated with Warwick Medical School (JD, RP, KO) and Davenal House Surgery (JL); no GMC/CQC employment reported."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Low-to-moderate quality / High risk of selection bias (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "qualitative_approach": "Appropriate constant-comparison coding by two independent researchers (RP and JD) in NVivo10.",
+        "data_collection_adequacy": "Limited - secondary analysis of unprompted free-text comments from a survey focused on reasons for leaving practice; questionnaire did not specifically ask about positive experiences of appraisal/revalidation.",
+        "findings_derivation": "Adequate - supported by rich verbatim participant quotes across age, gender, and role strata.",
+        "representativeness_and_bias": "High risk of selection/negativity bias - 42 commenters represent only 3.5% of main survey (n=1,192) and 9.2% of free-text respondents (n=455); skewed toward older GPs, locums, and those intending to retire. No objective exit or clinical quality outcomes."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_06065",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_06065_PMC4955125.txt",
+      "outcome_quotes": [
+        "28.6 % of GPs stating an intention to leave general practice within the next 5 years included this as ‘very important’ or ‘important’ to their decision.",
+        "Forty-two participants made comments that related to appraisal and revalidation. Compared to all 1192 participants who completed the main survey, they were older (76.2 % compared to 46.2 % aged 50 years and older), with more years’ general practice experience (80.0 % compared to 48.0 % with >20 years’ experience) and more likely to state an intention to retire within 5 years (72.2 % compared to 41.9 %).",
+        "Revalidation was depicted as a cumbersome tick-box exercise that had little to do with quality of care or protecting patients. There were no comments that countered these negative views."
+      ]
+    }
+  },
+  {
+    "study_id": "Liu_2024_FrontMed",
+    "citation": {
+      "title": "Continuing medical education program completion and influencing factors: a cross-sectional study in Sichuan Province, China.",
+      "authors": [
+        "Liu X",
+        "Ye M"
+      ],
+      "year": 2024,
+      "journal_or_outlet": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2024.1464039",
+      "pmid": "39582974",
+      "pmcid": "PMC11581879",
+      "url": "https://europepmc.org/article/PMC/PMC11581879",
+      "source_database": "Europe PMC (OA); OpenAlex; PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "health_system_or_accreditor"
+      ],
+      "specialty": null,
+      "country_or_region": "Sichuan Province, China",
+      "income_group": "LMIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 3622
+    },
+    "intervention": {
+      "program_type": "mandatory_cme_policy",
+      "accrediting_body": "Chinese National Continuing Medical Education Commission (CCMEC) and Sichuan Provincial Continuing Medical Education Commission (SCMEC)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "Cross-sectional comparison across hospital characteristics (size, level, government medical expenditure input) and program attributes (national vs provincial, discipline, duration); benchmarked against 100% CCMEC completion target"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Overall completion rate of accredited national and provincial CME programs (2015-2017)",
+        "metric_type": "percentage",
+        "effect_estimate": 81.1,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "2,936 of 3,622 accredited CME programs across 180 hospitals completed (686 / 18.9% uncompleted), falling short of CCMEC's 100% completion requirement. Highest descriptive completion rates: specialist hospitals (86.8%), county hospitals (86.4%), 500-1,000 beds (87.2%), national programs (83.5%), pharmacy (86.8%), 1-3 days (83.5%). Lowest: >=2,000 beds (74.7%), 1,500-3,000 million RMB regions (72.1%), >=7 days (59.2%)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Association of regional government medical expenditure input with CME program completion (strongest positive predictor)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 2.922,
+        "ci_lower": 1.642,
+        "ci_upper": 5.198,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Reference: <1,500 million RMB regional government medical expenditure input. Text 3.3 reports three >=3,000 million RMB tiers: OR=2.638, OR=2.922, and OR=1.643 (individual CIs and p-values for Table 3 not reproduced in .txt prose). Authors note underfunded Chinese hospitals rely on industry support despite perceived promotional bias."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Association of longest program duration vs 1-3 days with CME program completion (strongest negative predictor)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.235,
+        "ci_lower": 0.141,
+        "ci_upper": 0.393,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Longer durations showed progressively lower completion odds vs 1-3 days: OR=0.745, OR=0.463, and OR=0.235 (4.255 times lower odds). Reflects resource/staffing burden and physician time constraints under China's 25 credits/year mandate."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Association of provincial vs national program accreditation level with completion",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 0.638,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Provincial programs exhibited lower completion odds than national programs (80.2% vs 83.5%; CIs/p-values from Table 3 not reproduced in .txt prose). Other regression ORs cited in text 3.3 without CIs: 1,000-1,500 beds vs <500 (OR=1.763), >=2,000 beds vs <500 (OR=0.630), nursing vs medicine (OR=1.698)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "unfunded",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding verbatim: 'The author(s) declare that no financial support was received for the research, authorship, and/or publication of this article.' Author affiliations (OpenAlex/Europe PMC): The First People's Hospital of Neijiang and Chongqing Medical University (no direct SCMEC/CCMEC employment listed). Note Methods transparency: broader investigation project ('CME Administrative Condition Investigation in Sichuan Province', 2017) was initiated by the Health and Family Planning Commission of Sichuan Province and led by the Office of SCMEC."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Moderate-to-low quality / Serious limitations due to outdated 2015-2017 data and unvalidated manual coding (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "sampling_and_relevance": "Strong provincial census of hospital-delivered Category I national/provincial CME programs (180 hospitals, 3,622 programs), though excludes non-hospital providers (21.4% of accredited providers).",
+        "measurement_reliability": "Moderate-to-low - manual completion grading by multiple team members with acknowledged inter-rater discrepancies (no kappa/reliability reported).",
+        "data_currency_and_generalizability": "Limited - 2015-2017 data analyzed/published in 2024; single province in China.",
+        "statistical_reporting_and_confounding": "Cross-sectional observational design precludes causality; full Table 3 CIs/p-values absent in parsed .txt extract; no learner, practice, or patient outcomes assessed."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00074",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00074_PMC11581879.txt",
+      "outcome_quotes": [
+        "A total of 180 hospitals and 3,622 CME programs were included. Among the 3,622 CME programs, 2,936 (81.1%) were determined to be completed.",
+        "The binary logistic regression analysis showed that hospital region with different government medical expenditure input had the strongest positive association with the completion of CME programs [OR = 2.922, 95%CI (1.642–5.198)], while the duration time showed the strongest negative association [OR = 0.235, 95%CI (0.141–0.393)].",
+        "The binary logistic regression analysis showed that hospital region with different government medical expenditure input had the strongest positive association with the completion of CME programs [OR = 2.922, 95%CI (1.642–5.198)], while the duration time showed the strongest negative association [OR = 0.235, 95%CI (0.141–0.393)].",
+        "Additionally, provincial programs exhibited a 1.567-fold reduction compared to national programs (OR = 0.638)."
+      ]
+    }
+  },
+  {
+    "study_id": "Gutacker_2019_BMCMed",
+    "citation": {
+      "title": "Does regulation increase the rate at which doctors leave practice? Analysis of routine hospital data in the English NHS following the introduction of medical revalidation.",
+      "authors": [
+        "Gutacker N",
+        "Bloor K",
+        "Bojke C",
+        "Archer J",
+        "Walshe K"
+      ],
+      "year": 2019,
+      "journal_or_outlet": "BMC medicine",
+      "doi": "10.1186/s12916-019-1270-4",
+      "pmid": "30744639",
+      "pmcid": "PMC6371486",
+      "url": "https://europepmc.org/article/PMC/PMC6371486",
+      "source_database": "citation_chased_from_GREY_004_UMbRELLA"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "difference_in_differences",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "hospital consultants (medical, surgical, and other specialties)",
+      "country_or_region": "England, UK",
+      "income_group": "HIC",
+      "n_clinicians": 19334,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "revalidation",
+      "accrediting_body": "General Medical Council (GMC)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "Pre-policy period (prior to December 2012) and positively revalidated state (Cox PH exit models); consultants remaining in NHS practice ('stayers') in DiD 30-day mortality models"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Hazard of ceasing NHS clinical practice: awaiting first revalidation recommendation vs pre-policy",
+        "metric_type": "hazard_ratio",
+        "effect_estimate": 2.33,
+        "ci_lower": 2.12,
+        "ci_upper": 2.57,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "19,334 consultants followed from April 2009 to December 2015 (44.4 million days; median follow-up 2465 days, ~6.7 years; mean 2298 days, ~6.3 years); 3,452 (17.9%) ceased clinical activity. Contextual background citation [20]: GMC relinquishments rose from 7,994 (Nov 2009-Dec 2012) to 33,148 (Dec 2012-Jul 2016, +256%); survey [17] mean 26.4 h preparing/attending appraisal."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Hazard of ceasing NHS clinical practice: after deferral or non-engagement recommendation vs pre-policy",
+        "metric_type": "hazard_ratio",
+        "effect_estimate": 3.51,
+        "ci_lower": 2.71,
+        "ci_upper": 4.55,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Significantly higher than awaiting first revalidation (χ2(1) = 10.19; p = 0.001). 1,816 consultants received deferral/non-engagement (median deferral 147 days, IQR 113-273); 3.9% of leavers vs 1.6% of stayers had deferral as last status (p < 0.001)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Hazard of ceasing NHS clinical practice: after positive revalidation recommendation vs pre-policy",
+        "metric_type": "hazard_ratio",
+        "effect_estimate": 1.85,
+        "ci_lower": 1.65,
+        "ci_upper": 2.06,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Significantly lower than awaiting first revalidation (χ2(1) = 24.36; p < 0.001), interpreted by authors as absorbing contemporaneous external shocks (e.g., NHS reorganisation, pension cap reductions)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Hazard of ceasing NHS clinical practice: non-UK trained vs UK-trained consultants",
+        "metric_type": "hazard_ratio",
+        "effect_estimate": 1.29,
+        "ci_lower": 1.16,
+        "ci_upper": 1.43,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Independent covariate association indicating differential exit risk for internationally trained consultants. Surgical vs medical specialties: HR 1.76 (95% CI 1.34 to 2.32)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L6_patient_health",
+        "economic_perspective": "patient",
+        "outcome_name": "Case-mix-adjusted 30-day patient mortality gap (DiD: leavers vs stayers, pre- vs post-revalidation)",
+        "metric_type": "difference_in_differences_mortality",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Numeric Table 5 DiD cells not reproduced in parsed .txt extract. Only elective surgical admissions showed nominal significance pre-correction (p = 0.048); after Bonferroni correction (critical value 0.05/4 = 0.0125), NO statistically significant differences in 30-day mortality existed between leavers and stayers. Thus, revalidation did not selectively remove lower-performing consultants as measured by 30-day mortality."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "public_academic_independent",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding verbatim: 'commissioned and funded by the Department of Health Policy Research Programme (PR-R9-0114-11002 Evaluating the development of medical revalidation in England and its impact on organisational performance and medical practice).' Competing interests verbatim: 'JA and KW have received research grant funding from the General Medical Council for a related research project. JA is a practising NHS consultant subject to revalidation.' All 5 authors hold university affiliations (York, Leeds, Plymouth, Manchester), not employed by GMC."
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Moderate risk of bias (ROBINS-I) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "D1_confounding": "Moderate - contemporaneous 2012 Health and Social Care Act NHS reforms and UK pension savings cap reductions likely elevated baseline exits; authors mitigate via difference between 'awaiting revalidation' (HR 2.33) and 'positive recommendation' (HR 1.85), and DiD for mortality.",
+        "D2_selection_of_participants": "Moderate - excluded 4,392 unlinked HES consultant codes and 5,661 low-volume (<52 FCEs) consultants; restricted to English NHS hospital consultants (not GPs, trainees, or private sector).",
+        "D3_classification_of_interventions": "Moderate - scheduled revalidation dates were unobserved for doctors leaving before their meeting or scheduled past the end of follow-up.",
+        "D4_deviations_from_intended_interventions": "Low - time-varying revalidation status modelled rigorously.",
+        "D5_missing_data": "Low - national HES/GMC/ONS linkage with Feb 2017 ESR check to avoid misclassifying prolonged leave as exit.",
+        "D6_measurement_of_outcomes": "Moderate - exit defined as ceasing NHS FCE leadership (may still work in team roles, private sector, non-clinical, or outside England); 30-day mortality is an imperfect quality measure with administrative-only risk adjustment.",
+        "D7_selection_of_reported_result": "Low - multiple-comparison Bonferroni correction applied; extensive sensitivity analyses (first-year follow-up, HES-only, parametric survival, first-consultant mortality attribution); transparent COI disclosure."
+      }
+    },
+    "_provenance": {
+      "record_id": "CH_UMBR_1",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/CH_UMBR_1_PMC6371486.txt",
+      "outcome_quotes": [
+        "Consultants awaiting their first revalidation recommendation were at higher risk of exit than before they became subject to revalidation (HR 2.33; 95% CI 2.12 to 2.57), and the hazard further increased after a recommendation to defer or a report of non-engagement (HR 3.51; 95% CI 2.71 to 4.55) (χ2(1) = 10.19; p = 0.001).",
+        "Consultants awaiting their first revalidation recommendation were at higher risk of exit than before they became subject to revalidation (HR 2.33; 95% CI 2.12 to 2.57), and the hazard further increased after a recommendation to defer or a report of non-engagement (HR 3.51; 95% CI 2.71 to 4.55) (χ2(1) = 10.19; p = 0.001).",
+        "A positive recommendation was also associated with an increased risk of exit compared with pre-policy levels (HR 1.85; 95% CI 1.65 to 2.06) but the hazard was statistically significantly lower than while awaiting the first revalidation meeting (χ2(1) = 24.36; p < 0.001).",
+        "and was also higher for non-UK trained doctors compared with those who trained in UK medical schools (HR 1.29; 95% CI 1.16 to 1.43). Consultants working in surgical specialties were at higher risk of exit than those working in medical specialties (HR 1.76; 95% CI 1.34 to 2.32).",
+        "However, improvements were generally small and only the DID estimate for the group of elective admissions in surgical specialities was statistically significant (p = 0.048). None of the differences remain statistically significant once we apply a Bonferroni correction to counteract the problem of multiple comparisons (which results in a critical value of 0.05/4 = 0.0125)."
+      ]
+    }
+  }
+]

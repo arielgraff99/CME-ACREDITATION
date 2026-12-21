@@ -1,0 +1,16 @@
+[
+  {
+    "record_id": "REC_04420",
+    "title": "Uptake and effectiveness of online diabetes continuing education: The perspectives of Thai general practitioner trainees.",
+    "authors": [
+      "Isaraporn Thepwongsa",
+      "Radhakrishnan Muthukumar",
+      "Poompong Sripa",
+      "Leon Piterman"
+    ],
+    "year": 2023,
+    "doi": "10.1016/j.heliyon.2023.e13355",
+    "ft_code": "FT5_SURROGATE_ONLY_L1_L4",
+    "reason": "Evaluates a single voluntary online Type 2 diabetes CME course in Thailand (where CME is not yet mandatory). Reports only surrogate Moore's Levels 1–4 outcomes: participation/uptake (112/279 [40.1%] participated; 37 [13.3%] enrolled; 20 [7.2%] completed), learning experience/satisfaction (L1–L2), pre/post knowledge scores (L3: 16.50 to 18.18, 95% CI −3.93 to 0.59, P = 0.14), and self-reported confidence (L4: insulin treatment 2.10 to 2.35, 95% CI −0.51 to 0.00, P = 0.05; 5 other items NS), plus preferred delivery formats if CME were mandatory. Explicitly states 'Their actual practice was not examined in this study.' Contains no Tier 1 accredited-vs.-non-accredited comparison and no Domain 1 (L5–L7), Domain 2 (HCRU/cost), Domain 3 (actual governance/compliance burden), or Domain 4 (monetary/commercial) data. Note: baseline/pre-post cohort were final-year GP trainees, but 6-month follow-up (n=63) included practicing GPs post-graduation, so not strictly FT3_WRONG_POPULATION (exclusively GME/UME)."
+  }
+]

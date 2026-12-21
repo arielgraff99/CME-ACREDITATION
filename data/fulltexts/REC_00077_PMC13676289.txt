@@ -1,0 +1,246 @@
+# Regulatory and Accreditation Systems and Their Association With Health Workforce and Healthcare Quality in Low- and Middle-Income Countries: A Systematic Review and Policy Analysis
+
+## Abstract
+PurposeTo synthesize evidence on the association between regulatory and accreditation systems and health workforce and healthcare quality in low- and middle-income countries (LMICs), and to analyze the policy factors that shape their implementation.MethodsA systematic review reported according to PRISMA 2020. PubMed, Scopus, Web of Science and Google Scholar were searched for English-language literature published between January 2010 and March 2026. Eligible sources examined regulatory or accreditation mechanisms in at least one LMIC and were analyzed as three separate evidence streams: primary empirical studies, evidence syntheses, and policy or programme analyses. Quality was appraised with design-specific tools (CASP, Newcastle-Ottawa Scale, QuADS, AMSTAR 2 and AACODS). Evidence was synthesized narratively using thematic synthesis, and a literature-based policy analysis applied Walt and Gilson’s Policy Triangle. Responsive Regulation Theory and Institutional Theory were used as interpretive lenses.ResultsOf 1,243 records, 35 sources met the inclusion criteria (21 primary studies, 7 evidence syntheses and 7 policy or programme analyses). Sources came from the Middle East and North Africa (n = 12, of which 7 were from Iran), sub-Saharan Africa (n = 6), East and South Asia (n = 4) and Latin America (n = 1), with 12 multi-country sources. Thirty-two sources concerned accreditation of health facilities; only two addressed medical education accreditation and one addressed regulation of individual health professionals. Evidence was concentrated at the level of institutional processes (24 sources), where accreditation was associated with standardized procedures, documentation, internal quality assurance and governance structures. Few sources measured workforce-level outcomes (n = 3), and associations with clinical quality were mixed: the two primary impact evaluations reported divergent results. Recurrent barriers included inadequate financing, assessor shortages, fragmented governance, weak enforcement and documentation burden.ConclusionThe available evidence suggests that regulatory and accreditation systems in LMICs are associated with improvements in institutional quality processes, particularly when supportive follow-up accompanies graduated requirements. Evidence that they improve health workforce competence or patient outcomes remains limited. Controlled evaluations of licensing, continuing professional development and education accreditation in LMICs are needed.
+
+
+## Introduction
+
+Regulatory and accreditation systems are widely used to protect the public and to promote quality, safety and accountability in health care.1–3 In low- and middle-income countries (LMICs), where health systems face workforce shortages, rapid expansion of training institutions, variable training standards, resource constraints and governance weaknesses, these systems carry particular policy expectations.4,5
+
+Three units of analysis are frequently conflated in this literature and are distinguished throughout this review. Regulation of individual health professionals, through registration, licensing, relicensing, continuing professional development (CPD) and disciplinary processes, acts directly on the health worker. Accreditation of education programmes acts on the institutions that produce health workers. Accreditation and inspection of health facilities act on the organizations in which health workers practise.1,6 For the purposes of this review, health workforce quality refers to the competence, performance and professional conduct of health workers and the quality of the training that prepares them.7–9 It is related to, but distinct from, institutional quality processes, the quality of clinical services and patient outcomes.
+
+Implementation of these systems in many LMICs faces well-documented obstacles, including weak institutional capacity, fragmented governance, financial constraints and limited enforcement authority.10–12 Programme reports suggest that accreditation is more often associated with quality improvement when it is accompanied by leadership commitment, monitoring, feedback and a focus on continuous improvement rather than one-time compliance checks.13–15
+
+
+## Existing Reviews and the Gap Addressed
+
+Several reviews have examined parts of this field. Reviews of hospital accreditation have assessed its association with healthcare quality, generally finding more consistent associations with organizational processes than with patient outcomes, and have drawn predominantly on studies from high-income countries (HICs).16–20 Tabrizi and colleagues reviewed accreditation of primary health care centres.21 Two reviews focused specifically on LMICs, examining how hospital accreditation programmes were developed and what factors influenced their establishment and sustainability, but did not assess effects on health workers or consider regulation of individuals.11,22 Girotto and colleagues mapped the impacts of undergraduate medical school accreditation globally.23 Most recently, an integrative review of health practitioner regulation found that the literature was dominated by descriptive studies from high-income Anglophone countries and identified major knowledge gaps on the outcomes of CPD, national licensing examinations and accreditation of education programmes.6 A multi-country comparison documented wide variation in regulations governing medical training and licensing but did not assess outcomes.24
+
+No review we identified has (i) examined regulation of individual professionals, accreditation of education programmes and accreditation of facilities together within LMIC settings; (ii) located the available evidence along an explicit pathway from regulatory intervention to workforce and patient outcomes; or (iii) applied a formal policy-analysis framework to explain differences in implementation across countries and actors. This review addresses these three gaps.
+
+
+## Conceptual Model and Theoretical Lenses
+
+Figure 1 presents the conceptual model that guided the review. It hypothesizes that regulatory and accreditation mechanisms act first on institutional structures and processes (for example, adoption of standards, documentation and quality assurance units), which may in turn influence the competence and performance of health workers, clinical practice and service quality, and ultimately patient outcomes. Each link in this chain is treated as a hypothesis rather than an established relationship, and the model was used to classify the level at which each included source reported outcomes.Figure 1Conceptual model of the hypothesized pathway from regulatory and accreditation mechanisms to health workforce, clinical practice and patient outcomes, with the number of included sources reporting findings at each level. Arrows indicate proposed, not demonstrated, directions of influence. Responsive Regulation Theory and Institutional Theory were used as interpretive lenses for mechanisms, and the Policy Triangle domains as moderating conditions. Sources could report findings at more than one level.A flowchart of the hypothesized pathway from regulatory mechanisms to patient outcomes, showing evidence levels.The flowchart outlines a proposed influence pathway starting with ′Regulatory and accreditation mechanisms′ like facility and education programme accreditation, licensing, CPD, inspection and discipline. This leads to ′Institutional and process changes′ such as standards adoption, documentation, QA units, self-assessment and governance, supported by evidence from 24 of 35 sources. Next, ′Health workforce outcomes′ include training quality, competence, performance and conduct, with minimal evidence from 3 of 35 sources. This links to ′Clinical practice and service quality′ involving guideline adherence, service indicators and safety practices, with mixed evidence from 10 of 35 sources. Finally, ′Patient outcomes′ cover adverse events, mortality, morbidity and experience, with limited evidence from 4 of 35 sources. Mechanisms are viewed through Responsive Regulation and Institutional Theory, moderated by context, actors, process and content.
+
+Conceptual model of the hypothesized pathway from regulatory and accreditation mechanisms to health workforce, clinical practice and patient outcomes, with the number of included sources reporting findings at each level. Arrows indicate proposed, not demonstrated, directions of influence. Responsive Regulation Theory and Institutional Theory were used as interpretive lenses for mechanisms, and the Policy Triangle domains as moderating conditions. Sources could report findings at more than one level.
+
+Two theories were used as interpretive lenses. Responsive Regulation Theory proposes that regulators achieve compliance most effectively by combining supportive and persuasive strategies with the capacity to escalate to enforcement when needed.25,26 Institutional Theory explains how organizations adopt structures in response to coercive (legal or financial), mimetic (imitation of recognized models) and normative (professional) pressures, and warns that such adoption can become decoupled from actual practice, producing symbolic compliance.27 Both lenses have been applied to accreditation in high-income settings.28,29 Their operationalization in this review is described in the Methods.
+
+The aim of this review was to synthesize evidence on the association between regulatory and accreditation systems and health workforce and healthcare quality in LMICs. The objectives were to: (1) map the available evidence by mechanism, setting and outcome level; (2) synthesize reported associations with medical education, clinical practice, governance and implementation; and (3) analyze the context, actors, processes and content that shape implementation, distinguishing evidence-informed recommendations from the authors’ policy proposals.
+
+
+## Methods
+
+
+## Study Design and Reporting
+
+This systematic review is reported in accordance with the PRISMA 2020 statement,30 and the narrative synthesis is reported following the Synthesis Without Meta-analysis (SWiM) guideline.31 Because the review synthesized published literature, ethical approval was not required.
+
+The policy analysis component was a literature-based (document) policy analysis. Its analytic corpus consisted of the included sources; primary policy documents such as legislation or national standards manuals were not collected independently. The analysis applied Walt and Gilson’s Policy Triangle, which examines the context, actors, processes and content of policy.32,33 The procedure is described in the section on policy analysis below.
+
+
+## Review Questions
+
+The primary question was: in LMICs, how are regulatory and accreditation systems associated with the quality of medical education, the competence and performance of health workers, clinical practice and patient safety? Secondary questions were: at which level of the conceptual model is evidence available; what factors facilitate or hinder implementation; and how do context, actors, processes and content shape implementation?
+
+
+## Eligibility Criteria
+
+Eligibility criteria are presented in Table 1. In response to peer review, the criteria were revised to describe accurately the evidence base actually included. The original manuscript stated that only primary empirical studies were eligible, although evidence syntheses and policy or programme analyses had been included. These source types were retained deliberately, because much of the knowledge on regulatory implementation in LMICs is reported in programme reports and policy analyses rather than in primary research, but they are now defined as separate evidence streams, appraised with appropriate tools and synthesized separately. The three streams were: (A) primary empirical studies using quantitative, qualitative, mixed-methods, Delphi or instrument-development designs; (B) evidence syntheses (systematic, scoping, umbrella and literature reviews); and (C) policy, programme and conceptual analyses that reported documented programme experience or data. Editorials, commentaries and opinion pieces without documented programme data were excluded. Table 1Eligibility CriteriaCriterionInclusionExclusionSettingAt least one country classified by the World Bank as low-, lower-middle- or upper-middle-income at the time of the study. Multi-country or comparative sources included only if LMIC data were reported separately or LMIC and HIC settings were explicitly compared; only LMIC-related findings extractedSources conducted exclusively in high-income settingsPopulationHealth professionals and trainees, health professions education institutions, health facilities, regulatory bodies and accreditation agenciesNon-health sectorsIntervention or mechanismRegulation of individual professionals (registration, licensing, relicensing, CPD, discipline); accreditation of education programmes; accreditation, inspection or external quality assurance of health facilitiesInternal quality improvement without an external regulatory or accreditation component; unrelated interventionsOutcomesInstitutional or process outcomes; health workforce outcomes (training quality, competence, performance, conduct); clinical practice or service quality; patient outcomes or safety; implementation barriers and facilitatorsOutcomes unrelated to healthcare quality, safety or the workforceEvidence typeStream A: primary empirical studies (quantitative, qualitative, mixed-methods, Delphi, instrument development). Stream B: evidence syntheses (systematic, scoping, umbrella, literature reviews). Stream C: policy, programme and conceptual analyses reporting documented programme experience or dataEditorials, commentaries and opinion pieces without documented programme dataPublication dateJanuary 2010 to March 2026Before 2010LanguageEnglishOther languagesAbbreviations: CPD, continuing professional development; HIC, high-income country; LMIC, low- and middle-income country.
+
+
+[TABLE Table 1: Eligibility Criteria]
+
+Eligibility Criteria
+
+Abbreviations: CPD, continuing professional development; HIC, high-income country; LMIC, low- and middle-income country.
+
+An explicit setting criterion was added. Eligible sources had to report data from at least one country classified by the World Bank as low-, lower-middle- or upper-middle-income at the time of the study.34 Multi-country and comparative sources were eligible only if they reported LMIC data separately or explicitly compared LMIC with HIC settings, and only LMIC-related findings were extracted from them. Sources conducted exclusively in HIC settings were excluded. Applying this rule at revision led to the exclusion of three studies that had been included in the original submission and were conducted in Canada, Portugal and Hong Kong SAR, China, respectively28,29,35 (Supplementary Table S1). Four comparative sources that included LMIC settings alongside HIC comparators were retained under the decision rule.2,36–38
+
+
+## Search Strategy
+
+PubMed, Scopus, Web of Science and Google Scholar were searched for literature published from January 2010 to March 2026. The search combined terms for regulatory and accreditation mechanisms with terms for healthcare quality, patient safety, medical education and LMIC settings. The PubMed strategy was: (“medical regulation” OR “health professional regulation” OR accreditation OR licensing OR inspection OR “quality assurance”) AND (“quality of care” OR “patient safety” OR “medical education” OR “professional competence” OR “clinical practice”) AND (“low- and middle-income countries” OR LMICs OR Africa OR “developing countries”). Strategies for all databases, including the number of Google Scholar records screened, are provided in Supplementary Table S2. Google Scholar was also used to identify grey literature such as programme evaluation reports.
+
+
+## Study Selection
+
+Records were de-duplicated and titles and abstracts were screened against the eligibility criteria, followed by full-text assessment of potentially eligible reports. Reasons for full-text exclusion were recorded and are reported in Figure 2. Screening was performed by TV. AZ independently screened a sample of records at the title/abstract and full-text stages, and disagreements were resolved by discussion.Figure 2PRISMA 2020 flow diagram of source identification, screening and inclusion. Three studies included in the original submission were excluded at revision because they were conducted exclusively in high-income settings.A flowchart of study identification, screening and inclusion process via databases and registers.The flowchart outlines the process of identifying studies through databases and registers. It begins with the identification phase, where records are identified from databases such as PubMed, Scopus, Web of Science and Google Scholar, totaling 1,243 records from January 2010 to March 2026. Duplicate records removed before screening amount to 193. In the screening phase, 1,050 records are screened by title and abstract, with 938 records excluded. Reports sought for retrieval number 112, with none not retrieved. Reports assessed for eligibility also total 112, with 77 excluded for reasons such as setting exclusively high-income, lack of regulatory focus, outcomes outside review scope, opinion without data and other reasons. The inclusion phase results in 35 sources included in the review, comprising 21 primary empirical studies, 7 evidence syntheses and 7 policy or program analyses. Three studies were excluded at revision when the LMIC setting rule was applied.
+
+PRISMA 2020 flow diagram of source identification, screening and inclusion. Three studies included in the original submission were excluded at revision because they were conducted exclusively in high-income settings.
+
+
+## Data Extraction
+
+A standardized form was used to extract author, year, country, World Bank income group, evidence stream, study design, regulatory or accreditation mechanism, sample or data source, outcome measures and effect estimates where reported, principal findings, direction of association, and limitations. Each source was also coded for: the level of the conceptual model at which outcomes were reported (institutional or process, health workforce, clinical practice or service quality, patient outcomes, or implementation context only); the four Policy Triangle domains; and the theory-derived codes described below. Extraction was performed by TV and checked by AZ for all sources. Study-level data are presented in Supplementary Table S3.
+
+
+## Quality Appraisal
+
+Each source was appraised with a tool appropriate to its design. Qualitative studies were appraised with the Critical Appraisal Skills Programme (CASP) qualitative checklist;39 observational studies with the Newcastle-Ottawa Scale (NOS), using the adaptation for cross-sectional studies where applicable;40 Delphi, instrument-development and implementation studies with the Quality Assessment with Diverse Studies (QuADS) tool;41 evidence syntheses with AMSTAR 2;42 and policy, programme and conceptual analyses with the AACODS checklist for grey and policy literature.43 For mixed-methods studies, each component was appraised separately and the lower rating was assigned. To allow a single summary, scores were converted to three categories using prespecified thresholds, which are given in the footnote to Table 2. Quality ratings were not used to exclude sources; they informed the weight given to findings in the synthesis. Table 2Methodological Quality of Included Sources by Evidence StreamEvidence⋅StreamAppraisal⋅ToolnHighModerateLowA.⋅Primary⋅empirical⋅studiesCASP⋅qualitative⋅checklist396[⋅][⋅][⋅]Newcastle-Ottawa⋅Scale4010[⋅][⋅][⋅]QuADS415[⋅][⋅][⋅]B.⋅Evidence⋅synthesesAMSTAR⋅2427[⋅][⋅][⋅]C.⋅Policy,⋅programme⋅and⋅conceptual⋅analysesAACODS437[⋅][⋅][⋅]Total35[⋅][⋅][⋅]Notes: Scores were converted to a single quality category as follows. CASP (10 items): high, 8–10 criteria met; moderate, 6–7; low, ≤5. Newcastle-Ottawa Scale (maximum 9 stars; 10 for the cross-sectional adaptation): high, ≥7; moderate, 5–6; low, ≤4. QuADS (13 items scored 0–3; maximum 39): high, ≥70% of the maximum score; moderate, 50–69%; low, <50%. AMSTAR 2: high or moderate overall confidence rated high or moderate, respectively; low or critically low confidence rated low. AACODS (6 criteria): high, 5–6 criteria met; moderate, 3–4; low, ≤2. For mixed-methods studies, the lower of the component ratings was assigned. Quality ratings informed interpretation but were not used to exclude sources. Study-level ratings are given in Supplementary Table S3.Abbreviations: AACODS, Authority, Accuracy, Coverage, Objectivity, Date, Significance; AMSTAR 2, A MeaSurement Tool to Assess systematic Reviews 2; CASP, Critical Appraisal Skills Programme; QuADS, Quality Assessment with Diverse Studies.
+
+
+[TABLE Table 2: Methodological Quality of Included Sources by Evidence Stream]
+
+Methodological Quality of Included Sources by Evidence Stream
+
+Notes: Scores were converted to a single quality category as follows. CASP (10 items): high, 8–10 criteria met; moderate, 6–7; low, ≤5. Newcastle-Ottawa Scale (maximum 9 stars; 10 for the cross-sectional adaptation): high, ≥7; moderate, 5–6; low, ≤4. QuADS (13 items scored 0–3; maximum 39): high, ≥70% of the maximum score; moderate, 50–69%; low, <50%. AMSTAR 2: high or moderate overall confidence rated high or moderate, respectively; low or critically low confidence rated low. AACODS (6 criteria): high, 5–6 criteria met; moderate, 3–4; low, ≤2. For mixed-methods studies, the lower of the component ratings was assigned. Quality ratings informed interpretation but were not used to exclude sources. Study-level ratings are given in Supplementary Table S3.
+
+Abbreviations: AACODS, Authority, Accuracy, Coverage, Objectivity, Date, Significance; AMSTAR 2, A MeaSurement Tool to Assess systematic Reviews 2; CASP, Critical Appraisal Skills Programme; QuADS, Quality Assessment with Diverse Studies.
+
+
+## Data Synthesis
+
+Meta-analysis was not appropriate because of heterogeneity in designs, interventions, settings and outcome measures. A narrative thematic synthesis was undertaken in four steps.31,44,45 First, findings were coded inductively and grouped into descriptive themes, yielding four analytical themes. Second, each finding was tagged with the outcome level of the conceptual model and the direction of the reported association (positive, mixed, null or negative); vote counting of statistical significance was not used. Third, a deductive second-stage coding applied sensitizing codes derived from the two theories. Responsive Regulation Theory codes classified the dominant regulatory strategy as supportive (feedback, technical support, benchmarking, stepwise levels), enforcement-based (mandates, sanctions, payment conditions) or mixed. Institutional Theory codes classified the dominant pressure as coercive, mimetic or normative, and flagged reports of decoupling, defined as adoption of documentation or structures without reported change in practice. The theories were used as interpretive lenses to explain patterns across sources, not as hypotheses to be tested. Fourth, the three evidence streams were synthesized separately and then integrated; to avoid double counting, findings of evidence syntheses were reported separately and were not treated as independent confirmation of primary studies. Causal language was avoided, and conclusions were calibrated to the study designs contributing to each finding.
+
+
+## Policy Analysis
+
+Content from each included source was coded to the four Policy Triangle domains using a matrix organized by country or programme (Supplementary Table S4). Context captured health system, financing, legal and governance conditions; actors captured the organizations involved and their roles; process captured how standards were developed, implemented, monitored and enforced; and content captured the nature of standards, licensing criteria and incentives. Patterns within each domain were then compared across countries, and interactions between domains were examined. The analysis is limited to what the included sources reported.
+
+
+## Reflexivity
+
+The first author is employed by a national health professions regulatory council in an LMIC, and the review includes a source describing that country’s hospital accreditation programme.13 To limit the influence of this position, all sources were coded with the same extraction and appraisal procedures, reported challenges were extracted alongside reported achievements, and the second author, who holds no regulatory appointment, critically reviewed the synthesis and its interpretation.
+
+
+## Results
+
+
+## Study Selection
+
+The database searches identified 1,243 records. After removal of 193 duplicates, 1,050 records were screened by title and abstract, of which 938 were excluded. Of 112 full-text reports assessed, 77 were excluded, including the three HIC-only studies excluded at revision. Thirty-five sources were included (Figure 2).
+
+
+## Characteristics of Included Sources
+
+The 35 sources comprised 21 primary empirical studies, 7 evidence syntheses and 7 policy or programme analyses (Supplementary Table S3). Primary studies used cross-sectional, qualitative, longitudinal, impact-evaluation, Delphi, instrument-development and case-study designs. Twelve sources came from the Middle East and North Africa, including seven from Iran;10,12,46–50 six from sub-Saharan Africa;13–15,51–53 three from East Asia, all from Indonesia;37,54,55 one from South Asia;56 and one from Latin America.57 Twelve were multi-country or international. Few sources reported data from low-income countries.
+
+The mechanisms studied were strongly skewed. Thirty-two sources concerned accreditation or standards programmes for hospitals and other health facilities. Two addressed accreditation of medical education,23,58 and one addressed regulation of individual health professionals.51 No included source evaluated licensing examinations, relicensing or CPD requirements, or disciplinary systems in an LMIC.
+
+Mapped against the conceptual model, 24 sources reported findings at the level of institutional structures and processes, 3 at the level of the health workforce,23,51,55 10 at the level of clinical practice or service quality, and 4 at the level of patient outcomes. Of the four addressing patient outcomes, only one was a primary LMIC study;57 the other three were reviews that drew largely on HIC data.17–19 Twelve sources reported on implementation context, four of them exclusively. Figure 1 summarizes this distribution.
+
+The distribution of sources by quality category and evidence stream is shown in Table 2.
+
+
+## Thematic Findings
+
+
+## Theme 1: Medical Education and Training Quality
+
+Direct evidence on education accreditation in LMICs was limited. A global scoping review of undergraduate medical school accreditation, covering 31 studies from 14 countries, reported that accreditation processes were associated with curricular and governance changes, continuous quality improvement activities and, in some studies, student performance; three studies reported negative aspects such as workload.23 An analysis of global accreditation data documented expansion of medical education accreditation systems alongside persisting gaps in coverage.58 In Iran, a qualitative study proposed an accreditation model for teaching hospitals that integrates educational functions with service standards.49 At the workforce level, a single-hospital observational study in Indonesia reported improved nurse performance after accreditation.55 International frameworks set normative expectations for accreditation to strengthen competency-based and socially accountable education,7,8,59 but no included primary study measured graduate competence in relation to education accreditation.
+
+
+## Theme 2: Clinical Practice and Patient Safety
+
+Findings on clinical practice were mixed. In Kenya, compliance with professional regulation among private providers was associated with higher reported service quality in a cross-sectional study.51 Facilities in the SafeCare programme, which combines stepwise standards with benchmarking and improvement support, improved standards-compliance scores over successive assessments,14 and a longitudinal study in rural Kenya reported improved quality-of-care scores when measurement was coupled with feedback.15 Neither study included a comparison group. The two primary impact evaluations reached divergent conclusions: in Indonesia, accredited hospitals scored higher across audited performance domains than non-accredited hospitals,54 whereas in Mexico a controlled interrupted time-series analysis found no improvement in effectiveness, efficiency or safety indicators and an association with increased hospital mortality.57
+
+Evidence syntheses, which drew largely on HIC studies, reported generally positive associations between accreditation and quality processes, with weaker and less consistent evidence for patient outcomes;17–20 a review of primary care accreditation reported associations with improved centre performance.21 Taken together, the evidence suggests that accreditation is more consistently associated with process indicators than with patient outcomes, and that effects vary by programme design and context.
+
+
+## Theme 3: Institutional Governance
+
+Accreditation was frequently associated with the development of governance structures, documentation, internal quality assurance and self-assessment routines. In Rwanda, a three-level stepwise pathway overseen by a steering committee and linked to performance-based financing was introduced, although staff turnover and financing were reported as challenges.13 In Liberia, early stakeholder engagement, public recognition of facilities and information technology-supported assessments facilitated introduction of a national programme.52 In Morocco, preparation for accreditation was associated with organizational change and staff motivation.60 Comparative case studies from Egypt, Jordan and Lebanon linked stepwise implementation and legislative backing to programme sustainability.61 Iranian studies developed and validated national standards and accreditation models,46–48 and conceptual work noted that accreditation standards emphasize structures and processes more than outcomes.62 International surveys found that accreditation organizations in LMICs differed from those in HICs in governance, funding and resourcing.2,36
+
+
+## Theme 4: Implementation Challenges
+
+Implementation challenges were reported consistently across regions: inadequate financing, shortages of trained assessors, fragmented governance, limited legal authority, stakeholder resistance and weak follow-up.10–12,50,63 Iranian sources described large numbers of ambiguous standards, an emphasis on documentation and a rapid mandatory roll-out that did not achieve expected results.10,12,46,50 In East Africa, programmes were run by insurers or funded by donors, with unclear links to reimbursement and limited national ownership.53 An earlier Indonesian programme faced assessment barriers with low coverage and compliance,37 and in Pakistan local perceptions of cost and relevance shaped uptake of international accreditation.56 Resource constraints and staff turnover were also reported in Botswana and Jordan.38
+
+
+## Theory-Informed Patterns
+
+Applying the theoretical codes revealed two contrasting patterns, which should be read as associations across heterogeneous settings rather than as causal comparisons. Programmes coded as supportive or mixed, which combined graduated requirements with feedback, technical support or stepwise levels, generally reported improvements in standards compliance or quality scores.13–15,61 Programmes coded as predominantly enforcement-based, relying on mandates or financing conditions with limited support, more often reported documentation-driven compliance consistent with decoupling, or no measurable improvement.10,12,50,57 Coercive financial incentives through payers were associated with higher participation in accreditation,53,54,64 but participation alone was not a reliable indicator of quality improvement.57 Mimetic transfer of HIC or international models was common and was associated with contextual mismatch when not adapted locally.11,56,61 These contrasts are confounded by differences in country resources, programme maturity and study design.
+
+
+## Policy Analysis Using Walt and Gilson’s Policy Triangle
+
+Table 3 summarizes the findings for each domain; the country-level matrix is provided in Supplementary Table S4. Table 3Policy Analysis of Regulatory and Accreditation Systems in LMICs Using Walt and Gilson’s Policy TriangleDomainKey FindingsIllustrative SettingsSourcesContextIntroduction within UHC and insurance reforms linking accreditation to purchasing; donor dependence and vulnerability when funding ends; variable legal mandate; workforce shortages and rapid growth of training institutionsKenya, Tanzania, Lebanon, Indonesia, Liberia, Jordan52–54,58,61,64,65ActorsMinistries, accreditation bodies, purchasers, donors, international accreditation organizations, facility staff; purchasers and international bodies strongly shape programme design; statutory regulators of individual professionals and patients largely absent from the evidenceEast Africa, Eastern Mediterranean, Pakistan51,53,56,61ProcessStandards mostly adapted from international models through consultation; voluntary to mandatory implementation; stepwise or tiered pathways; inconsistent assessor training, follow-up and disclosure of resultsRwanda, Egypt, Iran, Indonesia, Liberia, SafeCare countries13,14,37,50,52,54,61ContentStandards emphasize structures and processes over outcomes; large numbers of ambiguous standards increase documentation burden; tiered standards allow progression; content of licensing, relicensing and CPD rules not evaluatedIran, Rwanda, SafeCare countries12–14,46,50,62InteractionsConstrained financing increases reliance on donors and purchasers, shaping standards toward external models and payment-linked compliance and weakening ownership; ministerial stewardship combined with legal backing and tiered standards reported as more sustainableEast Africa, Eastern Mediterranean, Rwanda11,13,53,61Abbreviations: CPD, continuing professional development; UHC, universal health coverage.
+
+
+[TABLE Table 3: Policy Analysis of Regulatory and Accreditation Systems in LMICs Using Walt and Gilson’s Policy Triangle]
+
+Policy Analysis of Regulatory and Accreditation Systems in LMICs Using Walt and Gilson’s Policy Triangle
+
+Abbreviations: CPD, continuing professional development; UHC, universal health coverage.
+
+
+## Context
+
+Accreditation and regulation operated in contexts of workforce shortages, rapid growth of training institutions, constrained public financing and rising demand for quality.4,5,58 Two contextual features were especially influential. First, many programmes were introduced as part of universal health coverage and insurance reforms, which linked accreditation to purchasing and contracting.53,54,64,65 Second, reliance on donor funding was common, and programmes were vulnerable when external support ended.11,52,53 The strength of the legal mandate varied, and legislative backing was reported as a feature of more sustained programmes.37,61
+
+
+## Actors
+
+Ministries of health, national accreditation bodies, insurers and purchasers, donors, international accreditation organizations, professional bodies, training institutions and facility staff were the main actors. Purchasers were influential where accreditation determined contracting or reimbursement, as in Kenya, Tanzania, Lebanon and Indonesia.53,54,64 International organizations and donors shaped standards and programme design, which facilitated start-up but sometimes weakened local ownership.53,56,61 Two actor groups were largely absent from the evidence: statutory regulators of individual health professionals, such as medical and nursing councils, which appeared in only one source,51 and patients or the public, whose role in standard setting or oversight was rarely reported.
+
+
+## Process
+
+Standards were most often developed by adapting international standards through stakeholder consultation, with some countries developing bespoke national standards.13,48,61 Implementation ranged from voluntary to mandatory: mandatory national programmes were reported in Iran, Indonesia and Liberia.50,52,54 Stepwise or tiered implementation was reported in Rwanda, Egypt and the SafeCare programme.13,14,61 Assessor training, follow-up of recommendations and public disclosure of results were inconsistently described, and weak follow-up was a recurrent barrier.37,38,63
+
+
+## Content
+
+The content of accreditation standards emphasized structures and processes, with few outcome measures.12,62 Large numbers of standards, ambiguous wording and documentation requirements were associated with implementation burden.46,50 Tiered standards allowed facilities to progress from basic to advanced levels.13,14 Standards for medical education are increasingly aligned with global frameworks.8,58 The content of licensing, relicensing and CPD requirements in LMICs was not evaluated in any included source.
+
+
+## Interactions Across Domains
+
+The four domains interacted. Constrained financing (context) increased dependence on donors and purchasers (actors), which in turn shaped standards toward external models and payment-linked compliance (content), with implications for local ownership and sustainability (process).11,53,61 Conversely, where ministries retained stewardship, combined legal backing with tiered standards and linked accreditation to financing, programmes were reported as more sustainable, although evidence on their effects on quality remains largely descriptive.13,61
+
+
+## Discussion
+
+
+## Principal Findings
+
+This review found that the evidence on regulatory and accreditation systems in LMICs is concentrated on facility accreditation and on institutional processes. Within that evidence, accreditation was associated with standardized procedures, documentation, internal quality assurance and governance structures. Associations with clinical quality were mixed, and evidence on the competence and performance of health workers and on patient outcomes was sparse. Regulation of individual professionals and accreditation of education programmes, which act most directly on the health workforce, were the least studied mechanisms. The available evidence therefore supports cautious conclusions about institutional processes but does not establish that these systems improve health workforce quality or patient outcomes in LMICs.
+
+
+## Comparison with Existing Reviews
+
+The findings are consistent with previous reviews of hospital accreditation, which reported more consistent associations with organizational processes than with patient outcomes.16–19 They extend LMIC-focused reviews of programme establishment,11,22 which identified similar barriers related to resources, donor dependence and incentives, by locating evidence along an outcome pathway and by showing where it is absent. The finding that outcome evidence for licensing, CPD and education accreditation is lacking mirrors the gaps identified by Leslie and colleagues in a predominantly HIC literature,6 and indicates that these gaps are wider in LMICs. The findings on education accreditation are consistent with Girotto and colleagues23 but show how little of that evidence originates in LMICs. The distinctive contributions of this review are the integration of individual, programme and facility regulation within a single LMIC-focused analysis; the explicit mapping of evidence to outcome levels; and the separation of primary, secondary and policy evidence streams.
+
+
+## Theoretical Interpretation
+
+The patterns identified are consistent with Responsive Regulation Theory: programmes that combined graduated requirements with feedback and technical support more often reported improvement, whereas enforcement-dominant programmes more often reported paperwork-driven compliance.25,26 From an Institutional Theory perspective, coercive pressure through mandates and payment conditions increased adoption, while mimetic adoption of external models without adaptation was associated with decoupling between formal compliance and practice.27 These interpretations are offered as explanations for patterns across heterogeneous and largely observational sources, not as tested propositions.
+
+
+## Implications for Health Workforce Regulators
+
+Because most evidence concerns facilities, regulators of individual health professionals and education accreditation agencies should be cautious about assuming that findings transfer to their mechanisms. Licensing, relicensing and CPD systems operate on different actors and through different pathways, and their effects in LMICs have not been evaluated in the literature identified. Building evaluation into the design of such reforms would address a clear evidence gap.
+
+
+## Policy Implications and Recommendations
+
+Table 4 distinguishes recommendations that are informed by the evidence reviewed from proposals that reflect the authors’ judgement. Four recommendations are evidence-informed, although supported mainly by observational and descriptive evidence. First, accreditation should be accompanied by supportive follow-up, including feedback, technical assistance and tiered or stepwise levels.13–15,61 Second, standards should be parsimonious, clear and adapted to context, and should include some outcome measures.12,46,50,62 Third, sustainable domestic financing and assessor capacity are needed to reduce dependence on donors.11,37,52,53 Fourth, financial incentives through purchasers can increase participation, but participation should not be treated as evidence of improved quality.54,57,64 Table 4Evidence-Informed Recommendations and Authors’ Policy ProposalsTypeRecommendationBasisNature of Supporting EvidenceEvidence-informed1. Accompany accreditation with supportive follow-up: feedback, technical assistance and tiered or stepwise levelsImprovements reported in programmes combining support with graduated requirements13–15,61Observational and descriptive; no controlled comparisonsEvidence-informed2. Keep standards parsimonious, clear and context-adapted, and include outcome measuresLarge, ambiguous, process-heavy standard sets associated with documentation burden and decoupling12,46,50,62Qualitative and survey evidence, concentrated in IranEvidence-informed3. Secure sustainable domestic financing and assessor capacityDonor dependence, assessor shortages and resource constraints linked to programme discontinuity11,37,52,53Consistent across regions; descriptiveEvidence-informed4. Use purchaser incentives to raise participation, but do not treat participation as evidence of qualityIncentives increased uptake;54,64 an impact evaluation found no quality improvement despite participation57One positive and one null/negative impact evaluationAuthors’ proposal5. Pursue regional harmonization of standards, shared accreditation capacity and mutual recognitionNot evaluated in included sources; reflects authors’ judgement on scarce expertiseNone identified; requires evaluationAuthors’ proposal6. Develop integrated digital regulatory information systems (licensing status, CPD, inspection results, corrective actions)Consistent with international guidance;66,67 not evaluated in included sourcesNone identified; requires evaluationAuthors’ proposal7. Build prospective evaluation with comparison groups into regulatory reformsDerived from the evidence gaps identified in this reviewAddresses gap rather than evidence of effectAbbreviation: CPD, continuing professional development.
+
+
+[TABLE Table 4: Evidence-Informed Recommendations and Authors’ Policy Proposals]
+
+Evidence-Informed Recommendations and Authors’ Policy Proposals
+
+Abbreviation: CPD, continuing professional development.
+
+Three further proposals are the authors’ own and were not evaluated in the included sources. Regional harmonization of accreditation and regulatory standards, including shared accreditation capacity and mutual recognition, may help countries with limited expertise, but its effects are untested. Integrated digital regulatory information systems linking licensing status, CPD, inspection results and corrective actions are consistent with international guidance on health data governance and accreditation66,67 but require evaluation. Finally, regulatory reforms should incorporate prospective evaluation with comparison groups from the outset.
+
+
+## Limitations
+
+This review has several limitations. First, the included sources were heterogeneous in design, setting, intervention and outcome measures, which precluded meta-analysis. Second, most primary studies were cross-sectional, qualitative or descriptive, and only two used comparative impact designs; causal inferences cannot be drawn. Third, several studies relied on self-reported data, which may introduce reporting bias. Fourth, publication bias is possible, because programmes with favourable results may be more likely to be reported. Fifth, the search was limited to four sources and to English-language literature, and Google Scholar results are not fully reproducible, so relevant studies, particularly from francophone and lusophone countries, may have been missed. Sixth, the eligibility criteria were revised after peer review to reflect accurately the source types included and to add an explicit LMIC setting rule; the revision is reported transparently, but post hoc changes carry a risk of bias. Seventh, the policy analysis was based on the included literature rather than on primary policy documents. Eighth, screening was performed by one reviewer, with independent screening of only a sample of records by a second reviewer, and inter-reviewer agreement was not quantified.
+
+The evidence base also has marked geographical and research-group concentrations. Seven of 35 sources came from Iran, only one from Latin America, few from low-income countries and none from East Asia outside Indonesia, so findings may not generalize across LMICs. Several sources came from the same research groups,2,11,36,46,48,61 which may have shaped the framing of the literature. Finally, the first author’s position in a national regulatory body is a potential source of interpretive bias, which was mitigated as described in the Methods and is declared in the Disclosure statement.
+
+
+## Conclusion
+
+The available evidence suggests that regulatory and accreditation systems in LMICs are associated with improvements in institutional quality processes, including standardized procedures, documentation, internal quality assurance and governance. Across the four themes, evidence on medical education quality was limited, associations with clinical practice and patient safety were mixed, associations with institutional governance were the most consistent, and implementation was constrained by financing, assessor capacity, governance fragmentation and weak follow-up. The policy analysis indicated that financing and donor dependence (context), the influence of purchasers and international bodies (actors), the balance between support and enforcement (process) and the clarity and outcome orientation of standards (content) shape how these systems operate. Evidence that they improve the competence of health workers or patient outcomes in LMICs remains limited.
+
+Future research should prioritize: controlled and quasi-experimental evaluations, such as interrupted time-series designs, of accreditation and regulatory reforms; studies measuring workforce-level outcomes, including competence assessments, licensing examination performance and disciplinary data, in relation to specific regulatory interventions; evaluations of licensing, relicensing, CPD and disciplinary systems in LMICs; studies of the costs and sustainability of regulatory programmes; research from under-represented settings, including low-income, francophone and lusophone African countries and Latin America; implementation research on regional harmonization initiatives; and policy analyses based on primary policy documents and stakeholder interviews.
+
+## [funding-group]
+funding The authors received no specific funding for this work.

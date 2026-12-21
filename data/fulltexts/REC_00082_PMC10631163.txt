@@ -1,0 +1,166 @@
+# National Continuing Professional Development (CPD) training needs of pharmacists in Ethiopia
+
+## Abstract
+BackgroundContinuing Professional Development (CPD) in pharmacy is a lifelong learning approach whereby individual pharmacists are responsible for updating and broadening their knowledge, skills, and attitudes. This is vital to ensure the delivery of high-quality patient care services. However, there is a lack of available data revealing the CPD needs of Ethiopian pharmacists. Thus, the objective of this study was to identify CPD training needs of pharmacists practicing in Ethiopia.MethodsAn institution-based cross-sectional study design with a quantitative approach was employed in this study. This assessment involved 640 pharmacists representing various sectors of the profession. Data were collected through a combination of an online platform and a face-to-face questionnaire administered in person.ResultA total of 634 participants completed and returned the questionnaires, resulting in an impressive response rate of 99.1%. A significant majority (74.1%) of the participants possessed bachelor’s degree in pharmacy (B. Pharm). Pharmaceutical Logistics and Pharmacy administration was preferentially selected as a prior CPD course by 36% of participants, of them while Pharmacotherapy (17%), Leadership/Governance (13%), Community Pharmacy (12%), Research and Development (11%) were also the subsequent top choices by participants. Off-site face-to-face lectures (59.2%), Hybrid (face-to-face + e-learning) (54.8%), and on-site on-the-job training (45.5%) were the most convenient means of CPD course delivery. On the other hand, the participants least favored print-based or correspondence programs for CPD course delivery.ConclusionsCPD holds great importance in the professional lives of pharmacists. It is critical for pharmacists, CPD providers, and those responsible for accrediting CPD programs to recognize the specific CPD requirements, preferred methods of delivery, and obstacles involved. This understanding is vital for establishing priorities and effectively planning CPD activities. In light of this, our study identified the most preferred CPD training courses and convenient delivery methods for pharmacists in Ethiopia. We recommend that CPD providers and accrediting bodies in Ethiopia refer to our findings when approving CPD courses.
+
+
+## Introduction
+
+Training plays a pivotal role in improving not only skills, attitudes, and knowledge, but also in boosting productivity and the pace of technology adoption[15]. Hence, providing a continuous training is imperative to enhance proficiency. Continuing professional development (CPD) is characterized as an ongoing, systematic, self-directed, structured, outcomes focused cycle of learning and personal growth that occurs throughout individual’s working life. International Pharmaceutical Federation (FIP) further defines CPD as the responsibility of individual pharmacists for systematic maintenance and development of knowledge, skills, and attitudes, to ensure continuing competence as a professional, throughout their careers [19].
+
+CPD has become a crucial aspect of many professions as it helps in reducing the learning curve and accelerating the practical application of knowledge. Rendering an updated and revitalized service in healthcare settings demands a regular upgrading of healthcare professionals’ skills. CPD is instrumental in this regard [20]. The requirements for professionals’ regular engagement in CPD vary across countries and can be mandatory or voluntary [18].
+
+The Ministry of Health of Ethiopia (MoH) is dedicated to enhancing the quality and standards of healthcare services in the country. In its health sector transformation plan, MoH identified strengthening CPD as the key strategic area of Human Resource Development [8]. In line with this, the ministry has issued CPD directive and guideline for healthcare workers, in 2018. Furthermore, in the subsequent year, the ministry integrated the CPD system with health re-licensing process for health professionals, making it mandatory [8, 17].
+
+In Ethiopia, CPD is defined as “a range of learning activities through which health professionals maintain and develop throughout their career to ensure that they retain their capacity to practice safely, effectively and legally within their scope of practice” [17].
+
+Pharmacists must be regularly trained in their particular areas of practice in order for them to effectively fulfill their expanding roles in healthcare [22]. With the increasing demand for high-quality healthcare services, patients expect healthcare providers to continuously enhance their professional expertise. Therefore, assessing and understanding the training needs of the workforce becomes essential in instilling confidence and acquiring new skills that enhance preparedness at both individual and team levels within any organization. The ever-changing landscape of technology, persistent workforce shortages, growing disease burden, and resource constraints necessitate healthcare institutions to thoroughly evaluate the performance levels of their staff [2, 12, 17].
+
+Among Ethiopian pharmacists, the most frequently performed task category is the dispensing of medications, which is carried out by 76% of pharmacy professionals. Besides this, pharmacists in Ethiopia are involved in various other areas of practice such as supply chain management, pharmaceutical care, drug information services, regulatory services, and other sectors of the profession [7]. Similar to other countries, the role of Ethiopian pharmacists is still under development and primarily focused on medication dispensing. However, ongoing efforts are being made to amend the practice and academia of the pharmacy sector. This is so as to make the extended role of pharmacy be well established in Ethiopia like other developed nations [10, 14, 16].
+
+The current study aimed to address the paucity of data regarding the CPD needs of Ethiopian pharmacists. As CPD is a new initiative in Ethiopia, it is crucial to generate evidence that identifies the specific CPD needs of pharmacists. This information will aid in the efficient allocation of resources to meet those needs, ensuring that pharmacists receive relevant and tailored education that directly impacts their professional practice [12, 17]. The Ethiopian Pharmaceutical Association, in collaboration with partners, has taken the initiative to identify the CPD needs of its members. This effort is essential for the advancement of the pharmaceutical sector in the country and ensuring that pharmacists are equipped with the necessary skills and knowledge to provide quality healthcare services. By conducting this study, the aim is to gather evidence that will guide the development and implementation of CPD programs for pharmacists in Ethiopia.
+
+
+## Methods
+
+
+## Study area
+
+According to the national human resource update, Ethiopia, Africa’s second most populated country, has employed 342 899 heath workers in public health facilities. Out of this total, pharmacists are expected to make up 5%, which is approximately 17 091 pharmacists [5]. Pharmacists from various sectors working in seven regions (Amhara, Oromia, SNNPR, Sidama, Benishangul-Gumuz, Harari, and Somali) and two city administrations (Addis Ababa and Dire-Dawa) were considered in this national CPD need assessment. For the reason stated, regions with security problem (Tigray and Afar) and one region with a relatively very small number of pharmacists (Gambella) were excluded.
+
+
+## Study design and period
+
+From July 20, 2021 to August 20, 2021, an institution-based cross-sectional study design was employed in our study. Quantitative data were collected using both face to face and online surveys.
+
+
+## Sampling procedure and assumptions
+
+The sample size for the study population was determined using a single proportion formula was used to calculate the sample size of the study population, with a confidence level of 95%, a margin of error of 5%, and a presumed proportion of 0.05 (P = 0.05). In addition, a design effect of 1.5 was considered to minimize the effect of the design with multi-stage stratified sampling. Initially, the calculated sample size was 634, assuming a non-response rate of 10%. However, to adjust for fractional numbers in the stratified sampling, the final sample size was increased to 640. The samples were then proportionally allocated to the respective strata of the health administration structure and practice area.
+
+It is important to note that all participants responded to the majority of the questionnaires. For variables with more than two missing values, listwise deletion was used. For other variables, mean substitution was used whenever applicable. Additionally, each item had a predefined minimum and a maximum score of within the given range, ensuring that there were no errors in the data.
+
+
+## Data collection process
+
+A total of 16 data collectors, each holding at least a Bachelor of Pharmacy degree and 4 supervisors with a minimum of Master’s degree, were involved in the data collection process. To ensure that the data collectors were familiar with the tools, a one-day virtual training was provided to them. Subsequently, data collectors conducted a pre-test on the Google Survey platform. The data were collected in a dual modality. For the nearby participants, the data were collected using face-to-face administered questionnaire. For other participants at a distance, a Google Survey link was shared, allowing them to conveniently respond on their chosen platforms. Study coordinators were assigned in the respective regions to facilitate both the online and face-to-face data collection. Supervisors were responsible for ensuring the completeness and adequacy of the collected data. They checked the gathered data on a daily basis and addressed any identified issues or problems to ensure the accuracy and quality of the data. Corrections were made as necessary under the supervision of the supervisors.
+
+
+## Data quality assurance
+
+In order to ensure the accuracy and reliability of the gathered data, a series of measures were taken. These included subjecting the data collection tool to scrutiny by multiple experts, conducting a pre-test to identify and correct any issues beforehand, providing training to all data collectors to ensure consistency in data collection, and having coordinators verifying the completeness of the data for their respective clusters.
+
+
+## Data management and analysis
+
+Collected data were primarily checked for its completeness and internal consistency. Afterwards, the data were exported from the Google Survey Platform to excel sheet and imported to SPSS Version 26 for data management and analysis.
+
+
+## Ethical consideration
+
+Ethical clearance letter was secured from the Ethical Review Committee of Yekatit 12 Hospital Medical College (Protocol no. 91/21) prior to the commencement of the study. Informed written consent was obtained from all participants after a detail explanation of study’s purpose and procedure. Any kind of individual identifiers were not included in the data collection tool to protect the privacy of the participants. The collected data were analyzed and reported in aggregate form, further safeguarding the participants' privacy and anonymity.
+
+
+## Results
+
+
+## Participants’ characteristics
+
+A total of 640 individuals were approached, and out of these, 634 (99.06%) of them completed the questionnaire. Majority of the study participants were male, accounting for 82.5% of the total respondents. Additionally, 74.1% of the participants held a Bachelor's degree (Table 1).Table 1Socio-demographic characteristics of study participants, Ethiopia, August 2021Variables (N = 634)FrequencyPercentage (%)Gender Male52382.5 Female11117.5Highest level of education B. Pharm47074.1 MSc/M. Pharm13421.1 MBA81.3 MA121.9 MPH71.1 PhD30.5Work experience < 5 years17727.9 6–10 years19630.9 > 10 years25940.9Region Addis Ababa14522.9 Oromia16225.6 Amhara19230.3 SNNPR436.8 Sidama487.6 Somali162.5 Diredewa50.8 Harrari91.4 Benishanul Gumuz142.2SNNPR Southern Nation, Nationalities and Peoples’ Regional state
+
+
+[TABLE Table 1: Socio-demographic characteristics of study participants, Ethiopia, August 2021]
+
+Socio-demographic characteristics of study participants, Ethiopia, August 2021
+
+SNNPR Southern Nation, Nationalities and Peoples’ Regional state
+
+
+## Pharmacists topic preference across CPD domains of competency
+
+The CPD topics were organized into domains of competency. According to participant preferences, the top three selected topics were Pharmaceutical Logistics and Pharmacy Administration (36%), Pharmacotherapy (17.1%), and Leadership/Governance related issues (13%) (Fig. 1).Fig. 1Pharmacists’ preference to topics of CPD domains of competency, August 2021, Ethiopia
+
+Pharmacists’ preference to topics of CPD domains of competency, August 2021, Ethiopia
+
+
+## Pharmacists’ preference to CPD topics across different organization
+
+Overall, the selection of CPD topics across different organizations was deemed to be closely aligned to their respective working sector. Of the total 92 participants who are working in the pharmaceutical industry/import/wholesale sectors, nearly half of them (48.9%) opted CPD topics in the domain of Pharmaceutical Logistics and Pharmacy administration. Likewise, out of the total 75 respondents working either in private or public community pharmacies, 30 (40%) of them preferred community pharmacy related topics. Similarly, when considering the 225 pharmacists practicing in public and private hospital pharmacies, 40% (90 participants) showed a preference for topics in the domain of Pharmaceutical Logistics and Pharmacy administration (Table 2).Table 2Pharmacists’ preference to CPD topics across different organizations, August 2021, EthiopiaOrganizationsLeadership/governance-related issuesN (%)Research and developmentN (%)Community pharmacyN (%)Pharmaceutical logistics and pharmacy administrationN (%)Pharmaceutical manufacturing, regulation, and quality controlN (%)Indigenous knowledge, complementary and alternative medicineN (%)PharmacotherapyN (%)TotalNFMOH/RHB/ZHD/WoHO22 (20.6)6 (5.6)9 (8.4)51 (47.7)5 (4.7)5 (4.7)9 (8.4)107Pharmaceutical industry/ import/wholesale9 (9.8)9 (9.8)6 (6.52)45 (48.9)13 (14.1)2 (2.1)8 (8.7)92Public/private hospital pharmacy and health facility25 (11.1)18 (8)21 (9.3)90 (40.0)17 (7.5)1 (0.5)53 (23.5)225Public/private community pharmacy4 (5.3)4 (5.3)30 (40.0)12 (16.0)4 (5.3)3 (4.0)18 (24.0)75Local/international non-governmental organization7 (26.9)4 (15.4)3 (11.5)6 (23.1)2 (7.7)2 (7.7)2 (7.7)26Public/private academic institutions5 (8.9)21 (37.5)2 (3.6)8 (14.3)2 (3.6)5 (8.9)13 (23.2)56Regulatory institution and others10 (19.6)5 (9.8)3 (5.88)18 (35.3)9 (17.64)1 (1.9)5 (9.8)51Column total82 (13.0)67 (10.6)74 (11.7)230 (36.4)52 (8.2)19 (3.0)108 (17.1)632 (100%)**Slight data deviation can be observed due to missing dataFMOH Federal Ministry of Health, ZHD Zonal Health Department, WoHO Woreda Health Office
+
+
+[TABLE Table 2: Pharmacists’ preference to CPD topics across different organizations, August 2021, Ethiopia]
+
+Pharmacists’ preference to CPD topics across different organizations, August 2021, Ethiopia
+
+*Slight data deviation can be observed due to missing data
+
+FMOH Federal Ministry of Health, ZHD Zonal Health Department, WoHO Woreda Health Office
+
+
+## Pharmacists’ perception on the level of CPD training need
+
+Participants were requested to rank their self-perceived CPD training needs using a 5-point scale with ordinal categories. High level of training need for CPD was claimed for “Indigenous knowledge, complementary and alternative medicine” and “Research and development” as indicated by 63 and 46 of the participants, respectively. Although there is a high total number of participants who selected the topic of pharmaceutical logistics and pharmacy administration, their perception of training need is quite evenly distributed between high (34) and moderate (33) levels of training (Fig. 2).Fig. 2Pharmacists’ perception on the level of CPD training need in the respective competency areas in Ethiopia, August 2021
+
+Pharmacists’ perception on the level of CPD training need in the respective competency areas in Ethiopia, August 2021
+
+
+## Pharmacists’ preference on CPD delivery methods
+
+Participants were asked to rank their preferences for delivery method for the CPD courses. The top rated most convenient CPD delivery modes, in rank order, were off-site face-to-face lectures (59.2%), hybrid (face-to-face plus e-learning) (54.8%), and on-site on-job training (45.5%). Print-based study or correspondence programs were the least preferred method of delivery of CPD courses (Fig. 3).Fig. 3Pharmacists’ preference on CPD delivery methods in Ethiopia, August 2021
+
+Pharmacists’ preference on CPD delivery methods in Ethiopia, August 2021
+
+Regarding the preference for learning competency domains, there was a notable difference. Skill-based training was the most preferred domain, chosen by 48% of respondents, followed by knowledge-based training at 42%. The least preferred learning domain was attitude-based training, mentioned by only 10% of respondents (Fig. 4). The major reported barriers to lifelong learning for pharmacists were the absence of IT infrastructure/computer literacy (60.6%), followed by absence of standards of practice and a performance monitoring system (50.6%).Fig. 4Pharmacists’ preference on CPD competency domains in Ethiopia, August 2021
+
+Pharmacists’ preference on CPD competency domains in Ethiopia, August 2021
+
+
+## Discussion
+
+According to a census conducted in Ethiopia in 2010, majority of pharmacists are practicing in hospital, sales and marketing and community pharmacies [11]. In these settings “Pharmaceutical logistics and pharmacy administration” has been identified as the core activity [24]. This is in congruent with the present study in which the top rated CPD topic preference for pharmacists was “Pharmaceutical Logistics and Pharmacy Administration”. Since many pharmacists are involved in pharmaceutical supply chain management and dispensing activities, developing CPD training materials in the area will improve medicines availability and enhance the quality of pharmacy service [6].
+
+This study demonstrated a significant relation between CPD topic preferences and the type of organization where pharmacists work. For instance, large percentage of pharmacists working in the community pharmacy expressing a preference for pursuing CPD courses in the community pharmacy related areas. Although this study involves pharmacists from different practice area, it is worth noting that soft-skills within the leadership/governance domain were selected as one of the top three preferred area of CPD topics. Likewise, a qualitative study done in Toronto with 20 community pharmacists designed to elicit learning needs for scope of practice. The study found that pharmacists have access to hard sciences, but they often miss opportunities for soft skills development. [1].
+
+In this study, the majority of participants expressed a preference for skill-based learning, followed by knowledge-based learning. However, a study done in India using a mixed study design showed a low response rate for knowledge items (ranging from 3 to 9.3%) and low practice level (ranging from 2.4 to 33.8%) in terms of patient-oriented services, whereas attitude to provide patient care services was high, ranging from 80 to 100%) [21].
+
+Considering that knowledge and skill are interconnected, it is recommended to incorporate skill development, as well as the disposition and competence of Ethiopian pharmacists, into future training programs. By doing so, pharmacists can enhance their potential impact on healthcare outcomes.
+
+One of the major barriers claimed by participants for CPD training was absence of IT infrastructure/computer literacy. A review of barriers to CPD in radiography in Africa also showed attitudinal, physical and structural barriers [3]. As e-learning requires IT infrastructure/literacy, this will be a critical challenge for delivering virtual trainings. In a study conducted in north western Ethiopia, lack of relevant learning opportunities, inaccessibility, cost and family constraints were mentioned as a barrier for CPD training [12]. Those mentioned barriers might influence their preference to mode of CPD delivery. The second barrier for lifelong learning in this study was absences of standard practice and performance monitoring. Similarly, in a cross-sectional study done in selected Africa countries, majority of the countries did not have a validated competency framework for early career pharmacy practice [23].
+
+In this study, pharmacists claimed face-to-face lecture as the preferred mode of delivery, whereas print-based studies (correspondence programs) were their least favored. Similarly, pharmacists favored interactive talks as a mode of delivery in a study done in northern Ethiopia. Other research has also shown that interactive tactics, such as academic details and audit/feedback, tend to be more effective, whereas print media, such as self-study posters, are generally ineffectual [9]. In contrast, a study conducted in United Arab Emirates on the continuing education needs of pharmacists revealed that majority of them expressed high preference for computer and internet-based formats, followed by live-in person and printed material-based programs [13]. Additionally, it has been found that using multiple delivery methods for CPD tends to yield more positive results than relying on a single method [4]. Therefore, it is recommended that CPD trainings incorporate a variety of modalities in order to cater to different learning preferences and domains of pharmacists.
+
+
+## Conclusion
+
+The study revealed that majority of pharmacists prefer to learn pharmaceutical logistics and pharmacy administration followed by pharmacotherapy and leadership and governance-related issues. The finding further showed the existence of significance relationship between CPD topic preference and the type of organization where pharmacists work. It is important to note that need assessment should not be taken as an end goal on its own. Rather, the information gathered must be put to good use in order to meet those needs.
+
+Understanding CPD need is important to CPD providers and accreditors to identify the priority CPD need of pharmacists, the challenges to lifelong learning, and preferred delivery method and programs. Based on the findings, CPD accreditors and Providers in Ethiopia can prioritize the development of CPD courses.
+
+
+## Limitation of the study
+
+The study did not address the CPD training needs of pharmacy professionals with qualifications below a bachelor's degree. Furthermore, the preferred assessment methods of the courses were not extensively studied in the current research. These aspects could be considered as potential areas for future studies and research to further explore and understand the CPD training needs and assessment preferences of pharmacy professionals with all levels of qualifications.
+
+## [fn-group]
+Publisher's NoteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+## [notes]
+Author contributionsHT and KH conceived the idea. HT, BN, and SAH developed the proposal and conducted the analysis and write up. ZTM design the study design and conducted the final editing of the manuscript. All participated in the data collection supervision. All authors read and approved the final manuscript.
+
+## [notes]
+FundingThis study received support from Jhpiego Ethiopia, Health Work Force Improvement Program (HWIP).
+
+## [notes]
+Availability of data and materialsNot applicable.
+
+## [notes]
+DeclarationsEthics approval and consent to participateInformed written consent was obtained from all participants and Ethical clearance letter obtained from the Ethical Review Committee of Yekatit 12 Hospital Medical College (Protocol no. 91/21).Consent for publicationAll authors read the final manuscript and gave consent for publication.Competing interestsAll authors declared that there are no any competing interests.
+
+## [notes]
+Ethics approval and consent to participateInformed written consent was obtained from all participants and Ethical clearance letter obtained from the Ethical Review Committee of Yekatit 12 Hospital Medical College (Protocol no. 91/21).
+
+## [notes]
+Consent for publicationAll authors read the final manuscript and gave consent for publication.
+
+## [notes]
+Competing interestsAll authors declared that there are no any competing interests.

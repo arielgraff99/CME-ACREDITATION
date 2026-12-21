@@ -1,0 +1,375 @@
+---
+title: "Continuing Medical Education (CME) Accreditation: Patient Benefit, Resource Efficiency, Administrative Value, or Monetary Benefit? A Systematic Review and Meta-Analysis"
+subtitle: "Prospective PRISMA 2020 Systematic Review, SWiM Evidence Synthesis, and Separated Grey-Literature Audit (Draft v1.0 — Pending Human PI Sign-Off)"
+author:
+  - "Dr. Ariel Graff (Principal Investigator / Guarantor)"
+  - "Dr. Vincenzo De Luca (Co-Investigator)"
+date: "December 21, 2026"
+geometry: "margin=0.8in"
+fontsize: 9.5pt
+mainfont: "DejaVu Serif"
+sansfont: "DejaVu Sans"
+monofont: "DejaVu Sans Mono"
+colorlinks: true
+linkcolor: "blue"
+urlcolor: "blue"
+toc: true
+toc-depth: 1
+---
+
+\newpage
+
+# Structured Abstract
+
+**Background.** Continuing Medical Education (CME), Continuing Professional Development (CPD), and Maintenance of Certification (MOC)/revalidation accreditation systems govern millions of clinicians globally at substantial direct and opportunity cost. Whether accreditation primarily improves patient health outcomes (Moore Levels 6–7), reduces healthcare resource use, delivers administrative/governance value, or sustains a large commercial/monetary ecosystem remains empirically unsettled.
+
+**Objectives.** To prospectively evaluate empirical evidence on accredited CME/CPD/MOC across four pre-specified outcome domains — Domain 1 (Direct Patient Care), Domain 2 (Resource Utilization & Economic Efficiency), Domain 3 (Administrative, Governance & Regulatory Value), and Domain 4 (Monetary & Commercial Scale) — while strictly separating independent peer-reviewed causal evaluations, accreditor-affiliated evaluations, prior systematic reviews, and official accreditor grey literature.
+
+**Methods.** Protocol locked prospectively before any search (`v0.1.0-protocol-locked`, SHA-256 verified 7/7; OSF registration `4ec8h`, `2026-12-21T11:05:09Z`; pre-search Amendment #1 logged; PROSPERO PDF packet v1.1 prepared pending CRD ID). Unconstrained global searches (no geographic, population, MOC/recertification, timeframe, or Google-Translate-compatible language restrictions) ran across PubMed/MEDLINE, Europe PMC (open access), OpenAlex (including Economics/Finance/Management, Social Policy, and NBER working papers), ERIC, INAHTA HTA, and ClinicalTrials.gov. Screening used blinded title/abstract evaluation followed by boilerplate-footer triage and deep extraction. Authorship independence was audited directly against OpenAlex `raw_affiliation_strings`. Quantitative REML+HKSJ pooling required $k \ge 3$ comparable studies per domain and construct; otherwise, SWiM structured synthesis, unpooled forest plots, and Evidence-Gap matrices were produced.
+
+**Results.** From **10,991** raw database records (**8,924** unique after removing 2,067 duplicates), **2,688** passed blinded Stage 1 screening and **1,522** passed Stage 2A triage. Deep assessment of **63** records (**60** database + **3** citation-chased UK GMC UMbRELLA papers) yielded **43** validated studies (36 primary peer-reviewed, 6 prior systematic/scoping reviews, 1 accreditor grey article; 22 open-access full text, 21 abstract-only; 1,462 deferred in paywalled/Stratum E queue), alongside **5** archived official accreditor/regulator PDFs. Across the four domains:
+- **Domain 1 (Direct Patient Care, Very Low–Low certainty):** Sparse, mixed, and largely confounded by physician self-selection and accreditor authorship. Landmark quasi-experimental/independent studies were null for ambulatory care-sensitive hospitalizations (Gray 2014 DiD: `0.1 [-1.7, 1.9]`, `p=0.92`), surgical complications for MOC (Xu 2019), and 30-day mortality after UK revalidation (Gutacker 2019, Bonferroni-adjusted). One ABIM-employee retrospective cohort (Norcini 2022, Serious RoB) reported lower AMI/CHF mortality (`aOR 0.804 [0.697–0.926]`), with AMI alone null (`0.853 [0.678–1.074]`).
+- **Domain 2 (Resource Use & Efficiency, Low certainty):** Only three primary studies and two reviews contributed, showing preliminary savings signals in US MOC cohorts (Gray 2014 DiD: `-$167/beneficiary/year`, `p=0.002`; Kole 2026: `-10.31%` Medicare cost/radiation course), while Dietze 2024 found 59% of economic CME papers cited costs without actual data.
+- **Domain 3 (Administrative, Governance & Regulatory, Low–Moderate certainty for burden/exits):** Highest evidence density. Three US specialty-board studies showed higher license disciplinary hazards among physicians failing/lapsing MOC (McDonald 2018 `aHR 2.09`, Sheth 2022 `HR 2.34`, Zhou 2018 `HR 4.61`), whereas *state mandatory CME credit hours* showed **no association** (`aHR 1.02 [0.94–1.16]`). An exploratory REML+HKSJ check yielded `HR 2.78` (Wald 95% CI `1.73–4.46`), **but HKSJ 95% CI crossed 1.0 (`0.97–7.93`), $I^2=88.7\%$**, and 3/3 studies were board-affiliated, precluding confirmatory pooling. Independent evaluations documented substantial burden and exits: ABIM MOC cost `$23,607`/internist (`$5.7B`/10 yr; Sandhu 2015), UK revalidation drove higher NHS consultant exit hazards (`HR 1.85–3.51`; Gutacker 2019) and `5.1 hrs/wk` Responsible Officer burden (Walshe 2017).
+- **Domain 4 (Monetary & Commercial, Moderate descriptive certainty):** Official ACCME 2024 PDF data document **`$3,657,928,171`** in total income (`42.1%` from commercial support `$815.1M` + advertising/exhibits `$724.6M`), extreme skew (mean `$2.34M`, median `$63,499`), and **only `2.6%` (`6,500/250,325`)** of accredited activities objectively measuring patient health outcomes (L6).
+- **Authorship Independence Audit:** Direct OpenAlex affiliation verification uncovered **9 previously unflagged US specialty-board/ACCME author affiliations**, raising accreditor-affiliated authorship to **17/43 (`39.5%`)** — including **5/9 (`55.6%`)** Domain 1 primary studies. Accreditor-affiliated primary outcomes were favorable vs. harmful/burdensome at **`4.3:1`** (`26 vs 6`) compared with **`1.1:1`** (`26 vs 24`) in independent/unspecified studies (exploratory outcome-level Fisher exact `OR=4.00, p=0.0096`; clustering caveat applies).
+
+**Conclusions.** Current evidence supports the review's *a priori* hypothesis with nuance: **CME/MOC accreditation operates empirically as a massive administrative, regulatory, and commercial enterprise whose direct, independently verified causal benefit on patient health remains unproven**, while preliminary signals suggest assessment-based MOC may correlate with lower regulatory actions and modest cost savings alongside documented compliance burdens and workforce exits. Peer-reviewed publication requires completing the pre-specified human PI sign-off gates (blinded calibration `n=100`, institutional PDF checks for 21 abstract-only studies, two-reviewer RoB verification, and PROSPERO `CRD` ID).
+
+**Registration & Audit Trail.** OSF `4ec8h` (https://osf.io/4ec8h/) | GitHub prospective lock `v0.1.0-protocol-locked` (`sha256sum -c protocol/PROTOCOL_SHA256.txt`: 7/7 OK) | PROSPERO submission PDF v1.1 (`protocol/exports/CME_Accreditation_Protocol_v1.1_PROSPERO.pdf`, CRD ID pending).
+
+\newpage
+
+# 1. Introduction
+
+Accredited Continuing Medical Education (CME), Continuing Professional Development (CPD), and Maintenance of Certification (MOC)/revalidation systems represent one of the largest regulatory infrastructures in modern healthcare. Worldwide, clinicians invest millions of hours and billions of dollars annually to maintain licensure, hospital privileges, specialty credentials, and board standing under statutory or quasi-statutory mandates. Yet a foundational health-policy question remains contested: **what tangible value does CME/MOC accreditation actually produce?**
+
+Evaluations of continuing education frequently invoke Moore's expanded seven-level framework — progressing from participation (L1), satisfaction (L2), knowledge (L3), and competence (L4) to clinical performance (L5), patient health status (L6), and community/population health (L7). Because L1–L4 metrics are inexpensive and commonly self-reported, accrediting bodies and educators rely heavily on them as surrogates for patient benefit. Simultaneously, economic evaluations rarely link accreditation policies to real-world healthcare utilization, total medical expenditure, physician opportunity cost, or workforce retention.
+
+Prior to executing any database searches, the review team formulated an explicit, falsifiable *a priori* hypothesis: given the scarcity of rigorous causal trials and the heavy institutional reliance on self-reported metrics, **observed benefits of CME/MOC accreditation may cluster predominantly within administrative, governance, regulatory, or monetary domains rather than directly improving patient clinical outcomes**, while potential reductions in healthcare resource utilization require unbiased testing across both biomedical and economic literature.
+
+Critically, evaluating accreditation poses an acute **evaluator-independence hazard**: specialty boards, medical councils, and national accreditors often control the proprietary administrative data needed to study their own mandates. This systematic review and structured evidence synthesis (PRISMA 2020 and SWiM compliant) therefore applies a **3-Tier Causal Separation framework** across **4 pre-specified outcome domains**, audits author-accreditor affiliations programmatically via OpenAlex `raw_affiliation_strings`, and physically segregates accreditor/regulator grey literature from independent peer-reviewed research.
+
+# 2. Methods
+
+## 2.1 Prospective Protocol, Amendments, and Registration
+
+The full protocol (`PRISMA-P 2015` compliant) was finalized and cryptographically locked prior to executing a single database query (GitHub tag `v0.1.0-protocol-locked`, commit `df0eb8b`; 7 locked files verified by `sha256sum -c protocol/PROTOCOL_SHA256.txt` → 7/7 `OK`) and registered on the Open Science Framework (**OSF ID `4ec8h`**, timestamp `2026-12-21T11:05:09Z`, https://osf.io/4ec8h/). Before searching, dated **Amendment #1 (`2026-12-21`)** was recorded in `protocol/AMENDMENTS.md` to add Co-Investigator **Dr. Vincenzo De Luca**, align the shortened PROSPERO title crosswalk, update the anticipated completion date to April 19, 2027, disclose that both reviewers are practicing physicians subject to mandatory accredited CME/MOC (unfunded, zero industry/accreditor financial COI), document the two-reviewer Risk of Bias verification plan (one reviewer assesses, second checks), and define the investigator-contact procedure (up to 2 attempts, 14-day reminder). The revised 20-page PROSPERO packet is archived at `protocol/exports/CME_Accreditation_Protocol_v1.1_PROSPERO.pdf` (assigned `CRD42026...` ID pending manual upload).
+
+## 2.2 Eligibility Criteria (Zero Scope Restrictions)
+
+Consistent with the locked protocol (`protocol/SCREENING_CRITERIA.md`), **no restrictions** were applied to geography (global), health profession/population (physicians, nurses, pharmacists, allied health, patients, health systems), MOC/recertification/revalidation linkage (subgrouped analytically), publication date (inception through December 21, 2026), or language (all languages supported by Google Translate eligible, flagging `translation_used: true`). Records were required to evaluate *accredited* CME/CPD/MOC/revalidation exposure empirically across at least one of four domains:
+
+- **Domain 1 (D1 — Direct Patient Care):** Clinical outcomes, mortality, hospitalizations, complications, or validated clinical care processes (Moore L5–L7).
+- **Domain 2 (D2 — Resource Utilization & Economic Efficiency):** Healthcare costs, prescribing/testing appropriateness, cost-effectiveness, or utilization reductions.
+- **Domain 3 (D3 — Administrative, Governance & Regulatory):** Regulatory/disciplinary actions, compliance burden, physician time cost, workforce exit/retention, peer-review reliability, corruption/gaming, or governance processes.
+- **Domain 4 (D4 — Monetary & Commercial):** Market revenues, fees, commercial support, advertising/exhibits, industry influence, or bias perceptions.
+
+Analytical tiers separated **Tier 1** (direct evaluation of accreditation/MOC/revalidation vs. absence/lapse/policy change), **Tier 2** (accredited educational interventions with clinical/resource endpoints), and **Tier 3** (administrative, economic, regulatory, or governance audits).
+
+## 2.3 Information Sources and Search Execution
+
+Wave 1 and Wave 2 searches were executed on December 21, 2026, logging exact UTC timestamps, endpoints, verbatim queries, hit counts, and SHA-256 digests under `search/logs/` (full audit in `search/SEARCH_EXECUTION_REPORT.md`):
+
+- **PubMed/MEDLINE** (https://pubmed.ncbi.nlm.nih.gov/): Core query `1A` (`4,558` hits) and companion economic query `1B` (`59` hits) — total **`4,617`**.
+- **OpenAlex** (https://openalex.org/): `TITLE/ABSTRACT` queries `4A` (`698`) and `4B` (`1,701`), exhaustive Economics/Finance/Management fields 20|14 (`850`), healthcare-scoped Social Sciences field 33 (`2,882`), and NBER working-paper source `S2809516038` (`1`, DOI `10.3386/w26202`) — total **`6,132`**.
+- **Europe PMC (Open Access)** (https://europepmc.org/): `TITLE`/`ABSTRACT`-scoped `OPEN_ACCESS:y` query without outcome restriction (`187` full `core` records; unscoped 25-clause full-text probe timed out at server side and is logged transparently).
+- **ERIC** (`35`), **INAHTA HTA** (`11`), and **ClinicalTrials.gov** (https://clinicaltrials.gov/; `8 + 1 = 9`).
+- **RePEc / EconPapers (`0` retrieved):** Logged transparently (`ideas.repec.org` returned an empty JS-gated form; `econpapers.repec.org` timed out at TCP level). Economic coverage was mitigated via OpenAlex `4B`, OpenAlex fields 20|14, and NBER.
+- **Separated Grey Literature & Citation Chasing:** Eight official accreditor/regulator reports were cataloged (`search/grey/2026-12-21_accreditor_grey_literature.json`). Five PDFs were downloaded verbatim (`ACCME 2024`, `2023`, `2019`; `MBA Australia 2015`; `RCPSC MOC 2026`). `GMC_UMbRELLA_2018_Final_Report.pdf` returned HTTP 403; three peer-reviewed UMbRELLA papers published in PubMed Central (`PMC6371486`, `PMC5298426`, `PMC7357781`) were retrieved via citation chasing instead.
+
+## 2.4 Deduplication, Screening, and Open-Access Full-Text Retrieval
+
+Records (`10,991`) were deduplicated deterministically (`screening/deduplicate_and_validate.py`) using exact DOI, PMID, PMCID, OpenAlex ID, normalized title, and fuzzy title-same-year matching, removing **2,067** duplicates (`8,924` unique; `6,810` with abstracts; era distribution: pre-2000 `1,399`, 2000–2014 `3,849`, 2015+ `3,660`, unspecified `16`).
+
+Stage 1 screening (`screening/stage1_screen.py`) evaluated titles and abstracts strictly **blinded** to author names, journal, publication year, and funding. A seeded blinded human calibration sample (`n=100`, seed `20261221`) was generated (`screening/stage1_calibration_sample_100_BLINDED.csv`) with a sealed key (`stage1_calibration_key_UNBLIND_AFTER_SCORING.json`) for Dr. Graff and Dr. De Luca to score prior to journal submission. Stage 2A deterministic precision triage (`screening/stage2_triage.py`) stripped journal-CME boilerplate credit footers (e.g., *"AMA PRA Category 1 Credit..."* errata/quizzes) before prioritizing Strata A–D (`425`). Twenty-eight open-access full texts (`.txt`) were retrieved from Europe PMC/PMC into `data/fulltexts/` (including 3 citation-chased UMbRELLA papers and 1 duplicate PMCID pair). Six parallel bounded extraction batches evaluated **63** priority records (core full texts, landmark quantitative abstracts, economic studies, and prior systematic reviews).
+
+## 2.5 Data Extraction, COI Affiliation Audit, Validation, and RoB Appraisal
+
+Extraction followed `protocol/DATA_EXTRACTION_SCHEMA.json`. Every extracted study underwent programmatic validation (`data/validate_extractions.py`), verifying schema types, verbatim numeric traceability against staged abstract/full-text files, and zero missing provenance (`43 records -> ERRORS=0, WARNINGS=0` in `data/validation_report.json` after audit). OpenAlex retraction screening returned **0 retracted articles** across all 43 included studies.
+
+Because `institutions[]` metadata in OpenAlex omits several smaller US specialty boards, we conducted a dedicated programmatic audit of OpenAlex **`raw_affiliation_strings[]`** across all 43 studies (`data/coi_openalex_audit.json`), recording every affiliation update and review decision in `data/extraction_reconciliation_log.csv`. Risk of Bias was appraised using design-appropriate instruments (`RoB 2`, `ROBINS-I`, `CHEERS 2022/ECOBIAS`, `MMAT 2018`, `AMSTAR 2`, `AACODS`) for all full-text studies as an **AI primary pass pending human PI two-reviewer verification**; abstract-only paywalled studies were explicitly flagged `Pending full text (abstract-only appraisal)`.
+
+## 2.6 Data Synthesis and Meta-Analysis Criteria
+
+Per locked protocol §9.1, confirmatory random-effects meta-analysis (`REML` for $\tau^2$ with Hartung–Knapp–Sidik–Jonkman `HKSJ` 95% confidence intervals and 95% prediction intervals) required $k \ge 3$ independent studies within the same Tier and Outcome Domain measuring a comparable construct with valid variance estimates. When heterogeneity, differing estimands, or accreditor authorship precluded valid confirmatory pooling, we executed **Synthesis Without Meta-analysis (SWiM)** effect-direction plots, unpooled forest plots, Evidence-Gap matrices (Domain × Moore's Level), and stratified COI comparisons. All quantitative analyses, master datasets (`data/included_studies_master.csv/.json`, `data/excluded_deep_review_master.csv`), and figures were generated reproducibly by `analysis/run_synthesis.py`.
+
+\newpage
+
+# 3. Results
+
+## 3.1 Study Selection and PRISMA 2020 Flow
+
+Database queries identified **10,991** raw records. After removing **2,067** duplicates (DOI: 1,366; normalized title: 343; PMID: 212; fuzzy title: 117; OpenAlex ID: 26; PMCID: 3), **8,924** unique records entered blinded Stage 1 screening, excluding **6,236** (`E1` not CME/CPD/MOC: 3,390; `E2` no accreditation link: 1,783; `E3` opinion/no data: 1,063) and advancing **2,688**. Stage 2A triage removed **1,166** (`FT6` no empirical data: 929; `FT4` boilerplate footer/non-accredited: 129; `FT5` surrogate L1–L4 only: 64; `FT3` wrong population: 29; `FT2` duplicate/abstract: 15), leaving **1,522** (`425` core Strata A–D, `921` Stratum E secondary/abstract-only, `176` no-abstract OA check).
+
+In the completed deep extraction wave, **63** priority records were rigorously assessed (60 from the database queue + 3 citation-chased UMbRELLA papers; `1,462` lower-priority/paywalled records remain queued for future institutional access). Twenty records were excluded during deep review (`FT6`: 10, `FT5`: 6, `FT4`: 2, `FT2`: 2; full audit in `data/excluded_deep_review_master.csv`), leaving **43 validated studies** (**199 extracted outcomes**) plus **5 archived official accreditor/regulator PDFs** in the separated grey-literature arm (Figure 1).
+
+![PRISMA 2020 flow diagram showing Wave 1+2 database searches, deduplication, blinded Stage 1 screening, Stage 2A triage, deep extraction, and separated grey-literature/citation-chased arms.](/home/antigravity/arielgraff99/CME-ACREDITATION/analysis/figures/fig1_prisma_2020_flow.pdf){width=98%}
+
+## 3.2 Characteristics of Included Studies
+
+Of the **43 validated studies**, **36** are peer-reviewed primary studies, **6** are prior systematic/scoping reviews (strictly separated from primary outcome counts to prevent double-counting), and **1** is an accreditor-authored grey-literature overview article (`McMahon 2025`, *Journal of CME*). Twenty-two studies (**51.2%**) were extracted from retrieved open-access full texts (`data/fulltexts/`) and 21 (**48.8%**) from verified PubMed/OpenAlex/Preprints.org abstracts (`abstract_only_fulltext_unavailable`). All 43 studies are summarized in Table 1.
+
+| Study (Year) | Stream | Design | Source | Dom. | Accred. Affil. | Outcomes (n) | AI RoB Pass* |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| Al Essa (2026) | Primary | Mixed meth. | FT (OA) | D3 | No | 4 | MMAT_2018: Low–Mod |
+| Kole (2026) | Primary | Cross-sec. | Abs-only | D2,D3 | No | 6 | ROBINS_I: Abs-only* |
+| Pe Yan (2026) | Primary | Audit | FT (OA) | D3 | No | 4 | MMAT_2018: Serious |
+| Liu (2024) | Primary | Cross-sec. | FT (OA) | D3 | No | 4 | MMAT_2018: Serious |
+| Runacres (2024) | Primary | Mixed meth. | FT (OA) | D3 | **Yes** | 2 | MMAT_2018: Low |
+| Sherman (2024) | Primary | Mixed meth. | FT (OA) | D3,D4 | No | 5 | MMAT_2018: Low–Mod |
+| Morgan (2023) | Primary | Cross-sec. | FT (OA) | D3 | **Yes** | 5 | MMAT_2018: Low–Mod |
+| Norcini (2022) | Primary | Cohort | FT (OA) | D1 | **Yes** | 10 | ROBINS_I: Serious |
+| Sheth (2022) | Primary | Cohort | Abs-only | D3 | **Yes** | 2 | ROBINS_I: Abs-only* |
+| Antwi (2021) | Primary | Cross-sec. | FT (OA) | D3 | **Yes** | 6 | MMAT_2018: Low–Mod |
+| Carroll (2021) | Primary | Mixed meth. | FT (OA) | D3 | **Yes** | 5 | MMAT_2018: Low–Mod |
+| Ruadze (2021) | Primary | Cross-sec. | FT (OA) | D3 | **Yes** | 3 | MMAT_2018: Serious |
+| Gutacker (2019) | Primary | DiD | FT (OA) | D1,D3 | No | 5 | ROBINS_I: Moderate |
+| Rayburn (2019) | Primary | Audit | Abs-only | D3,D4 | **Yes** | 5 | MMAT_2018: Abs-only* |
+| Tazzyman (2019) | Primary | Cross-sec. | FT (OA) | D3 | No | 3 | MMAT_2018: High (qual) |
+| Xu (2019) | Primary | Cohort | Abs-only | D1 | **Yes** | 2 | ROBINS_I: Abs-only* |
+| Gray (2018) | Primary | Cohort | Abs-only | D1 | **Yes** | 6 | ROBINS_I: Abs-only* |
+| McDonald (2018) | Primary | Cohort | Abs-only | D3 | **Yes** | 4 | ROBINS_I: Abs-only* |
+| Zhou (2018) | Primary | Cohort | Abs-only | D3 | **Yes** | 3 | ROBINS_I: Abs-only* |
+| Feldacker (2017) | Primary | Mixed meth. | FT (OA) | D3,D4 | No | 4 | MMAT_2018: Moderate |
+| Walshe (2017) | Primary | Cross-sec. | FT (OA) | D3,D4 | No | 9 | MMAT_2018: Serious |
+| Dale (2016) | Primary | Mixed meth. | FT (OA) | D3 | No | 3 | MMAT_2018: Low–Mod |
+| Fiks (2016) | Primary | CBA | Abs-only | D1,D3 | No | 5 | ROBINS_I: Abs-only* |
+| Sandhu (2015) | Primary | Costing | Abs-only | D3,D4 | No | 5 | CHEERS: Abs-only* |
+| Sapir (2015) | Primary | Cohort | FT (OA) | D1 | No† | 11 | ROBINS_I: Serious |
+| Gray (2014) | Primary | DiD | Abs-only | D1,D2 | **Yes** | 2 | ROBINS_I: Abs-only* |
+| Kempen (2014) | Primary | Audit | Abs-only | D3 | No | 5 | AACODS: Abs-only* |
+| Gosain (2011) | Primary | Audit | Abs-only | D3 | **Yes** | 4 | AACODS: Abs-only* |
+| Tabas (2011) | Primary | Cross-sec. | Abs-only | D4 | No | 3 | MMAT_2018: Abs-only* |
+| Brimmer (2009) | Primary | Cross-sec. | FT (OA) | D3,D4 | No | 5 | MMAT_2018: Low–Mod |
+| Kawczak (2009) | Primary | Cross-sec. | Abs-only | D4 | No | 4 | ROBINS_I: Abs-only* |
+| Quigg (2009) | Primary | Cross-sec. | Abs-only | D3 | No | 2 | MMAT_2018: Abs-only* |
+| Holmboe (2008) | Primary | Cross-sec. | Abs-only | D1 | **Yes** | 3 | ROBINS_I: Abs-only* |
+| Barnes (2007) | Primary | Cross-sec. | Abs-only | D3 | No | 4 | MMAT_2018: Abs-only* |
+| Lee (2007) | Primary | Audit | Abs-only | D3 | No | 3 | MMAT_2018: Abs-only* |
+| Simpkins (2007) | Primary | cRCT | Abs-only | D1,D2 | No | 4 | RoB_2: Abs-only* |
+| AlKhuja (2026) | Prior SR | Prior SR/ScR | Abs-only | D1,D3 | No | 11 | AMSTAR_2: Abs-only* |
+| Mwaka (2026) | Prior SR | Prior SR/ScR | FT (OA) | D3,D4 | No | 4 | AMSTAR_2: Moderate |
+| Vuguziga (2026) | Prior SR | Prior SR/ScR | FT (OA) | D1,D3 | **Yes** | 3 | AMSTAR_2: Crit. Low |
+| Ballaram (2024) | Prior SR | Prior SR/ScR | FT (OA) | D3 | No | 4 | AMSTAR_2: Crit. Low |
+| Dietze (2024) | Prior SR | Prior SR/ScR | Abs-only | D2,D3,D4 | No | 4 | AMSTAR_2: Abs-only* |
+| Cheng (2023) | Prior SR | Prior SR/ScR | FT (OA) | D1,D2,D3,D4 | No | 6 | AMSTAR_2: Crit. Low |
+| McMahon (2025) | Accred. Grey | Audit | FT (OA) | D3,D4 | **Yes** | 7 | AACODS: Low obj. |
+
+\noindent{\footnotesize *AI primary pass pending human PI two-reviewer verification (Amendment \#1). Abs-only = abstract-only; full text unavailable without institutional subscription. †Sapir 2015: \texttt{accreditor\_affiliated\_authors = false}, but funded by Genentech grant with 5/9 authors from commercial CME provider PRIME Education, Inc. (flagged separately as industry/commercial COI).}
+
+## 3.3 Evidence Gap Map and SWiM Effect-Direction Summary
+
+Mapping all **167 outcomes extracted from the 37 non-SR studies** (36 primary + 1 accreditor overview; excluding the 6 prior systematic reviews to prevent double-counting) across Domain × Moore's Level reveals an extreme structural imbalance (Figure 2 and Figure 4):
+
+- **Domain 3 (Administrative/Governance/Regulatory)** dominates with **98 outcomes** (95 system/admin/regulatory, 2 L1 participation, 1 L2 satisfaction): 18 favorable, 2 null, **27 unfavorable/burden/harm**, 18 mixed/unclear, and 33 descriptive metrics.
+- **Domain 1 (Direct Patient Care)** contains **40 outcomes** (25 L5 performance, **15 L6 patient health**, **0 L7 community health**): 31 favorable, 8 null, 1 unfavorable (`Simpkins 2007` written asthma action plan). Notably, *most favorable D1 outcomes arise from accreditor-affiliated observational studies* (Section 3.9).
+- **Domain 4 (Monetary/Commercial)** contains **23 outcomes** (19 system/financial, 4 L2 bias perception): 0 favorable, 3 null, 2 unfavorable, 2 mixed, and 16 descriptive financial metrics.
+- **Domain 2 (Resource Utilization & Economic Efficiency)** is the **sparsest domain**, with only **6 outcomes** (3 L5, 3 system/cost): 3 favorable, 2 null, and 1 mixed/unclear.
+
+![Evidence Gap Map plotting extracted primary/grey outcomes (excluding 6 prior SRs) across the 4 pre-specified outcome domains and Moore's Levels 1–7 plus non-Moore system/administrative/financial metrics.](/home/antigravity/arielgraff99/CME-ACREDITATION/analysis/figures/fig2_evidence_gap_matrix.pdf){width=98%}
+
+![SWiM effect-direction stacked bar summary across the 4 pre-specified outcome domains (primary/grey empirical studies only; prior SRs separated).](/home/antigravity/arielgraff99/CME-ACREDITATION/analysis/figures/fig4_swim_effect_direction.pdf){width=92%}
+
+## 3.4 Domain 1: Direct Patient Clinical Outcomes & Care Processes
+
+Nine primary studies contributed Domain 1 outcomes, and **no two shared an identical causal design, exposure definition, and endpoint** suitable for meta-analysis (unpooled forest plot in Figure 5):
+
+- **Null quasi-experimental / independent clinical findings:** In the flagship difference-in-differences study (*JAMA*), **Gray et al. (2014)** (ABIM + ACGME affiliated; abstract-only) found **no effect** of imposing ABIM MOC on annual growth in ambulatory care-sensitive hospitalizations (`DiD = 0.1 per 1,000 beneficiaries; 95% CI -1.7 to 1.9; p = 0.92`). **Xu et al. (2019)** (ABMS-affiliated; 1.9M elective Medicare orthopedic/urology procedures) found **no association between MOC completion and surgical complications**, whereas *initial* board certification reduced odds of being a high-complication outlier surgeon (`OR 0.79 [0.66–0.94]`). Independently, **Gutacker et al. (2019)** (UK GMC UMbRELLA; `n = 19,334` NHS consultants) found **no statistically significant 30-day patient mortality gap** between leaving and staying consultants post-revalidation after Bonferroni correction.
+- **Observational associations (Serious RoB, board-affiliated):** **Norcini et al. (2022)** (*BMJ Open*, full text; 3/5 ABIM employees; **Serious RoB** due to unmeasured patient severity and physician self-selection) reported lower in-hospital mortality for AMI/CHF with MOC maintained vs. lapsed (`aOR 0.804 [0.697–0.926], p = 0.003`; `-6.22 deaths/1,000`), driven by CHF (`aOR 0.777 [0.66–0.915]`), while **AMI alone was null (`aOR 0.853 [0.678–1.074], p = 0.18`)**. **Holmboe et al. (2008)** (ABIM-affiliated) found higher diabetes composite testing (`OR 1.17 [1.07–1.27]`) and mammography (`OR 1.14 [1.08–1.21]`) in top vs. bottom MOC exam quartiles, with CVD lipid testing **null (`OR 1.00 [0.91–1.10]`)**. **Gray et al. (2018)** (ABIM-funded & authored) reported `+1.7` to `+4.6` percentage-point differences on 4 of 5 HEDIS outpatient process measures (`eye exams p = 0.112`, null).
+- **Cluster-RCT and targeted educational interventions (Tier 2):** The sole randomized trial identified (**Simpkins et al., 2007**, independent; 16 practices, 40 internists) showed mixed results: **null** primary ICS prescription fill (`aOR 1.00 [0.64–1.56]`), **unfavorable** written asthma action plan receipt (`aOR 0.67 [0.48–0.93]`), and **favorable** trigger discussion (`aOR 1.62 [1.08–2.42]`) and self-reported severity (`p = 0.03`). **Fiks et al. (2016)** (pediatric MOC Part IV QI) raised captured HPV vaccination opportunities (`+0.7` to `+5.7 pp`). **Sapir et al. (2015)** (uncontrolled chart audit; Genentech grant + PRIME Education) reported `+9` to `+40 pp` pre/post increases across RA documentation measures (Serious RoB).
+
+![Unpooled odds ratios (95% CI) for Domain 1 clinical harm/mortality endpoints (*lower favors cert/MOC) and care-process endpoints (†higher favors MOC/CME), colored by OpenAlex-verified accreditor affiliation.](/home/antigravity/arielgraff99/CME-ACREDITATION/analysis/figures/fig5_domain1_clinical_ratios.pdf){width=92%}
+
+## 3.5 Domain 2: Healthcare Resource Utilization & Economic Efficiency
+
+Only **three primary studies** reported direct Domain 2 economic/resource outcomes:
+
+1. **Gray et al. (2014)** (*JAMA*, DiD, ABIM/ACGME-affiliated): Imposing the MOC requirement was associated with a statistically significant **reduction in annual per-beneficiary healthcare cost growth of `-$167` (`95% CI -$270.5 to -$63.5; p = 0.002`, 2013 USD; ~2.5% of baseline mean cost ~`$5,157` vs `$5,133`)**.
+2. **Kole et al. (2026)** (*Academic Radiology*, independent linkage of 2022 CMS Medicare Part B Public Use File to ABR radiation oncology MOC status): MOC participants had **`-10.31%` lower multivariable Medicare costs per radiation treatment course** and shorter mean treatment duration index (`TDI 2.9 vs 3.3`), while annual professional costs per physician were non-significantly lower (`$107,000 vs $113,000`).
+3. **Simpkins et al. (2007)** (cRCT, independent): Primary medication-utilization endpoint (inhaled corticosteroid prescription fills) was **null** (`aOR 1.00 [0.64–1.56]`).
+
+Contextualizing this scarcity, **Dietze et al. (2024)** (review of 32 economic CME papers) found `84%` examined only *education delivery costs*, `9%` examined only *healthcare cost impact*, **`6%` (2/32) examined both**, and **`59%` (19/32) mentioned costs with zero supporting data**. Similarly, **Lee et al. (2007)** audited 213 items in the ABFM Hypertension SAM and found **`0` items evaluating treatment cost or cost-effectiveness**.
+
+## 3.6 Domain 3: Administrative, Governance, and Regulatory Outcomes
+
+Domain 3 contains the richest quantitative and qualitative empirical record, splitting sharply into **two opposing poles**: (a) *regulatory correlation of exam-based MOC*, and (b) *substantial compliance, financial, governance, and workforce-exit burdens*.
+
+### Regulatory / Disciplinary Correlation vs. Credit-Hour Mandates
+
+Three US specialty-board cohort studies linked non-completion or failure of exam-based MOC to state medical board disciplinary actions (Figure 6A): **McDonald et al. (2018)** (ABIM internal medicine, `aHR 2.09 [1.83–2.39]`; Kendall's $\tau_b = -0.98, p < 0.001$), **Sheth et al. (2022)** (ABO ophthalmology, `HR 2.34 [1.73–3.18]`; severity $\chi^2 = 9.21, p < 0.01$), and **Zhou et al. (2018)** (ABA anesthesiology, `HR 4.61 [3.27–6.51]` for not completing within 10 years, while cohort-level introduction of time-limited MOC was **null: `HR 1.15 [0.95–1.39]`** and voluntary MOC showed self-selection `HR 0.60 [0.38–0.94]`). Crucially, **McDonald et al. (2018)** directly tested *state mandatory CME credit-hour requirements* and found **no association with disciplinary actions (`aHR 1.02 [0.94–1.16]`)**.
+
+*Exploratory REML+HKSJ Sensitivity Check (Not Confirmatory):* Pooling the three specialty-board disciplinary HRs yielded a point estimate of **`HR 2.78`** (`95% Wald CI: 1.73–4.46`), **but with the HKSJ adjustment (`df = 2`) the 95% CI crossed 1.0 (`0.97–7.93`)**, accompanied by very high heterogeneity (**$I^2 = 88.7\%$, $\tau^2 = 0.1559$, $Q = 17.63$, $p = 0.0001$**, 95% prediction interval `0.008–1,011.6`), differing exposure contrasts (failing exam vs. not maintaining vs. non-completion), differing covariate adjustments, and **3/3 (100%) specialty-board authorship**. Accordingly, this calculation is reported strictly as a sensitivity diagnostic and **not** as a confirmatory pooled causal effect.
+
+### Unintended Workforce Exits, Compliance Cost, and Governance Fragility
+
+Independent evaluations consistently documented material administrative and workforce costs (Figure 6B):
+- **Workforce exit (UK GMC Revalidation):** **Gutacker et al. (2019)** (`n = 19,334` NHS consultants) documented elevated hazards of ceasing NHS clinical practice awaiting first revalidation (`HR 2.33 [2.12–2.57]`), after deferral/non-engagement (`HR 3.51 [2.71–4.55]`), and even after a positive recommendation (`HR 1.85 [1.65–2.06]`), disproportionately affecting non-UK trained consultants (`HR 1.29 [1.16–1.43]`). **Dale et al. (2016)** found **28.6%** of West Midlands GPs intending to leave within 5 years cited appraisal/revalidation as important/very important (and `72.2%` of the older commenting subsample).
+- **Direct & physician time cost:** **Sandhu et al. (2015)** (independent costing, *Annals of Internal Medicine*) estimated the 10-year cost of 2015 ABIM MOC at **`$23,607` per internist** (`95% CI $5,380–$66,383`; **`$5.7 billion` total**: **`$5.1 billion` time cost = 32.7M physician-hours [90%]** + **`$561 million` testing fees**), `$1.2B` higher than 2013 MOC. **Fiks et al. (2016)** reported `$662`/participant for MOC Part IV (note: *"half would not have joined without the MOC requirement"*). In the UK, the Department of Health background cost cited by Walshe et al. (2017) was **`£97 million/year`**.
+- **Governance, oversight, and gaming risks:** **Walshe et al. (2017)** (`n = 374` UK Responsible Officers, 63% response) reported **`5.1 hrs/week`** RO administrative burden; although `82%` reported stronger appraisal formalization, **`28%` issued positive recommendations despite residual concerns** and `78%` deferred at least one doctor for incomplete portfolios. **Tazzyman et al. (2019)** (80 interviews) found revalidation expanded organizational surveillance but left gaps for locum/transient doctors. **Quigg et al. (2009)** found poor interrater reliability for ACCME slide-level peer review (**$\kappa = 0.115$**), contrasting with **Barnes et al. (2007)** (`ICC = 0.90`, weighted $\kappa = 0.59$ for a structured commercial-influence tool). **Kempen (2014)** audited Ohio FOIA records and estimated `0.005%` actual incompetence among `>42,000` licensed physicians (`48%` of 182 actions involved substance abuse). Global studies revealed integrity and equity failures: **Ruadze et al. (2021)** (Georgia) documented historical certificate-buying without attendance; **Carroll et al. (2021)** (NZ podiatrists) noted `68%` workload barriers and "gaming"; **Al Essa et al. (2026)** (Saudi Arabia) found `49.6%` attended solely for license-renewal hours; **Morgan et al. (2023)** (Australia) found `58.5%` lacked/were unsure of paid leave; **Liu et al. (2024)** (China) found only `81.1%` completion across 3,622 accredited programs; **Runacres et al. (2024)** (RCPSC) summarized redesign away from a *"bureaucratic credit counting exercise"*; **Pe Yan et al. (2026)** (Philippines) documented `686` webinars with major arithmetic discrepancies; **Gosain et al. (2011)** (ABPS) showed only `5%` voluntary lifetime uptake; and **Antwi et al. (2021)** verified mandatory CPD points (`40/yr` Malaysia) across 5 LMIC/MIC countries under WHO NHWA indicators.
+
+![Two-panel Domain 3 hazard ratios: (A) US specialty board MOC non-completion/failure vs state license disciplinary actions with exploratory REML+HKSJ sensitivity diamond (not confirmatory), and (B) independent UK GMC revalidation NHS consultant exit hazards (Gutacker 2019).](/home/antigravity/arielgraff99/CME-ACREDITATION/analysis/figures/fig6_domain3_regulatory_exit_hrs.pdf){width=95%}
+
+## 3.7 Domain 4: Monetary Scale and Commercial Influence
+
+Peer-reviewed evidence highlights substantial financial scale and sharp perceptual divergence on commercial bias:
+- **US Medical School CME Revenue:** **Rayburn et al. (2019)** (ACCME CEO & EVP co-authors) analyzed 20 years of ACCME reports (1998–2017): US MD-granting schools reported median annual income of **`$1.0 million` (IQR `$0.2M–$2.9M`, 2017 USD)**, with **`44%` registration fees, `39%` commercial support, and `14%` advertising/exhibits**.
+- **Perceived commercial bias paradox:** **Tabas et al. (2011)** (independent survey, `n = 770`, 57% response) found **`88%`** believed commercial support introduces bias in CME, yet only **`15%`** supported eliminating it and **`42%`** were willing to pay higher fees. Conversely, **Kawczak et al. (2009)** (Cleveland Clinic, `95,429` evaluations across 346 activities) reported **`98.4%`** rated activities "free from commercial bias" with **no difference** between unsupported (`98.0%`), single-source (`98.5%`), and multi-source (`98.3%`) commercial support — highlighting the insensitivity of post-activity learner self-report.
+- **Global commercial & donor dynamics:** **Sherman et al. (2024)** (China) found `95.2%` of surveyed physicians faced barriers and only `58.6%` agreed independent commercially supported CME could remain bias-free. **Feldacker et al. (2017)** (Malawi, Tanzania, South Africa) documented unsustainable donor dependency and *per diem* distortions triggering session boycotts without allowances. **Brimmer et al. (2009)** reported direct conference dissemination costs averaging `$5,490` (large) vs `$1,750` (small), with online format producing `84%` of awarded certificates.
+
+## 3.8 Prior Systematic & Scoping Reviews (Separated Arm — No Double-Counting)
+
+Six prior reviews contextualize the primary evidence without contributing duplicate outcomes to primary counts:
+- **AlKhuja et al. (2026)** (*Preprints.org*, pharmacy CE/CPD evidence map, `n = 359` studies): **`3/359 (0.8%, 95% CI 0.3–2.4%)`** measured patient/system outcomes — all uncontrolled; **`0`** studies evaluated introducing, removing, or varying a mandatory requirement.
+- **Dietze et al. (2024)** (`n = 32` economic CME studies): `84%` education costs only; `6%` both costs & effectiveness; **`59%`** no supporting cost data.
+- **Vuguziga et al. (2026)** (LMIC regulatory review, `n = 35` sources; **RWANDA regulator-affiliated**): **`0` sources** evaluated licensing exams, relicensing, CPD requirements, or disciplinary systems; only `1` primary LMIC patient-outcome study (mixed).
+- **Cheng et al. (2023)** (virtual CME scoping review, `n = 282` studies): `21%` cited cost-effectiveness qualitatively, `26%` technological barriers, `2%` completion-integrity concerns; combined L3/L5 without L6/L7.
+- **Ballaram et al. (2024)** (`n = 24` pharmacy CPD studies): `87.5%` mandatory statutory points systems; descriptive awareness/perceptions only.
+- **Mwaka et al. (2026)** (health AI ethics training, `n = 19` sources): **`0`** accredited/CPD-recognized, **`0`** sustained funding, **`0`** evaluated beyond learning (L5–L7).
+
+## 3.9 Authorship Independence & Accreditor-Affiliation COI Audit
+
+Auditing OpenAlex `raw_affiliation_strings[]` uncovered **9 previously unflagged US specialty-board/ACCME author affiliations** (`Gray 2014`, `Sheth 2022`, `Xu 2019`, `Zhou 2018`, `Holmboe 2008`, `Rayburn 2019`, `McDonald 2018`, `Gray 2018`, `Gosain 2011`; full trail in `data/extraction_reconciliation_log.csv`). One keyword hit (`Cheng 2023`: *Royal College of Surgeons in Ireland*) was reviewed and retained `false` because RCSI was a university affiliation unrelated to the Canadian oncology-funded scoping review. `Sapir 2015` was retained `false` for accreditor affiliation and flagged separately as commercial CME/pharma COI (`Genentech` + `PRIME Education, Inc.`). Notably, two accreditor-authored full-text papers (`McMahon 2025`, ACCME sole author; `Antwi 2021`, Chair of Clinical Officers Council Kenya) declared "no competing/potential COI" in their published disclosures.
+
+Overall, **17 of 43 included studies (`39.5%`)** — and **5 of 9 (`55.6%`) Domain 1 primary studies**, **11 of 28 (`39.3%`) Domain 3 primary studies**, and **3 of 3 (`100%`) US disciplinary-action HR studies** — have authors employed by or leading the accrediting/certifying body under study (Figure 7A). Stratifying primary outcomes (excluding prior SRs) reveals a stark divergence (Figure 7B):
+- **Accreditor-affiliated studies (`n = 69` outcomes):** `26` favorable (`37.7%`), `7` null (`10.1%`), `6` harm/burden (`8.7%`), `6` mixed (`8.7%`), `24` descriptive (`34.8%`) — **favorable-to-harm ratio = `4.3 : 1`**.
+- **Independent / unspecified studies (`n = 98` outcomes):** `26` favorable (`26.5%`), `8` null (`8.2%`), `24` harm/burden (`24.5%`), `15` mixed (`15.3%`), `25` descriptive (`25.5%`) — **favorable-to-harm ratio = `1.1 : 1`**.
+- Exploratory outcome-level Fisher's exact test (favorable vs. harm/burden): **`OR = 4.00`, `p = 0.0096`** (*caveat: outcomes are clustered within studies and not statistically independent; presented descriptively as a risk-of-bias signal*).
+
+![Authorship independence and COI stratification following OpenAlex raw_affiliation_strings audit: (A) unique primary studies by domain and accreditor affiliation; (B) share of extracted primary outcomes by effect direction.](/home/antigravity/arielgraff99/CME-ACREDITATION/analysis/figures/fig7_accreditor_affiliation_bias.pdf){width=98%}
+
+## 3.10 Separated Official Grey Literature Arm: ACCME Census (2005–2024)
+
+Exact programmatic extraction from archived official ACCME Data Report PDFs (`2019`, `2023`, `2024`; Table 2 and Figure 3) documents **20-year enterprise consolidation, rapid commercial growth, and a massive objective-outcome measurement gap**:
+
+- **Consolidation vs. Scale (2005–2024):** Accredited providers fell **`-32.8%`** (`2,322 → 1,561`) while activities rose **`+85.8%`** (`134,721 → 250,325`), physician interactions **`+119.7%`** (`10.35M → 22.75M`), and other learners **`+543.9%`** (`5.32M → 34.26M`).
+- **2024 Financial Concentration:** Total income reached **`$3.66B`** (mean `$2.34M`, **median `$63,499`**, Q3 `$923,835` — extreme right skew). Commercial support (`$815.1M`, `22.3%`) concentrated in just **`7.0%` of activities (`17,493/250,325`)** yet reached **`22.2%` of physician interactions (`5,042,669/22,745,001`)**. Together with advertising/exhibits (`$724.6M`, `19.8%`), commercial + ad/exhibit streams totaled **`$1,539,775,377` (`42.1%`)**.
+- **Objective vs. Self-Reported Outcome Gap (2024 Table 9, `N = 250,325`):** While providers self-reported measuring competence in `95%` and patient health (L6) in `18%` (`43,807`), **only `6,500` activities (`2.6%` of all 250,325; `15%` of L6-measured) used objective patient health measurement** (vs `81%` subjective self-report). Objective community health (L7) measurement occurred in only **`3,859` activities (`1.5%`)**, and objective performance (L5) in **`19,484` (`7.8%`)**.
+
+| Metric (Official ACCME Data Report PDFs) | 2019 | 2023 | 2024 |
+| :--- | :---: | :---: | :---: |
+| Accredited providers ($n$) | 1,724 | 1,602 | 1,561 |
+| Accredited activities ($n$) | 188,992 | 247,019 | 250,325 |
+| Physician interactions ($n$) | 17,318,795 | 23,696,703 | 22,745,001 |
+| Other learner interactions ($n$) | 19,696,421 | 35,598,411 | 34,262,386 |
+| **Total reported income (USD)** | **\$3,058,907,317** | **\$3,536,834,032** | **\$3,657,928,171** |
+| Mean income per provider (USD) | \$1,774,308 | NR | \$2,343,324 |
+| Median income per provider (USD) | \$42,960 | NR | \$63,499 |
+| Registration fees (USD, %) | \$1,675,099,910 (54.8%) | \$1,909,611,692 (54.0%) | \$2,018,663,450 (55.2%) |
+| Direct commercial support (USD, %) | \$776,597,793 (25.4%) | \$858,011,204 (24.3%) | \$815,136,598 (22.3%) |
+| Advertising & exhibits (USD, %) | \$542,056,113 (17.7%) | \$668,343,414 (18.9%) | \$724,638,779 (19.8%) |
+| Combined commercial + ads/exhibits (%) | **43.1%** | **43.2%** | **42.1%** |
+| Government grants (USD) | \$39,379,877 | \$69,775,633 | \$63,425,687 |
+| Private donations (USD) | \$25,773,624 | \$31,092,090 | \$36,063,657 |
+| Objective Patient Health L6 (% of all activities) | NR | 5,389 (2.2%) | **6,500 (2.6%)** |
+| Objective Community Health L7 (% of all activities) | NR | 2,251 (0.9%) | **3,859 (1.5%)** |
+
+![Separated grey-literature arm: exact official ACCME census data from archived 2019, 2023, and 2024 Data Report PDFs showing (A) 20-year consolidation vs output, (B) income mix, and (C) self-reported vs objective outcome measurement in 2024.](/home/antigravity/arielgraff99/CME-ACREDITATION/analysis/figures/fig3_accme_grey_literature_trends.pdf){width=99%}
+
+Two additional archived statutory PDFs corroborate governance trade-offs: the **Medical Board of Australia / AHPRA (2015)** evidence review warns of compliance-workload burden reducing direct clinical time, and the **RCPSC MOC Program Guide (2026)** details Canadian Section 1–3 credit governance and COI firewalls.
+
+## 3.11 GRADE Certainty of Evidence Summary Across Domains
+
+| Outcome Domain | Key Evidence Base | Dominant Risk of Bias / COI | Key Effect Summary | GRADE Certainty* |
+| :--- | :--- | :--- | :--- | :---: |
+| **D1: Direct Patient Care (L5–L7)** | 9 primary (`Gray 2014`, `Xu 2019`, `Gutacker 2019`, `Norcini 2022`, `Holmboe 2008`, `Gray 2018`, `Simpkins 2007`, `Fiks 2016`, `Sapir 2015`) | 5/9 accreditor-affiliated; observational self-selection; Serious RoB; 1 mixed cRCT; 0 L7 | Null DiD/complications/revalidation mortality; mixed RCT; favorable observational mortality in ABIM cohort | **Very Low** (downgraded for RoB, inconsistency, indirectness, COI) |
+| **D2: Resource Use & Efficiency** | 3 primary (`Gray 2014`, `Kole 2026`, `Simpkins 2007`) + 2 reviews (`Dietze 2024`, `Lee 2007`) | Very sparse ($n=3$); 1/3 board-affiliated; 59% of prior econ studies lack cost data | `-$167`/beneficiary/yr DiD (Gray 2014); `-10.31%` course cost (Kole 2026); null ICS fills (Simpkins 2007) | **Very Low–Low** (downgraded for imprecision, sparsity, RoB) |
+| **D3: Admin / Governance / Regulatory** | 28 primary (incl. `McDonald 2018`, `Sheth 2022`, `Zhou 2018`, `Gutacker 2019`, `Sandhu 2015`, `Walshe 2017`, `Dale 2016`, `Quigg 2009`) | 3/3 disciplinary HRs board-affiliated ($I^2=88.7\%$); independent cohorts document burden/exit | Disciplinary HRs `2.09–4.61` (state CME hours null `aHR 1.02`); `$5.7B` 10-yr ABIM cost; UK exit `HR 1.85–3.51` | **Low** (regulatory correlation) / **Low–Mod** (workload & exit burden) |
+| **D4: Monetary & Commercial Scale** | 9 primary (`Rayburn 2019`, `Tabas 2011`, `Kawczak 2009`, `Sherman 2024`, `Feldacker 2017`) + 3 official ACCME PDFs | High reporting transparency for census totals; learner bias perceptions heavily subjective | ACCME 2024 `$3.66B` (`42.1%` commercial + ads); only `2.6%` objective L6; `88%` perceive bias vs `98.4%` rated bias-free | **Moderate** (descriptive census) / **Low** (bias effects) |
+
+\noindent{\footnotesize *Preliminary AI-assisted GRADE ratings pending human PI verification and institutional full-text review of 21 abstract-only studies.}
+
+\newpage
+
+# 4. Discussion
+
+## 4.1 Evaluating the *A Priori* Hypothesis
+
+The assembled, auditable evidence **broadly supports — while meaningfully refining — our *a priori* hypothesis**:
+
+1. **Direct patient-care benefit remains unproven independently.** Despite a multi-billion-dollar global enterprise, almost no rigorous randomized or independent quasi-experimental study demonstrates causal patient-health gains (Moore L6–L7) attributable to accreditation itself. In official 2024 ACCME census data, only **2.6%** of 250,325 accredited activities objectively measure patient health.
+2. **Administrative, regulatory, and monetary footprints are unmistakable.** The system demonstrably functions as a `$3.66B`/year US accredited CME enterprise (42.1% commercial/exhibits), imposes multi-billion-dollar physician time and fee costs (`$5.7B`/10 years for ABIM MOC alone), shifts oversight workload onto employers/Responsible Officers, and coincides with elevated NHS consultant workforce exits.
+3. **Critical nuance — exam-based MOC vs. credit-hour CME, and resource-cost signals.** Evidence does *not* support blanket dismissal of all physician assessment. While *mandatory CME credit hours* showed **no link** to state disciplinary actions (`aHR 1.02`, McDonald 2018), *exam-based MOC failure/lapse* consistently correlated with disciplinary actions across three specialties (`HR 2.09–4.61`, though 100% board-affiliated and unpoolable). Similarly, two US claims-based cohorts (`Gray 2014`, `Kole 2026`) signal potential cost-growth moderation worthy of independent replication.
+
+## 4.2 The "Accreditor Self-Evaluation Monopoly"
+
+A central methodological finding of this review is how heavily the evidence base relies on evaluations authored by the very boards and accreditors being evaluated (**17/43 studies = 39.5% overall; 55.6% of Domain 1; 100% of US disciplinary-action HRs**). Direct inspection of OpenAlex `raw_affiliation_strings` caught 9 board/ACCME affiliations missed by abstract-only screening and standard institutional metadata, revealing a `4.3:1` favorable-to-harm ratio in accreditor-affiliated primary outcomes versus `1.1:1` in independent evaluations. Without **mandatory independent data access** (e.g., third-party linkage of board certification status to national claims and licensing registries), future reviews will remain constrained by evaluator COI.
+
+## 4.3 Strengths and Transparent Limitations
+
+**Strengths:** Prospective lock (`v0.1.0-protocol-locked`, SHA-256 7/7 OK), pre-search OSF registration (`4ec8h`) and dated Amendment #1, unconstrained global/economic search coverage (`10,991` raw records), strict separation of peer-reviewed studies from prior SRs and official ACCME/regulator PDFs, zero-fabrication programmatic provenance checking (`0` validation errors, `0` retractions), and OpenAlex affiliation COI auditing.
+
+**Limitations (Explicitly Disclosed):**
+1. **Pending human PI sign-off gates (`screening/HUMAN_PI_VERIFICATION_GUIDE.md`):** The blinded Stage 1 calibration sample (`n = 100`) has **not yet been scored** by Dr. Ariel Graff or Dr. Vincenzo De Luca; AI primary RoB ratings await two-reviewer human verification; the PROSPERO `CRD42026...` ID is pending manual upload.
+2. **Deferred queue & paywalled full texts:** Of `1,522` records passing Stage 2A triage, `60` priority database records (+ 3 citation-chased) entered deep extraction, leaving `1,462` lower-priority/paywalled records deferred. Twenty-one included studies (`48.8%`) were extracted from verified abstracts only (`abstract_only_fulltext_unavailable`), limiting full-text RoB domain ratings.
+3. **Database & grey-literature access blocks:** RePEc/EconPapers returned JS/TCP failures (mitigated via OpenAlex Econ fields + NBER), and `GMC_UMbRELLA_2018_Final_Report.pdf` returned HTTP 403 (mitigated via 3 peer-reviewed UMbRELLA PMC papers). Subscription databases (Embase, EconLit, Scopus/WoS) remain optional future additions if institutional access is obtained.
+4. **Statistical non-independence & currency harmonization:** The exploratory COI Fisher test and D3 REML+HKSJ check carry explicit clustering/heterogeneity caveats. Missing price years in several abstract-only cost studies prevented universal PPP-to-2026 USD conversion; original currencies/years are preserved verbatim.
+
+# 5. Conclusions & Policy Implications
+
+1. **For Regulators & Specialty Boards:** Separate passive *credit-hour attendance mandates* (no demonstrated link to patient safety or disciplinary reduction) from targeted, low-burden formative assessments; publish de-identified longitudinal datasets for **independent external evaluation**; explicitly monitor workforce exit/retention impacts and opportunity costs.
+2. **For Accreditors & Health Systems:** Require objective L5–L6 linkage (claims, EHR, registries) rather than self-reported satisfaction/competence proxies when claiming patient-care impact, and strengthen transparency around commercial/exhibit revenue streams (`42.1%` of ACCME 2024 income).
+3. **For Future Research:** Fund independent natural-experiment evaluations (staggered DiD, regression discontinuity) linking accreditation/MOC policy reforms simultaneously to **mortality/morbidity (L6), total resource use/spending, physician time cost, and workforce supply**.
+
+# 6. Declarations & Open Science
+
+- **Protocol & Pre-Registration:** Locked prospectively at GitHub tag `v0.1.0-protocol-locked` (`sha256sum -c protocol/PROTOCOL_SHA256.txt`: 7/7 OK); registered at OSF **`4ec8h`** (https://osf.io/4ec8h/). Amendment #1 dated `2026-12-21` in `protocol/AMENDMENTS.md`. PROSPERO packet v1.1 ready pending `CRD42026...`.
+- **Funding & Conflicts of Interest:** Unfunded review. Both **Dr. Ariel Graff** and **Dr. Vincenzo De Luca** are practicing physicians required to complete accredited CME/MOC for licensure; neither holds any financial COI with CME accrediting bodies, commercial providers, or pharmaceutical/device manufacturers.
+- **Data, Code & Audit Availability:** All search logs (`search/logs/`), screening outputs (`screening/`), OA full texts (`data/fulltexts/`), validated master datasets (`data/included_studies_master.csv/.json`, `data/excluded_deep_review_master.csv`), COI audit (`data/coi_openalex_audit.json`, `data/extraction_reconciliation_log.csv`), official grey PDFs (`search/grey/pdfs/`), synthesis scripts (`analysis/run_synthesis.py`), and figures (`analysis/figures/`) are version-controlled at https://github.com/arielgraff99/CME-ACREDITATION.
+- **Human Sign-Off Status:** Draft v1.0 is **not yet ready for journal submission** until the 6 mandatory human PI gates documented in `screening/HUMAN_PI_VERIFICATION_GUIDE.md` are completed.
+
+\newpage
+
+# 7. References
+
+1. Al Essa A, Caliskan SA, Magzoub ME. (2026). Factors motivating attendance at continuing medical education programs: a mixed-methods study from a Middle Eastern Country. *BMC medical education*. doi:10.1186/s12909-026-08990-6 PMID:41814303 PMC13088709 [Open-access full text]
+2. Alexander T. Sandhu, R. Adams Dudley, Dhruv S. Kazi. (2015). A Cost Analysis of the American Board of Internal Medicine's Maintenance-of-Certification Program. *Annals of Internal Medicine*. doi:10.7326/m15-1011 PMID:26216046 [Abstract-only; full text unavailable]
+3. Amy L. Lee, Andrea E. Gordon, Allen F. Shaughnessy. (2007). What should physicians know about hypertension? The implicit knowledge requirements in the maintenance of certification self-assessment module. *PubMed*. PMID:17401773 [Abstract-only; full text unavailable]
+4. Antwi J, Arkoh AA, Choge JK, Dibo TW, et al. (2021). Global accreditation practices for accelerated medically trained clinicians: a view of five countries. *Human resources for health*. doi:10.1186/s12960-021-00646-4 PMID:34521441 PMC8438892 [Open-access full text]
+5. Arun Kumar Gosain, Keith E. Brandt, R. Barrett Noone, Terry M. Cullison. (2011). Maintenance of Certification in Plastic Surgery: Is There Anything in It for Me?. *Plastic & Reconstructive Surgery*. doi:10.1097/prs.0b013e3182268d5d PMID:21921774 [Abstract-only; full text unavailable]
+6. Ballaram S, Perumal-Pillay V, Suleman F. (2024). A scoping review of continuing education models and statutory requirements for pharmacists globally. *BMC medical education*. doi:10.1186/s12909-024-05322-4 PMID:38539186 PMC10967174 [Open-access full text]
+7. Barnes, Barbara E., Cole, Jeanne G., King, Catherine Thomas, Zukowski, Rebecca, et al. (2007). A risk stratification tool to assess commercial influences on continuing medical education. *Journal of Continuing Education in the Health Professions*. doi:10.1002/chp.143 PMID:18085603 [Abstract-only; full text unavailable]
+8. Bhavna P. Sheth, Sarah D. Schnabel, Beth Ann Comber, Brian Martin, et al. (2022). Relationship Between the American Board of Ophthalmology Maintenance of Certification Program and Actions Against the Medical License. *American Journal of Ophthalmology*. doi:10.1016/j.ajo.2022.11.001 PMID:36370838 [Abstract-only; full text unavailable]
+9. Brimmer DJ, McCleary KK, Lupton TA, Faryna KM, et al. (2009). Continuing medical education challenges in chronic fatigue syndrome. *BMC medical education*. doi:10.1186/1472-6920-9-70 PMID:19954535 PMC2795739 [Open-access full text]
+10. Carroll M, Brenton-Rule A, Jepson H, Molyneux P. (2021). Perceptions and satisfaction of a mandatory continuing professional development programme amongst Aotearoa New Zealand podiatrists. *Journal of foot and ankle research*. doi:10.1186/s13047-021-00492-6 PMID:34496936 PMC8424971 [Open-access full text]
+11. Cheng C, Papadakos J, Umakanthan B, Fazelzad R, et al. (2023). On the advantages and disadvantages of virtual continuing medical education: a scoping review. *Canadian medical education journal*. doi:10.36834/cmej.75681 PMID:37465741 PMC10351643 [Open-access full text]
+12. Dale J, Potter R, Owen K, Leach J. (2016). The general practitioner workforce crisis in England: a qualitative study of how appraisal and revalidation are contributing to intentions to leave practice. *BMC family practice*. doi:10.1186/s12875-016-0489-9 PMID:27439982 PMC4955125 [Open-access full text]
+13. Derek T. Dietze, Jeff Frimpter. (2024). Considering the Cost-Effectiveness of Accredited Continuing Medical Education: A Landscape Analysis of Economic Concepts in Continuing Medical Education Research. *Journal of Continuing Education in the Health Professions*. doi:10.1097/ceh.0000000000000577 PMID:39330999 [Abstract-only; full text unavailable]
+14. Feldacker C, Pintye J, Jacob S, Chung MH, et al. (2017). Continuing professional development for medical, nursing, and midwifery cadres in Malawi, Tanzania and South Africa: A qualitative evaluation. *PloS one*. doi:10.1371/journal.pone.0186074 PMID:29040303 PMC5645103 [Open-access full text]
+15. Fiks AG, Luan X, Mayne SL. (2016). Improving HPV Vaccination Rates Using Maintenance-of-Certification Requirements. *Pediatrics*. doi:10.1542/peds.2015-0675 PMID:26908681 [Abstract-only; full text unavailable]
+16. Furman S. McDonald, Lauren M. Duhigg, Gerald K. Arnold, Ruth M. Hafer, et al. (2018). The American Board of Internal Medicine Maintenance of Certification Examination and State Medical Board Disciplinary Actions: a Population Cohort Study. *Journal of General Internal Medicine*. doi:10.1007/s11606-018-4376-z PMID:29516388 PMC6082195 [Abstract-only; full text unavailable]
+17. Gray B, Vandergrift J, Landon B, Reschovsky J, et al. (2018). Associations Between American Board of Internal Medicine Maintenance of Certification Status and Performance on a Set of Healthcare Effectiveness Data and Information Set (HEDIS) Process Measures. *Annals of internal medicine*. doi:10.7326/m16-2643 PMID:29893788 [Abstract-only; full text unavailable]
+18. Gray BM, Vandergrift JL, Johnston MM, Reschovsky JD, et al. (2014). Association between imposition of a Maintenance of Certification requirement and ambulatory care-sensitive hospitalizations and health care costs. *JAMA*. doi:10.1001/jama.2014.12716 PMID:25490325 [Abstract-only; full text unavailable]
+19. Gutacker N, Bloor K, Bojke C, Archer J, et al. (2019). Does regulation increase the rate at which doctors leave practice? Analysis of routine hospital data in the English NHS following the introduction of medical revalidation. *BMC medicine*. doi:10.1186/s12916-019-1270-4 PMID:30744639 PMC6371486 [Open-access full text]
+20. Holmboe ES, Wang Y, Meehan TP, Tate JP, et al. (2008). Association between maintenance of certification examination scores and quality of care for medicare beneficiaries. *Archives of internal medicine*. doi:10.1001/archinte.168.13.1396 PMID:18625919 [Abstract-only; full text unavailable]
+21. Jeffrey A. Tabas, Christy Boscardin, Donna M. Jacobsen, Michael Alan Steinman, et al. (2011). Clinician attitudes about commercial support of continuing medical education: results of a detailed survey. *Archives of Internal Medicine*. doi:10.1001/archinternmed.2011.179 PMID:21555662 [Abstract-only; full text unavailable]
+22. Joseph Mwaka, Ronald Mulebeke, Racheal Dedibo, Jane Frank Nalubega, et al. (2026). Capacity building for the ethical use and governance of artificial intelligence in health across Africa: a scoping review of training initiatives and gaps. *BMJ Open*. doi:10.1136/bmjopen-2026-126405 PMID:43139400 PMC13872174 [Open-access full text]
+23. Kate Runacres, Jill Garner, Chanelle Goulet, Farah Wissanji, et al. (2024). Evolving Maintenance of Certification in Canada: A Collaborative Journey. *Journal of CME*. doi:10.1080/28338073.2024.2421131 PMID:39469283 PMC11514386 [Open-access full text]
+24. Kole TP, Heuer A. (2026). Impact of Maintenance of Certification in Radiation Oncology on Utilization and Medicare Costs. *Academic radiology*. doi:10.1016/j.acra.2026.04.031 PMID:42140782 [Abstract-only; full text unavailable]
+25. Lama AlKhuja, Mohamed Alali, Nabil Zary. (2026). Which Links Have Been Tested? An Evidence Map of Continuing Education and Continuing Professional Development for Pharmacists and Pharmacy Technicians. *Preprints.org*. doi:10.20944/preprints202608.1862.v1 [Abstract-only; full text unavailable]
+26. Lawrence Sherman, Ming Kuang, Da-Ya David Yang, Kathy B. Chappell. (2024). An Overview of Continuing Medical Education/Continuing Professional Development Systems in China: A Mixed Methods Assessment. *Journal of CME*. doi:10.1080/28338073.2024.2363855 PMID:38860266 PMC11164035 [Open-access full text]
+27. Liu X, Ye M. (2024). Continuing medical education program completion and influencing factors: a cross-sectional study in Sichuan Province, China. *Frontiers in medicine*. doi:10.3389/fmed.2024.1464039 PMID:39582974 PMC11581879 [Open-access full text]
+28. McMahon GT. (2025). Accredited Continuing Medical Education Delivers: Evidence of Value, Trust, and Impact Across the Healthcare System. *Journal of CME*. doi:10.1080/28338073.2025.2584927 PMID:41199897 PMC12587789 [Open-access full text]
+29. Norcini JJ, Weng W, Boulet J, McDonald F, et al. (2022). Associations between initial American Board of Internal Medicine certification and maintenance of certification status of attending physicians and in-hospital mortality of patients with acute myocardial infarction or congestive heart failure: a retrospective cohort study of hospitalisations in Pennsylvania, USA. *BMJ open*. doi:10.1136/bmjopen-2021-055558 PMID:35470191 PMC9058798 [Open-access full text]
+30. Paul Martin Kempen. (2014). Maintenance of Certification and Licensure: Regulatory Capture of Medicine. *Anesthesia & Analgesia*. doi:10.1213/ane.0000000000000061 PMID:24842183 [Abstract-only; full text unavailable]
+31. Pe Yan MR, Marcelo AD, Genuino RF. (2026). Aligning Continuing Medical Education with National Health Needs: A Qualitative Analysis of UP Med Webinar Topics and Hospital Admission Patterns in the Philippines. *Acta medica Philippina*. doi:10.47895/amp.vi0.13718 PMID:42199734 PMC13199785 [Open-access full text]
+32. Quigg, Mark, Lado, Fred A.. (2009). Interrater reliability to assure valid content in peer review of CME-accredited presentations. *Journal of Continuing Education in the Health Professions*. doi:10.1002/chp.20042 PMID:19998446 [Abstract-only; full text unavailable]
+33. Ruadze E, Cherkezishvili E, Roma E, Walsh K, et al. (2021). Multistakeholder perspectives on the strengthening and embedding of mandatory continuing medical education in Georgia: a qualitative study. *BMJ open*. doi:10.1136/bmjopen-2021-052686 PMID:34949619 PMC8704972 [Open-access full text]
+34. Sapir T, Rusie E, Greene L, Yazdany J, et al. (2015). Influence of Continuing Medical Education on Rheumatologists' Performance on National Quality Measures for Rheumatoid Arthritis. *Rheumatology and therapy*. doi:10.1007/s40744-015-0018-7 PMID:27747535 PMC4883265 [Open-access full text]
+35. Simpkins J, Divine G, Wang M, Holmboe E, et al. (2007). Improving asthma care through recertification: a cluster randomized trial. *Archives of internal medicine*. PMID:17998498 [Abstract-only; full text unavailable]
+36. Steven Kawczak, William P. Carey, Rocío López, Donna Jackman. (2009). The effect of industry support on participants' perceptions of bias in continuing medical education. *Academic Medicine*. doi:10.1097/acm.0b013e3181c42f80 PMID:20042829 [Abstract-only; full text unavailable]
+37. Tanya Morgan, Min Ku, Melissa N. Berg, Georgia K. B. Halkett. (2023). Australian medical radiation practitioners perspectives of continuing professional development: An online cross-sectional study. *Journal of Medical Radiation Sciences*. doi:10.1002/jmrs.691 PMID:37301987 PMC10500116 [Open-access full text]
+38. Tazzyman A, Bryce M, Ferguson J, Walshe K, et al. (2019). Reforming regulatory relationships: The impact of medical revalidation on doctors, employers, and the General Medical Council in the United Kingdom. *Regulation & Governance*. doi:10.1111/rego.12237 PMID:32684944 PMC7357781 [Open-access full text]
+39. Vuguziga T, Ziraba A. (2026). Regulatory and Accreditation Systems and Their Association With Health Workforce and Healthcare Quality in Low- and Middle-Income Countries: A Systematic Review and Policy Analysis. *Drug, healthcare and patient safety*. doi:10.2147/dhps.s629712 PMID:42893291 PMC13676289 [Open-access full text]
+40. Walshe K, Boyd A, Bryce M, Luscombe K, et al. (2017). Implementing medical revalidation in the United Kingdom: Findings about organisational changes and impacts from a survey of Responsible Officers. *Journal of the Royal Society of Medicine*. doi:10.1177/0141076816683556 PMID:28084166 PMC5298426 [Open-access full text]
+41. William F. Rayburn, Kate Regnier, Graham T. McMahon. (2019). Comparison of Continuing Medical Education at U.S. Medical Schools and Other Accredited Organizations: A 20-Year Analysis. *Academic Medicine*. doi:10.1097/acm.0000000000003043 PMID:31626001 [Abstract-only; full text unavailable]
+42. Xu T, Mehta A, Park A, Makary MA, et al. (2019). Association Between Board Certification, Maintenance of Certification, and Surgical Complications in the United States. *American journal of medical quality : the official journal of the American College of Medical Quality*. doi:10.1177/1062860618822752 PMID:30654617 [Abstract-only; full text unavailable]
+43. Yan Zhou, Huaping Sun, Alex Macario, Mark T. Keegan, et al. (2018). Association between Performance in a Maintenance of Certification Program and Disciplinary Actions against the Medical Licenses of Anesthesiologists. *Anesthesiology*. doi:10.1097/aln.0000000000002326 PMID:29965814 [Abstract-only; full text unavailable]
+
+### Archived Official Grey-Literature PDFs (Separated Arm)
+
+- ACCME (2020). *ACCME Data Report — 2019*. Accreditation Council for Continuing Medical Education. (`search/grey/pdfs/ACCME_2019_Data_Report.pdf`)
+- ACCME (2024). *ACCME Data Report — 2023*. Accreditation Council for Continuing Medical Education. (`search/grey/pdfs/ACCME_2023_Data_Report.pdf`)
+- ACCME (2025). *ACCME Data Report: Evolving Impact in a Shifting Landscape — 2024*. Accreditation Council for Continuing Medical Education. (`search/grey/pdfs/ACCME_2024_Data_Report.pdf`)
+- Medical Board of Australia / AHPRA (2015). *Evidence and Options for Medical Revalidation in the Australian Context*. (`search/grey/pdfs/MBA_Australia_2015_Revalidation_Evidence.pdf`)
+- Royal College of Physicians and Surgeons of Canada (2026). *MOC Program Guide 2026 & National Standard for Accredited CPD*. (`search/grey/pdfs/RCPSC_MOC_Program_Guide_2026.pdf`)

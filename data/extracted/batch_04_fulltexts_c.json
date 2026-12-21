@@ -1,0 +1,1179 @@
+[
+  {
+    "study_id": "AlEssa_2026_REC00047",
+    "citation": {
+      "title": "Factors motivating attendance at continuing medical education programs: a mixed-methods study from a Middle Eastern Country.",
+      "authors": [
+        "Al Essa A",
+        "Caliskan SA",
+        "Magzoub ME"
+      ],
+      "year": 2026,
+      "journal_or_outlet": "BMC medical education",
+      "doi": "10.1186/s12909-026-08990-6",
+      "pmid": "41814303",
+      "pmcid": "PMC13088709",
+      "url": "https://europepmc.org/article/PMC/PMC13088709",
+      "source_database": "Europe PMC (OA)"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "mixed_methods",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "interprofessional",
+        "physicians",
+        "nurses_np",
+        "pharmacists",
+        "allied_health"
+      ],
+      "specialty": "Acute Coronary Syndrome, Infectious Diseases, Cardio-rheumatology, Respiratory",
+      "country_or_region": "United Arab Emirates",
+      "income_group": "HIC",
+      "n_clinicians": 276,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 4
+    },
+    "intervention": {
+      "program_type": "mandatory_cme_policy",
+      "accrediting_body": "National university in the United Arab Emirates (UAEU referenced in Table 2)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "no",
+      "comparator": "No non-mandatory comparator; cross-profession comparison (doctors, nurses, pharmacists, other HCPs) and motivator ranking (license renewal hours vs scientific content)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Participants selecting mandatory CME hours for license renewal as a motivating factor (multi-select)",
+        "metric_type": "percentage",
+        "effect_estimate": 63.6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Authors situate study at Kirkpatrick Level 1 (participants' reactions); extracted under Domain 3 as empirical measure of mandatory licensure compliance driving participation vs learning ('box-ticking' tension). n=276 completed questionnaire (82.63% response rate of 334); 49.3% selected scientific program content and 29.5% selected location. Note: Table 1 lists doctors n=99 (35.87%), nurses n=126 (45.65%), pharmacists n=35 (12.68%), other HCPs n=16 (5.80%)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Participants selecting mandatory CME hours as their sole motivating factor (single-select subgroup)",
+        "metric_type": "percentage",
+        "effect_estimate": 49.6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.009,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Profession significantly associated with selecting CME hours as sole motivator (chi-square(3) = 11.46, p = 0.009). Nurses formed the largest proportion, followed by doctors, pharmacists, and other HCPs. Denominator of single-select subgroup not reported in text."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Participants selecting scientific program content as their sole motivating factor (single-select subgroup)",
+        "metric_type": "percentage",
+        "effect_estimate": 31.4,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.008,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Profession significantly associated with selecting program content as sole motivator (chi-square(3) = 11.90, p = 0.008). Doctors were most likely to report scientific content as sole motivator; nurses tended to consider content among multiple factors."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Qualitative compliance and equity barriers under mandatory CME (lack of paid educational leave, high fees, lost weekday income, pharma promotional alternatives)",
+        "metric_type": "qualitative_thematic_findings",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "14 semi-structured interviews (8 doctors, 4 nurses, 1 lab technician, 1 research assistant). Highlights lack of paid educational leave, mandatory attendance on personal/family time, opportunity costs (lost work hours/income on weekdays), high registration fees, limited sponsorship especially for nurses, and Table 2 note that 'Doctors may go for promotional CME by pharma companies'."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "unfunded",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding verbatim: 'The authors received no specific funding for this work from any public, commercial, or not-for-profit funding agency.' Competing interests verbatim: 'The authors declare no competing interests.' Note: extracted PMC .txt omits author affiliation block; ethical approval obtained from British University in Dubai and 'the national university that accredited the CME programs' (UAEU named in Table 2). No author is disclosed as affiliated with an accrediting body."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Low-to-moderate quality / High risk of selection and self-report bias (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear research questions and mixed-methods data address attendance motivators and barriers.",
+        "5.1_rationale_mixed_methods": "Yes - qualitative interviews complement and contextualize quantitative survey findings.",
+        "5.2_integration": "Yes - quantitative profession patterns integrated with interview barriers in Results and Discussion.",
+        "5.3_interpretation": "Moderate - authors appropriately caution associations are self-reported, not causal, and acknowledge 'box-ticking' tension.",
+        "5.4_divergences": "Moderate - qualitative barriers explain cost/time/leave pressures, though subgroup counts for single-select chi-square tests and Figure 1 percentages are omitted from prose.",
+        "5.5_component_quality": "Low-to-moderate - attendees-only selection bias (non-attendees excluded); 4 programs from a single university; single researcher conducted and manually coded all 14 interviews; no formal psychometric validation; SPSS version unspecified; minor arithmetic inconsistency in age table text (n=22 reported as 7.3% of 276, whereas 22/276 = 7.97%)."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00047",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00047_PMC13088709.txt",
+      "outcome_quotes": [
+        "The most frequently selected motivators were the need to obtain CME hours required for license renewal (63.6%) and the scientific content of the program (49.3%). Location was selected by 29.5% of participants, while date, fee, schedule, faculty, and organizer reputation were selected by smaller proportions.",
+        "When restricted to participants who selected only one motivating factor, the need for CME hours (49.6%) and program content (31.4%) remained the dominant motivators.",
+        "Profession was also significantly associated with selecting program content as the only motivating factor (χ²(3) = 11.90, p = 0.008). Doctors were the most likely to report scientific content as their sole reason for attending CME activities, while nurses tended to consider content as one among several motivating factors.",
+        "A common concern was the lack of paid educational leave, with many reporting that CME participation was expected during personal time, creating conflicts with family responsibilities and reducing opportunities for rest. Others described the financial impact of losing work hours or income when programs were held on weekdays, while weekend sessions further encroached on personal time. High registration fees and limited access to institutional or industry sponsorship were noted as significant barriers, particularly among nurses."
+      ]
+    }
+  },
+  {
+    "study_id": "Carroll_2021_REC00071",
+    "citation": {
+      "title": "Perceptions and satisfaction of a mandatory continuing professional development programme amongst Aotearoa New Zealand podiatrists.",
+      "authors": [
+        "Carroll M",
+        "Brenton-Rule A",
+        "Jepson H",
+        "Molyneux P"
+      ],
+      "year": 2021,
+      "journal_or_outlet": "Journal of foot and ankle research",
+      "doi": "10.1186/s13047-021-00492-6",
+      "pmid": "34496936",
+      "pmcid": "PMC8424971",
+      "url": "https://europepmc.org/article/PMC/PMC8424971",
+      "source_database": "Europe PMC (OA)"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "mixed_methods",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "allied_health"
+      ],
+      "specialty": "podiatry",
+      "country_or_region": "Aotearoa New Zealand",
+      "income_group": "HIC",
+      "n_clinicians": 134,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "mandatory_cme_policy",
+      "accrediting_body": "Podiatrists Board of New Zealand (PBNZ) under the Health Practitioners Competence Assurance Act 2003",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "No non-mandatory comparator; cross-sectional evaluation of new 2-year cyclical PBNZ CPD recertification programme (40 h/2 yr incl. compulsory infection control, wound management, cultural safety)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Satisfaction with the mandatory PBNZ CPD recertification programme (overall)",
+        "metric_type": "percentage",
+        "effect_estimate": 52.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "n = 70 / 134 (52%) satisfied overall. By component: basic life support 78% (n=104), professional learning 59% (n=79), professional communications 47% (n=63). Response rate 36% (165 responses / 454 APC holders; 31 incomplete excluded)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Dissatisfaction with compulsory CPD component (infection control, wound management, cultural safety)",
+        "metric_type": "percentage",
+        "effect_estimate": 30.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "n = 40 / 134 (30%) dissatisfied with compulsory component; respondents disagreed with increasing hours for infection control (n=96, 74%), cultural safety (n=88, 68%), and wound management (n=73, 56%)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Support for disciplinary action for non-compliance with mandatory CPD requirements",
+        "metric_type": "percentage",
+        "effect_estimate": 25.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "n = 33 / 134 (25%) agreed podiatrists should face disciplinary action; additionally 22% (n = 32; note source discrepancy vs 32/134 = 23.9%) agreed they should be removed from the register for non-compliance."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Major compliance barriers: clinical practice workload (Results text)",
+        "metric_type": "percentage",
+        "effect_estimate": 68.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "n = 90 reported workload (Results text: 68%; Abstract: 67%). Other barriers in Results text: lack of time (n=84, 64%; Abstract: 63%), lack of information (n=61, 46%), lack of financial resources (n=60, 45%), difficulty finding CPD of interest (n=53, 40%), geographic location (n=50, 38%). Also note Abstract vs Results discrepancy on difficulty meeting requirements: Abstract reports 44% (n=58) had difficulty keeping up to date, whereas Results reports 70% (n=94) did NOT find it difficult to meet requirements."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Qualitative regulatory compliance burden, category manipulation ('gaming'), and access/cost inequities",
+        "metric_type": "qualitative_thematic_findings",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "40 usable open-ended responses grouped into 3 categories: understanding CPD (incl. online platform difficulties and manipulating activities to fit rigid categories), access to CPD (rural/sole-practitioner isolation, course costs, lost clinic time, calling over-charged courses 'a rort'), and time to complete CPD."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "unfunded",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Funding verbatim: 'No funding supported the study.' Competing interests verbatim: 'Matthew Carroll is Chair of the Podiatrists Board of New Zealand and Editorial Board member of the Journal of Foot and Ankle Research. All other co-authors declare no competing interests.' Matthew Carroll (first/corresponding author) conceived the study, analysed data, and chaired PBNZ—the statutory regulator whose mandatory CPD programme is being evaluated. The survey email invitation was also sent by the Registrar of PBNZ."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Low-to-moderate quality / High risk of regulator COI and reporting inconsistencies (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear objectives examining perceptions and satisfaction with the new PBNZ CPD programme.",
+        "5.1_rationale_mixed_methods": "Yes - open-ended content analysis complements quantitative survey on barriers.",
+        "5.2_integration": "Yes - quantitative barriers contextualized by rural, sole-practitioner, and compulsory-category qualitative findings.",
+        "5.3_interpretation": "Moderate - authors note study measures satisfaction only and does not assess learning, practice, or patient outcomes.",
+        "5.4_divergences": "Low - notable internal numeric discrepancies without explanation (Abstract 44% n=58 difficulties vs Results 70% n=94 not difficult; Abstract 67%/63% vs Results 68%/64%; 'n=63, 84%' for 1-4h/mo; '31% (n=111)' for comfortable accessing online CPD; '22% (n=32)' vs 32/134=23.9%).",
+        "5.5_component_quality": "Low - 36% response rate (134 complete of 454 APC holders, 31 incomplete excluded); post-COVID lockdown timing; cross-sectional self-report only; first/corresponding author is Chair of PBNZ (regulator self-evaluation)."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00071",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00071_PMC8424971.txt",
+      "outcome_quotes": [
+        "52 % of respondents were satisfied with the PBNZ CPD programme (n = 70).",
+        "The compulsory component of the CPD programme drew the most dissatisfaction (n = 40, 30 %).",
+        "One quarter of respondents (n = 33, 25 %) agreed that podiatrists should face disciplinary action for non-compliance with CPD requirements and 22 % (n = 32) agreed that podiatrists should be removed from the register for failing to comply with the CPD programme.",
+        "Lack of time (n = 84, 64 %) and clinical practice workload (n = 90, 68 %) were the strongest barriers. Lack of financial resources (n = 60, 45 %) and lack of information about CPD opportunities (n = 61, 46 %) were cited as additional barriers to participation.",
+        "“I hadn’t recorded all the CPD I had done, and I found some of the categories limiting, so in the end you manipulate your CPD to fit, which I doubt is the intention, but what you have to do to make it all fit.”"
+      ]
+    }
+  },
+  {
+    "study_id": "Feldacker_2017_REC00159",
+    "citation": {
+      "title": "Continuing professional development for medical, nursing, and midwifery cadres in Malawi, Tanzania and South Africa: A qualitative evaluation.",
+      "authors": [
+        "Feldacker C",
+        "Pintye J",
+        "Jacob S",
+        "Chung MH",
+        "Middleton L",
+        "Iliffe J",
+        "Kim HN"
+      ],
+      "year": 2017,
+      "journal_or_outlet": "PloS one",
+      "doi": "10.1371/journal.pone.0186074",
+      "pmid": "29040303",
+      "pmcid": "PMC5645103",
+      "url": "https://europepmc.org/article/PMC/PMC5645103",
+      "source_database": "Europe PMC (OA)"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": true,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "mixed_methods",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians",
+        "nurses_np",
+        "interprofessional",
+        "health_system_or_accreditor"
+      ],
+      "specialty": "HIV/TB care; medical, nursing, and midwifery cadres plus regulators/implementers/donors",
+      "country_or_region": "Malawi, Tanzania, and South Africa",
+      "income_group": "LMIC",
+      "n_clinicians": 89,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "accredited_cpd_ce",
+      "accrediting_body": "National nursing, midwifery, and medical regulatory councils (Malawi established, Tanzania nascent, South Africa doctors implemented / nurses planned 2017)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "Cross-country qualitative evaluation of CPD regulation, accreditation, governance, and funding systems (no quantitative control group)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Unsustainable donor/NGO funding dependency and lack of central Ministry of Health financing for CPD systems",
+        "metric_type": "qualitative_thematic_findings",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "52 KIIs (17 Malawi, 19 Tanzania, 16 RSA) and 10 FGDs with 89 HCWs (24 Malawi, 38 Tanzania, 27 RSA). Note translation_used=True refers to Kiswahili interview/FGD guides translated into English during study data collection (article itself is English). Almost all KIs and FGs emphasized heavy reliance on donors/NGOs and lack of sustainable central financing."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Per diem / monetary allowance distortion for CPD attendance (boycotts without allowances; fee-sharing pressure)",
+        "metric_type": "qualitative_thematic_findings",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Particularly pronounced in Malawi and Tanzania (less so in South Africa). Respondents reported HCWs 'boycotting the sessions' when allowances are absent and expectations to share per diems with supervisors who select attendees."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Gaps in CPD regulation, accreditation quality assurance, vertical silos, and partner-driven agenda misalignment",
+        "metric_type": "qualitative_thematic_findings",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Regulatory bodies viewed as 'different vertical programs' with poor accountability/oversight, inconsistent provincial guidelines, unstandardized point systems across implementing partners, and donor-driven topics overriding local priorities. Tanzania noted need to cover private practitioners; South Africa noted union involvement and legal concerns."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Health workforce shortages, facility supply/equipment deficits, and rural disparities impeding CPD implementation",
+        "metric_type": "qualitative_thematic_findings",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Pulling sole HCWs off duty cripples rural facilities; missing GeneXpert machines, test kits, medicines, electricity, smartphones, and internet render classroom CPD untranslatable into clinical practice."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "public_academic_independent",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding verbatim: 'This study was funded by the Bill and Melinda Gates Foundation (OPP1152412, http://www.gatesfoundation.org). Foundation staff was not involved in the conception of study design or instruments, interpretation of data, decision to publish or writing of this manuscript.' No competing interests section or author affiliation block appears in the extracted PMC .txt; UW I-TECH implemented data collection."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Moderate quality / Selection and transferability limitations (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear aims and qualitative/brief-questionnaire design appropriate to examine CPD policy/regulation/implementation.",
+        "1.1_qualitative_approach": "Yes - hybrid inductive/deductive grounded theory coding using Atlas.ti 6.0.",
+        "1.2_data_collection": "Yes - 52 KIIs plus 10 FGDs across three countries; guides pre-tested and translated to Kiswahili for Tanzania.",
+        "1.3_findings_derived": "Yes - themes supported by verbatim multi-country quotes from both KIIs and FGDs.",
+        "1.4_interpretation_substantiated": "Yes - dual independent external qualitative coders plus in-country team review.",
+        "1.5_coherence_limitations": "Moderate - convenience sampling of KIs via I-TECH contacts; workshop attendance lower than targeted 40/country (24, 38, 27); brief HCW questionnaire data not quantitatively tabulated in main text (Table 3 omitted in .txt); primary focus on TB/HIV limits generalizability."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00159",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00159_PMC5645103.txt",
+      "outcome_quotes": [
+        "A total of fifty-two key informant interviews (KIIs): 17 in Malawi, 19 in Tanzania and 16 in South Africa were conducted. Three FGDs were conducted in Malawi and RSA; four FGDs were conducted in Tanzania. Eighty-nine HCWs (24 in Malawi, 38 in Tanzania and 27 in RSA) participated in the workshops and comprised the focus groups (FGs).",
+        "In Malawi, when “they don’t get any allowance … they have been boycotting the sessions” [KI-12 Malawi].",
+        "Across the three countries, respondents noted similarly to this Malawi KI-4 who felt that CPD regulatory bodies “see themselves as different vertical programs,” suggesting examination of ways to better reduce redundancy and improve efficiency.",
+        "At facilities across countries, apparent lack of test kits, medicines, microscopes, broken X-ray machines, etc., severely limit the ability to put CPD into practice, especially in rural settings. Without the tools and supplies to practice quality care skills, CPD efforts are ineffective."
+      ]
+    }
+  },
+  {
+    "study_id": "Sapir_2015_REC00202",
+    "citation": {
+      "title": "Influence of Continuing Medical Education on Rheumatologists' Performance on National Quality Measures for Rheumatoid Arthritis.",
+      "authors": [
+        "Sapir T",
+        "Rusie E",
+        "Greene L",
+        "Yazdany J",
+        "Robbins ML",
+        "Ruderman EM",
+        "Carter JD",
+        "Patel B",
+        "Moreo K"
+      ],
+      "year": 2015,
+      "journal_or_outlet": "Rheumatology and therapy",
+      "doi": "10.1007/s40744-015-0018-7",
+      "pmid": "27747535",
+      "pmcid": "PMC4883265",
+      "url": "https://europepmc.org/article/PMC/PMC4883265",
+      "source_database": "Europe PMC (OA)"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_2_accredited_cme_impact"
+    ],
+    "study_design": {
+      "design_category": "cohort",
+      "follow_up_months": 6,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "physicians"
+      ],
+      "specialty": "rheumatology (community-based)",
+      "country_or_region": "United States (Northeast, South, Midwest, West)",
+      "income_group": "HIC",
+      "n_clinicians": 20,
+      "n_patients_or_encounters": 320,
+      "n_providers_or_activities": 5
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "Accreditation Council for Continuing Medical Education (ACCME)",
+      "mandatory_vs_voluntary": "voluntary",
+      "commercial_support_present": "yes",
+      "comparator": "Uncontrolled pre-education baseline retrospective chart audit (160 charts Dec 2012-Nov 2013) vs 6-month post-education chart audit (160 charts Aug-Oct 2014) of the same 20 rheumatologists"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "PQRS RA measure: TB screening prior to biologic DMARD therapy (absolute % increase)",
+        "metric_type": "absolute_percentage_point_change",
+        "effect_estimate": 24.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Baseline 18% (n=71 eligible charts) to post-education 42% (n=77 eligible charts); text reports p < 0.001 (exact p-value not given). Practices received $500 administrative fee ($250 baseline + $250 post) for pulling charts (study logistics, not intervention cost)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "PQRS RA measure: assessment and classification of disease activity (absolute % increase)",
+        "metric_type": "absolute_percentage_point_change",
+        "effect_estimate": 23.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "n=160 baseline and n=160 post charts; post-education rate 63%; text reports p < 0.001."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "PQRS RA measure: assessment of functional status (absolute % increase)",
+        "metric_type": "absolute_percentage_point_change",
+        "effect_estimate": 9.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.01,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "n=160 baseline and n=160 post charts; baseline rate 74% (Discussion line 82)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "PQRS RA measure: assessment and classification of disease prognosis (absolute % increase)",
+        "metric_type": "absolute_percentage_point_change",
+        "effect_estimate": 23.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.005,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "n=160 baseline and n=160 post charts; post-education rate 54%."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "PQRS RA measure: prescription of DMARD therapy (baseline ceiling)",
+        "metric_type": "percentage",
+        "effect_estimate": 99.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "99% at baseline; not significantly different in post-education charts. Sixth PQRS measure (glucocorticoid management plan) had only 1 eligible patient in post-education sample, precluding analysis."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "NQS measure: patient counseling about medication (absolute % increase)",
+        "metric_type": "absolute_percentage_point_change",
+        "effect_estimate": 9.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.02,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "n=160 baseline vs n=160 post charts."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "NQS measure: patient counseling about quality of life (absolute % increase)",
+        "metric_type": "absolute_percentage_point_change",
+        "effect_estimate": 17.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.01,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Post-education rate 68%."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "NQS measure: patient counseling about lifestyle modifications (absolute % increase)",
+        "metric_type": "absolute_percentage_point_change",
+        "effect_estimate": 7.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": 0.06,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "null_no_effect",
+        "notes": "Did not reach statistical significance (p = 0.06); post-education rate 46%."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "NQS measure: assessment of medication side effects (absolute % increase)",
+        "metric_type": "absolute_percentage_point_change",
+        "effect_estimate": 22.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Text reports p < 0.001."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "NQS measure: assessment of medication adherence (absolute % increase)",
+        "metric_type": "absolute_percentage_point_change",
+        "effect_estimate": 40.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Post-education rate 65%; text reports p < 0.001."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "patient",
+        "outcome_name": "Charts documenting patients were adherent to medications (post-education rate vs 48% baseline)",
+        "metric_type": "percentage",
+        "effect_estimate": 82.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Post-education 82% vs baseline 48% (p < 0.001). Classified at L5_performance because chart-audited documentation cannot distinguish improved adherence from increased assessment/documentation."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "mixed",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "COMMERCIAL PHARMA + COMMERCIAL CME PROVIDER COI: 'Sponsorship for this study was funded by an educational grant from Genentech (South San Francisco, CA, USA). Sponsorship for article development and processing charges was funded by PRIME Education, Inc.' 5 of 9 authors (Sapir, Rusie, Carter, Greene, Moreo) represent PRIME Education, Inc. (commercial CME/healthcare education company, NOT an accrediting body); 1 author (Patel) represents Indegene Total Therapeutic Management (contracted chart-audit company); 3 authors (Yazdany, Robbins, Ruderman) received honoraria from PRIME Education, Inc. Disclosures state Genentech had no role in study design or execution."
+    },
+    "quality_appraisal": {
+      "instrument": "ROBINS_I",
+      "overall_rating": "Serious risk of bias (ROBINS-I) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "D1_confounding": "Serious - uncontrolled single-group pre-post design with no concurrent control group; CMS PQRS payment penalties beginning 2015 create strong secular-trend confounding; different patient samples audited pre vs post without matching disease severity, comorbidities, visits, or SES.",
+        "D2_selection_of_participants": "Moderate - 20 volunteer rheumatologists sampled from high-ratio states; 3 practices supplied fewer than 8 charts (4, 6, 7), compensated by oversampling 9 charts from 7 other practices.",
+        "D3_classification_of_interventions": "Low - audit-feedback and webinar participation confirmed via roll call; 3 toolkit activities self-reported.",
+        "D4_deviations_from_intended_interventions": "Low - pragmatic multi-component QI education delivered as intended (cannot separate components).",
+        "D5_missing_data": "Moderate - incomplete chart documentation of patient characteristics precluded baseline/post adjustment; 1 eligible patient for glucocorticoid measure.",
+        "D6_measurement_of_outcomes": "Serious - cannot separate improved clinical care from improved chart documentation; chart abstractors (contracted by Indegene) were not reported as blinded to pre/post period (>=90% inter-rater agreement).",
+        "D7_selection_of_reported_result": "Moderate - commercial pharma grant (Genentech) and 5/9 authors from commercial CME provider (PRIME Education) evaluating its own program; no pre-registered protocol cited; raw numerators/exact baseline rates omitted for several measures (referenced to Figures only)."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00202",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00202_PMC4883265.txt",
+      "outcome_quotes": [
+        "tuberculosis screening before biologic DMARD therapy (24%, p < 0.001);",
+        "assessment and classification of disease activity (23%, p < 0.001);",
+        "assessment of functional status (9%, p = 0.01);",
+        "and assessment and classification of disease prognosis (23%, p = 0.005).",
+        "At baseline, 99% of patient charts indicated prescription of DMARD therapy; adherence to this measure was not significantly different in the post-education charts.",
+        "counseling about medication (9%, p = 0.02);",
+        "counseling about quality of life (17%, p = 0.01);",
+        "For counseling about lifestyle modifications, the mean percentage increase after education did not reach statistical significance (7%, p = 0.06).",
+        "assessment of medication side effects (22%, p < 0.001);",
+        "and assessment of medication adherence (40%, p < 0.001).",
+        "The proportion of charts indicating that patients were adherent to their medications was significantly greater in the post-education (82%) versus baseline (48%) review (p < 0.001)."
+      ]
+    }
+  },
+  {
+    "study_id": "Brimmer_2009_REC00216",
+    "citation": {
+      "title": "Continuing medical education challenges in chronic fatigue syndrome.",
+      "authors": [
+        "Brimmer DJ",
+        "McCleary KK",
+        "Lupton TA",
+        "Faryna KM",
+        "Reeves WC"
+      ],
+      "year": 2009,
+      "journal_or_outlet": "BMC medical education",
+      "doi": "10.1186/1472-6920-9-70",
+      "pmid": "19954535",
+      "pmcid": "PMC2795739",
+      "url": "https://europepmc.org/article/PMC/PMC2795739",
+      "source_database": "Europe PMC (OA)"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": [
+        "interprofessional",
+        "physicians",
+        "nurses_np",
+        "allied_health"
+      ],
+      "specialty": "chronic fatigue syndrome (CFS) / primary care & allied health",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": 4686,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 57
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "ACCME (CME-P/CME-N), ANCC (CNE), and IACET (CEU); sponsored by U.S. CDC",
+      "mandatory_vs_voluntary": "voluntary",
+      "commercial_support_present": "no",
+      "comparator": "Cross-modality comparison (online vs print vs video/DVD self-study CE credits) and conference characteristics predicting >=15% booth visit rate across 57 conferences"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Average direct dissemination cost per large conference (exhibit, materials, travel, fees)",
+        "metric_type": "mean_cost_usd",
+        "effect_estimate": 5490.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Study period May 2000 to June 2006 (exact dollar price year not specified). Large conferences (>1000 attendees; n=38) averaged $5,490; includes exhibit expenses, materials, travel, and conference fees. Only 1 of 38 large conferences met the 15% booth visit threshold."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Average direct dissemination cost per small or regional conference",
+        "metric_type": "mean_cost_usd",
+        "effect_estimate": 1750.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "USD",
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Exact dollar price year not specified (2000-2006 period). Small conferences (<1000 attendees; n=19) had 19% average booth visit rate vs 4% at large conferences."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Accredited CE certificate completion rate among requesters: online vs print vs video",
+        "metric_type": "percentage",
+        "effect_estimate": 43.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Jan 2002-June 2006 (N=4,686 total requests: online 42% [n=1,951], print 41% [n=1,927], video 17% [n=808]). Online: 43% completed (833/1,951); Print: 7% awarded certificates; Video: 2% awarded certificates. Overall share of awarded certificates: online 84% vs print 14%. By occupation: CEU allied health 32%, CNE nurses 31%, CME-P physicians 25%, CME-N non-physicians 12%."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Share of all accredited CE certificates awarded via online format",
+        "metric_type": "percentage",
+        "effect_estimate": 84.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Online course yielded 84% of all awarded certificates compared to 14% for print course despite roughly equal requests (42% online vs 41% print)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Multivariable predictor of >=15% conference booth visit rate: small conference size (<1000 vs >1000)",
+        "metric_type": "adjusted_odds_ratio",
+        "effect_estimate": 48.39,
+        "ci_lower": 3.88,
+        "ci_upper": 603.49,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Adjusted for conference type and CFS presentation (Table 3; * noted as p < 0.5 in text typo, likely p < 0.05). Univariate ORs: small conference OR=80.17 (95% CI 8.80, 730.25); illness-related audience OR=36.0 (95% CI 2.97, 436.34 in Results; Abstract states 2.94); CFS presentation OR=4.15 (95% CI 1.16, 14.83). Overall 57 conferences reached 232,779 attendees with >11,000 booth visits (5%)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "public_academic_independent",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding verbatim: 'This study was fully funded by the U.S. Centers for Disease Control and Prevention.' Competing interests verbatim: 'The authors declare that they have no competing interests.' Two authors (Brimmer, Reeves) are CDC employees; CDC served as accredited sponsor organization (not an accrediting body — credits accredited by ACCME, ANCC, and IACET). One author (McCleary) affiliated with CFIDS Association of America."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Low-to-moderate quality / Descriptive evaluation with sparse multivariable cells and minor reporting typos (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear objectives evaluating conference dissemination and accredited CE modality completion.",
+        "4.1_sampling_strategy": "Moderate - purposive selection of 57 conferences; no denominator of eligible conferences not attended.",
+        "4.2_sample_representative": "Moderate - broad mix of primary care, allied health, illness-related, and special-mixed conferences (232,779 attendees).",
+        "4.3_measurements_appropriate": "Moderate - objective certificate counts and booth badge tracking; arbitrary 15% booth visit cutoff (upper quartile); exact dollar price year omitted for costs.",
+        "4.4_nonresponse_bias": "Low-to-moderate - 57% of online registrants did not complete the course; reasons for non-completion unknown.",
+        "4.5_statistical_analysis": "Low - extreme ORs with very wide CIs (small-sample/collinearity: chi-square 23.0 between size and type); typo '* p < 0.5' in Tables 2 and 3; minor CI discrepancy (2.94 in Abstract vs 2.97 in Results); no statistical test comparing print vs online completion rates."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00216",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00216_PMC2795739.txt",
+      "outcome_quotes": [
+        "On average large conferences cost $5,490 while smaller and regional conferences cost approximately $1,750. Costs include exhibit related expenses, materials, travel, and conference fees.",
+        "On average large conferences cost $5,490 while smaller and regional conferences cost approximately $1,750. Costs include exhibit related expenses, materials, travel, and conference fees.",
+        "About half (43%) of those who took the course online were awarded certificates. While print generated a large number of requests, only 7% of those who requested the print course submitted documentation to obtain credits. Video requests had both the lowest request and completion rates, only 2% of those who requested the video course were awarded certificates.",
+        "While data show that requests (by medium) for print and online courses are equal (~40% each), the online course accounted for 84% of the overall awards compared to 14% for the print course.",
+        "When all significant variables were entered into the model (conference type, conference size, and presentation), only conference size remained significant (OR = 48.39; 95% CI 3.88, 603.49) (see Table 3)."
+      ]
+    }
+  },
+  {
+    "study_id": "Sherman_2024_REC02879",
+    "citation": {
+      "title": "An Overview of Continuing Medical Education/Continuing Professional Development Systems in China: A Mixed Methods Assessment",
+      "authors": [
+        "Lawrence Sherman",
+        "Ming Kuang",
+        "Da-Ya David Yang",
+        "Kathy B. Chappell"
+      ],
+      "year": 2024,
+      "journal_or_outlet": "Journal of CME",
+      "doi": "10.1080/28338073.2024.2363855",
+      "pmid": "38860266",
+      "pmcid": "11164035",
+      "url": "https://doi.org/10.1080/28338073.2024.2363855",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": true,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "mixed_methods",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians",
+        "health_system_or_accreditor"
+      ],
+      "specialty": "general practice, internal medicine, surgery, and other specialties",
+      "country_or_region": "China (32 provinces/municipalities survey; 7 SME interviews)",
+      "income_group": "LMIC",
+      "n_clinicians": 2951,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "mandatory_cme_policy",
+      "accrediting_body": "National Health Commission, provincial/municipal health commissions, medical associations, and CME committees across China",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "yes",
+      "comparator": "Descriptive national mixed-methods system assessment (4 of 7 reviewed regions mandated CME, 2 local mandates, 1 no mandate; no control group)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Annual CME/CPD credit mandate range (where participation is required; Type 1: 5-10, Type 2: 15-20)",
+        "metric_type": "descriptive_regulatory_count",
+        "effect_estimate": 25.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Range reported as 25-30 credits annually (25 is lower bound; Type 1 = 5-10, Type 2 = 15-20). 4 of 7 reviewed provinces/municipalities mandated participation, 2 had local mandates, 1 had no mandate. Nationally, 23 provinces/municipalities/autonomous regions issued local CE laws/regulations."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Physicians reporting NO barriers to participating in current CME/CPD systems",
+        "metric_type": "percentage",
+        "effect_estimate": 4.8,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "95.2% implied to face >=1 barrier (inconvenient time, not covered in budget, topics not relevant, lack of skill-building, inflexible formats). Also almost 50% of respondents were not aware of the CME/CPD system in their country despite mandates. Note: translation_used=True reflects Mandarin electronic survey and free-text responses translated to English by Regional SME."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "commercial_industry",
+        "outcome_name": "Physicians agreeing independent (commercially supported) CME/CPD is beneficial for current/relevant information",
+        "metric_type": "percentage",
+        "effect_estimate": 84.8,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Almost two-thirds of respondents had participated in independent, commercially supported CME/CPD. Note: Tables 1-6 omitted in extracted PMC .txt; only prose-reported percentages extracted."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Physicians agreeing independent (commercially supported) CME/CPD could be free from commercial bias",
+        "metric_type": "percentage",
+        "effect_estimate": 58.6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Despite regulations prohibiting pharma from providing CME directly (while permitting financial support for activities, travel, and registration fees), less than half understood pharma cannot influence content/speaker selection, and almost 20% did not know what independent CME/CPD meant."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Qualitative SME findings: credit-chasing under mandates, rural access/cost inequities, low IPCE focus, and residual commercial influence",
+        "metric_type": "qualitative_thematic_findings",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "1:1 interviews with In-Country SMEs across 7 provinces/municipalities (Beijing, Changsha, Chengdu, Guangdong, Hangzhou, Shanghai, Xi'an). Noted mandatory credits lead some physicians to pursue education solely for credit; rural barriers include high workload, income loss, and misalignment with practice needs; pharma may still fund travel/scholarships/registration fees."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Disclosure Statement verbatim: 'No potential conflict of interest was reported by the author(s).' No funding statement appears in the extracted PMC .txt. Author affiliation footer is omitted from the .txt; Methods notes Drs. Ming Kuang and Da-Ya David Yang are affiliated with First Affiliated Hospital of Sun Yat-sen University and AMEE (medical education association, not an accrediting body). Note: verify author Kathy B. Chappell's external credentials during human PI audit (not printed in .txt)."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Low-to-moderate quality / Severe snowball sampling and missing-table limitations (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear aims describing CME/CPD governance, requirements, IPCE, and independence perceptions.",
+        "5.1_rationale_mixed_methods": "Yes - SME 1:1 interviews complement large physician survey across 32 provinces/municipalities.",
+        "5.2_integration": "Yes - SME findings triangulated against physician perceptions of mandates, barriers, and commercial independence.",
+        "5.3_interpretation": "Moderate - authors appropriately note survey limitations and distinguish enacted COI laws from perceived effectiveness.",
+        "5.4_divergences": "Moderate - highlights stark divergence where ~50% unaware of CME/CPD system despite widespread provincial mandates, likely partly due to translation/terminology.",
+        "5.5_component_quality": "Low - non-probability snowball sampling (2951 of ~3.87 million physicians, <0.1%); response rate uncalculable; Mandarin survey translated by single Regional SME without documented back-translation; single researcher coded open-ended responses; exact SME count not stated; Tables 1-6 stripped in PMC .txt extraction."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_02879",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_02879_PMC11164035.txt",
+      "outcome_quotes": [
+        "In regions where participation is required, physicians are expected to complete a total of 25–30 CME/CPD credits annually.",
+        "Only 4.8% reported having no barriers.",
+        "Most respondents strongly agreed or agreed that independent CME/CPD can be beneficial to provide current and clinically relevant information (84.8%) but were less sure that it could be free from bias (58.6%).",
+        "Most respondents strongly agreed or agreed that independent CME/CPD can be beneficial to provide current and clinically relevant information (84.8%) but were less sure that it could be free from bias (58.6%).",
+        "They also believed that the mandatory requirements for credit to maintain licensure resulted in some physicians pursuing education just to obtain the credit as opposed to education to increase skills and improve practice."
+      ]
+    }
+  },
+  {
+    "study_id": "Runacres_2024_REC03422",
+    "citation": {
+      "title": "Evolving Maintenance of Certification in Canada: A Collaborative Journey",
+      "authors": [
+        "Kate Runacres",
+        "Jill Garner",
+        "Chanelle Goulet",
+        "Farah Wissanji",
+        "Rhonda St. Croix",
+        "Kate Marsden",
+        "Lucie Filteau",
+        "Guylaine Lefebvre",
+        "Sofia Valanci"
+      ],
+      "year": 2024,
+      "journal_or_outlet": "Journal of CME",
+      "doi": "10.1080/28338073.2024.2421131",
+      "pmid": "39469283",
+      "pmcid": "11514386",
+      "url": "https://doi.org/10.1080/28338073.2024.2421131",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "mixed_methods",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians",
+        "health_system_or_accreditor"
+      ],
+      "specialty": "all Royal College specialist physicians (incl. rural)",
+      "country_or_region": "Canada",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 40
+    },
+    "intervention": {
+      "program_type": "moc_mol_recertification",
+      "accrediting_body": "Royal College of Physicians and Surgeons of Canada (RCPSC)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "no",
+      "comparator": "No comparator; iterative design-thinking co-design reform of existing Royal College MOC Program (mandatory for Fellowship renewal and required by many Canadian MRAs for licensure)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Co-design reform sessions completed to modernize mandatory Royal College MOC Program",
+        "metric_type": "count",
+        "effect_estimate": 40.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "40 facilitated 90-minute physician co-design sessions held Feb-June 2021 (plus snowball community engagement via social media/conferences); exact total number of participants explicitly 'impossible to determine'. Prototype validated approximately six times over six months with 2 user cases."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Qualitative MOC governance pain points and redesign themes (bureaucratic burden, CQI shift, wellness, automation)",
+        "metric_type": "qualitative_thematic_findings",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Previous MOC perceived as 'bureaucratic \"credit counting exercise\"'. 5 co-design themes: (1) Meaningful Learning, (2) Barriers (geographic, time, complexity), (3) Collaboration, (4) Patient and Physician Care (incl. wellness), (5) Format and Technology ('Why is claiming credits so complicated?'). Revised framework shifts from 10-13-year review cycles to CQI, recognizes QI activities for credit, and streamlines/automates credit reporting. No post-launch empirical impact data."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "accrediting_body",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "MAJOR ACCREDITOR COI (9 of 9 authors): Disclosure Statement verbatim: 'All the authors disclose they were full-time staff or contractors with the Royal College of Physicians and Surgeons of Canada when this process occurred. No external funding was used for this process.' Royal College administers and mandates the MOC Program being redesigned/evaluated."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Low quality / High risk of accreditor self-evaluation and selection bias (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - describes co-design evaluation informing MOC modernization, though phrased as process description rather than hypothesis-testing research.",
+        "1.1_qualitative_approach": "Low-to-moderate - design-thinking phases (empathy, define, ideate, prototype, test); no formal qualitative methodological citation or reporting checklist (e.g., COREQ).",
+        "1.2_data_collection": "Low - snowball recruitment explicitly valued over participant tracking; total participant count unknown ('impossible to determine'); 2018 member-wide survey referenced without reporting N or quantitative data.",
+        "1.3_findings_derived": "Low - brief illustrative quotes without participant IDs, counts, or specialty/career-stage attribution.",
+        "1.4_interpretation_substantiated": "Low - promotional tone ('dynamic, responsive MOC framework'); no negative feedback, dissenting themes, or post-implementation outcomes reported.",
+        "1.5_coherence_limitations": "Low - 100% Royal College staff/contractor authorship and internal funding; authors acknowledge selection bias and resource intensity."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_03422",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_03422_PMC11514386.txt",
+      "outcome_quotes": [
+        "Co-design sessions were held from February to June 2021. A total of 40 co-design sessions with physicians were facilitated.",
+        "However, by continuous feedback, the Royal College recognised that the existing framework was often perceived as a bureaucratic “credit counting exercise” rather than a substantive educational experience [1]."
+      ]
+    }
+  }
+]

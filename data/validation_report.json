@@ -1,0 +1,299 @@
+{
+  "utc_timestamp": "2026-12-21T20:01:10Z",
+  "batch_files_checked": [
+    "data/extracted/batch_01_landmarks.json",
+    "data/extracted/batch_02_fulltexts_a.json",
+    "data/extracted/batch_03_fulltexts_b.json",
+    "data/extracted/batch_04_fulltexts_c.json",
+    "data/extracted/batch_05_tier1_quant.json",
+    "data/extracted/batch_06_fulltexts_d.json"
+  ],
+  "total_records": 43,
+  "total_errors": 0,
+  "total_warnings": 14,
+  "records_with_errors": 0,
+  "details": [
+    {
+      "study_id": "Gray_2014_REC05352",
+      "record_id": "REC_05352",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Sheth_2022_REC03236",
+      "record_id": "REC_03236",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Xu_2019_REC08623",
+      "record_id": "REC_08623",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Zhou_2018_REC03115",
+      "record_id": "REC_03115",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Holmboe_2008_REC05894",
+      "record_id": "REC_05894",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Simpkins_2007_REC06154",
+      "record_id": "REC_06154",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Sandhu_2015_REC03076",
+      "record_id": "REC_03076",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Dietze_2024_REC00245",
+      "record_id": "REC_00245",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Rayburn_2019_REC00942",
+      "record_id": "REC_00942",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Tabas_2011_REC00921",
+      "record_id": "REC_00921",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Kawczak_2009_REC00981",
+      "record_id": "REC_00981",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Quigg_2009_REC00024",
+      "record_id": "REC_00024",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Barnes_2007_REC00017",
+      "record_id": "REC_00017",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Fiks_2016_REC08689",
+      "record_id": "REC_08689",
+      "errors": [],
+      "warnings": [
+        "SAMPLE_SIZE_CHECK population.n_clinicians=27 not literal match in source text (check formatting/sum)"
+      ]
+    },
+    {
+      "study_id": "Norcini_2022_BMJOpen",
+      "record_id": "REC_08676",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "McMahon_2025_JCME",
+      "record_id": "REC_00046",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Vuguziga_2026_DHPS",
+      "record_id": "REC_00077",
+      "errors": [],
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].effect_estimate=0 (found in source text, not snippet)"
+      ]
+    },
+    {
+      "study_id": "Dale_2016_BMCFamPract",
+      "record_id": "REC_06065",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Liu_2024_FrontMed",
+      "record_id": "REC_00074",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Gutacker_2019_BMCMed",
+      "record_id": "CH_UMBR_1",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Walshe_2017_JRSM",
+      "record_id": "CH_UMBR_2",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Tazzyman_2019_RegulGov",
+      "record_id": "CH_UMBR_3",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Ruadze_2021_BMJOpen",
+      "record_id": "REC_00084",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Cheng_2023_CMEJ",
+      "record_id": "REC_00093",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Ballaram_2024_BMCMedEduc",
+      "record_id": "REC_03674",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "PeYan_2026_ActaMedPhilipp",
+      "record_id": "REC_00056",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Morgan_2023_JMedRadiatSci",
+      "record_id": "REC_03176",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "AlEssa_2026_REC00047",
+      "record_id": "REC_00047",
+      "errors": [],
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[2].effect_estimate=31.4 (found in source text, not snippet)"
+      ]
+    },
+    {
+      "study_id": "Carroll_2021_REC00071",
+      "record_id": "REC_00071",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Feldacker_2017_REC00159",
+      "record_id": "REC_00159",
+      "errors": [],
+      "warnings": [
+        "SAMPLE_SIZE_CHECK population.n_clinicians=89 not literal match in source text (check formatting/sum)"
+      ]
+    },
+    {
+      "study_id": "Sapir_2015_REC00202",
+      "record_id": "REC_00202",
+      "errors": [],
+      "warnings": [
+        "SAMPLE_SIZE_CHECK population.n_patients_or_encounters=320 not literal match in source text (check formatting/sum)"
+      ]
+    },
+    {
+      "study_id": "Brimmer_2009_REC00216",
+      "record_id": "REC_00216",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Sherman_2024_REC02879",
+      "record_id": "REC_02879",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Runacres_2024_REC03422",
+      "record_id": "REC_03422",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "McDonald_2018_REC03574",
+      "record_id": "REC_03574",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Kole_2026_REC08203",
+      "record_id": "REC_08203",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Gray_2018_REC08674",
+      "record_id": "REC_08674",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "AlKhuja_2026_REC00325",
+      "record_id": "REC_00325",
+      "errors": [],
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[8].effect_estimate=0 (found in source text, not snippet)"
+      ]
+    },
+    {
+      "study_id": "Lee_2007_REC03621",
+      "record_id": "REC_03621",
+      "errors": [],
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[1].effect_estimate=0 (found in source text, not snippet)"
+      ]
+    },
+    {
+      "study_id": "Kempen_2014_REC00985",
+      "record_id": "REC_00985",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Gosain_2011_REC01028",
+      "record_id": "REC_01028",
+      "errors": [],
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[2].effect_estimate=85 (found in source text, not snippet)"
+      ]
+    },
+    {
+      "study_id": "Antwi_2021_HRH",
+      "record_id": "REC_00183",
+      "errors": [],
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].effect_estimate=5 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[1].effect_estimate=4 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[2].effect_estimate=5 (found in source text, not snippet)"
+      ]
+    },
+    {
+      "study_id": "Mwaka_2026_BMJOpen",
+      "record_id": "REC_01119",
+      "errors": [],
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].effect_estimate=0 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[1].effect_estimate=0 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[2].effect_estimate=0 (found in source text, not snippet)"
+      ]
+    }
+  ]
+}

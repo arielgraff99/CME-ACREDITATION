@@ -1,0 +1,1144 @@
+[
+  {
+    "study_id": "Walshe_2017_JRSM",
+    "citation": {
+      "title": "Implementing medical revalidation in the United Kingdom: Findings about organisational changes and impacts from a survey of Responsible Officers",
+      "authors": [
+        "Walshe K",
+        "Boyd A",
+        "Bryce M",
+        "Luscombe K",
+        "Tazzyman A",
+        "Tredinnick-Rowe J",
+        "Archer J"
+      ],
+      "year": 2017,
+      "journal_or_outlet": "Journal of the Royal Society of Medicine",
+      "doi": "10.1177/0141076816683556",
+      "pmid": "28084166",
+      "pmcid": "PMC5298426",
+      "url": "https://europepmc.org/articles/PMC5298426",
+      "source_database": "citation_chased_from_GREY_004_UMbRELLA"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians",
+        "health_system_or_accreditor"
+      ],
+      "specialty": null,
+      "country_or_region": "United Kingdom",
+      "income_group": "HIC",
+      "n_clinicians": 374,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 595
+    },
+    "intervention": {
+      "program_type": "revalidation",
+      "accrediting_body": "General Medical Council (GMC)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "no",
+      "comparator": "Pre-revalidation organisational quality-assurance and appraisal arrangements (retrospective self-report by Responsible Officers)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Responsible Officer weekly time burden spent on medical revalidation (mean hours/week)",
+        "metric_type": "mean_hours_per_week",
+        "effect_estimate": 5.1,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Survey of 374/595 UK Responsible Officers (63% response rate; June-September 2015). 64% were medical directors, 6% associate/deputy medical directors, 8% consultants, 17% other senior roles; average tenure 10 years. About 15% covered multiple designated bodies (almost 5% covered 3 or more). Response rate was just under 50% for small designated bodies (<20 doctors) and locum agencies."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Share of Responsible Officers reporting appraisal processes changed due to medical revalidation",
+        "metric_type": "percentage",
+        "effect_estimate": 82,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Cross-sectional self-report: strengthened formalisation, record-keeping, action planning, follow-up, and information sharing across organisational QA/QI systems."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Share of Responsible Officers reporting changes in arrangements for dealing with doctors causing concern",
+        "metric_type": "percentage",
+        "effect_estimate": 46,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Between 25% and 40% reported changes in other QA/QI mechanisms (complaints, significant events, QI/clinical audit, CPD, fitness to practise; exact item-level figures in Figure 2 omitted from .txt)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of Responsible Officers reporting more cases of doctors causing concern coming to light since revalidation",
+        "metric_type": "percentage",
+        "effect_estimate": 34,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Only 3% reported rates had fallen. Authors note this is consistent with more robust detection systems but could also reflect lower thresholds or greater RO risk aversion."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of Responsible Officers reporting more fitness to practise referrals to the GMC since revalidation",
+        "metric_type": "percentage",
+        "effect_estimate": 26,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Only 3% reported rates had fallen; remainder reported no change."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of Responsible Officers who made a positive revalidation recommendation despite residual concerns about a doctor",
+        "metric_type": "percentage",
+        "effect_estimate": 28,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Highlights ambiguity in recommendation thresholds and absence of an option to defer/withhold on performance grounds alone."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of Responsible Officers who deferred at least one doctor due to insufficient portfolio information",
+        "metric_type": "percentage",
+        "effect_estimate": 78,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Also 44% deferred at least one doctor due to ongoing local process (e.g., investigation), and 27% made at least one non-engagement recommendation (risking licence loss). Decision review methods: 88% documentation review, 41% colleague discussion, 22% formal committee, 26% confirmed someone else's recommendation."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Proportion of free-text examples of QA/QI impact on clinical practice rated positive (vs 6% negative)",
+        "metric_type": "percentage",
+        "effect_estimate": 94,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "RO self-reported perceptions only (NOT measured patient-level L6 outcomes). Negative examples (6%) cited reduced time for direct patient care and a less open, supportive culture. Overall two-thirds to three-quarters of ROs reported positive impacts across mechanisms; one-quarter to one-third reported no impact."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "societal",
+        "outcome_name": "UK Department of Health estimated annual cost of medical revalidation (cited background estimate)",
+        "metric_type": "annual_cost_estimate_gbp_millions",
+        "effect_estimate": 97,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": "GBP",
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Secondary background estimate cited from Department of Health [ref 10] in the Introduction — NOT a primary costing estimate generated by this survey. Price year not stated in .txt."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "public_academic_independent",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "EuropePMC XML Declarations verbatim: 'Competing interests None declared. Funding This paper is an output from independent research commissioned and funded by the Department of Health Policy Research Programme (PR-R9-0114-11002 Evaluating the development of medical revalidation in England and its impact on organisational performance and medical practice).' EuropePMC grants metadata also lists NIHR CDF-2011-04-004. Authors affiliated with University of Manchester (Alliance Manchester Business School) and Plymouth University (CAMERA); no GMC employment reported. Note: GMC also commissioned separate evaluation studies of revalidation."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Moderate quality / Serious risk of self-report and non-response bias (MMAT 2018 quantitative descriptive) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear objective and cross-sectional national survey design appropriate for describing implementation.",
+        "D4_1_sampling_strategy": "Yes - census of all UK Responsible Officers (595 invited; ROs covering multiple designated bodies surveyed once about largest body).",
+        "D4_2_sample_representativeness": "Can't tell - 63% response rate (374/595) broadly representative by UK country/England region/appraisal rates, but significantly lower response (<50%) from small designated bodies (<20 doctors) and locum agencies.",
+        "D4_3_measurements_appropriate": "No / Partial - unvalidated self-report perceptions from statutory ROs tasked with implementing revalidation; no independent verification of compliance or clinical practice changes; recall/social-desirability bias likely.",
+        "D4_4_nonresponse_bias": "Low-to-moderate - 37% non-response with measured under-representation of small bodies and locum agencies; unmeasured differences acknowledged.",
+        "D4_5_statistical_analysis": "Yes - frequency tables, cross-tabulations, Chi-square tests, and inductive thematic analysis of free text; however exact denominators/CIs omitted in text for several percentages (and Figures 2 & 5 values unavailable in .txt)."
+      }
+    },
+    "_provenance": {
+      "record_id": "CH_UMBR_2",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/CH_UMBR_2_PMC5298426.txt",
+      "outcome_quotes": [
+        "They reported spending an average of 5.1 hours a week on revalidation.",
+        "As the graph shows, 82% of Responsible Officers reported that the way appraisals were done had changed due to the introduction of medical revalidation, and 46% similarly reported changes in the arrangements for dealing with doctors causing concern.",
+        "As the graph shows, 82% of Responsible Officers reported that the way appraisals were done had changed due to the introduction of medical revalidation, and 46% similarly reported changes in the arrangements for dealing with doctors causing concern.",
+        "About 34% of Responsible Officers reported that there had been more cases of doctors causing concern coming to light since the introduction of revalidation, and 26% of Responsible Officers said there were more fitness to practise case referrals to the General Medical Council. Almost all of the rest said there had been no change in the rates of these cases – only 3% said rates of doctors causing concern or fitness to practise referral had fallen.",
+        "About 34% of Responsible Officers reported that there had been more cases of doctors causing concern coming to light since the introduction of revalidation, and 26% of Responsible Officers said there were more fitness to practise case referrals to the General Medical Council. Almost all of the rest said there had been no change in the rates of these cases – only 3% said rates of doctors causing concern or fitness to practise referral had fallen.",
+        "The threshold for making a positive recommendation to revalidate seems ambiguous – 28% of Responsible Officers reported that they had made a positive revalidation recommendation while still having residual concerns about a doctor.",
+        "Responsible Officers can recommend deferral either because they have insufficient information in the portfolio of supporting information (78% reported they had done so about at least one doctor) or because there is some form of ongoing local process such as an investigation (44% had done so again about at least one doctor).",
+        "Some Responsible Officers gave examples of such changes, of which most (94%) were positive and few (6%) were negative.",
+        "There has been extensive professional scepticism9 about whether it can achieve these aims, and concern about its costs which were estimated by the Department of Health as £97 million a year.10"
+      ]
+    }
+  },
+  {
+    "study_id": "Tazzyman_2019_RegulGov",
+    "citation": {
+      "title": "Reforming regulatory relationships: The impact of medical revalidation on doctors, employers, and the General Medical Council in the United Kingdom",
+      "authors": [
+        "Tazzyman A",
+        "Bryce M",
+        "Ferguson J",
+        "Walshe K",
+        "Boyd A",
+        "Price T",
+        "Tredinnick-Rowe J"
+      ],
+      "year": 2019,
+      "journal_or_outlet": "Regulation & Governance",
+      "doi": "10.1111/rego.12237",
+      "pmid": "32684944",
+      "pmcid": "PMC7357781",
+      "url": "https://europepmc.org/articles/PMC7357781",
+      "source_database": "citation_chased_from_GREY_004_UMbRELLA"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians",
+        "health_system_or_accreditor"
+      ],
+      "specialty": null,
+      "country_or_region": "United Kingdom",
+      "income_group": "HIC",
+      "n_clinicians": 79,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 15
+    },
+    "intervention": {
+      "program_type": "revalidation",
+      "accrediting_body": "General Medical Council (GMC)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "no",
+      "comparator": "Pre-2012 UK medical self-regulation / direct GMC-doctor relationship (reactive fitness-to-practise only)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Theme 1: Organizations as regulatory intermediaries and governance gap for transient/locum/private-practice doctors",
+        "metric_type": "qualitative_theme",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Qualitative interview study (80 interviews with 79 clinical and non-clinical participants across 15 UK healthcare organizations, 2015-2017; schema enum lacks standalone 'qualitative' category, coded as cross_sectional). Designated bodies became intermediaries enacting revalidation with GMC Employer Liaison Advisers (ELAs) brokering communication; however, locums and private-practice doctors fell outside 'the net' with poor access to appraisal, CPD, and colleague/patient feedback."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Theme 2: Expanded organizational surveillance, data triangulation, and audit culture (with gaming/tick-box risk)",
+        "metric_type": "qualitative_theme",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Compulsory annual appraisal linked to licence-loss risk for non-engagement enabled organizations to collect and triangulate complaints, serious incidents, investigations, and non-formulary prescribing requests to catch lower-level concerns earlier. Risks included doctors self-selecting appraisal evidence ('tick box exercise' / gaming) and increased administrative workload."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Theme 3: Reduced physician autonomy, shifted oversight costs/responsibility to employers, and alignment with employee governance",
+        "metric_type": "qualitative_theme",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Revalidation reduced historical exemptions separating doctors from conduct/managerial oversight, bringing physicians more into line with other health professionals as governed employees. Authors note GMC delegated most responsibility and 'much of the cost' upstream to employing organizations requiring 'costly investment in infrastructure'. Authors conclude it is 'too early to be able to determine what impact revalidation has had on safety and quality.'"
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "public_academic_independent",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Acknowledgments verbatim: 'This paper is an output from independent research commissioned and funded by the Department of Health Policy Research Programme (PR-R9-0114-11002 Evaluating the development of medical revalidation in England and its impact on organizational performance and medical practice).' Authors affiliated with Alliance Manchester Business School (University of Manchester) and Plymouth University; no GMC employment reported. No separate Competing Interests statement in .txt."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "High quality qualitative study (MMAT 2018) with minor reflexivity/sampling caveats (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear research questions and qualitative interview design appropriate to examining regulatory relationships.",
+        "D1_1_approach_appropriate": "Yes - semi-structured interviews with theoretical lens (Foucauldian governmentality) plus organizational document review.",
+        "D1_2_data_collection_adequate": "Yes - 80 interviews with 79 diverse participants (ROs, AMDs, revalidation managers, HR, appraisers, locums, LMC leaders, CQC inspector) across 15 purposefully sampled organizations (2015-2017) until apparent saturation.",
+        "D1_3_findings_derived_from_data": "Yes - iterative inductive/deductive coding in Dedoose with blind coding and cross-team verification.",
+        "D1_4_interpretation_substantiated": "Yes - extensively supported by 18 attributed verbatim interview quotes across 3 interdependent themes.",
+        "D1_5_coherence": "Yes - strong coherence across data, Foucauldian governmentality framework, and conclusions (explicitly cautioning that patient-safety impact cannot yet be determined). Caveat: limited representation of frontline non-managerial permanent clinicians and patients."
+      }
+    },
+    "_provenance": {
+      "record_id": "CH_UMBR_3",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/CH_UMBR_3_PMC7357781.txt",
+      "outcome_quotes": [
+        "In all, we conducted 80 interviews with 79 participants.",
+        "The changes revalidation brought to the relationship between organizations, doctors, and the regulator presented an opportunity for organizations to expand their surveillance of doctors’ performance and an increase in audit culture.",
+        "Through revalidation, the GMC has delegated some responsibility for overseeing performance to organizations via ROs and in doing so has passed on most of the responsibility and much of the cost."
+      ]
+    }
+  },
+  {
+    "study_id": "Ruadze_2021_BMJOpen",
+    "citation": {
+      "title": "Multistakeholder perspectives on the strengthening and embedding of mandatory continuing medical education in Georgia: a qualitative study",
+      "authors": [
+        "Ruadze E",
+        "Cherkezishvili E",
+        "Roma E",
+        "Walsh K",
+        "Gabunia T",
+        "Gamkrelidze A"
+      ],
+      "year": 2021,
+      "journal_or_outlet": "BMJ open",
+      "doi": "10.1136/bmjopen-2021-052686",
+      "pmid": "34949619",
+      "pmcid": "PMC8704972",
+      "url": "https://europepmc.org/article/PMC/PMC8704972",
+      "source_database": "Europe PMC (OA); OpenAlex; PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians",
+        "health_system_or_accreditor"
+      ],
+      "specialty": "multiple (OB/GYN, family medicine, pediatrics, neonatology, emergency medicine, dentistry)",
+      "country_or_region": "Georgia",
+      "income_group": "LMIC",
+      "n_clinicians": 23,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 60
+    },
+    "intervention": {
+      "program_type": "mandatory_cme_policy",
+      "accrediting_body": "Professional Development Board (PDB), Ministry of Internally Displaced Persons from the Occupied Territories, Labour, Health and Social Affairs; LEPL Regulatory Agency for Medical and Pharmaceutical Activities (Georgia)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "Post-2008 voluntary lifetime-certificate CME system vs historical 2001-2007 mandatory CME/recertification system (and September 2020 perinatal-only mandate)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Theme 1: Accreditation bureaucracy, rival-association recommendation barrier, and absence of course quality monitoring",
+        "metric_type": "qualitative_theme",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Qualitative semi-structured interviews (n=23: 11 CME providers, 8 medical establishments, 3 PDB members, 1 LEPL Regulatory Agency; Oct-Dec 2020; schema lacks standalone 'qualitative' enum, coded cross_sectional). Technical accreditation process viewed positively, but major flaws cited: non-user-friendly website, mandatory submission of participant list 3 days before course (application 10 days prior), requirement for recommendation letter from a potentially rival professional association, and lack of resource-intensive quality monitoring of actual course delivery."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Theme 2: Stakeholder attitudes toward mandatory vs voluntary CME and historical certificate-buying/formality corruption risk",
+        "metric_type": "qualitative_theme",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Majority favored reintroducing mandatory CME because some physicians practiced 10-15 years without education; however, respondents cautioned that under Georgia's prior mandatory system (2001-2007), some physicians paid money to obtain attendance certificates without attending. Some providers argued voluntary CME drives higher-quality competition. Financial/travel barriers disproportionately affected regional doctors outside Tbilisi."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Theme 3: System prerequisites for reintroducing mandatory CME (specialty supply, fee regulation, language barriers, online portfolio)",
+        "metric_type": "qualitative_theme",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Stakeholders recommended phased/step-by-step rollout (>=1 year notice), expanding accredited courses across underrepresented specialties, regulating course fees with mixed public/clinic/targeted financial support (for low-income, rural/mountainous, primary care), addressing Azeri/Armenian language barriers, and building online portfolios. In Discussion, authors note European Commission comparison of program vs provider accreditation (48% vs 30%, secondary ref 5)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Funding verbatim: 'The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.' Competing interests verbatim: 'KW and ER are employees of BMJ, which produces resources that are used for CME. EC leads the country implementation efforts of BMJ in Georgia. ER was contracted as consultant for the duration of the study.' CRITICAL AFFILIATION AUDIT: Co-author Tamar Gabunia (TG) is First Deputy Minister of the Ministry of Internally Displaced Persons from the Occupied Territories, Labour, Health and Social Affairs — the exact Ministry where the accrediting Professional Development Board (PDB) was established by ministerial decree (15 Aug 2018). Co-authors KW, ERo, and EC are affiliated with BMJ (CME resource provider/implementer)."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Moderate quality / Serious reflexivity & COI concerns (MMAT 2018 qualitative) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear research questions and qualitative interview methodology appropriate for multistakeholder exploration.",
+        "D1_1_approach_appropriate": "Yes - constructionist semi-structured interviews with comparative stakeholder analysis.",
+        "D1_2_data_collection_adequate": "Partial - 23 of 24 planned interviews completed (1 CME provider unavailable due to COVID-19); convenience sampling for medical establishments, PDB, and LEPL; no frontline practicing physicians without leadership roles, no patients/public.",
+        "D1_3_findings_derived_from_data": "Partial - single coder (ERu) performed initial open/axial coding before team consensus; Table 1 demographics missing from .txt extraction.",
+        "D1_4_interpretation_substantiated": "Yes - supported by direct stakeholder quotes across all 3 themes.",
+        "D1_5_coherence": "Partial - coherent findings, but notable unmitigated COI/power dynamics: co-author TG is First Deputy Minister overseeing the PDB while 3 co-authors are affiliated with BMJ (a CME producer/implementer in Georgia)."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00084",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00084_PMC8704972.txt",
+      "outcome_quotes": [
+        "One major challenge that was mentioned by almost all respondents was lack of quality monitoring of existing CME courses.",
+        "Some of our respondents mentioned that, in past years when CME was mandatory, some doctors did not even attend the courses but paid money to get certificates of attendance.",
+        "One major challenge to the future development of CME is the financial barrier. From the data, we could not generate a uniform approach as to how this should be solved. However, respondents feel that CME course fees should be regulated."
+      ]
+    }
+  },
+  {
+    "study_id": "Cheng_2023_CMEJ",
+    "citation": {
+      "title": "On the advantages and disadvantages of virtual continuing medical education: a scoping review",
+      "authors": [
+        "Cheng C",
+        "Papadakos J",
+        "Umakanthan B",
+        "Fazelzad R",
+        "Martimianakis MAT",
+        "Ugas M",
+        "Giuliani ME"
+      ],
+      "year": 2023,
+      "journal_or_outlet": "Canadian medical education journal",
+      "doi": "10.36834/cmej.75681",
+      "pmid": "37465741",
+      "pmcid": "PMC10351643",
+      "url": "https://europepmc.org/article/PMC/PMC10351643",
+      "source_database": "Europe PMC (OA); OpenAlex; PubMed/MEDLINE"
+    },
+    "source_stream": "prior_systematic_review",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "systematic_review_or_meta_analysis",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians",
+        "interprofessional"
+      ],
+      "specialty": "multiple (predominantly general/family practice)",
+      "country_or_region": "Global (41% North America, 17% Europe, 8% Asia, 7% Oceania, 4% South America, 1% Africa)",
+      "income_group": "global_mixed",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 282
+    },
+    "intervention": {
+      "program_type": "mixed",
+      "accrediting_body": "Multiple / mixed (accredited and non-accredited VCME; ACCME cited in background)",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "mixed",
+      "comparator": "No pooled comparator; Arksey & O'Malley scoping review of virtual CME modalities (1991-April 2021)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_2_resource_utilization_efficiency",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Studies reporting cost-effectiveness as an advantage of virtual CME (vote count / % of 282 included studies)",
+        "metric_type": "percentage_of_included_studies",
+        "effect_estimate": 21,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "n = 59 of 282 studies (21%); reflects qualitative/reported cost-effectiveness themes (low implementation cost, reduced travel and accommodation expenses), NOT formal ICER/QALY or standardized monetary savings. IMPORTANT LIMITATION: Scoping review pools accredited and non-accredited VCME without subgroup stratification."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Studies reporting high cost as a disadvantage of virtual CME (vote count / % of 282 included studies)",
+        "metric_type": "percentage_of_included_studies",
+        "effect_estimate": 7,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Detailed Results reports 7%, n = 21 (12 high development/implementation/sustainability cost; 9 high participation/subscription cost). Minor internal discrepancy in source paper: Thematic overview lists 'cost (n = 20)' whereas Disadvantages section lists 'n = 21' (12 + 9 = 21). Discussion also warns qualitatively that free-of-charge VCME may increase reliance on commercial sponsors, risking biased content and scepticism."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Studies reporting difficulty with participant evaluation / integrity in completing virtual CME",
+        "metric_type": "percentage_of_included_studies",
+        "effect_estimate": 2,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "n = 5 of 282 studies (2%); specifically notes 'lack of integrity in completing VCME'. Also notes privacy/security concerns (3%, n = 8) and country-specific differences/language barriers (2%, n = 5)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "societal",
+        "outcome_name": "Studies reporting technological barriers to virtual CME (equity/infrastructure gap, predominantly Global South)",
+        "metric_type": "percentage_of_included_studies",
+        "effect_estimate": 26,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "n = 73 of 282 studies (26%); bandwidth/audio, equipment, software crashes, lack of access. Breakdown: 7 LIC, 10 LMIC, 6 UMIC, 22 HIC (9 rural HIC), 2 multi-country (>50), 32 location not reported. Equity reporting gaps across all 282 studies: gender reported in 35% (n=100), age 28% (n=79), race 4% (n=11), nationality 3% (n=7)."
+      },
+      {
+        "domain": "domain_1_direct_patient_care",
+        "moore_level": "L5_performance",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Studies reporting effectiveness at improving short-term knowledge and clinical practices (combined vote count)",
+        "metric_type": "percentage_of_included_studies",
+        "effect_estimate": 25,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "n = 70 of 282 studies (25%); combines Moore L3 (short-term knowledge) and L5 (clinical practices) without separating them or reporting L6/L7 patient outcomes or quantitative effect estimates. Minor internal arithmetic discrepancy in empirical design counts: 79 pre-post + 38 cross-sectional + 31 RCT + 5 cohort = 153 vs reported 155 empirical studies."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "ACCME 2019 Internet enduring materials activity volume (cited background benchmark)",
+        "metric_type": "activity_count",
+        "effect_estimate": 49431,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": 2019,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Cited secondary background statistic from ACCME 2019 [ref 5] in Introduction: 49,431 Internet enduring materials with >5.6 million physician participants; Internet-based offerings represented >45% of total physician engagement in 2019."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "public_academic_independent",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding verbatim: 'Funding: Princess Margaret Cancer Foundation.' Author affiliations (EuropePMC): Royal College of Surgeons in Ireland (CC) and Princess Margaret Cancer Centre / University Health Network / University of Toronto (JP, BU, RF, MATM, MU, MEG). No accreditor or commercial pharma employment listed. No explicit COI statement in .txt. [OpenAlex COI audit 2026-12-21T20:01:07Z: reviewed keyword match 'Royal College of Surgeons in Ireland' (first author CC). Retained false because RCSI is a medical university/surgical royal college and this is a Princess Margaret Cancer Foundation-funded scoping review of virtual CME, not an evaluation of RCSI's accreditation program.]"
+    },
+    "quality_appraisal": {
+      "instrument": "AMSTAR_2",
+      "overall_rating": "Critically low confidence (AMSTAR 2; scoping review without RoB appraisal or accreditation stratification) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "Q1_PICO": "Partial - broad scoping review objective (advantages/disadvantages/equity of VCME for physicians), no comparator required.",
+        "Q2_protocol": "Partial - mentions 'a priori study protocol' as guide, but no public registration ID/URL provided.",
+        "Q4_search_strategy": "Yes - 6 databases (MEDLINE ALL, CENTRAL, CDSR, Embase, ERIC, Global Index Medicus), 1991-April 2021, no language restrictions, Appendix A search block referenced.",
+        "Q5_Q6_dual_screening_extraction": "Yes - 3 independent reviewers (CC, MG, BU) with 4th reviewer (JP) arbitration and pilot testing on 4 articles.",
+        "Q7_excluded_studies_list": "No - no list of 382 excluded full-text articles provided (only PRISMA counts).",
+        "Q9_RoB_assessment": "No - explicitly omitted ('methodological quality and critical appraisal of the included studies was not assessed').",
+        "Q10_funding_of_included_studies": "No - funding/commercial sponsorship of the 282 included studies was not extracted.",
+        "Q11_meta_analysis": "Not applicable - narrative/numeric vote-counting only; pools accredited + non-accredited VCME and 43 editorials with 155 empirical studies.",
+        "Q13_RoB_in_interpretation": "No - internal arithmetic discrepancies present (empirical sum 153 vs 155; cost n=20 vs n=21; English 265/282=94.0% reported as 93%).",
+        "Q16_COI_reported": "No - funding reported (Princess Margaret Cancer Foundation), no explicit author COI declaration in .txt."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00093",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00093_PMC10351643.txt",
+      "outcome_quotes": [
+        "and cost-effectiveness107,112,130,144,188,192,219,225 (21%, n = 59), such as low costs to implement the program,",
+        "The next most reported disadvantage was related to cost40,46,70,97,105,112,116,118,130,146,155,178,180,183,184,194,198,228,231,240,261 (7%, n = 21), of which n = 12 articles mentioned high costs to develop, implement, and/or sustain the VCME program,",
+        "difficulty with participant evaluation (e.g., lack of integrity in completing VCME)44,74,114,159,248 (2%, n = 5);",
+        "Most articles reported that a disadvantage was related to technological barriers (26%, n = 73), including structural barriers (e.g., limited bandwidth, poor audio quality);",
+        "Subsequent advantages were effectiveness at improving the (short-term) knowledge and clinical practices of participants 6-8,32-34,42-44,49,61,66,68,69,76,85,88,93,95,107,115,117,128,131,133,134,137,139,142-144,147,150,153,155,158,159,169,181,186,197,199-227 (25%, n = 70);",
+        "In 2019, providers accredited in the Accreditation Council for Continuing Medical Education (ACCME) system offered 49,431 Internet enduring materials, for which there were over 5.6 million physician participants.5"
+      ]
+    }
+  },
+  {
+    "study_id": "Ballaram_2024_BMCMedEduc",
+    "citation": {
+      "title": "A scoping review of continuing education models and statutory requirements for pharmacists globally",
+      "authors": [
+        "Ballaram S",
+        "Perumal-Pillay V",
+        "Suleman F"
+      ],
+      "year": 2024,
+      "journal_or_outlet": "BMC medical education",
+      "doi": "10.1186/s12909-024-05322-4",
+      "pmid": "38539186",
+      "pmcid": "PMC10967174",
+      "url": "https://doi.org/10.1186/s12909-024-05322-4",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "prior_systematic_review",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "systematic_review_or_meta_analysis",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "pharmacists"
+      ],
+      "specialty": null,
+      "country_or_region": "Global (16 countries across North America, Europe, UK, Africa, Middle East, Asia, Australia)",
+      "income_group": "global_mixed",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 24
+    },
+    "intervention": {
+      "program_type": "accredited_cpd_ce",
+      "accrediting_body": "Multiple national pharmacy regulators (ACPE/CCP, GPhC, PSNI, CCCEP, SAPC, Egyptian Drug Authority, Pharmaceutical Chamber of Serbia, Pharmacy Councils)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "Cross-national comparison of mandatory vs non-mandatory statutory CE/CPD licensure models (2012-2023)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Proportion of reviewed studies/country systems employing mandatory CPE/CPD statutory requirements (Abstract/Results count)",
+        "metric_type": "percentage",
+        "effect_estimate": 87.5,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Abstract reports 21/24 (87.5%) employed a mandatory CPD points system; Table 2 (26 country entries due to multi-country studies) reports 22 (84.6%) mandatory and 4 (15.4%) non-mandatory/voluntary (Kuwait, Malaysia, Pakistan, Trinidad & Tobago; Egypt mixed). Note n_clinicians=10000 in schema represents verbatim 'more than ten thousand participants' (individual study sizes ranged 12 to 3,876)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Distribution of credit/tracking architecture: points-based models",
+        "metric_type": "percentage",
+        "effect_estimate": 41.7,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "10/24 (41.7%) points-based, 8/24 (33.3%) hours-based, 6/24 (25%) entries/portfolio-based per year. CPD model vs CPE model discrepancy: Results text states 22/24 (91.7%) discussed CPD (2/24, 8.3% CPE in parts of USA); Table 2 states 21 (87.5%) CPD vs 3 (12.5%) CPE."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "societal",
+        "outcome_name": "Proportion of included studies from high-income countries (HICs) vs LMICs/UMICs/LICs",
+        "metric_type": "percentage",
+        "effect_estimate": 58.3,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Abstract/text: 14/24 (58.3%) HIC. Table 2 (26 country-entries): 14 (53.8%) HIC, 7 (26.9%) LMIC, 3 (11.5%) UMIC, 2 (7.7%) LIC. Note internal inconsistency: Results text writes '2/21, 9.5%' for LIC (wrong denominator) and lists Pakistan as both LIC (text) and LMIC (Table 1)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Theme 1: Awareness and understanding of statutory CPE/CPD requirements among pharmacists",
+        "metric_type": "percentage",
+        "effect_estimate": 92,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "22/24 (92%) studies addressed awareness/understanding of statutory requirements. Theme 2 (perceived benefits/importance): 18/24 (75%). Theme 3 (LLL format preferences): 22/24 (92%); face-to-face preferred in 13/24 (54.2%), blended 7/24 (29.1%), e-learning 4/24 (16.7%), workplace learning 3/24 (12.5%). Also flags Poland non-monitoring at regional level and Kuwait/Malaysia/Pakistan/T&T fee-only renewal without CE logging."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "unfunded",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding verbatim: 'FundingNone, self-funded.' Conflict of interest verbatim: 'The authors declare that they have no conflicting interests.' All 3 authors affiliated with University of KwaZulu-Natal, Durban, South Africa; no pharmacy regulatory council affiliation reported."
+    },
+    "quality_appraisal": {
+      "instrument": "AMSTAR_2",
+      "overall_rating": "Critically low confidence (AMSTAR 2; scoping review with major methodological and reporting inconsistencies) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "Q1_PICO": "Partial - broad mapping objective (global CPE/CPD models and statutory requirements), no effectiveness comparator.",
+        "Q2_protocol": "No - no pre-registered protocol reported.",
+        "Q4_search_strategy": "No / Partial - PubMed, Google Scholar, Web of Science, UKZN library (Jan 2012-Feb 2023); no verbatim Boolean query string; English-only; excluded grey literature and regulator websites; excluded 43/88 full texts due to lack of free access.",
+        "Q5_Q6_dual_screening_extraction": "Partial - single primary reviewer ('The reviewer screened... Other researchers validated this screening'); no independent duplicate extraction or kappa reported.",
+        "Q7_excluded_studies_list": "No - no list of excluded studies (43 inaccessible + 21 excluded post-review).",
+        "Q9_RoB_assessment": "No - no quality/RoB appraisal of the 24 included studies.",
+        "Q10_funding_of_included_studies": "No - funding/COI of included studies not extracted.",
+        "Q11_meta_analysis": "Not applicable - descriptive scoping synthesis only.",
+        "Q13_RoB_in_interpretation": "No - multiple factual/arithmetic errors: Table 3 claims 'most provinces [USA] have shifted to CPD since 2002', calls 2012-Feb 2023 'twelve years', cites 2/21 for LIC, classifies Pakistan as both LIC and LMIC, and mismatches Table 2 (26 entries) vs text (24 studies).",
+        "Q16_COI_reported": "Yes - self-funded, no competing interests declared."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_03674",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_03674_PMC10967174.txt",
+      "outcome_quotes": [
+        "The majority of the articles originated from high-income countries (HICs) (14/24, 58.3%), and most employed the mandatory CPD points system (21/24, 87.5%).",
+        "Furthermore, most countries used models centring on the accumulation of points earned (10/24, 41.7%) rather than hours (8/24, 33.3%) and entries (6/24, 25%).",
+        "The majority of the articles originated from high-income countries (HICs) (14/24, 58.3%), and most employed the mandatory CPD points system (21/24, 87.5%).",
+        "Theme 1: The awareness and understanding of statutory requirements for the country-specific CPE/CPD model (22/24, 92%) [21–34, 36, 38–42]."
+      ]
+    }
+  },
+  {
+    "study_id": "PeYan_2026_ActaMedPhilipp",
+    "citation": {
+      "title": "Aligning Continuing Medical Education with National Health Needs: A Qualitative Analysis of UP Med Webinar Topics and Hospital Admission Patterns in the Philippines",
+      "authors": [
+        "Pe Yan MR",
+        "Marcelo AD",
+        "Genuino RF"
+      ],
+      "year": 2026,
+      "journal_or_outlet": "Acta medica Philippina",
+      "doi": "10.47895/amp.vi0.13718",
+      "pmid": "42199734",
+      "pmcid": "PMC13199785",
+      "url": "https://europepmc.org/article/PMC/PMC13199785",
+      "source_database": "Europe PMC (OA); OpenAlex; PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "financial_or_regulatory_audit",
+      "follow_up_months": 120,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "physicians",
+        "interprofessional"
+      ],
+      "specialty": "multiple (Internal Medicine, OB/GYN, Pharmacotherapeutics, Neurology, Pediatrics, etc.)",
+      "country_or_region": "Philippines",
+      "income_group": "LMIC",
+      "n_clinicians": 48035,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 686
+    },
+    "intervention": {
+      "program_type": "accredited_cpd_ce",
+      "accrediting_body": "Philippine Regulation Commission (PRC) / CPD Council of Medicine & Philippine Medical Association (PMA) (delivered by PGIM, UPCM)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "National payer (PhilHealth) Top 10 hospital medical diagnoses and Top 10 RVS procedure claims (2020-2024)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "L1_participation",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Total PGIM/PRC CPD-accredited UP Med Webinars conducted (2015-2024)",
+        "metric_type": "activity_count",
+        "effect_estimate": 686,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Total enumeration of CPD-accredited webinars (annual counts sum exactly to 686: 11+22+48+61+62+106+137+118+68+53 = 686; peaked 2021 at 137). Note n_clinicians=48035 in population refers to 2024 PhilHealth-accredited physician pool; cumulative unique-per-session webinar attendance reported as 685,994 (NOT unique clinicians across years). Non-accredited webinars excluded."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "L1_participation",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Cumulative participant attendances across CPD-accredited UP Med Webinars (2015-2024; Moore Level 1)",
+        "metric_type": "participant_count",
+        "effect_estimate": 685994,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "MAJOR INTERNAL DISCREPANCY IN SOURCE PAPER: Abstract, Results lead, and Discussion report 685,994 total participants, but summing the 10 yearly figures reported in Results prose (655+2351+11788+22503+31317+109217+197579+188850+94492+102160) equals 760,912 (+74,918 difference — exactly equal to 'Other Topics' 74,918, suggesting a double-counting/omission bug in the paper!). No Moore L2-L7 outcomes measured."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Share of CPD-accredited webinars in Internal Medicine (aligned with #1 PhilHealth claims specialty)",
+        "metric_type": "percentage",
+        "effect_estimate": 54.1,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "SOURCE PAPER TYPO / DISCREPANCY: Verbatim text states '317 webinars (54.1%) and 334,542 attendees (48.8%)'. However 317/686 = 46.2% (54.1% would be 371/686, suggesting digit transposition '317' vs '371'). OB/GYN: 99 (14.4%), 134,404 attendees (19.6%); Pharmacotherapeutics: 41 (6.0%), 47,580 attendees (6.9%). Qualitative audit vs PhilHealth claims (2020-2024) found general alignment on pneumonia, dengue, hypertension, diabetes, pregnancy, cancer, but notable governance gaps: no dedicated hemodialysis management sessions, no radiation therapy webinars, only 1 cataract extraction webinar (2017), only 1 animal bite webinar (2024), and inconsistent asthma/URTI/newborn sepsis coverage."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Five-year growth in PhilHealth-accredited physician workforce (2020 to 2024: 42,944 to 48,035)",
+        "metric_type": "percentage_growth",
+        "effect_estimate": 11.8,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Exact calculation (48,035 - 42,944)/42,944 = 11.9% (text reports 'approximately 11.8%'). Specialists: 22,364 (2020) to 25,500 (2024), 52%-54% of pool; GPs without additional training: 11,076 to 12,295 (24%-26%); GPs with additional training: 9,504 to 10,240 (21%-22%)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "Funding and COI declarations absent from extracted open-access full text (.txt). (EuropePMC bibliographic metadata lists NIHR grant NIHR209910, unverified in article text and excluded from funder_category.) INSIDER/PROVIDER SELF-EVALUATION FLAG: Reflexivity section verbatim states 'The three researchers are senior faculty members of the University of the Philippines College of Medicine who served as heads of the committee for the UP Med Webinars from 2015 to 2017.' PGIM/UPCM is the PRC-recognized CPD provider (not the statutory accreditor PRC/CPD Council of Medicine or PMA). Authors also note they did not account for pharmaceutical marketing demand or industry sponsorships of webinar topics."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Low quality / Serious arithmetic discrepancies and insider self-evaluation bias (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear objectives evaluating CPD-accredited webinar topic alignment with PhilHealth hospital claims.",
+        "D4_1_sampling_strategy": "Yes - total enumeration of all verifiable PGIM/PRC CPD-accredited UP Med Webinars (2015-2024), excluding non-accredited sessions.",
+        "D4_2_sample_representativeness": "Partial - excludes non-accredited webinars and non-PhilHealth primary/preventive care; cannot distinguish intrinsic clinical demand from mandatory CPD-credit-seeking compliance.",
+        "D4_3_measurements_appropriate": "Partial - title-only thematic coding (no content review or curriculum depth check); learner outcomes strictly Moore L1 attendance (no L2-L7). Tables 1-5 missing from .txt.",
+        "D4_4_nonresponse_bias": "Low for internal PGIM archive, but unmeasured commercial/pharma sponsorship influence on topic selection.",
+        "D4_5_statistical_analysis": "No - MAJOR verified internal arithmetic discrepancies: (1) yearly attendees sum to 760,912 vs reported 685,994 (difference = exactly 74,918 = 'Other Topics' total); (2) Internal Medicine reported as 317 webinars (54.1%), but 317/686 = 46.2%; (3) PhilHealth MD growth reported 11.8% vs 11.9%. Insider self-evaluation by former UP Med Webinars committee heads."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_00056",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_00056_PMC13199785.txt",
+      "outcome_quotes": [
+        "From 2015 to 2024, a total of 686 UP Med Webinars were conducted under the CPD-accredited program of the University of the Philippines College of Medicine, with an aggregate attendance of 685,994 participants.",
+        "From 2015 to 2024, a total of 686 UP Med Webinars were conducted under the CPD-accredited program of the University of the Philippines College of Medicine, with an aggregate attendance of 685,994 participants.",
+        "From 2015 to 2024, the most frequently covered field was Internal Medicine, accounting for 317 webinars (54.1%) (Figure 2) and 334,542 attendees (48.8%) (Figure 3) over 10 years.",
+        "From 2020 to 2024, the number of PhilHealthaccredited physicians in the Philippines steadily increased from 42,944 to 48,035, an overall growth of approximately 11.8% over five years (Table 5)."
+      ]
+    }
+  },
+  {
+    "study_id": "Morgan_2023_JMedRadiatSci",
+    "citation": {
+      "title": "Australian medical radiation practitioners perspectives of continuing professional development: An online cross-sectional study",
+      "authors": [
+        "Tanya Morgan",
+        "Min Ku",
+        "Melissa N. Berg",
+        "Georgia K. B. Halkett"
+      ],
+      "year": 2023,
+      "journal_or_outlet": "Journal of Medical Radiation Sciences",
+      "doi": "10.1002/jmrs.691",
+      "pmid": "37301987",
+      "pmcid": "PMC10500116",
+      "url": "https://doi.org/10.1002/jmrs.691",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "eng",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": [
+        "allied_health"
+      ],
+      "specialty": "medical radiation practitioners (medical imaging, radiation therapy, nuclear medicine)",
+      "country_or_region": "Australia",
+      "income_group": "HIC",
+      "n_clinicians": 1018,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "accredited_cpd_ce",
+      "accrediting_body": "Australian Health Practitioner Regulation Agency (Ahpra) (statutory regulator); ASMIRT (CPD program provider/operator)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "Cross-sectional subgroup comparisons (rural/remote vs city; public vs private; RT vs MI; PDL access vs no PDL; age cohorts)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Proportion of MRPs reporting it was easy to achieve mandatory CPD requirements each triennium",
+        "metric_type": "percentage",
+        "effect_estimate": 51.8,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "n = 1,018 completed (1,165 consented of 6,398 ASMIRT members emailed; 18.2% response rate, 87.4% completion rate; survey August 2018). Abstract reports access to PDL significantly supported achievement of mandatory CPD requirements (P < 0.001); easier also for postgraduate-qualified, RTs, and full-time staff (exact Table 2 percentages omitted from .txt)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Proportion of MRPs experiencing barriers preventing mandatory CPD participation (overall)",
+        "metric_type": "percentage",
+        "effect_estimate": 47.9,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Top ranked barriers: lack of time, lack of access, workload. INTERNAL DISCREPANCY IN SOURCE PAPER: Overall barrier rate stated as 47.9% (and ranking n=491), yet immediately following sentence reports subgroup rates '68.2% rural/remote vs 57.2% city' (both exceed overall 47.9%!). χ2 = 37.64, P < 0.001 for rural/remote vs city; aged 36-55 years 50.6% vs ≥56 years 40.4% (χ2 = 8.20, P = 0.017)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Access to employer-provided Professional Development Leave (PDL) for mandatory CPD (overall)",
+        "metric_type": "percentage",
+        "effect_estimate": 41.6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "n = 423 with PDL vs 595 (58.5%) without/unsure (percentages sum to 100.1% due to rounding). Major equity gaps: public 60.9% vs other 48.4% vs both 37.1% vs private 26.4% (χ2 = 105.18, P < 0.001); RTs 63.3% vs MIs 38.1% (χ2 = 31.38, P < 0.001); postgrad 48.9% vs undergrad 37.5% (χ2 = 12.60, P < 0.001); full-time 49.2% vs part-time/casual 31.1% (χ2 = 33.38, P < 0.001)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "payer_health_system",
+        "outcome_name": "Proportion of MRPs NOT required to demonstrate current CPD at yearly workplace performance reviews",
+        "metric_type": "percentage",
+        "effect_estimate": 74.1,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "n = 754 of 1,018. Governance linkage was higher at public vs private providers (34.8% vs 19.8%, χ2 = 24.83, P < 0.001) and among older MRPs ≥56 years vs 19-35 years (32.5% vs 20.9%, χ2 = 9.63, P = 0.008)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Self-reported agreement that CPD maintains professionalism and competence to practice",
+        "metric_type": "percentage",
+        "effect_estimate": 82.2,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "benefit_favorable",
+        "notes": "Self-reported attitude/perception (NOT objective L4-L6 assessment). Additionally, 76.1% agreed CPD focused on activities improving patient safety and health outcomes. Satisfaction items (Moore L2): 58.1% satisfied with face-to-face quality, 55.3% provision, 65.1% dissatisfied with online CPD quantity (74.2% preferred online). Note: ASMIRT expanded online CPD from 2 events/year (2018-2019) to 45 online + 13 face-to-face/hybrid (2021)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "accrediting_body",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "Funding verbatim: 'The authors acknowledge funding support from the Australian Society of Medical Imaging and Radiation Therapy (ASMIRT) for distribution of the survey and data analysis.' COI verbatim: 'Tanya Morgan and Min Ku are employed by the Australian Society of Medical Imaging and Radiation Therapy (ASMIRT) and are involved in running the CPD program. Georgia Halkett is an ASMIRT Board Member. Melissa Berg has no affiliation with ASMIRT and conducted the data analysis and manuscript preparation.' ASMIRT operates the MRP CPD program/platform under Ahpra's statutory mandate (3 of 4 authors affiliated with/employed by the CPD program operator being evaluated; mitigated partially by independent analyst MB)."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Low-to-moderate quality / High risk of non-response bias and CPD-operator COI (MMAT 2018) (AI primary pass; pending human PI verification)",
+      "domain_ratings": {
+        "S1_S2_screening": "Yes - clear aim and cross-sectional survey design evaluating mandatory CPD barriers, support, and perceptions.",
+        "D4_1_sampling_strategy": "Yes - census emailed to 6,398 ASMIRT voting members (excludes non-ASMIRT registered MRPs).",
+        "D4_2_sample_representativeness": "No / Can't tell - 18.2% response rate (1,165/6,398 consented; 1,018 analyzed, 147 partial responses dropped); online-only modality introduces selection bias favoring digitally engaged MRPs; 5-year lag between Aug 2018 data collection and Sep 2023 publication (pre-COVID-19).",
+        "D4_3_measurements_appropriate": "Partial - purpose-built unvalidated 58-item survey (expert-panel reviewed); self-reported perceptions of outcomes only; omits audit/lodgement findings (reported separately to ASMIRT Board).",
+        "D4_4_nonresponse_bias": "High - 81.8% non-response plus 12.6% attrition among consenting respondents; non-responder characteristics not analyzed quantitatively.",
+        "D4_5_statistical_analysis": "Partial - chi-square and post hoc z-tests appropriate, but internal discrepancy between overall barriers (47.9%) and subgroup rates (68.2% rural vs 57.2% city); unadjusted analyses without multivariable regression; 3/4 authors employed by or on the Board of ASMIRT (CPD operator) and funded by ASMIRT."
+      }
+    },
+    "_provenance": {
+      "record_id": "REC_03176",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/REC_03176_PMC10500116.txt",
+      "outcome_quotes": [
+        "More than half (51.8%) of participants found it easy to achieve their CPD requirements each triennium (Fig. 2C).",
+        "Barriers preventing participation in CPD were experienced by 47.9% of participants. Participants who encountered barriers were asked to rank 8 barriers in order (Fig. 3). Lack of time was the highest ranked barrier, followed by lack of access. Rural/remote (68.2% rural/remote vs 57.2% city, χ2 = 37.64, P < 0.001)",
+        "Only 41.6% (n = 423) of participants had access to PDL through their workplace; 58.5% (n = 595) did not/were unsure whether they had PDL access.",
+        "It was noted that most participants (74.1%, n = 754) were not required to demonstrate current CPD at their yearly workplace performance management reviews.",
+        "Participants agreed that CPD maintained their professionalism and competence to practice (82.2%) and their CPD focused on activities that improved patient safety and health outcomes (76.1%) (Fig. 2B)."
+      ]
+    }
+  }
+]

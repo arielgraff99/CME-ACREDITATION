@@ -1,0 +1,149 @@
+# Capacity building for the ethical use and governance of artificial intelligence in health across Africa: a scoping review of training initiatives and gaps
+
+## Abstract
+AbstractObjectivesWe mapped training and capacity-building initiatives for ethical artificial intelligence (AI) use and governance across African Union member states and evidence of need from 2015 to 2025.DesignScoping review using the Joanna Briggs Institute population–concept–context framework, reported according to Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR).Data sourcesSeven bibliographic databases and structured grey literature sources were searched between 14 March and 14 April 2026.Eligibility criteriaEnglish-language sources published from 2015 to 2025 on training for the ethical use and governance of AI in African health settings. We distinguished evidence on delivered and evaluated training from two other types of evidence: training resources without reported outcomes and studies of training needs or readiness.Data extraction and synthesisTwo reviewers independently screened records and charted data. We summarised programme characteristics descriptively and analysed qualitative data thematically.ResultsOf 1247 records identified, 470 were screened after de-duplication and 42 were assessed at full text; 22 were excluded and, after removal of one duplicate, 19 sources were included. Only one fully met eligibility as a delivered, evaluated training intervention with ethics content: a 1-week classroom-based medical imaging AI module in Ghana, evaluated at knowledge gain level. The remaining 18 sources, reported for completeness, comprised six structured but unevaluated resources (a research ethics committee (REC)-focused ethics framework applied in South Africa, a WHO Regional Office for Africa workshop, WHO-derived open-access courses, a pan-African ethics and policy course and a Ugandan REC ethics review guide) and 12 studies characterising training needs, readiness and oversight capacity. None reported accreditation, continuing professional development recognition, sustained funding or evaluation beyond the learning level. Regulatory pathways, safety and effectiveness evaluation and post-market surveillance were almost entirely absent from documented curricula.ConclusionsNeed for ethical AI capacity building is extensively documented across African health systems, but delivered, evaluated, Africa-led provision is nearly absent and key regulatory competencies are untaught. Structured, accredited and evaluated curricula for regulatory and oversight actors are an urgent research and investment priority.
+
+
+## STRENGTHS AND LIMITATIONS OF THIS STUDY
+
+The search covered seven bibliographic databases and structured grey literature sources.
+
+Two reviewers independently screened records and charted data.
+
+The synthesis distinguished evaluated training from unevaluated resources and studies of training needs.
+
+Restricting eligibility to English-language sources may have reduced coverage of programmes documented in French and other languages.
+
+
+## Introduction
+
+Artificial intelligence (AI) is increasingly embedded in health systems worldwide, with applications spanning diagnostic imaging, clinical decision support, disease surveillance, pharmacovigilance and health system management.1 2 In African settings, AI has been positioned as a potential catalyst for expanding access, efficiency and quality of care where specialist workforces and diagnostic infrastructure are unevenly distributed, while recent scholarship also emphasises the structural risks of poorly governed implementation.3 4
+
+AI systems can amplify bias, obscure clinical decisions and complicate accountability and data protection.5 6 For software as a medical device (SaMD) and AI-enabled medical devices, oversight extends from design and clinical evaluation to authorisation, post-market surveillance and updates.7 8 Regulators, research ethics committees (RECs), policymakers and frontline professionals therefore need the skills to interpret technical evidence and supervise clinical use.7
+
+Global normative instruments have proliferated. The WHO guidance on ethics and governance of AI for health articulates six consensus principles and has seeded derivative training products, including open-access courses.9 Yet, guidance cascades presuppose absorptive capacity in the institutions expected to apply them. Across African Union (AU) member states, capacity-building initiatives for AI governance and ethical deployment are emerging but remain fragmented and unevenly documented. The existing literature describes expanding AI engagement across African health systems but has not systematically mapped who is being trained, in which competencies, through which modalities and with what institutional support.2 3 Without consolidated evidence on training provision and competency coverage, regulatory and ethical frameworks risk remaining aspirational rather than operational.
+
+This scoping review therefore aimed to systematically map and characterise training initiatives supporting the ethical use and governance of AI in health across Africa between 1 January 2015 and 31 December 2025 and to situate them against the evidence documenting the need for such training. The full rationale, definitions and methods are detailed in the published protocol.10
+
+
+## Methods
+
+
+## Design and registration
+
+We used the Joanna Briggs Institute population–concept–context (PCC) framework11 and reported the review according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) extension for Scoping Reviews (PRISMA-ScR).12 The protocol was registered prospectively with the Open Science Framework (OSF) on 23 September 2025 (https://osf.io/d2rcm/) before screening or extraction commenced and was published in BMJ Open.10 The completed PRISMA-ScR checklist is provided in online supplemental file 1. This manuscript reports the evidence synthesis; refinement of a competency framework through stakeholder consultation is a planned subsequent phase (see Deviations from the protocol).
+
+
+## Eligibility criteria
+
+Eligibility followed the PCC framework specified in the protocol.10 The population comprised regulatory and oversight actors (medicines and medical device regulators, data protection authorities, health technology assessment units, RECs and institutional review boards, national ethics bodies and Ministry of Health digital health units), policy and system actors, frontline clinical and public health users and training providers and intermediaries. The concept was capacity building for the ethical use and governance of AI in health, including SaMD and AI-enabled medical devices across the product lifecycle: eligible sources described an identifiable training, education or capacity-building activity with explicit educational intent, containing content on at least one domain of ethics or governance (transparency, accountability, fairness, privacy and data governance, human rights, safety and effectiveness evaluation, regulatory pathways, clinical integration, post-market surveillance or risk communication), with sufficient detail to extract at least two programme characteristics. The context was any AU member state; multi-country or global programmes were eligible only where they reported an African delivery site, African participants or an explicitly Africa-focused track. We included peer-reviewed publications and structured grey literature published in English between 1 January 2015 and 31 December 2025. The protocol set 2015 as the baseline to capture a full decade of change in training and governance capacity by 2025. We included both endpoint years in full. Purely technical AI training without governance or clinical integration components, vendor marketing materials without curriculum detail and opinion pieces not describing a specific initiative were excluded.
+
+
+## Information sources and search
+
+We searched PubMed, Scopus, Web of Science Core Collection, Embase (Ovid platform), IEEE Xplore, SSRN and African Journals Online, complemented by structured grey literature searches of African regional bodies and technical agencies, national regulators and ministries, professional councils and donor programme portals. A librarian at the Mildmay Institute of Health Sciences guided development of the search strategy. We ran the searches from 14 March to 14 April 2026, after the full 2015–2025 publication period had ended. Online supplemental file 2 distinguishes the vocabulary considered during development (Section 2) from the database-specific searches (Section 5). The search record identifies the Web of Science Core Collection but does not specify its constituent indexes.
+
+
+## Study selection
+
+Records were exported to Zotero for reference management and de-duplication and then imported into Covidence (Veritas Health Innovation, Melbourne, Australia). Following a pilot screening exercise of 50 records to calibrate the eligibility criteria (inter-rater reliability Cohen’s kappa=0.8), two reviewers independently screened titles and abstracts and subsequently full texts. Disagreements were resolved through discussion, with third-reviewer adjudication where necessary. Reasons for full-text exclusion were documented against a prioritised list defined a priori. The selection process is summarised in the PRISMA-ScR flow diagram (figure 1).
+
+
+## PRISMA-ScR flow diagram of study selection. Records identified from databases and grey literature (n=1247); duplicates removed (n=777); records screened by title and abstract (n=470); records excluded at title and abstract (n=428); reports sought for retrieval and assessed at full text (n=42); reports excluded at full text with documented reasons (n=22); reports meeting full-text inclusion criteria (n=20); duplicate record removed at this stage (n=1, ahead-of-print duplicate merged into its included counterpart) and unique sources included in the review (n=19: 1 tier 1, 18 tier 2). Submitted as a separate figure file (figure 1_PRISMA-ScR_flow_diagram.png). PRISMA-ScR, Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews.
+
+
+## Data charting and synthesis
+
+Two reviewers independently charted data using a piloted extraction template covering bibliographic characteristics; country and setting; provider and funding source; target audiences; accreditation or continuing professional development (CPD) status; delivery modality, pedagogy and duration; curriculum content mapped to predefined competency domains; assessment and evaluation methods; reported outcomes classified against the Kirkpatrick hierarchy (reaction, learning, behaviour and results); equity and accessibility features; sustainability mechanisms and reported barriers and enablers. Consistent with scoping review methodology, risk of bias was not formally assessed; completeness of reporting is described narratively.11 Quantitative characteristics were summarised descriptively; qualitative data were analysed using reflexive thematic analysis. The extraction codebook and the complete charted dataset for all included records are provided in online supplemental file 3 and the OSF repository.
+
+
+## Deviations from the protocol
+
+Three deviations are reported for transparency. First, full-text screening revealed that sources meeting the core concept criterion in full were scarce; we therefore charted included sources in two declared tiers: a primary tier of sources fully meeting the eligibility criteria and a secondary tier reported for completeness, comprising structured training resources without reported outcome evaluation and empirical studies characterising training needs, readiness and oversight capacity among eligible populations. The secondary tier is presented transparently because the asymmetry between documented need and documented provision is itself the review’s central finding; no secondary-tier source contributes to conclusions about the effectiveness of training provision. Second, the stakeholder consultation and refinement of the draft competency framework specified in the protocol were not undertaken in this phase owing to the absence of dedicated funding; they are planned as a distinct subsequent phase and will be reported separately. Third, the a priori competency framework is therefore presented as an analytical scaffold rather than a validated output.
+
+
+## Patient and public involvement
+
+Patients and members of the public were not involved in the design, conduct or reporting of this review, which synthesises publicly available documents and has no direct study participants.
+
+
+## Results
+
+
+## Study selection
+
+Database and grey literature searches identified 1247 records. After removal of duplicates, 470 records were screened by title and abstract, of which 428 were excluded and 42 reports were sought for retrieval and assessed at full text. 22 reports were excluded at full text with documented reasons, most frequently the absence of an identifiable training initiative, and one further record was identified as a duplicate (an ahead-of-print version of an included journal article) and removed. 19 sources were included in the review. Of these, one source fully met the eligibility criteria (tier 1) and 18 were retained for completeness (tier 2): six structured training resources without reported outcome evaluation and 12 studies characterising training needs, readiness and oversight capacity. The flow of records is summarised in figure 1, and the characteristics of all included sources in table 1; the complete charted dataset is available in online supplemental file 3 and the OSF repository.
+
+
+[TABLE Table 1: Characteristics of all 19 included sources, by tier]
+
+
+## Characteristics of all 19 included sources, by tier
+
+The complete charted dataset for all 19 included records is provided in online supplemental file 3 and the OSF repository.
+
+.AI, artificial intelligence; KAP, knowledge, attitudes and practices; MoH, Ministry of Health; MOOC, massive open online course; PIs, principal investigators; REC, research ethics committee.
+
+
+## Characteristics of included sources
+
+Although eligibility began in 2015, the earliest included source was published in 2021. Included sources spanned 2021 to 2025. Geographically, identifiable initiatives and needs studies clustered in anglophone West and East Africa (Ghana, Nigeria, Uganda and Sudan), with one framework applied in South Africa and one multi-country capacity assessment covering Senegal, Ethiopia and Cameroon; one regional workshop was delivered in South Africa with participation reported from 47 countries. No source was retrieved from francophone Africa despite the geographic filter covering all AU member states, a pattern at least partly attributable to the English-language restriction.
+
+
+## Tier 1: delivered and evaluated training
+
+A single source met the eligibility criteria in full. Donkor and colleagues implemented a 1-week structured classroom programme for medical imaging students in Ghana covering basic AI concepts, applications, AI system development and AI ethics, evaluated through a pre-test/post-test design that demonstrated knowledge gain.13 This constitutes, to our knowledge, the only formally evaluated, ethics-inclusive AI training intervention in an African health professional education setting identified across the review period. Evaluation was confined to the learning level of the Kirkpatrick hierarchy; no behaviour-level or results-level outcomes were assessed, and the ethics component formed one module within a broader technical curriculum rather than a dedicated ethics or governance programme.
+
+
+## Tier 2: structured training resources without reported outcome evaluation
+
+A group of sources described structured training resources for which no outcome evaluation was reported. Aucouturier and Grinbaum present a training module in AI ethics for REC members, comprising a checklist, glossary and case studies, developed and applied in France and South Africa and adaptable to university teaching.14 A WHO Regional Office for Africa capacity (WHO AFRO)-building workshop on ethics and governance of AI for health, delivered in Cape Town in 2023 with digital health and Information and Communication Technology focal points from Ministries of Health, set explicit objectives and outputs and used the OpenWHO course modules, but reported no participant-level evaluation.15 Three open-access courses were identified: a pan-African course on AI, ethics and policy convened by the University of Cape Town EthicsLab and the African Observatory on Responsible AI16; a United Nations Institute for Training and Research course on integrating ethics and governance across the AI lifecycle, built on the WHO guidance and illustrated through a cervical cancer screening use case17 and the OpenWHO course on ethics and governance of AI for health derived from the same guidance, offering only a confirmation of participation.9 18 Complementing these, Nabukenya and colleagues developed a guide for the ethical review of AI systems in health research in Uganda through qualitative engagement with 35 stakeholders, explicitly motivated by evidence that ethics committees lack the resources, expertise and training to review AI protocols.19 Across this group, none reported accreditation or CPD recognition, participant assessment with documented results, dedicated sustained funding or evaluation at any Kirkpatrick level.
+
+
+## Tier 2: documented need without documented provision
+
+A larger group of sources characterised training needs and oversight capacity among the populations of interest while describing no training provision. A national survey of Nigerian paediatric surgeons documented ethical concerns and explicit training needs regarding AI integration.20 A cross-sectional study of Sudanese medical students identified limited AI familiarity and appetite for structured education.21 A three-country baseline assessment of African health research institutions identified data governance capability among the dimensions requiring strengthening for responsible data science .22 Also included in this tier were qualitative studies of Ugandan health profession educators and students describing unsupported, ungoverned AI adoption in education23 24 and studies of ethics committee members in Nigeria and across sub-Saharan Africa reporting limited preparedness to oversee AI-related research and data sharing,22 25 together with analytical and legal contributions, including an assessment of decolonised AI governance in sub-Saharan Africa26 and analyses of regulatory and legal readiness in South Africa and Ghana27–29 and of evolving competencies in Morocco,30 which framed the need for capacity building without describing delivered training.
+
+
+## Competency coverage and provision patterns
+
+Mapping documented curricula against the predefined competency domains showed concentration on foundational AI literacy and general ethical principles (transparency, fairness, privacy and accountability), which appeared across the training resources. Regulatory pathways were addressed substantively only in the WHO-derived courses and workshop15 17 18; safety and effectiveness evaluation, post-market surveillance and risk communication were almost entirely absent from every documented curriculum, and no source described competencies specific to SaMD or AI-enabled medical device oversight. Regarding provenance, most structured resources originated from, or were anchored in, institutions and frameworks outside the continent, with the WHO guidance functioning as the dominant upstream source9; locally developed or led resources were limited to the Ugandan REC guide,19 the pan-African policy course16 and the WHO AFRO regional workshop.15 No source reported equity features such as fee waivers, language accessibility beyond English or targeted inclusion of under-represented cadres, and none described a sustainability mechanism beyond open-access hosting.
+
+
+## Discussion
+
+
+## Principal findings
+
+Across 11 years of peer-reviewed and grey literature covering all 55 AU member states, this review identified one delivered, formally evaluated training intervention containing AI ethics content, a small set of structured but unevaluated courses, frameworks, a regional workshop and a guide and a substantially larger body of evidence documenting need. The asymmetry is stark: the populations this review targeted, regulators, ethics committees, policymakers and frontline clinicians are extensively described as under-prepared, yet almost nothing that would prepare them is documented as existing and nothing that exists is documented as working. Where curricula are documented, they teach principles; the operational competencies on which safe deployment actually depends, regulatory evaluation, post-market surveillance and lifecycle oversight of AI-enabled medical devices are almost wholly absent.
+
+
+## Interpretation
+
+Three patterns warrant emphasis. First, the field exhibits a guidance-to-training cascade that thins rapidly. The WHO guidance has generated derivative open courses and a regional workshop,9 15 17 18 but the cascade largely terminates at self-paced global content and one-off convenings with no documented completion data, assessment or accreditation, and it does not reach the institution-specific, role-specific training that oversight bodies require. Second, provision is externally anchored. Consistent with the decolonial critique of AI governance in sub-Saharan Africa,26 the frameworks and curricula available to African institutions are predominantly imported, with locally led development confined to isolated initiatives15 16 19; this matters practically, because governance competencies are exercised within national legal systems, as analyses of regulatory readiness in South Africa and Ghana illustrate,27 29 and imported curricula do not teach them. Third, readiness research has outpaced intervention research. Surveys and qualitative studies continue to accumulate across Nigeria, Sudan, Uganda, Morocco and multi-country samples,20–25 30 31 each concluding that training is needed; the marginal value of further needs documentation is now low relative to the value of designing, delivering and evaluating actual programmes.
+
+
+## Implications for policy, practice and research
+
+For funders and regional bodies, including Africa Centres for Disease Control and Prevention, African Union Development Agency-New Partnership for Africa’s Development and WHO AFRO, the findings define a specific investment case: competency-based, accredited, Africa-led curricula for oversight actors, with regulatory science and post-market surveillance content that current provision omits. That the only regional convening we identified was WHO AFRO-led15 suggests both an existing platform to build on and the current absence of sustained, evaluated follow-through. For training institutions and professional councils, the near-total absence of accreditation and CPD recognition is a tractable, low-cost lever: embedding AI ethics and governance modules within existing CPD architectures would convert open-access content into countable professional development. For researchers, the priority is evaluation designs that move beyond reaction and knowledge outcomes toward behaviour and institutional results, for which the single existing pre-/post-study13 provides a methodological floor rather than a ceiling. Building directly on this baseline, the next phase of this programme will co-develop and validate a competency framework for ethical AI use and governance with regulators, REC chairs, Ministry of Health digital units, health technology assessment staff and frontline clinical users, subject to dedicated funding.
+
+
+## Strengths and limitations
+
+Strengths include a prospectively registered and published protocol,10 comprehensive database and structured grey literature searching across African regional and national institutions, dual independent screening with piloted calibration and transparent deposition of search strategies, screening decisions and extraction data on OSF. Limitations include the English-language restriction, which may have reduced coverage of initiatives documented in French, Portuguese or Arabic and led us to underestimate continental activity; the volatility of grey literature, addressed by archiving dated copies of all webpages screened; the small number of fully eligible sources, which constrains synthesis to description and the declared deviation by which needs characterisation studies were retained as a secondary tier. As a scoping review, no formal risk-of-bias assessment was undertaken, and the absence of evaluation evidence should not be read as evidence that unevaluated programmes are ineffective, only that their effectiveness is unknown. Database-specific searches did not include all device and training synonyms, so initiatives described using other terminology may have been missed.
+
+
+## Conclusion
+
+Capacity building for the ethical use and governance of AI in health across Africa is a field in which demand is documented, supply is scarce, evaluation is nearly absent and the most consequential competencies are untaught. Closing this gap requires a deliberate shift from characterising need to building, accrediting and evaluating Africa-led provision, with regulators and ethics committees as the priority audience. This review provides the empirical baseline for that shift and for the competency framework to be developed in the programme’s next phase.
+
+
+## Author reflexivity statement.
+
+All authors are based at African institutions in Uganda
+
+
+## Supplementary material
+
+## [fn-group]
+Funding: The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.Prepublication history and additional supplemental material for this paper are available online. To view these files, please visit the journal online (https://doi.org/10.1136/bmjopen-2026-126405).Ethics approval: This study analyses publicly available documents and does not constitute human subjects research; formal ethical approval was not required. The work was conducted under the institutional stewardship of Mildmay Research Centre Uganda, which hosts the Mildmay Uganda Research Ethics Committee (UG-013) operating under the Uganda National Council for Science and Technology. Institutional contact for research integrity enquiries: Dr Ronald Mulebeke, Director, Mildmay Research Centre Uganda (Ronald.mulebeker@mildmay.or.ug).Data availability free text: The data extraction dataset, search strategies, screening codebook and figure scripts are available under a permissive licence in the Open Science Framework repository .32

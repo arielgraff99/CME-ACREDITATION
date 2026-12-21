@@ -1,0 +1,165 @@
+[
+  {
+    "record_id": "REC_00285",
+    "title": "Maintenance of Certification: Demonstrating Ongoing Competence.",
+    "authors": [
+      "Adam R. Weinstein"
+    ],
+    "year": 2017,
+    "doi": "10.2215/cjn.06330617",
+    "ft_code": "FT6_NO_EMPIRICAL_DATA",
+    "reason": "Editorial/perspective piece in CJASN discussing ABIM MOC policy and nephrology practice; cites secondary sources only (e.g., 17 states proposing legislation, JAMA editorial) with no original empirical study, economic evaluation, or primary dataset."
+  },
+  {
+    "record_id": "REC_03283",
+    "title": "Maintenance of Certification: Framing the Dialogue.",
+    "authors": [
+      "Mitchell Howard Rosner"
+    ],
+    "year": 2017,
+    "doi": "10.2215/cjn.07950717",
+    "ft_code": "FT6_NO_EMPIRICAL_DATA",
+    "reason": "Introductory editorial in CJASN framing the four-part MOC debate series; summarizes secondary literature (e.g., cited $23,607 10-year internist cost, VA and ACSH studies) without original empirical or financial data."
+  },
+  {
+    "record_id": "REC_00313",
+    "title": "Implications of the Changes in Maintenance of Certification for Endocrinologists",
+    "authors": [
+      "Graham T. McMahon"
+    ],
+    "year": 2012,
+    "doi": "10.1210/jc.2012-2490",
+    "ft_code": "FT6_NO_EMPIRICAL_DATA",
+    "reason": "Narrative commentary/overview explaining upcoming 2014 ABIM MOC changes for endocrinologists by The Endocrine Society CME/MOC Committee chair; contains no primary study design or methods (cites secondary literature and includes only an unreferenced passing statement on retention and 851 examinees / 84% first-attempt pass rate)."
+  },
+  {
+    "record_id": "REC_00524",
+    "title": "Instructions for Obtaining Journal CME Credit",
+    "authors": [
+      "Peter Lee Bailey"
+    ],
+    "year": 2004,
+    "doi": "10.1097/00000542-200501000-00052",
+    "ft_code": "FT6_NO_EMPIRICAL_DATA",
+    "reason": "Journal CME instructions and 5-question multiple-choice quiz sheet for claiming 1 hour of Category 1 CME credit for reading an Anesthesiology article on off-pump vs conventional CABG; not an empirical study."
+  },
+  {
+    "record_id": "REC_00994",
+    "title": "Maintenance of Certification: Beauty Is in the Eyes of the Beholder",
+    "authors": [
+      "Robert M. Centor",
+      "David A. Fleming",
+      "Darilyn V. Moyer"
+    ],
+    "year": 2014,
+    "doi": "10.7326/m14-1014",
+    "ft_code": "FT6_NO_EMPIRICAL_DATA",
+    "reason": "Editorial commentary in Annals of Internal Medicine responding to Baron and Johnson (2014) on ABIM MOC; contains no empirical, economic, or regulatory data."
+  },
+  {
+    "record_id": "REC_03551",
+    "title": "Relationship of electronic medical knowledge resource use and practice characteristics with Internal Medicine Maintenance of Certification Examination scores.",
+    "authors": [
+      "Darcy A. Reed",
+      "Colin P. West",
+      "Eric S. Holmboe",
+      "Andrew J. Halvorsen",
+      "Rebecca S. Lipner",
+      "Carola Jacobs",
+      "Furman S. McDonald"
+    ],
+    "year": 2012,
+    "doi": "10.1007/s11606-012-2017-5",
+    "ft_code": "FT5_SURROGATE_ONLY_L1_L4",
+    "reason": "Cross-sectional study of 3,958 US internists predicting IM-MOCE examination scores (Moore's Level 3 knowledge/test score) from days of electronic medical knowledge resource use and practice characteristics; contains no Tier 1 accredited-vs-non-accredited comparison and no Domain 1-4 outcomes."
+  },
+  {
+    "record_id": "REC_01489",
+    "title": "Breaking News: ABEM Amenable to Changes in MoC",
+    "authors": [
+      "Anne Scheck"
+    ],
+    "year": 2011,
+    "doi": "10.1097/01.eem.0000410105.63098.fb",
+    "ft_code": "FT6_NO_EMPIRICAL_DATA",
+    "reason": "Emergency Medicine News ('Breaking News') trade journalism piece interviewing ABEM officials and critics; quotes secondary reports (e.g., 2009 ABEM revenue, $100 LLSA fee, salary, JMF report, Merritt Hawkins survey) without an original empirical study or official financial audit."
+  },
+  {
+    "record_id": "REC_00292",
+    "title": "Maintenance of certification: How does it affect cytopathologists?",
+    "authors": [
+      "Diane Davis Davey"
+    ],
+    "year": 2014,
+    "doi": "10.1002/cncy.21357",
+    "ft_code": "FT6_NO_EMPIRICAL_DATA",
+    "reason": "Descriptive explainer/commentary by an ABP Trustee and Past President outlining the 4 parts of ABP MOC for cytopathologists and CMS PQRS incentive/penalty rules; no original empirical study or outcome data."
+  },
+  {
+    "record_id": "REC_00315",
+    "title": "Mandatory CME on Opioid Prescribing Fails to Address True Causes of Prescription Drug Abuse",
+    "authors": [
+      "Jeffrey Cain"
+    ],
+    "year": 2013,
+    "doi": "10.1111/pme.12285_2",
+    "ft_code": "FT6_NO_EMPIRICAL_DATA",
+    "reason": "AAFP position commentary in Pain Medicine opposing mandatory opioid-prescribing CME (companion to excluded REC_00270); cites secondary NSDUH survey figures and AAFP activity count (179) without an empirical evaluation of CME or accreditation."
+  },
+  {
+    "record_id": "REC_00296",
+    "title": "Future visions for continuing professional development in health librarianship: an Australian perspective",
+    "authors": [
+      "Ann Ritchie"
+    ],
+    "year": 2008,
+    "doi": "10.1111/j.1471-1842.2008.00819.x",
+    "ft_code": "FT4_NOT_ACCREDITED_EXPOSURE",
+    "reason": "Australian health librarianship CPD perspective stating ALIA has only a voluntary CPD scheme with no legal registration or mandatory CPD/accreditation requirement; also purely conceptual with no empirical data (FT6) and focuses on health librarians rather than licensed clinical practitioners (FT3)."
+  },
+  {
+    "record_id": "REC_04720",
+    "title": "Point/Counterpoint. The proposed MOC requirements for physicists are reasonable.",
+    "authors": [
+      "Stephen R. Thomas",
+      "Jeffrey A. Garrett",
+      "Colin G. Orton"
+    ],
+    "year": 2006,
+    "doi": "10.1118/1.2208744",
+    "ft_code": "FT6_NO_EMPIRICAL_DATA",
+    "reason": "Medical Physics 'Point/Counterpoint' opinion debate essay on whether proposed ABR MOC credit requirements for medical physicists are reasonable; contains no original empirical study or dataset."
+  },
+  {
+    "record_id": "REC_05310",
+    "title": "Longitudinal Assessment for Continuing Certification of Anesthesiologists: Utilization, Performance, and Perception of Maintenance of Certification in Anesthesiology (MOCA) Minute.",
+    "authors": [
+      "Sun H",
+      "Lee Y",
+      "Harman AE",
+      "Macario A",
+      "Deiner SG",
+      "Minhaj M",
+      "Cook DA",
+      "Warner DO"
+    ],
+    "year": 2026,
+    "doi": "10.1097/aln.0000000000006178",
+    "ft_code": "FT5_SURROGATE_ONLY_L1_L4",
+    "reason": "Analysis of ABA MOCA Minute longitudinal assessment (25,404 anesthesiologists, 2018-2019) reporting only utilization/completion patterns (Moore's L1), perceived relevance/confidence ratings (L2), question-answering speed, and first-time vs repeat percent-correct scores (L3: 68.3% vs 75.5%); contains no Tier 1 comparison and no Domain 1-4 outcomes."
+  },
+  {
+    "record_id": "REC_03628",
+    "title": "Family physicians' scope of practice and American Board of Family Medicine recertification examination performance.",
+    "authors": [
+      "Lars E. Peterson",
+      "Brenna E. Blackburn",
+      "M. Peabody",
+      "Thomas R. O’Neill"
+    ],
+    "year": 2015,
+    "doi": "10.3122/jabfm.2015.02.140202",
+    "ft_code": "FT5_SURROGATE_ONLY_L1_L4",
+    "reason": "Cross-sectional study of 10,978 family physicians predicting 2013 ABFM MC-FP recertification exam pass rates and scores (Moore's Level 3) from rural/urban location and SP4PC scope of practice; contains no Tier 1 accredited-vs-non-accredited comparison and no Domain 1-4 outcomes."
+  }
+]
