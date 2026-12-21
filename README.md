@@ -8,7 +8,7 @@ A **prospective systematic literature review and meta-analysis (or structured ev
 - **GitHub Prospective Lock Tag:** `v0.1.0-protocol-locked`
 - **Cryptographic Integrity Manifest:** [`protocol/PROTOCOL_SHA256.txt`](protocol/PROTOCOL_SHA256.txt)
 - **PROSPERO Registration:** Pending user submission via [`protocol/PROSPERO_REGISTRATION_FORM.md`](protocol/PROSPERO_REGISTRATION_FORM.md)
-- **OSF Registries (Timestamped DOI):** Pending user submission via [`protocol/OSF_REGISTRATION_FORM.md`](protocol/OSF_REGISTRATION_FORM.md)
+- **OSF Registries (Timestamped Registration):** Registered (`4ec8h`, `2026-12-21T11:05:09Z`) — https://osf.io/4ec8h/ (archived snapshot & DOI `10.17605/OSF.IO/4EC8H`)
 
 > **Prospective Proof Rule:** No database searches may be executed until the protocol commit and `v0.1.0-protocol-locked` release tag exist on GitHub (and external PROSPERO/OSF registration is completed as desired). All subsequent search runs will log exact UTC timestamps and raw queries under `search/logs/`, proving every search occurred *after* the locked protocol.
 
