@@ -1,0 +1,12 @@
+{
+  "database": "ClinicalTrials.gov",
+  "interface": "ClinicalTrials.gov API v2 (via clinical_trials_api.py wrapper)",
+  "query_id": "ctgov_t2",
+  "verbatim_query": "\"continuing professional development\" AND (accreditation OR accredited OR \"patient outcome\" OR cost)",
+  "utc_timestamp_start": "2026-12-21T18:40:41Z",
+  "utc_timestamp_end": "2026-12-21T18:40:42Z",
+  "total_hit_count": 1,
+  "records_retrieved": 1,
+  "raw_file": "search/raw/2026-12-21_ctgov_t2.json",
+  "raw_file_sha256": "af1a28d6742e4eab30406ca6a32a923782a44fd0b80ac32e03f24d0e94c09a87"
+}

@@ -1,0 +1,12 @@
+{
+  "database": "ERIC (Education Resources Information Center)",
+  "interface": "IES ERIC REST API (https://api.ies.ed.gov/eric/)",
+  "query_id": "eric",
+  "verbatim_query": "(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR \"continuing health education\") AND (accreditation OR accredited OR \"mandatory continuing\" OR recertification OR revalidation) AND (outcome OR patient OR cost OR economic OR resource OR utilization OR administrative OR governance OR commercial OR funding OR fee)",
+  "utc_timestamp_start": "2026-12-21T18:36:50Z",
+  "utc_timestamp_end": "2026-12-21T18:36:50Z",
+  "total_hit_count": 35,
+  "records_retrieved": 35,
+  "raw_file": "search/raw/2026-12-21_eric.json",
+  "raw_file_sha256": "44f6a29663c0fffa6593ff849acc36fa1c0693a656290cfe137e696730469a2c"
+}

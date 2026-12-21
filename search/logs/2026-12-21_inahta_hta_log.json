@@ -1,0 +1,12 @@
+{
+  "database": "INAHTA International HTA Database",
+  "interface": "INAHTA web search (https://database.inahta.org/search)",
+  "query_id": "inahta_hta",
+  "verbatim_query": "(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR \"CME\") AND (accredit* OR cost* OR economic* OR utilization OR outcome*)",
+  "utc_timestamp_start": "2026-12-21T18:35:07Z",
+  "utc_timestamp_end": "2026-12-21T18:35:08Z",
+  "total_hit_count": 11,
+  "records_retrieved": 11,
+  "raw_file": "search/raw/2026-12-21_inahta_hta.json",
+  "raw_file_sha256": "027cce703b763fe73adc570bbe0b83837dd9fe4ab923a485282ec13d0f83eebb"
+}

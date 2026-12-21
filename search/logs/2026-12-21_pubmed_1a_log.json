@@ -1,0 +1,13 @@
+{
+  "database": "PubMed / MEDLINE",
+  "interface": "NCBI E-utilities REST API (via pubmed_api.py wrapper)",
+  "query_id": "pubmed_1a",
+  "verbatim_query": "(\"Education, Medical, Continuing\"[MeSH] OR \"Education, Continuing\"[MeSH] OR \"Education, Nursing, Continuing\"[MeSH] OR \"Education, Pharmacy, Continuing\"[MeSH] OR \"Education, Dental, Continuing\"[MeSH] OR \"Specialty Boards\"[MeSH] OR \"continuing medical education\"[tiab] OR \"continuing professional development\"[tiab] OR \"continuing health education\"[tiab] OR \"maintenance of certification\"[tiab] OR \"maintenance of licensure\"[tiab] OR \"physician revalidation\"[tiab] OR \"medical recertification\"[tiab]) AND (\"Accreditation\"[MeSH] OR \"Certification\"[MeSH] OR \"Licensure\"[MeSH] OR accredit*[tiab] OR ACCME[tiab] OR EACCME[tiab] OR Mainpro*[tiab] OR \"mandatory continuing\"[tiab] OR \"licensure requirement*\"[tiab] OR \"credit requirement*\"[tiab] OR \"continuing education credit*\"[tiab]) AND (\"Outcome Assessment, Health Care\"[MeSH] OR \"Treatment Outcome\"[MeSH] OR \"Patient Safety\"[MeSH] OR \"Quality of Health Care\"[MeSH] OR \"Health Resources\"[MeSH] OR \"Health Care Costs\"[MeSH] OR \"Cost-Benefit Analysis\"[MeSH] OR \"Economics, Medical\"[MeSH] OR \"Conflict of Interest\"[MeSH] OR \"Administrative Personnel\"[MeSH] OR \"patient outcome*\"[tiab] OR \"clinical outcome*\"[tiab] OR \"health outcome*\"[tiab] OR mortality[tiab] OR morbidity[tiab] OR \"patient safety\"[tiab] OR \"quality of care\"[tiab] OR \"guideline adherence\"[tiab] OR \"resource utilization\"[tiab] OR \"resource use\"[tiab] OR \"low-value care\"[tiab] OR \"inappropriate prescribing\"[tiab] OR hospitalization*[tiab] OR readmission*[tiab] OR \"cost-effectiveness\"[tiab] OR \"cost benefit\"[tiab] OR \"cost utility\"[tiab] OR \"return on investment\"[tiab] OR \"health care cost*\"[tiab] OR \"healthcare cost*\"[tiab] OR expenditure*[tiab] OR \"commercial support\"[tiab] OR \"commercial bias\"[tiab] OR \"industry funding\"[tiab] OR \"conflict of interest\"[tiab] OR \"administrative burden\"[tiab] OR \"administrative benefit*\"[tiab] OR \"compliance cost*\"[tiab] OR fee[tiab] OR fees[tiab] OR revenue*[tiab])",
+  "utc_timestamp_start": "2026-12-21T18:32:42Z",
+  "utc_timestamp_end": "2026-12-21T18:33:12Z",
+  "total_hit_count": 4558,
+  "pmids_retrieved": 4558,
+  "records_retrieved": 4558,
+  "raw_file": "search/raw/2026-12-21_pubmed_1a.json",
+  "raw_file_sha256": "bd4e45748d3958a38efbd5756c132124cb14c8221e747c47072a68cd902ac11c"
+}

@@ -1,0 +1,767 @@
+{
+  "query": "(\"continuing medical education\"[tiab] OR \"continuing professional development\"[tiab] OR \"maintenance of certification\"[tiab]) AND (\"accredited versus non-accredited\"[tiab] OR \"accredited vs\"[tiab] OR \"non-accredited\"[tiab] OR \"unaccredited\"[tiab] OR \"mandatory CME\"[tiab] OR \"mandatory continuing medical education\"[tiab] OR \"accreditation impact\"[tiab] OR \"impact of accreditation\"[tiab] OR \"value of accreditation\"[tiab])",
+  "total_hits": 59,
+  "pmids_count": 59,
+  "records": [
+    {
+      "pmid": "32416714",
+      "title": "Awareness, attitudes, barriers, and knowledge about evidence-based medicine among family physicians in Croatia: a cross-sectional study.",
+      "authors": [
+        "Neja\u0161mi\u0107 D",
+        "Vrdoljak D",
+        "Brali\u0107 Lang V",
+        "Borovac JA",
+        "Maru\u0161i\u0107 A"
+      ],
+      "journal": "BMC family practice",
+      "pubdate": "2020 May 16",
+      "doi": "10.1186/s12875-020-01162-5",
+      "abstract": "BACKGROUND: Evidence-based medicine (EBM) aims to assist physicians in making medical decisions based on the integration of the current best evidence, clinical expertise, and patients' values. Extensive research has been conducted regarding physicians' awareness, attitudes, barriers, and knowledge about EBM. In Croatia, there is a lack of research on this topic, especially among family physicians (FP). The aim of this study was to assess the awareness, attitudes, barriers, and knowledge about EBM among FPs in Croatia after six years of educational activities organized and provided by Cochrane Croatia.\nMETHODS: In a cross-sectional study, conducted in 2016, we offered to FPs in Croatia a printed or online validated questionnaire to assess attitudes toward and barriers when considering the use of EBM, awareness about sources of evidence, and their level of understanding of evidence-based medicine terminology. The physicians were approached during mandatory continuing medical education courses and through their professional associations. We compared results from two groups of physicians, one with family medicine specialization and the other without.\nRESULTS: 295 (14%) of all officially registered FPs responded to the questionnaire. Respondents were very positive toward the promotion and usage of EBM. 160 (67%) indicated that they did not have access to the Cochrane Library. The majority reported lack of time available for finding evidence (80%), and patients' unrealistic expectations that influence doctors' choice of treatment (72%). Between the two groups of physicians, more family medicine specialists reported time restrictions for finding evidence. The highest level of EBM terminology understanding was reported for study design terms, and the lowest for statistical terms.\nCONCLUSIONS: This study demonstrated that FPs in Croatia had very positive attitudes toward the use of EBM, they agreed that EBM improves patient care, and they estimated that more than two thirds of their practice is EBM-based. Compared to the results of the first assessment of physicians in 2010, there was some increase in the level of EBM awareness among FPs. However, to further increase the quality of EBM practice in Croatia better access to EBM sources and further educational activities are needed."
+    },
+    {
+      "pmid": "1036563",
+      "title": "Mandatory continuing medical education.",
+      "authors": [
+        "Howard RW"
+      ],
+      "journal": "JAMA",
+      "pubdate": "1976 Dec 27",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "21664789",
+      "title": "Efficacy of continuing medical education to reduce the risk of buprenorphine diversion.",
+      "authors": [
+        "Lofwall MR",
+        "Wunsch MJ",
+        "Nuzzo PA",
+        "Walsh SL"
+      ],
+      "journal": "Journal of substance abuse treatment",
+      "pubdate": "2011 Oct",
+      "doi": "10.1016/j.jsat.2011.04.008",
+      "abstract": "As office-based opioid dependence treatment (OBOT) has grown in the United States, postmarketing surveillance data reveal increased reports of buprenorphine misuse and diversion. It is important that doctors understand buprenorphine clinical pharmacology and engage in practices to decrease risk of misuse, diversion, and other adverse events. This study evaluated the efficacy of continuing medical education (CME) in two U.S. regions with surveillance signals of buprenorphine misuse/diversion. Four surveys (before, on-site, and 1 and 3 months post CME) evaluated physician characteristics, practice behaviors, and buprenorphine pharmacology and legislative knowledge. The results show that physicians had limited addictions training. Knowledge and practice behaviors significantly improved after the CME, which should enhance the quality of OBOT and may decrease risk of buprenorphine misuse and diversion from their practices. Mandatory CME targeting OBOT-certified physicians could have a positive impact on patient and public health outcomes."
+    },
+    {
+      "pmid": "19852799",
+      "title": "Suboptimal management of severe menopausal symptoms by Nigerian Gynaecologists: a call for mandatory continuing medical education for physicians.",
+      "authors": [
+        "Nkwo PO"
+      ],
+      "journal": "BMC women's health",
+      "pubdate": "2009 Oct 23",
+      "doi": "10.1186/1472-6874-9-30",
+      "abstract": "BACKGROUND: Effective management of menopause is an important way to improve the quality of life of the increasing number of older women. The study sought to find out if Nigerian Gynaecologists offer effective treatment for severe menopausal symptoms.\nMETHODS: 126 Nigerian Gynaecologists representing the six health zones of Nigeria were interviewed to determine the menopausal symptoms they had ever encountered in their practices, frequency of the symptoms, treatments ever offered for severe symptoms including their attitude to, and practice of hormone replacement therapy.\nRESULTS: A Nigerian Gynaecologist encountered an average of one patient with menopausal symptoms every three months (range: 0-3 patients per month). The commoner symptoms they encountered were hot flushes (88%), insomnia (75.4%), depression (58.0%), irritability (56.3%), night sweats (55.6%) and muscle pains (54.8%) while urinary symptoms (16.7%) and fracture (1.6%) were less common. Treatments ever offered for severe symptoms were reassurance (90.5%), anxiolytics (68.3%), analgesics (14.3), HRT (7.9%), Vitamins (4%), Beta-blockers (3.2%) and Danazol (2.4%). These treatments were offered as a matter of institutional traditions rather than being based on any evidence of their efficacy.\nCONCLUSION: The result revealed that most Nigerian Gynaecologists prefer reassurance and anxiolytics for managing severe menopausal symptoms instead of evidence-based effective therapies. A policy of mandatory continuing medical education for Nigerian physicians is recommended to ensure evidence-based management of gynaecological problems, including menopause."
+    },
+    {
+      "pmid": "23673591",
+      "title": "Effects of continuing professional development on clinical performance: results of a study involving family practitioners in Quebec.",
+      "authors": [
+        "Goulet F",
+        "Hudon E",
+        "Gagnon R",
+        "Gauvin E",
+        "Lemire F",
+        "Arsenault I"
+      ],
+      "journal": "Canadian family physician Medecin de famille canadien",
+      "pubdate": "2013 May",
+      "doi": null,
+      "abstract": "OBJECTIVE: To evaluate the link between the quantity and quality of continuing professional development (CPD) activities completed by family physicians in Quebec and the quality of their practice.\nDESIGN: Retrospective analysis of data collected during professional inspection visits (PIVs).\nSETTING: Quebec.\nPARTICIPANTS: Three groups were created from among Quebec family physicians who had been subject to PIVs (peer evaluation) by the Coll\u00e8ge des m\u00e9decins du Qu\u00e9bec between 1998 and 2005. Group 1 was composed of physicians who were members of the College of Family Physicians of Canada, which requires participation in 250 hours of CPD in every 5-year cycle. Group 2 was composed of family physicians who were not members of the College of Family Physicians of Canada but who had declared at least 50 hours a year of CPD on their Coll\u00e8ge des m\u00e9decins du Qu\u00e9bec annual notice of assessment for the same period. Group 3 was composed of family physicians who had declared fewer than 10 hours of CPD a year.\nMAIN OUTCOME MEASURES: During the PIV, the following characteristics were examined: record keeping, quality and number of hours of CPD activities, and quality of professional practice based on 3 components- clinical investigation, accuracy of diagnosis, and appropriateness of treatment plan and follow-up.\nRESULTS: The factors associated with a high quality of practice were privileges in a hospital or local community health centre (institution) and a substantial number of accredited CPD hours (Mainpro-M1, Credit I, or Mainpro-C). The factors associated with a poor quality of practice were advanced age of the physician, absence of privileges in an institution (hospital or local community health centre), and participation in CPD activities that were more informal, such as reading and non-accredited activities (Mainpro-M2).\nCONCLUSION: This study supports earlier research showing that CPD activities of sufficient quality and quantity are correlated with a high quality of professional practice by family physicians."
+    },
+    {
+      "pmid": "19998475",
+      "title": "German ambulatory care physicians' perspectives on continuing medical education - a national survey.",
+      "authors": [
+        "Kempkens D",
+        "Dieterle WE",
+        "Butzlaff M",
+        "Wilson A",
+        "B\u00f6cken J",
+        "Rieger MA",
+        "Wilm S",
+        "Vollmar HC"
+      ],
+      "journal": "The Journal of continuing education in the health professions",
+      "pubdate": "2009",
+      "doi": "10.1002/chp.20045",
+      "abstract": "INTRODUCTION: This survey aimed to investigate German ambulatory physicians' opinions about mandatory continuing medical education (CME) and CME resources shortly before the introduction of mandatory CME in 2004.\nMETHODS: A structured national telephone survey of general practitioners and specialists was conducted. Main outcome measures were opinions about mandatory CME, preferred CME media, and financial aspects of CME. Data analysis applied Pearson's correlation coefficient for explorative analysis of correlations, analysis of variance for group comparison, and chi(2)-test for investigation of distribution of 2 or more categorical variables.\nRESULTS: Of the 511 participants, 73% felt that CME supported them in keeping up to date with new medical knowledge, yet only half believed in its ability to minimize medical errors or increase quality of patient care. Traditional ways of learning were preferred. Significant differences in CME behavior were found between primary-care physicians and specialists, the latter using more communicative media. Also, a small group of very skeptical physicians who do not agree with the need for CME in general was identified. Average expenditure for CME was estimated between 500 and 1000 Euros per year. A majority of physicians called for other parties, eg, health insurances or government, to share the financial responsibility for CME.\nDISCUSSION: Mandatory CME was accepted as a necessity already before the new legislation took effect, with prevailing skepticism at the same time. Future research is needed on how to motivate physicians and especially certain subgroups of physicians to use CME methods shown to be effective in changing clinical behavior."
+    },
+    {
+      "pmid": "10763307",
+      "title": "Physician awareness of domestic violence: does continuing medical education have an impact?",
+      "authors": [
+        "Krueger PM",
+        "Schafer S"
+      ],
+      "journal": "The Journal of the American Osteopathic Association",
+      "pubdate": "2000 Mar",
+      "doi": null,
+      "abstract": "One hundred currently practicing physicians were surveyed regarding screening and management of domestic violence to determine whether mandatory continuing medical education (CME) is likely to increase awareness of and response to domestic violence. The authors surveyed 25 family physicians and 25 obstetrician/gynecologists in each of two states, Florida and New Jersey. In addition, they polled 26 family practice residents in the University of Medicine and Dentistry of New Jersey-School of Osteopathic Medicine program. Practices with a female physician were four times more likely to screen for domestic violence than practices with all male physicians. No difference existed in screening between family physicians and obstetrician/gynecologists; physicians in Florida and those in New Jersey; or attending physicians and family practice residents. Findings indicate that Florida's mandatory CME law does not appear to have made an impact on the management of domestic violence. Practices with a female physician were more likely to screen for domestic violence."
+    },
+    {
+      "pmid": "10294443",
+      "title": "Mandatory continuing medical education in risk management training: the University of Florida's experience.",
+      "authors": [
+        "Wagner GC",
+        "Crevasse L"
+      ],
+      "journal": "The Journal of continuing education in the health professions",
+      "pubdate": "1988",
+      "doi": null,
+      "abstract": "The University of Florida has been able to provide the physicians of Florida with a continuing medical education opportunity to meet their immediate needs. It offers quality education at a modest cost to the individual with considerable savings in time and cost to the individual physician. By using self-study tapes, we have developed a method of teaching physicians that provides positive reinforcement while presenting an overview of the malpractice crisis and detailing its causes. We believe we have made a significant contribution toward improving risk management techniques for the Florida physician."
+    },
+    {
+      "pmid": "25807247",
+      "title": "Association between participation and compliance with Continuing Medical Education and care production by physicians: a cross-sectional study.",
+      "authors": [
+        "Carrera RM",
+        "Cendoroglo Neto M",
+        "Gon\u00e7ales PD",
+        "Marques FR",
+        "Sardenberg C",
+        "Glezer M",
+        "Santos OF",
+        "Rizzo LV",
+        "Lottenberg CL",
+        "Schvartsman C"
+      ],
+      "journal": "Einstein (Sao Paulo, Brazil)",
+      "pubdate": "2015",
+      "doi": "10.1590/S1679-45082015AO3189",
+      "abstract": "OBJECTIVE: Physician participation in Continuing Medical Education programs may be influenced by a number of factors. To evaluate the factors associated with compliance with the Continuing Medical Education requirements at a private hospital, we investigated whether physicians' activity, measured by volumes of admissions and procedures, was associated with obtaining 40 Continuing Medical Education credits (40 hours of activities) in a 12-month cycle.\nMETHODS: In an exclusive and non-mandatory Continuing Medical Education program, we collected physicians' numbers of hospital admissions and numbers of surgical procedures performed. We also analyzed data on physicians' time since graduation, age, and gender.\nRESULTS: A total of 3,809 credentialed, free-standing, private practice physicians were evaluated. Univariate analysis showed that the Continuing Medical Education requirements were more likely to be achieved by male physicians (odds ratio 1.251; p=0.009) and who had a higher number of hospital admissions (odds ratio 1.022; p<0.001). Multivariate analysis showed that age and number of hospital admissions were associated with achievement of the Continuing Medical Education requirements. Each hospital admission increased the chance of achieving the requirements by 0.4%. Among physicians who performed surgical procedures, multivariate analysis showed that male physicians were 1.3 time more likely to achieve the Continuing Medical Education requirements than female physicians. Each surgical procedure performed increased the chance of achieving the requirements by 1.4%.\nCONCLUSION: The numbers of admissions and number of surgical procedures performed by physicians at our hospital were associated with the likelihood of meeting the Continuing Medical Education requirements. These findings help to shed new light on our Continuing Medical Education program."
+    },
+    {
+      "pmid": "9580734",
+      "title": "No to mandatory continuing medical education, yes to mandatory practice auditing and professional educational development.",
+      "authors": [
+        "Donen N"
+      ],
+      "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+      "pubdate": "1998 Apr 21",
+      "doi": null,
+      "abstract": "The issue of mandatory continuing medical education (CME) is controversial. Traditional measures mandate only attendance, not learning, and have no measurable performance end points. There is no evidence that current approaches to CME, mandatory or voluntary, produce sustainable changes in physician practices or application of current knowledge. Ongoing educational development is an important value in a professional, and there is an ethical obligation to keep up to date. Mandating self-audit of the effect of individual learning on physician's practices and evaluation by the licensing authority are effective ways of ensuring the public are protected. The author recommends the use of a personal portfolio to document sources of learning, the effect of learning and the auditing of their applications on practice patterns and patient outcomes. A series of principles are proposed to govern its application."
+    },
+    {
+      "pmid": "34949619",
+      "title": "Multistakeholder perspectives on the strengthening and embedding of mandatory continuing medical education in Georgia: a qualitative study.",
+      "authors": [
+        "Ruadze E",
+        "Cherkezishvili E",
+        "Roma E",
+        "Walsh K",
+        "Gabunia T",
+        "Gamkrelidze A"
+      ],
+      "journal": "BMJ open",
+      "pubdate": "2021 Dec 23",
+      "doi": "10.1136/bmjopen-2021-052686",
+      "abstract": "OBJECTIVE: Continuing medical education (CME) is a vital component of health systems. Setting up a CME system is a complex task, requiring involvement of stakeholders including educators, learners, institutions and policy makers. The aim of the study was to conduct qualitative research involving multiple stakeholders to explore the perceived effectiveness and shortcomings of the CME system in Georgia, its place in the health system and potential means of improving it.\nDESIGN: This is a qualitative study. All data were collected using semistructured individual interviews. The questions were derived from the relevant literature. Data analysis was conducted using comparative strategy.\nPARTICIPANTS: We interviewed individuals from CME providers, medical establishments, the professional development board (PDB), and the Regulatory Agency for Medical and Pharmaceutical Activities. We thus interviewed 23 people (11 people from CME providers, 8 people from medical establishments, 3 PDB members and 1 person from Legal Entity under Public Law Regulatory Agency for Medical and Pharmaceutical Activities).\nRESULTS: Georgia has had experience of mandatory CME in the past, which had been criticised for its poor quality and bureaucratic processes. CME is viewed as an essential developmental process for medical professionals, the outcome of which is to deliver high-quality medical care. Our interviewees identified a clear need for high-quality CME courses. However, significant challenges that need to be overcome include financial barriers, doctors' attitudes to CME, a lack of CME courses in all medical specialties and relatively weak professional associations.\nCONCLUSION: CME is widely recognised as an essential pillar in providing quality medical care. Establishing high-quality CME requires a strategic and holistic approach. In order to ensure the sustainable and effective implementation of the CME process, we need to take into account stakeholders' interests and expectations, the socioeconomic status and development of the country, and past experiences of all relevant individuals and organisations."
+    },
+    {
+      "pmid": "37465741",
+      "title": "On the advantages and disadvantages of virtual continuing medical education: a scoping review.",
+      "authors": [
+        "Cheng C",
+        "Papadakos J",
+        "Umakanthan B",
+        "Fazelzad R",
+        "Martimianakis MAT",
+        "Ugas M",
+        "Giuliani ME"
+      ],
+      "journal": "Canadian medical education journal",
+      "pubdate": "2023 Jun",
+      "doi": "10.36834/cmej.75681",
+      "abstract": "INTRODUCTION: With the COVID-19 pandemic, most continuing medical education activities became virtual (VCME). The authors conducted a scoping review to synthesize the advantages and disadvantages of VCME to establish the impact of this approach on inequities that physicians face along the intersections of gender, race, and location of practice.\nMETHODS: Guided by the methodological framework of Arksey and O'Malley, the search included six databases and was limited to studies published between January 1991 to April 2021. Eligible studies included those related to accredited/non-accredited post-certification medical education, conferences, or meetings in a virtual setting focused on physicians. Numeric and inductive thematic analyses were performed.\nRESULTS: 282 studies were included in the review. Salient advantages identified were convenience, favourable learning formats, collaboration opportunities, effectiveness at improving knowledge and clinical practices, and cost-effectiveness. Prominent disadvantages included technological barriers, poor design, cost, lack of sufficient technological skill, and time. Analysis of the studies showed that VCME was most common in the general/family practice specialty, in suburban settings, and held by countries in the Global North. A minority of studies reported on gender (35%) and race (4%).\nDISCUSSION: Most studies report advantages of VCME, but disadvantages and barriers exist that are contextual to the location of practice and medical subspecialty. VCME events are largely organized by Global North countries with suboptimized accessibility for Global South attendees. A lack of reported data on gender and race reveals a limited understanding of how VCME affects vulnerable populations, prompting potential future considerations as it evolves."
+    },
+    {
+      "pmid": "36755621",
+      "title": "Uptake and effectiveness of online diabetes continuing education: The perspectives of Thai general practitioner trainees.",
+      "authors": [
+        "Thepwongsa I",
+        "Muthukumar R",
+        "Sripa P",
+        "Piterman L"
+      ],
+      "journal": "Heliyon",
+      "pubdate": "2023 Feb",
+      "doi": "10.1016/j.heliyon.2023.e13355",
+      "abstract": "BACKGROUND: Despite continuing medical education (CME) programmes on evidence-based diabetes care, evidence-based best practice and actual GP practice remain scant. Online CME offers numerous benefits to general practitioners (GPs), particularly during the coronavirus disease 2019 (COVID-19) pandemic. In Thailand, CME is a voluntary process and is yet to be established as a mandatory requirement. This study examined GP uptake of online diabetes CME and the changes in GPs' attitudes to and knowledge of Type 2 diabetes management.\nMETHODS: A cross-sectional study and a before-and-after study were employed with 279\u00a0GP trainees who voluntarily undertook a newly-developed online diabetes programme. A follow-up survey was conducted six months after the GP trainees completed their training.\nRESULTS: One hundred and twelve out of 279\u00a0GP trainees (40.1%) participated in the study, of whom 37 (13.3%) enrolled in the online diabetes programme, and 20 (7.2%) completed the programme. Before enrolling in the programme, the participants' mean diabetes knowledge score was 61.5%. The participants' confidence in effective insulin treatment increased significantly after the programme (95% Confidence interval [CI], -0.51-0.00; P\u00a0=\u00a00.05), but their knowledge scores before and after the programme were not statistically different (95% CI, -3.93-0.59; P\u00a0=\u00a00.14).\nCONCLUSION: Uptake of the online diabetes CME was poor, although appropriate recruitment strategies were employed, and the online educational option was attractive and accessible during the COVID-19 pandemic. This study emphasises the gap between evidence-based practice and actual GP practice and the need for mandatory CME."
+    },
+    {
+      "pmid": "2049008",
+      "title": "Continuing medical education in psychiatry.",
+      "authors": [
+        "Wright JM"
+      ],
+      "journal": "The Australian and New Zealand journal of psychiatry",
+      "pubdate": "1991 Mar",
+      "doi": null,
+      "abstract": "The increasing importance of continuing medical education (CME) in psychiatry is discussed. The need to take account of the principles of adult education (AE) and also of the diversity of current psychiatric practice and individual differences when developing CME programmes is emphasised. The relevance of mandatory CME to the assessment of practitioner performance is also discussed."
+    },
+    {
+      "pmid": "15736711",
+      "title": "Continuing medical education. The point of view of asthmatic patients at the beginning of a mandatory CME system.",
+      "authors": [
+        "Braido F",
+        "Pasquali M",
+        "Baiardini I",
+        "Compalati E",
+        "Passalacqua G",
+        "Canonica GW"
+      ],
+      "journal": "Journal of investigational allergology & clinical immunology",
+      "pubdate": "2004",
+      "doi": null,
+      "abstract": "BACKGROUND: CME is well established in the USA and many European countries, but in Italy it became mandatory by law starting from 2002. The patient's opinion is a critical feedback signal for the outcomes of CME. We attempted, through a structured questionnaire, to evaluate the patient's opinion on CME a few months after its introduction.\nMETHODS: A structured questionnaire involving 8 items concerning several aspects of CME was administered to asthmatic outpatients all over Italy. The questionnaire was anonymous and collected only demographic data.\nRESULTS: 298 questionnaires were eligible for analysis. One third of the patients were informed about the Health Ministery Law. 42% of patients indicated the update knowledge as the priority in CME, followed by communication with patients (14.09%) and attention to Quality of Life (13.09%).\nDISCUSSION: Independently of the Health Ministery Law knowledge, patients consider that the updating of knowledge has the priority in the professional development plan; the improvement of skills as communication with the patient and his family and the attention for Quality of Life, are recognized as more important than economical aspects of disease management."
+    },
+    {
+      "pmid": "888062",
+      "title": "Mandatory continuing medical education.",
+      "authors": [
+        "Gerrish EW"
+      ],
+      "journal": "Surgery, gynecology & obstetrics",
+      "pubdate": "1977 Sep",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "7404202",
+      "title": "Mandatory continuing medical education.",
+      "authors": [
+        "Slabber CF"
+      ],
+      "journal": "South African medical journal = Suid-Afrikaanse tydskrif vir geneeskunde",
+      "pubdate": "1980 Jul 19",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "18313085",
+      "title": "[Creation of self-assessment tools for on-line continuing medical education. Modelization of a training session].",
+      "authors": [
+        "Kalamarides M",
+        "Caire F",
+        "Dauger F",
+        "Brassier G",
+        "Moreau JJ"
+      ],
+      "journal": "Neuro-Chirurgie",
+      "pubdate": "2008 Feb",
+      "doi": "10.1016/j.neuchi.2007.11.001",
+      "abstract": "BACKGROUND: For several years, the sessions of continuing medical education organized within the framework of the Soci\u00e9t\u00e9 fran\u00e7aise de neurochirurgie have been recorded on the \"campus de neurochirurgie\" website, accessible in a form called in \"videostreaming\" which structures the training session.\nPURPOSE: Using modern educational methods, how can we transform the scientific productions of our meetings into effective tools for on-line continuing education?\nMETHODS: The article describes the experience gained while creating self-assessment tools starting from the teaching material transmitted by the person in charge of a continuing medical education session, selected and an example for demonstration.\nRESULTS: We present the various written tools for self-assessment: multiple-choice test and script concordance test (SC). These SC were based partly on a clinical case with various test formats: units of diagnosis, investigation and therapeutics. In connection with the example chosen, we propose a model for constructing on-line continuing medical education sessions, which could be used by persons in charge of such training sessions in neurosurgery and in other specialties.\nCONCLUSIONS: With the availability of on-line self-assessment tests round-tables videostreaming, this teaching method can be used to fulfil mandatory continuing medical education requirements."
+    },
+    {
+      "pmid": "16320539",
+      "title": "[Mandatory continuing medical education: did the doctors follow the rule? A survey in the state of Vaud].",
+      "authors": [
+        "Hesse S",
+        "Staeger P",
+        "P\u00e9coud A"
+      ],
+      "journal": "Revue medicale suisse",
+      "pubdate": "2005 Oct 26",
+      "doi": null,
+      "abstract": "In 2000, after a deep controversy, the FMH decided to make continuous medical education (CME) compulsory for all physicians practicing in Switzerland. In this study we report the results of two surveys performed between 2000 and 2002 among physicians practicing in the state of Vaud. Our data show that the rule was successfully implemented by most practitioners, both primary care physicians and specialists. This led to a strong increase of the number of encounters between members of the profession as well as an improvement of the quality of the CME, thus showing the relevance of the measure."
+    },
+    {
+      "pmid": "18203927",
+      "title": "Education techniques for lifelong learning: international variations in initial certification and maintenance of certification in radiology: a multinational survey.",
+      "authors": [
+        "Bresolin L",
+        "McLoud TC",
+        "Becker GJ",
+        "Kwakwa F"
+      ],
+      "journal": "Radiographics : a review publication of the Radiological Society of North America, Inc",
+      "pubdate": "2008",
+      "doi": "10.1148/rg.281075176",
+      "abstract": "A survey was sent to representatives of national and regional radiology societies around the world regarding the status of certification, maintenance of certification (MOC), and continuing medical education (CME) requirements. Data were forthcoming from 24 countries (response rate, 71%), including the United States. The survey results indicated that most responding countries now have a standardized process and requirements for initial certification of diagnostic and therapeutic radiologists. Similarly, most reporting countries now have some form of mandatory CME, although the degree to which compliance is tracked varies. There is considerable heterogeneity in what these countries require for recertification or MOC, and the development of such requirements is cited as a goal for many of the countries. The standardization and institutionalization of certification and recertification requirements is in rapid evolution globally."
+    },
+    {
+      "pmid": "7277435",
+      "title": "The faculty and continuing medical education: an attitude study.",
+      "authors": [
+        "Lein JN",
+        "Cullen T",
+        "Liston A",
+        "Lind P"
+      ],
+      "journal": "Journal of medical education",
+      "pubdate": "1981 Sep",
+      "doi": null,
+      "abstract": "Meager or nonexistent faculty reward systems hamper continuing medical education (CME) programs conducted by U.S. medial schools. In light of a growing number of mandatory CME regulations and a consequent increase in physician attendance of CME programs, the need for a competent faculty is apparent. A survey of faculty members designed to ascertain the importance of a faculty reward system was conducted by the University of Washington Division of Continuing Medical Education. Results reveal that faculty members are twice as likely to teach in CME programs outside of the university system as within the system. Survey respondents of nonprofessor rand considered faculty advancement the single greatest source of encouragement to participate in CME programs, yet this participation is seldom considered by the university in evaluations for promotion or tenure. If medical schools are to accept a responsibility for the continuing education of medical professionals, a commitment to provide adequate faculty incentive is imperative."
+    },
+    {
+      "pmid": "21854482",
+      "title": "Self-reported financial conflicts of interest during scientific presentations in emergency medicine.",
+      "authors": [
+        "Birkhahn RH",
+        "Fromm C",
+        "Larabee T",
+        "Diercks DB"
+      ],
+      "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+      "pubdate": "2011 Sep",
+      "doi": "10.1111/j.1553-2712.2011.01141.x",
+      "abstract": "OBJECTIVES: This study was a review of the scientific abstracts presented at a national conference for the required conflict of interest (COI) disclosure both before the meeting and during presentation.\nMETHODS: All presenters were given specific instructions regarding COI reporting at the time of abstract acceptance. All poster presentations were required to have a COI statement. Three physicians using standardized data abstraction forms reviewed abstracts accepted for poster presentation at the 2010 annual meeting of the Society for Academic Emergency Medicine (SAEM). Posters were reviewed for the presence of a required COI disclosure statement, and these results were compared to the mandatory continuing medical education (CME) disclosure form that was sent by the presenters to the SAEM central office before the meeting.\nRESULTS: There were 412 posters accepted for presentation at the 2010 SAEM annual meeting. The reviewers observed 382 (93%) of the total posters for the conference. Sixty-nine abstracts (18%) reported a COI. Only 26 (38%) of these were actually reported to the SAEM office on the CME disclosure form before the meeting; the remaining 62% were found on the poster alone. COI that were reported on the CME disclosure form were found on the poster 46% of the time. The remaining posters without a COI actually displayed the mandatory disclosure statement only 14% of the time.\nCONCLUSIONS: This review of presentations at a national meeting found a lack of compliance with printed guidelines for COI disclosure during scientific presentation. Efforts to increase uniformity and clarity may result in increased compliance."
+    },
+    {
+      "pmid": "10281913",
+      "title": "Mandatory continuing medical education revisited.",
+      "authors": [
+        "Stross JK",
+        "Harlan WR"
+      ],
+      "journal": "Mobius",
+      "pubdate": "1987 Jan",
+      "doi": null,
+      "abstract": "To detect changes in continuing medical education (CME) activities related to a law mandating CME for relicensure, we surveyed current physician reports and compared the results to previous surveys in 1969 and 1977. The findings were similar and confirm that formal short courses and journals are reported to be of greatest value. The paucity of change in CME habits and behaviors ten years after mandatory participation became law indicates no major changes in education resulting from the regulations. Moreover, there have been no demonstrable improvements in patient care, in frequency of malpractice suits, or in reduced health care costs. Although CME remains an integral part of medicine, mandatory CME laws cannot be recommended and further development of CME remains primarily for the educational, not legal, system."
+    },
+    {
+      "pmid": "29024755",
+      "title": "Performance of Pediatric Rehabilitation Medicine Candidates on the Subspecialty Board Certification Examination from 2003 to 2015.",
+      "authors": [
+        "Driscoll SW",
+        "Massagli TL",
+        "McMahon MA",
+        "Raddatz MM",
+        "Pruitt DW",
+        "Murphy KP"
+      ],
+      "journal": "PM & R : the journal of injury, function, and rehabilitation",
+      "pubdate": "2018 Apr",
+      "doi": "10.1016/j.pmrj.2017.09.010",
+      "abstract": "BACKGROUND: Pediatric rehabilitation medicine (PRM) physicians enter the field via several pathways. It is unknown whether different training pathways impact performance on the American Board of Physical Medicine and Rehabilitation (ABPMR) PRM Examination and Maintenance of Certification (MOC) Examination.\nOBJECTIVES: To describe the examination performance of candidates on the ABPMR PRM Examination according to their type of training (physiatrists with a clinical PRM focus, accredited or unaccredited fellowship training, separate pediatric and physical medicine and rehabilitation residencies, or combined pediatrics/physical medicine and rehabilitation residencies) and to compare candidates' performance on the PRM Examination with their initial ABPMR certification and MOC Examinations.\nDESIGN: A retrospective cohort study.\nSETTING: American Board of Physical Medicine and Rehabilitation office.\nPARTICIPANTS: A total of 250 candidates taking the PRM subspecialty certification examination from 2003 to\u00a02015.\nMETHODS: Scaled scores on the PRM Examination were compared to the examinees' initial certification scores as well as their admissibility criteria. Pass rates and scaled scores also were compared for those taking their initial PRM certification versus MOC.\nMAIN OUTCOME MEASUREMENTS: Board pass rates and mean scaled scores for initial PRM Examination and MOC.\nRESULTS: The 250 physiatrists who took the subspecialty PRM Examination had an overall first-time pass rate of 89%. There was no significant difference between first-time PRM pass rates or mean scaled scores for individuals who completed an Accreditation Council for Graduate Medical Education-accredited fellowship versus those who did not. First time PRM pass rates were greatest among those who were also certified by the American Board of Pediatrics (100%). Performance on Parts I and II of the initial ABPMR Certification Examination significantly predicted PRM Examination scores. There was no difference in mean scaled scores for initial PRM certification versus taking the PRM Examination for MOC.\nCONCLUSIONS: Several pathways to admissibility to the PRM Examination afforded similar opportunity for diplomates to gain the knowledge necessary to pass the PRM Examination. Once certified, physicians taking the PRM Examination for MOC have a high success rate of passing again in years 7-10 of their certification cycle.\nLEVEL OF EVIDENCE: III."
+    },
+    {
+      "pmid": "39090378",
+      "title": "Evolution of continuing medical education in radiology: on-site vs remote.",
+      "authors": [
+        "Adriaensen M",
+        "Ricci P",
+        "Prosch H",
+        "Rupreht M"
+      ],
+      "journal": "Insights into imaging",
+      "pubdate": "2024 Aug 01",
+      "doi": "10.1186/s13244-024-01764-y",
+      "abstract": "OBJECTIVES: To assess the evolution of continuing medical education/continuous professional development (CME/CPD) in European Radiology with a particular focus on on-site (live educational events, LEE) vs remote (electronic learning materials, ELM) participation and the impact of the COVID-19 pandemic.\nMETHODS: Results related to CME/CPD of surveys conducted by the Accreditation Council of Imaging (ACI) between 2017 and 2020 are summarized. Additional insights from the survey conducted in spring 2023, exploring online education trends since the start of the COVID-19 pandemic, are presented. Finally, the results of the surveys are correlated with the total number of CME/CPD applications received annually from 2018 to 2022.\nRESULTS: Pre-pandemic, 90% of European radiologists supported mandatory CME and unified CME/CPD-system. A trend among younger radiologists towards ELM was observed. Only 20% of employers fully endorsed CME/CPD. In 2020, LEE attendance dropped significantly (95.5-33%), with a simultaneous surge (33-58%) in time spent on ELM. Post-pandemic, the majority (52%) of LEE attendees participated in 1-5 events, whereas the majority (38%) of attendees of live-streamed events participated in 6-20 meetings. Content remains a priority of respondents in all formats: 79% for online, 75% for on-site, and 74% for on-demand. While the assessed quality of LEE remained at the same level (no change (36%) or good/very good (48%)), a considerably higher percentage of respondents noticed the quality of live-streamed events was good/very good (83%).\nCONCLUSION: The majority of European radiologists support mandatory CME and a unified CME/CPD system. Despite the post-pandemic resurgence in LEE, ELM and hybrid events are predicted to gain further prominence.\nCRITICAL RELEVANCE STATEMENT: The CME/CPD system dynamically adapts to evolving professional, technical, and environmental circumstances, with human interaction gaining heightened significance post-COVID-19.\nKEY POINTS: Professionals expressed a desire to return to on-site participation, highlighting its desirability for social interaction. Electronic learning materials are poised for continued growth, particularly among younger generations. Professionals expressed a desire towards a unified CME/CPD system in Europe."
+    },
+    {
+      "pmid": "24032064",
+      "title": "The effectiveness of continuing medical education for specialist recertification.",
+      "authors": [
+        "Ahmed K",
+        "Wang TT",
+        "Ashrafian H",
+        "Layer GT",
+        "Darzi A",
+        "Athanasiou T"
+      ],
+      "journal": "Canadian Urological Association journal = Journal de l'Association des urologues du Canada",
+      "pubdate": "2013",
+      "doi": "10.5489/cuaj.378",
+      "abstract": "Evolving professional, social and political pressures highlight the importance of lifelong learning for clinicians. Continuing medical education (CME) facilitates lifelong learning and is a fundamental factor in the maintenance of certification. The type of CME differs between surgical and non-surgical specialties. CME methods of teaching include lectures, workshops, conferences and simulation training. Interventions involving several modalities, instructional techniques and multiple exposures are more effective. The beneficial effects of CME can be maintained in the long term and can improve clinical outcome. However, quantitative evidence on validity, reliability, efficacy and cost-effectiveness of various methods is lacking. This is especially evident in urology. The effectiveness of CME interventions on maintenance of certification is also unknown. Currently, many specialists fulfil mandatory CME credit requirements opportunistically, therefore erroneously equating number of hours accumulated with competence. New CME interventions must emphasize actual performance and should correlate with clinical outcomes. Improved CME practice must in turn lead to continuing critical reflection, practice modification and implementation with a focus towards excellent patient care."
+    },
+    {
+      "pmid": "40772176",
+      "title": "Assessment of the Knowledge, Attitudes, and Practices of Primary Care Physicians Toward Prediabetes in Qassim, Saudi Arabia.",
+      "authors": [
+        "Alyahya AK",
+        "Rabbani U"
+      ],
+      "journal": "Cureus",
+      "pubdate": "2025 Jul",
+      "doi": "10.7759/cureus.87454",
+      "abstract": "Background Prediabetes is a growing public health concern globally as well as in Saudi Arabia, where early detection and intervention are crucial. Primary care physicians (PCPs) play a pivotal role in the prevention and management of prediabetes. However, gaps in knowledge, attitude, and practice (KAP) may hinder effective care delivery. This study aimed to assess the knowledge, attitudes, and practices of PCPs toward prediabetes in Qassim, Saudi Arabia, and to explore perceived barriers and potential strategies for improving its management. Methods A cross-sectional survey was conducted among 163 PCPs working in primary healthcare centers across Qassim province. Data were collected using a structured online questionnaire assessing the awareness of risk factors, diagnostic criteria, management approaches, screening attitudes, and practical behaviors related to prediabetes. Results We found that the mean knowledge, attitude, and practice scores were 3.41/5 (\u00b10.84), 12.84/16 (\u00b11.78), and 3.38/5 (\u00b10.54). The mean knowledge score was significantly higher among family physicians (3.84/5) as compared to general practitioners (2.85/5), p-value <0.001. Urban physicians also scored higher (3.52/5) than their rural counterparts (2.65/5), p-value <0.001. Attitude scores demonstrated a weak but significant correlation with age (r = 0.227, p-value 0.004) and years of experience (r = 0.202, p-value 0.010), while practice scores showed a similar pattern. Gender and location of practice were not significantly associated with practice behaviors. Notably, family physicians exhibited more favorable attitudes than general practitioners (p-value 0.004). The most common barriers in prediabetes management included a lack of patient awareness (96.9%), non-compliance (96.3%), follow-up difficulties (92%), and referral issues (86.5%). Conclusion Although PCPs in Qassim express generally positive attitudes toward prediabetes management, knowledge and practice gaps remain, particularly among general practitioners and those practicing in rural areas. These findings underscore the need for targeted interventions, such as mandatory continuing medical education (CME), integration of prediabetes care into routine workflows, and the use of region-specific decision-support tools like\u00a0red flags in the current EHR system of PHCs. Broader national studies are recommended to validate these findings and guide policy at a systemic level."
+    },
+    {
+      "pmid": "29644125",
+      "title": "Proceedings of second Indian GAME conference, Mumbai, February, 2016.",
+      "authors": [
+        "Srivastava V",
+        "Stevenson R",
+        "Sanghvi S"
+      ],
+      "journal": "Journal of European CME",
+      "pubdate": "2016",
+      "doi": "10.3402/jecme.v5.32551",
+      "abstract": "The second Indian Global Alliance for Medical Education (GAME) conference on continuing medical education-continuing professional development (CME-CPD) was held in Mumbai in February 2016. The main aim of the meeting was to create a blueprint for further development of CME in India based on best practices from around the world. To that end, delegates had been invited from the USA, the UK and Australasia, who engaged in productive discussions with the major stakeholders of the CME community in India. The latter included clinicians, medical communications representatives and delegates from the pharmaceutical industry. The mandatory CME system already established in Maharashtra was described as an example, which could be exported to other states. The various types of accreditation were discussed, including provider and activity accreditation along with hybrid systems. Recommendations for future development were proposed from workshops comprising clinicians, industry representatives and medical communications agencies."
+    },
+    {
+      "pmid": "41074128",
+      "title": "Continuing medical education: understanding general practitioners who rarely attend, a cross-sectional questionnaire study among Danish GPs.",
+      "authors": [
+        "Ibsen H",
+        "Kjaer NK",
+        "S\u00f8ndergaard J",
+        "\u0160vab I",
+        "Ahrenfeldt LJ"
+      ],
+      "journal": "BMC medical education",
+      "pubdate": "2025 Oct 10",
+      "doi": "10.1186/s12909-025-07958-2",
+      "abstract": "BACKGROUND: Continuing medical education (CME) is vital for patient care, society, and general practitioners' (GPs) wellbeing. Despite its benefits, some GPs attend CME infrequently. While GPs' preferences for CME are well documented, it is unclear if these preferences are shared by infrequent users. Exploring infrequent CME users' preferences and educational needs is essential to engage them effectively.\nAIMS OF THE STUDY: To explore infrequent users' preferences for CME formats and their attitudes towards mandatory CME compared to their CME attending GP colleagues.\nMETHODS: A cross-sectional questionnaire study was conducted among all 3,257 GPs in Denmark. Descriptive statistics and logistic regression analyses were used.\nRESULTS: Responders were categorized into four CME user types: frequent (42%), partial (44%), infrequent (14%), and \"do not know\" (<\u20091%). All responders highly valued teachers and course leaders with insight into general practice. Overall, interactive learning activities and formats directly applicable to clinical practice were preferred, while online education, self-study, fact-based lectures, and sponsored meetings ranked lower. Infrequent users were more positive than frequent users towards reading on their own and fact-based lectures without participant involvement and short travel time. They were less positive about time-consuming learning such as week-long courses and courses abroad. Among infrequent users, 72% were principally opposed to mandatory CME setups, whereas a much smaller proportion opposed the current extent of mandatory CME in Denmark. This suggests a difference between practical acceptance and principled opposition. Despite infrequent users' reluctance towards participant involvement, they were open to small group learning and in-practice formats.\nCONCLUSION: Teachers and course leaders with profound insight in general practice and patient-focused content seem to be an unquestionable requirement for successful CME. Infrequent users' reluctance towards participant involvement, but openness to small group learning and in-practice formats should be used strategically. Offering a variety of accessible, smaller-scale courses supports autonomy and diversity. Mandatory CME is not seen exclusively negatively and can be accepted if perceived relevant or as a valuable break or educational guarantee. However, it must be balanced with voluntary options to avoid causing demotivation."
+    },
+    {
+      "pmid": "40847448",
+      "title": "Assessing Self-medication Practices Among Healthcare Providers With Migraine in Saudi Arabia.",
+      "authors": [
+        "Aljafen BN",
+        "Alkahwaji JM",
+        "Alamoudi SA",
+        "Jamous ST",
+        "Almesfer SM",
+        "Alanazi AS",
+        "Al-Aidaros FY"
+      ],
+      "journal": "Brain and behavior",
+      "pubdate": "2025 Aug",
+      "doi": "10.1002/brb3.70724",
+      "abstract": "OBJECTIVES: Migraine is a neurological disorder characterized by recurrent headaches resulting from abnormal regulation of sensory input to the head. Self-medication (SM) is a prevalent practice among healthcare providers (HCPs), with potentially detrimental consequences. This study aims to investigate SM practices among HCPs in Saudi Arabia, specifically focusing on their management of migraines.\nMETHODS: This cross-sectional study was conducted in Riyadh, Saudi Arabia, using an electronic self-administered questionnaire. This study encompassed various categories of healthcare professionals in Riyadh.\nRESULTS: Among the 1054 participants, 165 healthcare professionals reported SM for migraine headaches. The primary reasons for this practice included perception of having sufficient information about the disease and its management (60.0%), ease of medication access (53.9%), and busy schedule (46.7%). The most commonly overused self-prescribed medications for migraines were paracetamol (70.9%) and nonsteroidal anti-inflammatory drugs (NSAIDs) (43.0%), both classified as over the counter medication. Out of the 165 self-medicating HCPs with migraines, approximately half (53.2%) reported that the medication was effective in the treatment of migraine, and the majority (78.5%) reported no side effects from self-medication. The 55.8% of participants were unaware of the term \"medication-overuse headaches\" (MOH). SM was significantly correlated with the specialty of the HCP (p < 0.001), as was perceiving headache as a migraine (p < 0.001). Significant positive correlations were observed between certain SM drugs and the reported side effects.\nCONCLUSIONS: A high prevalence of headache was observed among HCPs in Saudi Arabia. Perceived sufficient information about the disease and its management, accessible medications, and a busy schedule were among the most common reasons for SM among HCPs with migraines. Moreover, most participants were unfamiliar with the term MOH and needs immediate attention and implement targeted policies and educational programs, including mandatory continuing medical education (CME) focused on MOH diagnosis, and management. Additional studies are required to identify other contributing factors or unintended complications associated with SM among healthcare professionals."
+    },
+    {
+      "pmid": "7453448",
+      "title": "Continuing medical education: who needs it?",
+      "authors": [
+        "Lathrop FD"
+      ],
+      "journal": "The Laryngoscope",
+      "pubdate": "1980 Dec",
+      "doi": null,
+      "abstract": "Continuing medical education is rapidly growing. During the four-year period between 1974-75 and 1978-79, the number of continuing medical education courses in otolaryngology increased 136%. It has become a mandatory requirement for membership in 19 state medical societies and is also a mandatory requirement for relicensure in 12 states. Although voluntary continuing medical education has proved to be satisfactory in maintaining a physician's competency in the past, the present trend is toward mandatory continuing medical education in order to ensure better health care for the public. Methods of obtaining continuing medical education are discussed and suggestions made as to how these could be improved."
+    },
+    {
+      "pmid": "432674",
+      "title": "Perspectives on mandatory continuing medical education.",
+      "authors": [
+        "Mazmanian PE",
+        "Moore DE",
+        "Mansfield RM",
+        "Neal MP"
+      ],
+      "journal": "Southern medical journal",
+      "pubdate": "1979 Apr",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "475176",
+      "title": "How cardiologists learn about echocardiography. A reminder for medical educators and legislators.",
+      "authors": [
+        "Manning PR",
+        "Denson TA"
+      ],
+      "journal": "Annals of internal medicine",
+      "pubdate": "1979 Sep",
+      "doi": null,
+      "abstract": "Mandatory continuing medical education, because of the need to validate participation, rewards classroom activities but not self-education. To determine if self-education is still a major study method for practicing physicians, we surveyed 158 cardiologists to learn how they first heard of, and continued their education in, echocardiography, a technique in which 81% of the physician-sample receiving no training in medical school, residency, or fellowship. Initial and continuing sources of information included professional journals and literature, meetings and conferences, discussion with colleagues, and courses. Professional journals ranked first in use; individual and group learning activities were used about equally by physicians. Recent legislation requiring validation of attendance may cause educators and legislators to ignore the self-learner. This study should remind educators and legislators that variations in learning style must be considered when planning and legislating approaches in continuing medical education."
+    },
+    {
+      "pmid": "29240838",
+      "title": "Recognized focused practice: Does sub-specialty designation offer value to the neurosurgeon?",
+      "authors": [
+        "Babu MA",
+        "Liau LM",
+        "Meyer FB"
+      ],
+      "journal": "PloS one",
+      "pubdate": "2017",
+      "doi": "10.1371/journal.pone.0189105",
+      "abstract": "Vehicles for life-long assessment such as Maintenance of Certification tend to focus on generalist neurosurgical knowledge. However, as neurosurgeons advance in their careers, they tend to narrow their practice and increase volumes in certain specific types of operations. Failing to test the type of procedures most relevant to the practitioner is a lost opportunity to improve the knowledge and practice of the individual neurosurgeon. In this study, we assess the neurosurgical community's appetite for designations of board-recognized Recognized Focused Practice (RFP). We administered a validated, online, confidential survey to 4,899 neurosurgeons (2,435 American Board of Neurological Surgery (ABNS) Diplomates participating in MOC, 1,440 Diplomates certified prior to 1999 (grandfathered), and 1,024 retired Diplomates). We received 1,449 responses overall (30% response rate). A plurality of respondents were in practice 11-15 years (18.5%), in private practice (40%) and participate in MOC (61%). 49% of respondents felt that a RFP designation would not be helpful. For the 30% who felt that RFP would be helpful, 61.3% felt that it would support recognition by their hospital or practice, it would motivate them to stay current on medical knowledge (53.4%), or it would help attract patients (46.4%;). The most popular suggestions for RFP were Spine (56.2%), Cerebrovascular (62.9%), Pediatrics (64.1%), and Functional/Stereotactic (52%). A plurality of neurosurgeons (35.7%) felt that RFP should recognize neurosurgeons with accredited and non-accredited fellowship experience and sub-specialty experience. Ultimately, Recognized Focused Practice may provide value to individual neurosurgeons, but the neurosurgical community shows tepid interest for pursuing this designation."
+    },
+    {
+      "pmid": "36728964",
+      "title": "The Status Quo of Continuing Medical Education in South-East Asia and Eastern Mediterranean Regions: A Scoping Review of 33 Countries.",
+      "authors": [
+        "Vakani FS",
+        "Uebel K",
+        "Balasooriya C",
+        "Demirkol A"
+      ],
+      "journal": "The Journal of continuing education in the health professions",
+      "pubdate": "2024",
+      "doi": "10.1097/CEH.0000000000000471",
+      "abstract": "INTRODUCTION: Continuing medical education is a process of continuous learning to maintain physicians' competence and professional performance. Efforts to make continuing medical education (CME) programs mandatory in the South-East Asia Region by linking credits to the renewal of registration have met with mixed success. However, there are no recent reviews on the CME status in regions with a large number of developing countries. This review aims to map the practices and regulation of the CME activities in the South-East Asia and Eastern Mediterranean regions.\nMETHODS: A scoping review was undertaken using a modified Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews checklist. A search was conducted within PubMed, Embase, Web of Science, Scopus databases, and national medical and health council websites.\nRESULTS: Evidence on the provision of CME is available for all but seven of the 33 countries in both regions. Fourteen countries of varying income levels have implemented mandatory CME linked to the renewal of registration. They have statutory bodies governing CME and allocating credits, with most requiring a large number of hourly based activities for the renewal of registration and evidence of a wide range of local providers.\nDISCUSSION: Financial resources, a thorough organizational structure and standards, and a wide range of local CME providers seem to promote the implementation of mandatory CME in most of these countries."
+    },
+    {
+      "pmid": "39823664",
+      "title": "The association of state policies and opioid analgesic amount dispensed from retail pharmacies.",
+      "authors": [
+        "Stein BD",
+        "Sheng F",
+        "Taylor EA",
+        "Davis CS",
+        "Griffin BA",
+        "Sorbero M",
+        "Dick AW"
+      ],
+      "journal": "Drug and alcohol dependence",
+      "pubdate": "2025 Feb 01",
+      "doi": "10.1016/j.drugalcdep.2024.112533",
+      "abstract": "IMPORTANCE: States have implemented multiple policies likely to influence opioid prescribing; few national general population studies examine those policies' effects on per-capita opioid morphine milligram equivalents (MME) dispensed.\nOBJECTIVE: To examine state policies' effects on opioids per-capita MMEs dispensed at retail pharmacies.\nDESIGN: A longitudinal study of associations between MME per capita and implementation of policy interventions at different times across states.\nSETTING: United States, 2006-2018 PATIENTS: Data representing approximately 90\u2009% of prescriptions filled at retail pharmacies in the United States.\nINTERVENTIONS: States implementing (1) Pain management clinic laws, (2) operational Prescription Drug Monitoring Programs (PDMP), (3) mandatory PDMP use, (4) required continuing medical education for opioid prescribers, (5) medical cannabis dispensary laws, and (6) initial prescription duration limit laws.\nMAIN OUTCOMES AND MEASUREMENTS: Monthly county-level opioid MME per-capita.\nRESULTS: Pain management clinic policies' effects were modest, not significantly associated with MME per-capita in the year following implementation, but negatively associated in subsequent years. Operational PDMP policies were negatively associated with MME per-capita in all five years following implementation. We found no evidence of significant effects of mandatory PDMP requirements, mandatory continuing medical education policies, or medical cannabis dispensary policies in any of the five years following policy implementation. Initial prescription duration limits were associated with increased per-capita MME dispensed in years 3-5 following implementation.\nCONCLUSIONS AND RELEVANCE: Several state policies are associated with reductions in the total amount of opioid analgesic dispensed. Additional research should examine the policies' effects on clinical outcomes in both general and high-risk populations."
+    },
+    {
+      "pmid": "7381898",
+      "title": "Why physicians attend traditional CME programs.",
+      "authors": [
+        "Richards RK",
+        "Cohen RM"
+      ],
+      "journal": "Journal of medical education",
+      "pubdate": "1980 Jun",
+      "doi": null,
+      "abstract": "The reasons physicians attend traditional continuing medical education (CME) programs have not been studied extensively. Based on a review of the literature, reasons for participation are categorized as an integral part of professionalism, an interest in topical subjects, a means of validating or modifying prior learning and behavior; a means of attaining an identified learning or behavioral objective, and a change of pace from practice routine and an opportunity for social contact with other physicians. Individual physicians may attend a particular CME program for reasons that include several of these categories. Physicians' inner standards of achievement and need to validate their information and practices are seen as more important reasons for CME attendance than are mandatory CME regulations and change of pace."
+    },
+    {
+      "pmid": "617628",
+      "title": "Quality assurance and the continuing education of physicians.",
+      "authors": [
+        "Marshall CL"
+      ],
+      "journal": "Journal of community health",
+      "pubdate": "1977",
+      "doi": null,
+      "abstract": "The rising impetus for mandatory continuing medical education (CME) is based on the assumption that CME presents an effective means of assuring physician competence. The relationship between competence and CME, as it currently exists, is unclear, however. The passage of legislation requiring mandatory CME credits will only serve to obscure this further by emphasizing quantity in credits rather than quality of educational experience."
+    },
+    {
+      "pmid": "41694653",
+      "title": "Building recommendations for Mandatory Continuing Medical Education in developing countries: A nominal group study of regional experts.",
+      "authors": [
+        "Vakani FS",
+        "Uebel K",
+        "Balasooriya C",
+        "Demirkol A"
+      ],
+      "journal": "MedEdPublish (2016)",
+      "pubdate": "2026",
+      "doi": "10.12688/mep.21451.1",
+      "abstract": "INTRODUCTION: Internationally, mandatory Continuing Medical Education (CME), tied to re-registration, has enhanced physicians' skills in developed nations. However, success rates have been inconsistent in developing countries. The current literature highlights the disparity in the availability of CME activities in the Southeast Asian and Eastern Mediterranean regions. This study aims to identify the most crucial elements that will serve as a blueprint for the optimal implementation of mandatory CME in developing countries.\nMETHODS: Following the development of 31 recommendations through a review of the literature of 33 countries in Southeast Asian and Eastern Mediterranean regions regarding the status of CME, a narrative review of five of these countries that have implemented mandatory CME, and in-depth exploration of the experiences and practices of CME providers in Pakistan, we used a nominal group technique with regional experts to identify those that are most crucial. An online meeting was held to establish recommendations for implementing CME in developing nations using a hypothetical developing country. Two rounds of discussion occurred during this consensus-building process.\nRESULTS: The expert panel identified eight recommendations within the themes of educational design, delivery, and CME governance as the most relevant for implementing mandatory CME in developing nations. These include topics of national significance determined by a central body as desirable components of a CME programme, a combination of online and face-to-face methods, support for developing institutions that are currently active in providing CME in rural settings, accrediting a wide range of CME providers, forming a national CME committee under the national physician regulatory body, a predetermined phase-in period before full implementation of mandatory CME, developing guidelines to regulate and control commercial sponsorship of CME events, and broadening the definition of full disclosure.\nDISCUSSION: These eight recommendations are likely to benefit developing nations that may be attempting to implement or revamp mandatory CME."
+    },
+    {
+      "pmid": "42924278",
+      "title": "Mapping the Industry-Funded CME Ecosystem: Treatment Concentration, Structural Redundancy, and the Variable Meaning of Independence.",
+      "authors": [
+        "Wagner P"
+      ],
+      "journal": "Journal of CME",
+      "pubdate": "2026",
+      "doi": "10.1080/28338073.2026.2752716",
+      "abstract": "Industry-funded continuing medical education (CME) operates as a global ecosystem spanning multiple accreditation systems, organisational models, and geographic markets. Whether this ecosystem achieves genuine educational independence - and whether existing accreditation mechanisms are capable of ensuring it - are questions the field has not systematically examined at scale. This analysis addresses that gap through three interconnected pillars. The first examines funding concentration using ACCME annual data (2019 to 2024), documenting that publishing and education companies receive a disproportionate share of industry support while the provider pool has grown 52% and per-provider funding has contracted. The second examines content focus through a catalogue audit of more than 1,100 activities across three accreditation frameworks (ACCME-accredited, EBAC/EACCME-accredited, and non-accredited), classifying each by educational focus and documenting content replication patterns. The third examines the variable meaning of independence through comparative analysis of primary source documents from ACCME, EBAC, EACCME, and IACPDA across five dimensions including enforcement and compliance measurement. Findings were consistent across pillars. Treatment-selection content represented 75 to 79% of catalogued activities regardless of framework, speciality, or geography. Diagnostic content concentrated in rare disease indications across all categories. The framework comparison revealed significant asymmetry: ACCME operates five enforceable standards with formal complaint and adverse action mechanisms. Among the public materials reviewed, EBAC maintains a provider appeals process but no documented third-party complaint mechanism; EACCME's publicly available enforcement framework consists of random spot checks. EACCME has not endorsed the 2024 IACPDA Standards for Substantive Equivalency, which require complaint processes and compliance measurement. Content concentration is not a US regulatory artefact but a structural consequence of the grant-funding model, replicating regardless of accreditation framework. Activity-level compliance and ecosystem-level independence are not equivalent. Quality-driven CPD leadership requires portfolio-level visibility, aggregate funding transparency in European accreditation systems, and funder responsibilities to diversify grant portfolios across the full clinical landscape."
+    },
+    {
+      "pmid": "4812213",
+      "title": "A rewiew of mandatory continuing medical education in Oregon.",
+      "authors": [
+        "Pennington M"
+      ],
+      "journal": "The Western journal of medicine",
+      "pubdate": "1974 Jan",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "35993624",
+      "title": "A modified Delphi study to establish consensus on continuing education requirements for pharmacists' relicensing in Saudi Arabia.",
+      "authors": [
+        "Almaghaslah D",
+        "Alasayari A"
+      ],
+      "journal": "European review for medical and pharmacological sciences",
+      "pubdate": "2022 Aug",
+      "doi": "10.26355/eurrev_202208_29397",
+      "abstract": "OBJECTIVE: Continuing education is a key priority for pharmacy workforce development and the achievement of the nation's health goals. The current study was conducted to evaluate continuing medical education requirements for pharmacists' re-registration in Saudi Arabia. It also aimed at establishing a continuous professional development (CPD) system that fills the gaps in the current continuing medical education (CME) system.\nMATERIALS AND METHODS: A modified Delphi method was utilized. Data extraction and statement development (review of key documents) was initially conducted by benchmarking the current CME requirements for pharmacists' re-registration in Saudi Arabia to continuing professional development models from 3 countries: the UK, Ireland, and Australia. This stage identified the gaps in the current model and was used in developing the data collection tool (11 statements). A 3-round Delphi, with 15 expert panel members, was used to reach consensus and to establish a suggested guideline document for a national CPD model for pharmacists' re-registration in Saudi Arabia.\nRESULTS: A CPD model for pharmacists' re-registration was developed. Panel members reached consensus on the need to shift the current CME system to a CPD model and individualize CPD plans according to the pharmacists' identified knowledge gaps and areas of practice. They agreed on the incorporation of unplanned activities and non-accredited CPD activities into the new model if they improve pharmacists' practice. They also noted that the current biennial re-registration is appropriate, considering pharmacists' busy work schedules.\nCONCLUSIONS: This study used the modified Delphi technique to develop a suggested CPD model for pharmacists' re-registration in Saudi Arabia. Expert panel members reached consensus on shifting from a CME model to a CPD model, increasing CPD credits to 40 per annum and incorporating unplanned CPD activities, while keeping re-registration to every two years."
+    },
+    {
+      "pmid": "20313489",
+      "title": "Mandatory continuing medical education.",
+      "authors": [
+        "Chouinard JL"
+      ],
+      "journal": "Canadian Medical Association journal",
+      "pubdate": "1980 Oct 04",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "10247515",
+      "title": "Mandatory continuing medical education.",
+      "authors": [
+        "Sage JC"
+      ],
+      "journal": "Federation bulletin",
+      "pubdate": "1980 Jul",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "10239723",
+      "title": "Mandatory continuing medical education.",
+      "authors": [
+        "Mandell HN",
+        "Spiro HM"
+      ],
+      "journal": "Forum on medicine",
+      "pubdate": "1979 Jan",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "692594",
+      "title": "Mandatory continuing medical education.",
+      "authors": [],
+      "journal": "The New England journal of medicine",
+      "pubdate": "1978 Oct 19",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "20313490",
+      "title": "Mandatory continuing medical education.",
+      "authors": [
+        "Gialloreto O"
+      ],
+      "journal": "Canadian Medical Association journal",
+      "pubdate": "1980 Oct 04",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "1127314",
+      "title": "Mandatory continuing medical education.",
+      "authors": [],
+      "journal": "The Journal of the Kentucky Medical Association",
+      "pubdate": "1975 May",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "10244889",
+      "title": "Mandatory continuing medical education.",
+      "authors": [],
+      "journal": "Federation bulletin",
+      "pubdate": "1979 Dec",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "41550418",
+      "title": "High-volume buprenorphine prescribers: Examining state policy contexts.",
+      "authors": [
+        "Schuler MS",
+        "Sheng F",
+        "Saloner B",
+        "Gordon AJ",
+        "Stein BD"
+      ],
+      "journal": "Drug and alcohol dependence reports",
+      "pubdate": "2026 Mar",
+      "doi": "10.1016/j.dadr.2025.100406",
+      "abstract": "BACKGROUND: Most patients prescribed buprenorphine depend on a small number of high-volume prescribers. However, little is known about how state policies may affect high-volume prescribing.\nMETHODS: We used 2009-2018 IQVIA Real World Data - Longitudinal Prescriptions (a national dataset capturing approximately 90\u2009% of U.S. retail pharmacy transactions) to examine associations between four state policies and high-volume buprenorphine prescribing (i.e., clinicians averaging \u226530 active buprenorphine patients/month). Using multivariable event-time linear probability models, we estimated the percentage-point changes in the share of prescribers qualifying as high-volume in the three years following the implementation of: (1) mandatory behavioral health counseling when prescribing buprenorphine, (2) mandatory substance use disorder-related continuing medical education (CME) for licensure, (3) Affordable Care Act (ACA) Medicaid expansion, and (4) mandatory prescription drug monitoring program (PDMP) laws.\nRESULTS: Of 109,218 clinicians who prescribed buprenorphine, 8.8\u2009% were classified as high-volume prescribers for at least one year. Both high- and low-volume prescribers increased substantially over the study period, with total prescribers rising nearly 70\u2009%. Policies mandating behavioral health counseling were consistently significantly associated with an increase in the share of high-volume prescribers post-implementation (Y1: +3.4 %age points; Y2: +5.1 %age points; Y3: +3.2 %age points). Conversely, mandatory PDMP laws were correlated with a decreased share of high-volume prescribers (Y1: -1.6 %age points; Y2: -3.2 %age points; Y3: -4.1 %age points). No significant associations were found for mandatory CME or ACA Medicaid expansion.\nCONCLUSIONS: The proportion of buprenorphine prescribers who are high-volume increased during 2009-2018, reflecting faster growth among high-volume prescribers. Our findings indicate that state policies coincided with differential patterns of growth."
+    },
+    {
+      "pmid": "652010",
+      "title": "Sounding board. Mandatory continuing medical education.",
+      "authors": [
+        "Storey PB"
+      ],
+      "journal": "The New England journal of medicine",
+      "pubdate": "1978 Jun 22",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "101934",
+      "title": "Mandatory continuing medical education: a liability.",
+      "authors": [
+        "Wilbur RS"
+      ],
+      "journal": "QRB. Quality review bulletin",
+      "pubdate": "1978 Mar",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "490226",
+      "title": "Mandatory continuing medical education and recertification: who needs them?",
+      "authors": [
+        "Wilbur RS"
+      ],
+      "journal": "Journal of occupational medicine. : official publication of the Industrial Medical Association",
+      "pubdate": "1979 Sep",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "650839",
+      "title": "The impact of mandatory continuing medical education.",
+      "authors": [
+        "Stross JK",
+        "Harlan WR"
+      ],
+      "journal": "JAMA",
+      "pubdate": "1978 Jun 23",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "3343954",
+      "title": "Continuing medical education. Part 5. Mandatory continuing medical education.",
+      "authors": [
+        "Ward J"
+      ],
+      "journal": "The Medical journal of Australia",
+      "pubdate": "1988 Mar 07",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "1185086",
+      "title": "A dialogue on mandatory continuing medical education.",
+      "authors": [
+        "Daniel SL",
+        "Evans EC",
+        "Cabaniss CD"
+      ],
+      "journal": "Journal of the Medical Association of Georgia",
+      "pubdate": "1975 Oct",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "1031169",
+      "title": "The case against mandatory continuing medical education.",
+      "authors": [
+        "Wells BB"
+      ],
+      "journal": "Journal of the Medical Association of the State of Alabama",
+      "pubdate": "1976 Jun",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "909303",
+      "title": "The foggy crystal ball: a look at mandatory continuing medical education.",
+      "authors": [
+        "Thomison JB"
+      ],
+      "journal": "Journal of the Tennessee Medical Association",
+      "pubdate": "1977 Sep",
+      "doi": null,
+      "abstract": null
+    },
+    {
+      "pmid": "9009848",
+      "title": "Is there a need to require mandatory continuing medical education?",
+      "authors": [],
+      "journal": "Virginia medical quarterly : VMQ",
+      "pubdate": "1997",
+      "doi": null,
+      "abstract": null
+    }
+  ]
+}

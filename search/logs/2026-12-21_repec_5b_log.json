@@ -1,0 +1,12 @@
+{
+  "database": "RePEc / IDEAS",
+  "interface": "IDEAS web search (https://ideas.repec.org/cgi-bin/htsearch2)",
+  "query_id": "repec_5b",
+  "verbatim_query": "(\"continuing education\" + (physician | doctor | nurse | healthcare | medical)) + (cost | utilization | efficiency | quality | licensing | fee | pharmaceutical)",
+  "utc_timestamp_start": "2026-12-21T18:34:57Z",
+  "utc_timestamp_end": "2026-12-21T18:35:07Z",
+  "total_hit_count": 0,
+  "records_retrieved": 0,
+  "raw_file": "search/raw/2026-12-21_repec_5b.json",
+  "raw_file_sha256": "51d2ce33df714f8cfbc930a6e7adcd6e08a65b40a68a843534a8a4d2a7a6958a"
+}

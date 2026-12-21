@@ -1,0 +1,13 @@
+{
+  "database": "PubMed / MEDLINE",
+  "interface": "NCBI E-utilities REST API (via pubmed_api.py wrapper)",
+  "query_id": "pubmed_1b",
+  "verbatim_query": "(\"continuing medical education\"[tiab] OR \"continuing professional development\"[tiab] OR \"maintenance of certification\"[tiab]) AND (\"accredited versus non-accredited\"[tiab] OR \"accredited vs\"[tiab] OR \"non-accredited\"[tiab] OR \"unaccredited\"[tiab] OR \"mandatory CME\"[tiab] OR \"mandatory continuing medical education\"[tiab] OR \"accreditation impact\"[tiab] OR \"impact of accreditation\"[tiab] OR \"value of accreditation\"[tiab])",
+  "utc_timestamp_start": "2026-12-21T18:32:40Z",
+  "utc_timestamp_end": "2026-12-21T18:32:42Z",
+  "total_hit_count": 59,
+  "pmids_retrieved": 59,
+  "records_retrieved": 59,
+  "raw_file": "search/raw/2026-12-21_pubmed_1b.json",
+  "raw_file_sha256": "0c2511464be3f726a30c3cf283c4b14fa108748c4044e4b5cf459b359b8ce813"
+}

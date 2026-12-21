@@ -1,0 +1,5 @@
+{
+  "query": "(\"continuing education\" + (physician | doctor | nurse | healthcare | medical)) + (cost | utilization | efficiency | quality | licensing | fee | pharmaceutical)",
+  "total_hits": 0,
+  "records": []
+}

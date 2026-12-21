@@ -1,0 +1,83 @@
+{
+  "query": "(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR \"CME\") AND (accredit* OR cost* OR economic* OR utilization OR outcome*)",
+  "total_hits": 11,
+  "records": [
+    {
+      "title": "Responding to people in danger: a community pharmacy response service for domestic abuse and suicidal ideation, a development and feasibility study",
+      "url": "https://database.inahta.org/article/34290",
+      "year": null,
+      "snippet": "Responding to people in danger: a community pharmacy response service for domestic abuse and suicidal ideation, a development and feasibility study",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "Communication interventions in healthcare that consider race and ethnicity",
+      "url": "https://database.inahta.org/article/32096",
+      "year": null,
+      "snippet": "Communication interventions in healthcare that consider race and ethnicity",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "[State of knowledge: strategies to optimize the appropriateness of MRI and CT requests - strategies and tools for optimal use]",
+      "url": "https://database.inahta.org/article/19501",
+      "year": null,
+      "snippet": "[State of knowledge: strategies to optimize the appropriateness of MRI and CT requests - strategies and tools for optimal use]",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "[Treatment of cancer-related secondary lymphedema]",
+      "url": "https://database.inahta.org/article/12036",
+      "year": null,
+      "snippet": "[Treatment of cancer-related secondary lymphedema]",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "Effectiveness of continuing medical education",
+      "url": "https://database.inahta.org/article/6845",
+      "year": null,
+      "snippet": "Effectiveness of continuing medical education",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "Teleoncology: applications and associated benefits for the adult population",
+      "url": "https://database.inahta.org/article/6924",
+      "year": null,
+      "snippet": "Teleoncology: applications and associated benefits for the adult population",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "GP post-entry clinical training. Part 2: GP vocational training. A systematic overview of the literature",
+      "url": "https://database.inahta.org/article/6382",
+      "year": null,
+      "snippet": "GP post-entry clinical training. Part 2: GP vocational training. A systematic overview of the literature",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "Comparison of laparoscopic and open surgery in colorectal cancer",
+      "url": "https://database.inahta.org/article/4283",
+      "year": null,
+      "snippet": "Comparison of laparoscopic and open surgery in colorectal cancer",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "Improving the safety of cardiopulmonary bypass duringheart surgery",
+      "url": "https://database.inahta.org/article/4366",
+      "year": null,
+      "snippet": "Improving the safety of cardiopulmonary bypass duringheart surgery",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "An introduction to statistical methods for health technology assessment: a review",
+      "url": "https://database.inahta.org/article/1263",
+      "year": null,
+      "snippet": "An introduction to statistical methods for health technology assessment: a review",
+      "source_database": "INAHTA HTA"
+    },
+    {
+      "title": "Routine ultrasound examination during pregnancy",
+      "url": "https://database.inahta.org/article/609",
+      "year": null,
+      "snippet": "Routine ultrasound examination during pregnancy",
+      "source_database": "INAHTA HTA"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Notified user at 2026-12-21T18:30:00Z: Please review OpenAlex terms at https://help.openalex.org/ and verify individual paper licenses for any reuse restrictions.

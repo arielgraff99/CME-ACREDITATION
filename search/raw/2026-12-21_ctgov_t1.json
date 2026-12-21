@@ -1,0 +1,653 @@
+{
+  "query": "\"continuing medical education\" AND (accreditation OR accredited OR \"maintenance of certification\")",
+  "total_hits": 8,
+  "records": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06489236",
+          "briefTitle": "Effectiveness of an Intervention on Vaccine Hesitancy Among Pediatric Nurses and Pediatricians",
+          "officialTitle": "Effectiveness of an Intervention on Vaccine Hesitancy Among Pediatric Nurses and Pediatricians: A Mixed Methods Study"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-10-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2024-02-29"
+          },
+          "completionDateStruct": {
+            "date": "2024-02-29"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Fundaci\u00f3 Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "The objective of this cluster randomized controlled trial is to assess the effectiveness of a multicomponent intervention designed to improve pediatric nurses' and pediatricians' knowledge, self-efficacy, communication skills, and practice administrative procedures and policies for promoting vaccines in the child and adolescent immunization schedule and addressing patient vaccine hesitancy.\n\nThe main research questions are:\n\n* Does the intervention meet pediatric nurses' and pediatricians' educational needs regarding vaccination?\n* Does the intervention increase the use of presumptive communication by pediatric nurses and pediatricians during vaccine conversations?\n* Does the intervention enhance the confidence of pediatric nurses and pediatricians to effectively navigate conversations with vaccine-hesitant families?\n* Does the intervention enhance the abilities of pediatric nurses and pediatricians to effectively navigate conversations with vaccine-hesitant families?\n\nParticipants assigned to the intervention group will complete a 12-hour, medically accredited, evidence-based training program focused on vaccination promotion. This training will be divided into two components: 10 hours of online education covering vaccines and vaccination communication strategies, and 2 hours of in-person activities involving role-playing and group discussions. Pediatric nurses and pediatricians assigned to the control group will continue with their usual practices. To assess the effectiveness of the intervention formative and pre/post summative evaluations with a mixed-methods approach will be carried out."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Vaccination Hesitancy",
+            "Pediatric ALL",
+            "Presumptive Communication",
+            "Motivational Interviewing"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Vaccine Confidence: Skills to Promote Vaccination in the Pediatric Consultations"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Self-perceived preparedness to handle vaccination concerns during pediatric consultations"
+            },
+            {
+              "measure": "Presenting vaccination as a default behavior using presumptive communication"
+            },
+            {
+              "measure": "Explicitly recommending vaccination to vaccine hesitant families"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "country": "Spain"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04945525",
+          "briefTitle": "Comparing a Patient Self-Assessment Software to Treatment as Usual in Opioid Prescriber and Patient Opioid Outcomes",
+          "officialTitle": "A Patient Self-Assessment Software Combining Compliance Protocols to Improve Prescriber Confidence, Reduce Liability, and Improve Patient Outcomes"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2021-05-26"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2022-03-31"
+          },
+          "completionDateStruct": {
+            "date": "2022-07-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Sure Med Compliance"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "The Care Continuity Program (CCP), a product of Sure Med Compliance, is a novel, online patient self-assessment used by prescribers of opioids to better identify patient risk factors and therapy benefit. This tool is completed by the patient, outside of the office, using an internet enabled device and follows a compliance driven protocol developed by analyzing case law against physicians in mis-prescribing opioid cases. Results, in the form of a date and time stamped legal report, are instantly transmitted to the prescriber's electronic health records, mitigating the prescriber's civil and criminal risk. A brief of findings is displayed within the software through a dashboard and on the summary page of the report. This software offering includes a mobile and standard web-based application. The objective of the proposed research is to validate the protocols and delivery system of the CCP by measuring patient outcomes, prescriber confidence, and completeness of documentation in the patient chart in primary care and pain management settings, pre and post implementation of the CCP."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Opioid-use Disorder",
+            "Opioid Misuse",
+            "Opioid Use",
+            "Chronic Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Care Continuity Program"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Morphine Milligram Equivalent"
+            },
+            {
+              "measure": "Physical Functioning"
+            },
+            {
+              "measure": "Prescriber Risk"
+            },
+            {
+              "measure": "Prescriber Confidence"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "country": "United States"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03800901",
+          "briefTitle": "Quality IQ Patient Simulation Physician Practice Measurement and Engagement",
+          "officialTitle": "Quality IQ Patient Simulation Physician Practice Measurement and Engagement"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-01-11"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2019-03-11"
+          },
+          "completionDateStruct": {
+            "date": "2019-04-15"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Qure Healthcare, LLC"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "This study will test the quality of physician care decisions using a patient-simulation based measurement and feedback approach that combines multiple-choice care decisions with real-time, personalized scoring and feedback. The study will also measure the impact of gaming-inspired competition and motivation, including a weekly leaderboard, to improve evidence-based care decisions. In addition, the study the test the impact of CME and MOC credits on participant engagement in the process."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Diabetes",
+            "Hypertension",
+            "Depression",
+            "Osteoarthritis",
+            "Asthma",
+            "Pain",
+            "Heart Failure"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Continuing Medical Education"
+            },
+            {
+              "name": "Quality IQ Patient Simulations"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Change in the percentage of evidence-based diagnostic and treatment decisions made in the simulations."
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Change in MIPS-relevant care decisions made in the patient simulations"
+            },
+            {
+              "measure": "Change in ordering of unneeded work-up tests made in the patient simulations"
+            },
+            {
+              "measure": "Participant case completion rate"
+            },
+            {
+              "measure": "Participant Satisfaction"
+            },
+            {
+              "measure": "Impact of available CME and ABIM MOC on recruitment rate"
+            },
+            {
+              "measure": "Impact of available CME and ABIM MOC on retention rate"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "country": "United States"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01401101",
+          "briefTitle": "Violence and Stress Assessment (ViStA) Project to Improve Post Traumatic Stress Disorder Management in Primary Care",
+          "officialTitle": "Improving PTSD Management in Primary Care"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-06"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2014-02"
+          },
+          "completionDateStruct": {
+            "date": "2015-03"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "RAND"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "The purpose of this study is to conduct a randomized trial of a Post Traumatic Stress Disorder (PTSD) Care Management (PCM) program to detect, treat, and improve PTSD treatment processes and outcomes in patients seeking primary care from FQHCs and evaluate its effectiveness on improving the processes and outcomes of care for PTSD."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Stress Disorders, Post-Traumatic"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "PCM"
+            },
+            {
+              "name": "MEU"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "PTSD Symptoms"
+            },
+            {
+              "measure": "PTSD Symptoms"
+            },
+            {
+              "measure": "PTSD Symptoms"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "country": "United States"
+            },
+            {
+              "country": "United States"
+            },
+            {
+              "country": "United States"
+            },
+            {
+              "country": "United States"
+            },
+            {
+              "country": "United States"
+            },
+            {
+              "country": "United States"
+            },
+            {
+              "country": "United States"
+            }
+          ]
+        }
+      },
+      "hasResults": true
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01360216",
+          "briefTitle": "Cluster, Randomized Trial on Long Acting Reversible Contraception (LARC) Education and Training",
+          "officialTitle": "Cluster, Randomized Trial on Provider LARC Education and Training"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-05"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2013-05"
+          },
+          "completionDateStruct": {
+            "date": "2013-08"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "University of California, San Francisco"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "The purpose of the study is to measure whether an education and training intervention for clinicians and contraceptive counselors on long-acting reversible contraception (LARC) will result in greater use of the methods among contraceptive patients."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Contraception Behavior"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "LARC education and training"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Proportion of contraceptive patients choosing a LARC method"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Unintended pregnancy"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "country": "United States"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06560398",
+          "briefTitle": "Working Through Outreach, Navigation and Digital Enabled Referral and Recruitment Strategies (ACT WONDER\u00b2S)",
+          "officialTitle": "Working Through Outreach, Navigation and Digital Enabled Referral and Recruitment Strategies (ACT WONDER\u00b2S)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2024-09-18"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2026-09-16"
+          },
+          "completionDateStruct": {
+            "date": "2026-09-16"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "H. Lee Moffitt Cancer Center and Research Institute"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "The purpose of the study is to refine, finalize, implement, and evaluate a multi-level intervention aimed at increasing enrollment of Black and Hispanic patients to National Cancer Institute (NCI)-sponsored therapeutic clinic trials at Moffitt Cancer Center."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cancer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Continuing Medical Education Events (CME)"
+            },
+            {
+              "name": "Trial Connect Portal"
+            },
+            {
+              "name": "Clinical Trial Newsletters"
+            },
+            {
+              "name": "Implicit Bias Training"
+            },
+            {
+              "name": "Recruitment Dashboard"
+            },
+            {
+              "name": "Portfolio Profiler"
+            },
+            {
+              "name": "Eligibility Calculator"
+            },
+            {
+              "name": "Clinical Trial Education Sessions (Community Residents Only)"
+            },
+            {
+              "name": "ACT WONDER\u00b2S Phone-line/Email (Community Residents and Moffitt Patients)"
+            },
+            {
+              "name": "New Patient Information (Moffitt Patients Only)"
+            },
+            {
+              "name": "No Intervention"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Enrollment of Black and Hispanic Patients to NCI-sponsored cancer treatment clinical trials"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Referral of Black and Hispanic Patients to Moffitt Cancer Center"
+            },
+            {
+              "measure": "Community residents in the intervention CAPZ"
+            },
+            {
+              "measure": "Community physicians in the intervention CAPZ"
+            },
+            {
+              "measure": "Cancer Center CRC"
+            },
+            {
+              "measure": "Cancer Center Physician"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "country": "United States"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04861792",
+          "briefTitle": "Michigan SPARC Trial",
+          "officialTitle": "The Michigan Sustained Patient-centered Alcohol-Related Care (MI-SPARC) Trial"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-05-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2023-03-13"
+          },
+          "completionDateStruct": {
+            "date": "2023-03-13"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Kaiser Permanente"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "Unhealthy alcohol use is a major contributor to morbidity and mortality in the US. Although effective prevention for unhealthy alcohol use and medication treatment for alcohol use disorders (AUDs) can be provided in primary care (PC), they have historically not been included in routine services. As a result, most patients do not receive evidence-based prevention or treatment for unhealthy alcohol use. Several efforts have successfully implemented alcohol-related preventive care-referred to as screening and brief intervention (SBI), but efforts to increase treatment of AUDs with medications have been less successful. Moreover, implementation efforts have usually neglected smaller PC practices, in which most PC is provided.\n\nThe Michigan SPARC trial is a partnership between Kaiser Permanente Washington Health Research Institute (KPWHRI) in Seattle, bringing extensive expertise implementing evidence-based alcohol-related care, and Altarum Institute in Ann Arbor, Michigan, bringing demonstrated success engaging over 500 small to medium Michigan-based PC practices in effective quality improvement (QI) efforts. The project builds on Altarum's innovative approach to implementing new or improved clinical care using practice facilitators to provide continuing medical education and maintenance of certification (CME/MOC) programs to PC providers, along with ongoing support for QI using evidence-based implementation strategies. The KPWHRI team recently finished the highly successful AHRQ-funded Sustained Patient-centered Alcohol-Related Care (SPARC) trial using similar implementation strategies in KP Washington, including use of electronic health records and performance monitoring and feedback, and also developed a patient decision aid to support shared decision-making between patients with high-risk drinking and/or AUDs and their PC providers.\n\nThe Michigan SPARC trial combines Altarum's expertise in QI in small-medium PC practices in Michigan with KPWHRI's expertise implementing evidence-based prevention and treatment of unhealthy alcohol use-specifically alcohol SBI and medication treatment for AUDs.\n\nSpecific Aims of the Michigan SPARC trial had to be markedly modified due to the trial beginning in March 2020 at the same time as the COVID pandemic. A trial was not possible. The revised aims were to describe alcohol screening, brief intervention, AUD diagnosis and initiation of medication treatment for AUD, before and after the Michigan SPARC model was implemented, in small to medium PC practices in Michigan."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol",
+            "Drinking",
+            "Alcohol Use Disorder (AUD)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Michigan SPARC Quality Improvement Intervention"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Prevention - Screening and brief intervention"
+            },
+            {
+              "measure": "Treatment - Prescription of AUD medications"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "country": "United States"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03519685",
+          "briefTitle": "UCSF College Health Study on Contraceptive Training and Education at Community Colleges",
+          "officialTitle": "UCSF College Health Study: A Cluster Randomized Trial on Contraceptive Training and Education at Community Colleges"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-04-09"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2023-05-31"
+          },
+          "completionDateStruct": {
+            "date": "2024-05-29"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "University of California, San Francisco"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "The purpose of this study is to measure whether a training and education intervention for clinic staff and young women aged 18-25 on contraceptive methods, including intrauterine devices (IUDs) and the implant, will result in greater contraceptive knowledge and access among students in community colleges."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Contraception"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Contraceptive Training and Education"
+            },
+            {
+              "name": "Placebo Nutrition Education"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Change in student knowledge of full range of contraceptive methods (questionnaire)"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Change in student access to contraceptive services over 12 months, measured as whether student knows of or visited health services for contraceptives (questionnaire)"
+            },
+            {
+              "measure": "Change in willingness to use long-acting reversible contraception (LARC) (questionnaire)"
+            },
+            {
+              "measure": "Change in LARC use over 12 months (questionnaire)"
+            },
+            {
+              "measure": "Dual condom use at last sex, measured by student report of condom use together with another method of birth control at last vaginal sex (questionnaire)"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "country": "United States"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    }
+  ]
+}

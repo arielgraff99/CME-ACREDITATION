@@ -1,0 +1,13 @@
+{
+  "database": "Europe PMC (Open Access subset via wrapper)",
+  "interface": "Europe PMC REST API (via europepmc_api.py wrapper; OPEN_ACCESS:y enforced)",
+  "query_id": "europepmc_oa",
+  "verbatim_query": "(TITLE:\"continuing medical education\" OR ABSTRACT:\"continuing medical education\" OR TITLE:\"continuing professional development\" OR ABSTRACT:\"continuing professional development\" OR TITLE:\"maintenance of certification\" OR ABSTRACT:\"maintenance of certification\" OR TITLE:\"maintenance of licensure\" OR ABSTRACT:\"maintenance of licensure\" OR TITLE:\"physician revalidation\" OR ABSTRACT:\"physician revalidation\") AND (TITLE:accredit* OR ABSTRACT:accredit* OR TITLE:ACCME OR ABSTRACT:ACCME OR TITLE:EACCME OR ABSTRACT:EACCME OR TITLE:Mainpro* OR ABSTRACT:Mainpro* OR TITLE:\"mandatory continuing\" OR ABSTRACT:\"mandatory continuing\" OR TITLE:recertification OR ABSTRACT:recertification)",
+  "unscoped_fulltext_probe_hits": 4697,
+  "utc_timestamp_start": "2026-12-21T18:44:23Z",
+  "utc_timestamp_end": "2026-12-21T18:44:50Z",
+  "total_hit_count": 187,
+  "records_retrieved": 187,
+  "raw_file": "search/raw/2026-12-21_europepmc_oa.json",
+  "raw_file_sha256": "bd00cd4b5b4be5b5b413e86c0c3a56dc4e072c53f3dbe9b7c537359c38925a3d"
+}

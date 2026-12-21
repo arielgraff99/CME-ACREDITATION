@@ -1,0 +1,14 @@
+{
+  "database": "OpenAlex",
+  "interface": "OpenAlex REST API (via openalex_cli.py wrapper)",
+  "query_id": "openalex_4a_tiab",
+  "description": "Locked OpenAlex Query 4A executed with strict Boolean title_and_abstract.search (unrestricted domains)",
+  "filter_expr": "title_and_abstract.search:(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\") AND (accreditation OR accredited OR mandatory OR recertification OR revalidation) AND (\"patient outcomes\" OR \"clinical outcomes\" OR \"resource utilization\" OR \"health care costs\" OR \"cost-effectiveness\" OR \"low-value care\" OR prescribing OR hospitalization)",
+  "verbatim_query": "(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\") AND (accreditation OR accredited OR mandatory OR recertification OR revalidation) AND (\"patient outcomes\" OR \"clinical outcomes\" OR \"resource utilization\" OR \"health care costs\" OR \"cost-effectiveness\" OR \"low-value care\" OR prescribing OR hospitalization)",
+  "utc_timestamp_start": "2026-12-21T18:34:11Z",
+  "utc_timestamp_end": "2026-12-21T18:34:27Z",
+  "total_hit_count": 698,
+  "records_retrieved": 698,
+  "raw_file": "search/raw/2026-12-21_openalex_4a_tiab.json",
+  "raw_file_sha256": "6c6cdb9bbf0a0323ff425c243de2e385a52fcd6fbfb7b1e54280c77f637c0e6c"
+}

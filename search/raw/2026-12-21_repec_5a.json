@@ -1,0 +1,5 @@
+{
+  "query": "(\"continuing medical education\" | \"continuing professional development\" | \"maintenance of certification\") + (accreditation | mandatory | recertification | revalidation | licensing)",
+  "total_hits": 0,
+  "records": []
+}

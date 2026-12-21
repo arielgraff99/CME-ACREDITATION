@@ -1,0 +1,97 @@
+{
+  "query": "\"continuing professional development\" AND (accreditation OR accredited OR \"patient outcome\" OR cost)",
+  "total_hits": 1,
+  "records": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04572048",
+          "briefTitle": "Longitudinal One Year vs Single Day NRP Training.",
+          "officialTitle": "Longitudinal One Year vs Single Day NRP Training: A Randomized Controlled Trial."
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2021-01-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2026-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2026-01-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Ahmed Moussa"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "The Neonatal Resuscitation Program (NRP) recommends providers renew their certification every 2 years. However, many Neonatal Intensive Care Units (NICUs) in Canada face challenges of significant budget cuts in training and a large number of caregivers to train with a high turnover rate. This situation makes it difficult for managers and nurse educators to ensure up-to-date certification and competence for all clinical staff. In addition, considering that only 0.1% of newborns will require cardiac massage and/or epinephrine, health care professionals' exposure to critical events is low to insure maintenance of expertise. Furthermore, it is shown that there is a significant decrease in knowledge among learners who have undergone specific training after only 3 months. This is worrisome considering that some nurses will not renew their certification if the course is not paid for by the employer, or if they are not released from clinical duties to attend. While keeping in mind the various required components of NRP training: book reading, online exam, performance stations, Integrated Skills Station Assessment (ISSA) and simulations, we would like to assess the educational and financial impact of a new educational strategy developed as to allow more nurses to be retrained thus ensuring maintenance of their neonatal resuscitation expertise."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Nurse Training in Neonatal Resuscitation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Single-day NRP Training"
+            },
+            {
+              "name": "longitudinal NRP training"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Knowledge"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Confidence and behavior"
+            },
+            {
+              "measure": "Cost-efficiency"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "country": "Canada"
+            },
+            {
+              "country": "Canada"
+            },
+            {
+              "country": "Canada"
+            },
+            {
+              "country": "Canada"
+            },
+            {
+              "country": "Canada"
+            },
+            {
+              "country": "Canada"
+            },
+            {
+              "country": "Canada"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    }
+  ]
+}

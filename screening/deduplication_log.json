@@ -1,0 +1,196 @@
+{
+  "utc_timestamp": "2026-12-21T18:44:52Z",
+  "per_query_raw_counts": {
+    "ctgov_t1": {
+      "total_hits": 8,
+      "records_retrieved": 8
+    },
+    "ctgov_t2": {
+      "total_hits": 1,
+      "records_retrieved": 1
+    },
+    "eric": {
+      "total_hits": 35,
+      "records_retrieved": 35
+    },
+    "europepmc_oa": {
+      "total_hits": 187,
+      "records_retrieved": 187
+    },
+    "inahta_hta": {
+      "total_hits": 11,
+      "records_retrieved": 11
+    },
+    "openalex_4a_tiab": {
+      "total_hits": 698,
+      "records_retrieved": 698
+    },
+    "pubmed_1a": {
+      "total_hits": 4558,
+      "records_retrieved": 4558
+    },
+    "pubmed_1b": {
+      "total_hits": 59,
+      "records_retrieved": 59
+    },
+    "repec_5a": {
+      "total_hits": 0,
+      "records_retrieved": 0
+    },
+    "repec_5b": {
+      "total_hits": 0,
+      "records_retrieved": 0
+    }
+  },
+  "deduplication_stats": {
+    "total_raw_records_ingested": 5557,
+    "total_duplicates_removed": 263,
+    "total_unique_records": 5294,
+    "duplicate_match_breakdown": {
+      "exact_doi": 154,
+      "fuzzy_title_same_year": 14,
+      "exact_normalized_title": 66,
+      "exact_pmid": 29
+    }
+  },
+  "unique_records_with_abstract": 3678,
+  "unique_records_by_source_db": {
+    "ClinicalTrials.gov": 9,
+    "ERIC": 35,
+    "PubMed/MEDLINE": 4536,
+    "Europe PMC (OA)": 187,
+    "OpenAlex": 684,
+    "INAHTA HTA": 11
+  },
+  "era_distribution": {
+    "2015_present": 1827,
+    "2000_2014": 2359,
+    "pre_2000": 1097,
+    "unspecified": 11
+  },
+  "top_languages": {
+    "unspecified": 4394,
+    "en": 671,
+    "eng": 186,
+    "english": 34,
+    "fr": 2,
+    "de": 2,
+    "fre": 1,
+    "it": 1,
+    "ko": 1,
+    "no": 1,
+    "da": 1
+  },
+  "sentinel_recall_validation": [
+    {
+      "sentinel_category": "Cervero & Gaines (2015) \u2014 CME effectiveness umbrella synthesis",
+      "matches_found": 0,
+      "sample_matches": []
+    },
+    {
+      "sentinel_category": "Forsetlund et al. (Cochrane) \u2014 Continuing education meetings & patient outcomes",
+      "matches_found": 0,
+      "sample_matches": []
+    },
+    {
+      "sentinel_category": "Davis et al. (JAMA) \u2014 Impact of formal CME on physician performance & health care outcomes",
+      "matches_found": 0,
+      "sample_matches": []
+    },
+    {
+      "sentinel_category": "Gray / Holmboe \u2014 Maintenance of Certification (MOC) & clinical/cost outcomes",
+      "matches_found": 26,
+      "sample_matches": [
+        {
+          "record_id": "REC_00290",
+          "year": 2013,
+          "title": "American Board of Medical Specialties Maintenance of Certification: theory and evidence regarding the current framework.",
+          "source_dbs": [
+            "OpenAlex",
+            "PubMed/MEDLINE"
+          ]
+        },
+        {
+          "record_id": "REC_01161",
+          "year": 2008,
+          "title": "Self-assessment of practice performance: development of the ABIM Practice Improvement Module (PIM).",
+          "source_dbs": [
+            "PubMed/MEDLINE"
+          ]
+        },
+        {
+          "record_id": "REC_01369",
+          "year": 2016,
+          "title": "The ABMS MOC Part III Examination: Value, Concerns, and Alternative Formats.",
+          "source_dbs": [
+            "PubMed/MEDLINE"
+          ]
+        }
+      ]
+    },
+    {
+      "sentinel_category": "Commercial support / Pharma funding & CME bias",
+      "matches_found": 66,
+      "sample_matches": [
+        {
+          "record_id": "REC_00013",
+          "year": 2005,
+          "title": "Accreditation for learning and change: quality and improvement as the outcome.",
+          "source_dbs": [
+            "ERIC",
+            "PubMed/MEDLINE"
+          ]
+        },
+        {
+          "record_id": "REC_00015",
+          "year": 2012,
+          "title": "Attendees' Perceptions of Commercial Influence in Noncommercially Funded CME Programs",
+          "source_dbs": [
+            "ERIC"
+          ]
+        },
+        {
+          "record_id": "REC_00024",
+          "year": 2009,
+          "title": "Interrater reliability to assure valid content in peer review of CME-accredited presentations.",
+          "source_dbs": [
+            "ERIC",
+            "PubMed/MEDLINE"
+          ]
+        }
+      ]
+    },
+    {
+      "sentinel_category": "Accredited vs non-accredited / Mandatory CME policy evaluations",
+      "matches_found": 67,
+      "sample_matches": [
+        {
+          "record_id": "REC_00023",
+          "year": 2009,
+          "title": "German ambulatory care physicians' perspectives on continuing medical education - a national survey.",
+          "source_dbs": [
+            "ERIC",
+            "PubMed/MEDLINE"
+          ]
+        },
+        {
+          "record_id": "REC_00030",
+          "year": 1980,
+          "title": "Attitudes and Preferences of Pennsylvania Primary Care Physicians Regarding Continuing Medical Education.",
+          "source_dbs": [
+            "ERIC"
+          ]
+        },
+        {
+          "record_id": "REC_00045",
+          "year": 2026,
+          "title": "Mapping the Industry-Funded CME Ecosystem: Treatment Concentration, Structural Redundancy, and the Variable Meaning of I",
+          "source_dbs": [
+            "Europe PMC (OA)",
+            "PubMed/MEDLINE"
+          ]
+        }
+      ]
+    }
+  ]
+}

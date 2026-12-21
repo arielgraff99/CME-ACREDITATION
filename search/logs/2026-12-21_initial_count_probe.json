@@ -1,0 +1,13 @@
+{
+  "utc_timestamp": "2026-12-21T18:30:40Z",
+  "counts": {
+    "pubmed_1a": 4558,
+    "pubmed_1b": 59,
+    "europepmc_oa": 4697,
+    "ctgov_t1": 8,
+    "ctgov_t2": 1,
+    "openalex_4a": 23907,
+    "openalex_4b": 52250,
+    "eric": 35
+  }
+}

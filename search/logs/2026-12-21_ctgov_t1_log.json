@@ -1,0 +1,12 @@
+{
+  "database": "ClinicalTrials.gov",
+  "interface": "ClinicalTrials.gov API v2 (via clinical_trials_api.py wrapper)",
+  "query_id": "ctgov_t1",
+  "verbatim_query": "\"continuing medical education\" AND (accreditation OR accredited OR \"maintenance of certification\")",
+  "utc_timestamp_start": "2026-12-21T18:40:41Z",
+  "utc_timestamp_end": "2026-12-21T18:40:41Z",
+  "total_hit_count": 8,
+  "records_retrieved": 8,
+  "raw_file": "search/raw/2026-12-21_ctgov_t1.json",
+  "raw_file_sha256": "2cd8fcaed50b122362f498e5cb3146e07f04d48902523885b5a1bd9959785f23"
+}

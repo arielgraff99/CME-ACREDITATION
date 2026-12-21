@@ -1,0 +1,12 @@
+{
+  "database": "RePEc / IDEAS",
+  "interface": "IDEAS web search (https://ideas.repec.org/cgi-bin/htsearch2)",
+  "query_id": "repec_5a",
+  "verbatim_query": "(\"continuing medical education\" | \"continuing professional development\" | \"maintenance of certification\") + (accreditation | mandatory | recertification | revalidation | licensing)",
+  "utc_timestamp_start": "2026-12-21T18:34:46Z",
+  "utc_timestamp_end": "2026-12-21T18:34:57Z",
+  "total_hit_count": 0,
+  "records_retrieved": 0,
+  "raw_file": "search/raw/2026-12-21_repec_5a.json",
+  "raw_file_sha256": "8cd7b5090a3be229e082bf7e87329d9359b4d2213c98ced5f1f755af77214d56"
+}

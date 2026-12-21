@@ -1,0 +1,1321 @@
+{
+  "query": "(\"continuing medical education\" OR \"continuing professional development\" OR \"maintenance of certification\" OR \"continuing health education\") AND (accreditation OR accredited OR \"mandatory continuing\" OR recertification OR revalidation) AND (outcome OR patient OR cost OR economic OR resource OR utilization OR administrative OR governance OR commercial OR funding OR fee)",
+  "total_hits": 35,
+  "records": [
+    {
+      "id": "EJ1400300",
+      "title": "Continuing Professional Development in the Last Decade -- A Scoping Review",
+      "author": [
+        "Magwenya, Rodney H.",
+        "Ross, Andrew John",
+        "Ngatiane, Logic S."
+      ],
+      "description": "Background: Continuing professional development (CPD) provides support to healthcare workers to keep up to date with best practices and addresses deficits in their knowledge and practice. Aim: The purpose of this scoping review is to summarise data from the past decade on CPD models. Method: For this scoping review, we searched PubMed, Web of Science and Scopus databases and conducted a grey literature search for studies/documents describing models of CPD. We limited our search to those written in English and published since 2010. Results: 74 references were included. These were grouped under two main questions: (1) What CPD models are available in various settings globally? (2) What are the perceptions and views of medical practitioners towards these? Under the first question, they were grouped into six categories: (a) Legislation, theoretical framework/learning theories, (b) CME credit systems, revalidation/recertification and maintenance of certification, (c) content delivery (choice of format), (d) quality standards, monitoring and evaluation, (e) funding and (f) country/region CPD models. Conclusions: CPD should be supported by appropriate legislation and policy, be directed at the needs of practitioners, and based on adult learning theory, have a mechanism in place for evaluation and improvement and have sustainable funding.",
+      "subject": [
+        "Professional Development",
+        "Health Personnel",
+        "Models",
+        "Global Approach",
+        "Employee Attitudes",
+        "Learning Theories",
+        "Adult Learning"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Information Analyses",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2023,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-1477-9714"
+      ],
+      "publisher": "SAGE Publications. 2455 Teller Road, Thousand Oaks, CA 91320. Tel: 800-818-7243; Tel: 805-499-9774; Fax: 800-583-2665; e-mail: journals@sagepub.com; Web site: https://sagepub.com",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ797321",
+      "title": "Medical Education and the Physician Workforce of Iraq",
+      "author": [
+        "Al Mosawi, Aamir Jalal"
+      ],
+      "description": "The lack of resources in a country experiencing decades of successive wars, blockade, administrative corruption, and poor governance led to deteriorated standards throughout medical education. Although professional certification programs exist, continuing medical education accreditation and credit systems are required to monitor and certify the continuing professional development of physicians. (Contains 1 table.)",
+      "subject": [
+        "Medical Education",
+        "Physicians",
+        "Foreign Countries",
+        "Educational Quality",
+        "Certification",
+        "Professional Continuing Education",
+        "Migration",
+        "Labor Turnover",
+        "Work Environment"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Descriptive"
+      ],
+      "publicationdateyear": 2008,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ759221",
+      "title": "American Osteopathic Association Commitment to Quality and Lifelong Learning",
+      "author": [
+        "Tunanidas, Amelia G.",
+        "Burkhart, Diane N."
+      ],
+      "description": "The American Osteopathic Association (AOA) initiated programs to enhance quality for 54, 000 doctors of osteopathic medicine (DOs) practicing in the United States. Seven core competencies are required in undergraduate and graduate medical education standards. They include osteopathic philosophy and osteopathic manipulative medicine, medical knowledge, patient care, professionalism, interpersonal or communication skills, practice-based learning, and systems-based practice. The AOA Clinical Assessment Program (AOA-CAP) is a quality improvement tool for physicians to evaluate the safety of patient care. Osteopathic residents and practicing physicians measure the quality and safety of patient care using evidence-based standards through an AOA-supported, Web-based architecture. Alternative models for recertification, including a Maintenance of Certification process, are under review by the AOA, the Bureau of Osteopathic Specialists (BOS), and osteopathic certifying boards. The BOS establishes and maintains standards for the various osteopathic certifying boards and oversees matters of policy, jurisdiction, and standards review. The American Osteopathic Board of Emergency Medicine is the first osteopathic board to adopt a Maintenance of Certification process. The goals of the AOA's continuing medical education (CME) program are continued excellence of patient care and improvement of health and well-being of individual patients and the public. The AOA agrees that CME will play a critical role in recertification and continual assessment of physician competence. The AOA believes that proposed activities of the Conjoint Committee on CME and quality initiatives of the osteopathic profession are in tandem with goals and quality initiatives of the AOA.",
+      "subject": [
+        "Program Effectiveness",
+        "Safety",
+        "Patients",
+        "Physicians",
+        "Models",
+        "Maintenance",
+        "Certification",
+        "Medicine",
+        "Lifelong Learning",
+        "Graduate Medical Education"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Descriptive"
+      ],
+      "publicationdateyear": 2005,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ759218",
+      "title": "Accreditation for Learning and Change: Quality and Improvement as the Outcome",
+      "author": [
+        "Regnier, Kate",
+        "Kopelow, Murray",
+        "Lane, Dorothy",
+        "Alden, Errol"
+      ],
+      "description": "Increased accountability for facilitating and demonstrating the continued competence of physicians and improvements in the quality of health care are being called for by government, the public, and organized medicine. Areas of critical skills have been identified by the Institute of Medicine, the Accreditation Council for Graduate Medical Education, and the American Board of Medical Specialties. These \"competencies\" serve as the framework around which medical school curricula, residency programs, and continuing medical education (CME) can be built. Much discussion revolves around the reform of CME, and the organizations most involved have developed innovative plans and initiatives to ensure that CME is optimally positioned to support physicians in learning and change. The Accreditation Council for Continuing Medical Education (ACCME) supports a new and expanded role for the CME provider in physicians' lifelong learning, including periodic self-assessment and practice performance improvement. CME providers can assist in the determination of need (self-assessment) by the physician, the delivery of education to meet that need, and the evaluation of education used to meet the need, especially as it relates to the practice performance of the physician. The ACCME, working with accredited providers, has embraced these expectations and believes that CME can meet these challenges with an approach that also expects independence from commercial interests and freedom from commercial bias. The CME enterprise is uniquely positioned to deliver effective education for learning and change.",
+      "subject": [
+        "Physicians",
+        "Educational Change",
+        "Medicine",
+        "Medical Schools",
+        "Lifelong Learning",
+        "Graduate Medical Education",
+        "Accreditation (Institutions)"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Descriptive"
+      ],
+      "publicationdateyear": 2005,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ822721",
+      "title": "Medical Education and Communication Companies Involved in CME: An Updated Profile",
+      "author": [
+        "Peterson, Eric D.",
+        "Overstreet, Karen M.",
+        "Parochka, Jacqueline N.",
+        "Lemon, Michael R."
+      ],
+      "description": "Introduction: Medical Education and Communication Companies (MECCs) represent approximately 21% of the providers accredited by the Accreditation Council for Continuing Medical Education (ACCME), yet relatively little is known about these organizations in the greater continuing medical education (CME) community. Two prior studies described them, but powerful changes in the regulatory environment have impacted the structure and organization of these companies. Methods: The investigators administered a 32-item questionnaire to a select sample of 157 MECCs involved in CME, achieving a response rate of 50.3%. Results: Of the responding organizations, 87% were accredited by the ACCME, with 27% also holding accreditation from the Accreditation Council for Pharmacy Education and the American Nurses Credentialing Center Commission on Accreditation. Eighty-six percent reported no immediate involvement of the company in promotional activities. Fifty-three percent of the survey responders reported being part of a larger organization that included companies involved in promotion, and 88% of these organizations reported implementation of firewalls designed to protect the independence of certified education. Discussion: The survey reveals a sector that is largely privately held and moving from an organizational model that included both certified and promotional activities to one that includes only certified education. These changes, along with the implementation of firewalls to protect certified education from the promotional interests of other companies within their own corporate structure, may help to alleviate concerns about the independence of CME produced by MECCs. However, because MECCs continue to receive the majority of their support from commercial interests, the influence of funding is likely to be an area of lingering concern. (Contains 3 tables and 7 figures.)",
+      "subject": [
+        "Professional Continuing Education",
+        "Medical Education",
+        "Business",
+        "Profiles",
+        "Nurses",
+        "Professional Associations",
+        "Accreditation (Institutions)",
+        "Pharmacy",
+        "Pharmaceutical Education"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2008,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ980210",
+      "title": "Attendees' Perceptions of Commercial Influence in Noncommercially Funded CME Programs",
+      "author": [
+        "Goldfarb, Elizabeth",
+        "Baer, Lee",
+        "Fromson, John A.",
+        "Gorrindo, Tristan",
+        "Iodice, Kristin E.",
+        "Birnbaum, Robert J."
+      ],
+      "description": "Introduction: The controversy surrounding commercial support for continuing medical education (CME) programs has led to policy changes, but data show no significant difference in perceived bias between commercial and noncommercial CME. Indeed, what attendees perceive as commercial influence is not fully understood. We sought to clarify what \"sources\" contribute to attendees' perceptions of commercial influence in non-industry-supported CME programs, and how attendees perceive that this influence manifests itself on both speaker and program levels. Methods: Evaluation forms were received from 1 544 attendees at 14 live noncommercially supported CME programs in 2006, 2007, and 2010. Attendees rated perceived commercial influence for each lecture and the entire program. Using open-ended and \"check all that apply\" questions, participants specified perceived \"sources\" and \"manifestations\" of commercial influence. Results: Attendees rating individual lectures but not the entire program as commercially influenced accounted for 59.9% of those who identified bias. The most frequently endorsed source of commercial influence was individual speakers' funding, and the most listed manifestations were speakers' mentions of pharmaceuticals and expressions of personal opinions. Rating the entire program commercially influenced correlated with whether attendees considered the funding of referenced research a source of influence. Discussion: CME attendees consider a broad spectrum of factors when reporting commercial influence. Evaluation forms should include bias questions per lecture as well as items to clarify perceived sources and manifestations of commercial influence. (Contains 3 tables and 1 figure.)",
+      "subject": [
+        "Professional Continuing Education",
+        "Medical Education",
+        "Lecture Method",
+        "Course Content",
+        "Opinions",
+        "Evaluation",
+        "Mandatory Continuing Education",
+        "Physicians",
+        "Allied Health Occupations"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2012,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "Wiley Periodicals, Inc. 350 Main Street, Malden, MA 02148. Tel: 800-835-6770; Tel: 781-388-8598; Fax: 781-388-8232; e-mail: cs-journals@wiley.com; Web site: http://www.wiley.com/WileyCDA",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ1454152",
+      "title": "Evaluation of the Nigerian Government&apos;s Mandatory Continuing Professional Development Programme for Primary School Teachers",
+      "author": [
+        "Mensah Prince Osiesi",
+        "Monica Ngozi Odinko",
+        "Sylvan Blignaut"
+      ],
+      "description": "This study aimed to evaluate the Teachers' Registration Council of Nigeria (TRCN) Mandatory Continuing Professional Development Programme (MCPDP) for Primary School Teachers in Ekiti State, Nigeria, between 2011 and 2021. Seventy public primary schools were purposively selected with teachers who attended MCPDP in Ekiti State, while 166 teachers (attendees and non-attendees of the MCPDP) between 2011 and 2021 participated in the mixed methods study. Key informant interviews were conducted with eight school head teachers and two senior TRCN officials. Findings indicate that most teachers agreed that the MCPDP fostered their cross-fertilisation of ideas and experiences and professional competence. The MCPDP interview results also reported to have improved PSCTs' teaching competencies, commitment, and continuous relevance to the teaching profession. Thus, we recommend that the MCPD should be continued, and the TRCN should intensify the funding of the MCPD Programme and create more public awareness.",
+      "subject": [
+        "Foreign Countries",
+        "Faculty Development",
+        "Professional Continuing Education",
+        "Elementary School Teachers",
+        "Teacher Attitudes",
+        "Program Effectiveness",
+        "Teacher Competencies",
+        "Teacher Persistence",
+        "Required Courses"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research",
+        "Tests/Questionnaires"
+      ],
+      "publicationdateyear": 2024,
+      "language": [
+        "English"
+      ],
+      "publisher": "Springer. Available from: Springer Nature. One New York Plaza, Suite 4600, New York, NY 10004. Tel: 800-777-4643; Tel: 212-460-1500; Fax: 212-460-1700; e-mail: customerservice@springernature.com; Web site: https://link.springer.com/",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ783067",
+      "title": "A Risk Stratification Tool to Assess Commercial Influences on Continuing Medical Education",
+      "author": [
+        "Barnes, Barbara E.",
+        "Cole, Jeanne G.",
+        "King, Catherine Thomas",
+        "Zukowski, Rebecca",
+        "Allgier-Baker, Tracy",
+        "Rubio, Doris McGartland",
+        "Thorndyke, Luanne E."
+      ],
+      "description": "Introduction: Heightened concerns about industry influence on continuing medical education (CME) have prompted tighter controls on the management of commercial funding and conflict of interest. As a result, CME providers must closely monitor their activities and intervene if bias or noncompliance with accreditation standards is likely. Potential for industry influence can be difficult to assess at a stage in the planning process when mitigation strategies can assure balance and content validity. Few tools exist to aid providers in this regard. Methods: A 12-item instrument was designed to assess risk for commercial influence on CME. To determine reliability and validity, a cohort of experienced CME professionals applied the tool to standardized \"cases\" representing CME activities in the early stages of planning. Results were compared with the experts' assignment of the same cases to one of four risk categories. A survey of study participants was conducted to ascertain usefulness and potential applications of the tool. Results: Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59). Participants found the tool easy to use and of potential benefit to their CME office. Discussion: The Consortium for Academic Continuing Medical Education (CACME) risk stratification tool can help CME providers identify activities that must be closely monitored for potential industry influence, remain aware of factors that place programming at risk for noncompliance with accreditation standards, and substantiate the allocation of resources by the CME office. (Contains 1 figure, 2 tables and 2 notes.)",
+      "subject": [
+        "Medical Education",
+        "Conflict of Interest",
+        "Program Validation",
+        "Professional Continuing Education",
+        "Work Ethic",
+        "Standard Setting",
+        "Risk Management",
+        "Statistical Analysis",
+        "Evaluation Methods",
+        "Compliance (Psychology)",
+        "Performance Factors",
+        "Social Exchange Theory"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2007,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ584523",
+      "title": "Staffing Our Schools: Expedient or Plan.",
+      "author": [
+        "Weir, Douglas"
+      ],
+      "description": "Scottish teachers' job uncertainty results from school funding problems, trends toward part-time or temporary employment, labor mobility, and qualifications mismatch. Continuing professional development of teachers may help alleviate concerns over teaching standards in Scottish schools, but a more comprehensive review of the recruitment, training, accreditation, and employment of teachers would be preferable. (Author/SAS)",
+      "subject": [
+        "Educational Needs",
+        "Elementary Secondary Education",
+        "Foreign Countries",
+        "Institutional Role",
+        "Professional Development",
+        "Staff Utilization",
+        "Teacher Competencies",
+        "Teacher Education",
+        "Teacher Employment",
+        "Teacher Qualifications",
+        "Teacher Supply and Demand"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Opinion Papers"
+      ],
+      "publicationdateyear": 1998,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0141-9072"
+      ],
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ845019",
+      "title": "The Quality of Questions and Use of Resources in Self-Directed Learning: Personal Learning Projects in the Maintenance of Certification",
+      "author": [
+        "Horsley, T.",
+        "O'Neill, J.",
+        "Campbell, C."
+      ],
+      "description": "Introduction: To engage effectively and efficiently in self-directed learning and knowledge-seeking practices, it is important that physicians construct well-formulated questions; yet, little is known about the quality of good questions and their relationship to self-directed learning or to change in practice behavior. Methods: Personal learning projects (PLPs) submitted to the Canadian Maintenance of Certification program were examined to include underlying characteristics, quality of therapeutic questions (population, intervention, comparator, outcome [PICO] mnemonic), and relationships between stage of change and level of evidence used to resolve questions. Results: We assessed 1989 submissions (from 559 Fellows of the Royal College of Physicians and Surgeons of Canada [RCPSC]). The majority of submissions were by males (69.2%) aged 40-59 (59.4%) with an average of 24.3 (range 6-58, SD 11.1) years since graduation. The most frequent submissions were treatment (36.6%) and diagnosis (22.3%) questions. Half of all questions described [greater than or equal to] 2 components (PICO), and only 3.7% of questions included all 4 components. Cross tabulations indicated only 1 significant trend for the use of narrative reviews and the outcome &quot;integrating new knowledge&quot; (P less than 0.000). Discussion: Self-directed learning skills comprise an important strategy for specialists maintaining or expanding their expertise in patient care, but an important obstacle to answering patient care questions is the ability to formulate good ones. Engagement in most major learning activities is stimulated by management of a single patient: formal accredited group learning events are of limited value in starting episodes of self-directed learning. Low levels of evidence used to address learning projects. Future research should determine how best to improve the quality of questions submitted and whether or not these changes result in increased efficiencies, more appropriate uses of evidence, and increased changes in practice behaviors. (Contains 5 tables.)",
+      "subject": [
+        "Independent Study",
+        "Maintenance",
+        "Physicians",
+        "Foreign Countries",
+        "Certification",
+        "Medical Education",
+        "Intervention",
+        "Mnemonics",
+        "Stimuli",
+        "Evaluation",
+        "Cues",
+        "Outcomes of Education",
+        "Population Groups"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Evaluative"
+      ],
+      "publicationdateyear": 2009,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ756081",
+      "title": "Professionalism in Medical Education",
+      "author": [
+        "Hilton, Sean",
+        "Southgate, Lesley"
+      ],
+      "description": "Medical professionalism in today's society requires the exhibition of a range of qualities deployed in the service of patients, rather than more traditionally defined aspects such as mastery, autonomy and self-regulation. These qualities incorporate demonstrated clinical competence; aspiring to excellence in practice while demonstrating humility and recognition of personal limitations; exercising professional judgement; and maintaining a fiduciary relationship with patients by the earning and maintenance of trust. This article examines some of the theory underpinning the acquisition of medical professionalism, and considers the implications for educators across the medical education continuum, from undergraduate curricula to revalidation and continuing professional development.",
+      "subject": [
+        "Medical Education",
+        "Responsibility",
+        "Role",
+        "Values",
+        "Higher Education",
+        "Professional Education",
+        "Educational Philosophy",
+        "Educational Principles",
+        "Physician Patient Relationship",
+        "Physicians"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Evaluative"
+      ],
+      "publicationdateyear": 2007,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0742-051X"
+      ],
+      "publisher": "Elsevier. 6277 Sea Harbor Drive, Orlando, FL 32887-4800. Tel: 877-839-7126; Tel: 407-345-4020; Fax: 407-363-1354; e-mail: usjcs@elsevier.com; Web site: http://www.elsevier.com",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ759216",
+      "title": "In Search of Coherence: A View from the Accreditation Council for Graduate Medical Education",
+      "author": [
+        "Leach, David C."
+      ],
+      "description": "The Conjoint Committee on Continuing Medical Education has developed a position paper, a set of recommendations, and next steps in the reform of continuing medical education (CME). The Accreditation Council for Graduate Medical Education (ACGME) sets standards for and accredits residency programs in graduate medical education and is not directly involved with CME. This article offers a perspective about the Conjoint Committee's recommendations from the executive director of the ACGME. It is a personal rather than an organizational perspective. Each of the 7 recommendations of the Conjoint Committee offers some opportunity for the ACGME and identifies issues that confront medical educators and accreditors at earlier stages of the formation of physicians. The Conjoint Committee's report also exposes the painful reality that organized medicine is almost hopelessly fragmented at a time when it is important to work together. Earlier efforts to produce a more coherent system of professional oversight have failed, but several emerging realities now may make possible what was not before. These include a common language for the competencies needed to practice medicine, common metrics of competence, technologic advances in learning portfolios, conceptual advances about the use of data on physician competence, and an inexorable focus on improvement of patient care. The possibility of patient-centered rather than profession-centered oversight is emerging. The most profound consequence of the Conjoint Committee's work may be a new organizational model, based on readily available data, that enhances trust. If so, a radical transformation of the accreditation of medical education will follow.",
+      "subject": [
+        "Position Papers",
+        "Physicians",
+        "Educational Change",
+        "Medicine",
+        "Graduate Medical Education",
+        "Professional Continuing Education",
+        "Accreditation (Institutions)",
+        "Competence",
+        "Data Processing",
+        "Organizations (Groups)",
+        "Models",
+        "Trust (Psychology)",
+        "Technological Advancement",
+        "Portfolios (Background Materials)",
+        "Physician Patient Relationship"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Descriptive"
+      ],
+      "publicationdateyear": 2005,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ759211",
+      "title": "Council of Medical Specialty Societies: Committed to Continuing Medical Education Reform",
+      "author": [
+        "McDonald, Walter J."
+      ],
+      "description": "The Council of Medical Specialty Societies (CMSS) recognizes the need for continuing medical education (CME) reform and intends to be actively engaged in that process. While recognizing that CME reform must involve many organizations, the CMSS and particularly the 23 societies that make up the CMSS are in a position to affect many of the needed changes. Of these, perhaps the most important is the need to link CME to a change in physician behavior and patient outcomes. Other important tasks involve the expansion and improvement of available needs assessment modalities, the development and updating of curricula, the official recognition of multiple modalities available for physician learning, the broadening of the CME research agenda, and the need to explore alternate ways of financing lifelong learning. With the accomplishment of these reforms, medical education may finally be viewed as a continuum from undergraduate education through education of the practicing physician, and patient safety will be favorably impacted. Education will change from an episodic experience to a continuous process and one that is based on the realities of practice. These reforms will take time to accomplish and to be accepted by a profession that currently views itself as besieged by regulatory agencies and without the time and resources needed to comply with the changes.",
+      "subject": [
+        "Educational Change",
+        "Needs Assessment",
+        "Curriculum Development",
+        "Patients",
+        "Safety",
+        "Professional Continuing Education",
+        "Competence",
+        "Medical Education",
+        "Mandatory Continuing Education",
+        "Change Agents",
+        "Physicians",
+        "Behavior Modification",
+        "Outcomes of Treatment",
+        "Financial Support",
+        "Lifelong Learning",
+        "Intermode Differences"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Descriptive"
+      ],
+      "publicationdateyear": 2005,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ868313",
+      "title": "German Ambulatory Care Physicians' Perspectives on Continuing Medical Education--A National Survey",
+      "author": [
+        "Kempkens, Daniela",
+        "Dieterle, Wilfried E.",
+        "Butzlaff, Martin",
+        "Wilson, Andrew",
+        "Bocken, Jan",
+        "Rieger, Monika A.",
+        "Wilm, Stefan",
+        "Vollmar, Horst C."
+      ],
+      "description": "Introduction: This survey aimed to investigate German ambulatory physicians' opinions about mandatory continuing medical education (CME) and CME resources shortly before the introduction of mandatory CME in 2004. Methods: A structured national telephone survey of general practitioners and specialists was conducted. Main outcome measures were opinions about mandatory CME, preferred CME media, and financial aspects of CME. Data analysis applied Pearson's correlation coefficient for explorative analysis of correlations, analysis of variance for group comparison, and 2-test for investigation of distribution of 2 or more categorical variables. Results: Of the 511 participants, 73% felt that CME supported them in keeping up to date with new medical knowledge, yet only half believed in its ability to minimize medical errors or increase quality of patient care. Traditional ways of learning were preferred. Significant differences in CME behavior were found between primary-care physicians and specialists, the latter using more communicative media. Also, a small group of very skeptical physicians who do not agree with the need for CME in general was identified. Average expenditure for CME was estimated between 500 and 1000 Euros per year. A majority of physicians called for other parties, eg, health insurances or government, to share the financial responsibility for CME. Discussion: Mandatory CME was accepted as a necessity already before the new legislation took effect, with prevailing skepticism at the same time. Future research is needed on how to motivate physicians and especially certain subgroups of physicians to use CME methods shown to be effective in changing clinical behavior. (Contains 4 tables.)",
+      "subject": [
+        "Medical Education",
+        "Physicians",
+        "Attitude Measures",
+        "Motivation Techniques",
+        "Telephone Surveys",
+        "Correlation",
+        "Data Analysis",
+        "Continuing Education",
+        "Educational Attitudes",
+        "Foreign Countries",
+        "Statistical Analysis",
+        "Professional Development",
+        "Specialists",
+        "Primary Health Care",
+        "Expenditures",
+        "Health Insurance",
+        "Legislation",
+        "Medical Services"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2009,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ868310",
+      "title": "Interrater Reliability to Assure Valid Content in Peer Review of CME-Accredited Presentations",
+      "author": [
+        "Quigg, Mark",
+        "Lado, Fred A."
+      ],
+      "description": "Introduction: The Accreditation Council for Continuing Medical Education (ACCME) provides guidelines for continuing medical education (CME) materials to mitigate problems in the independence or validity of content in certified activities; however, the process of peer review of materials appears largely unstudied and the reproducibility of peer-review audits for ACCME accreditation and designation of American Medical Association Category 1 CreditTM is unknown. Methods: Categories of presentation defects were constructed from discussions of the CME committee of the American Epilepsy Society: (1) insufficient citation, (2) poor formatting, (3) nonacknowledgment of non-FDA-approved use, (4) misapplied data, (5) 1-sided data, (6) self- or institutional promotion, (7) conflict of interest/commercial bias, (8) other, or (9) no defect. A PowerPoint lecture (n = 29 slides) suitable for presentation to general neurologists was purposefully created with the above defects. A multirater, multilevel kappa statistic was determined from the number and category of defects. Results: Of 14 reviewers, 12 returned completed surveys (86%) identifying a mean plus or minus standard deviation 1.6 plus or minus 1.1 defects/slide. The interrater kappa equaled 0.115 (poor reliability) for number of defects/slides. No individual categories achieved kappa greater than 0.38. Discussion: Interrater reliability on the rating of durable materials used in subspecialty CME was poor. Guidelines for CME appropriate content are too subjective to be applied reliably by raters knowledgeable in their specialty field but relatively untrained in the specifics of CME requirements. The process of peer review of CME materials would be aided by education of physicians on validation of materials appropriate for CME. (Contains 1 table and 1 figure.)",
+      "subject": [
+        "Medical Education",
+        "Physicians",
+        "Conflict of Interest",
+        "Interrater Reliability",
+        "Guidelines",
+        "Professional Associations",
+        "Validity",
+        "Peer Evaluation",
+        "Instructional Materials",
+        "Epilepsy",
+        "Citations (References)",
+        "Layout (Publications)",
+        "Research Problems",
+        "Computer Software",
+        "Lecture Method",
+        "Neurology",
+        "Classification",
+        "Statistical Analysis",
+        "Professional Development",
+        "Continuing Education"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2009,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "ED653728",
+      "title": "Continuing Medical Education for Rural Learners: Addressing Knowledge and Access Gaps in Eastern North Carolina",
+      "author": [
+        "Mary S. Peaks"
+      ],
+      "description": "Rural populations are a cornerstone of American society, both in terms of the healthcare workforce and patient populace. This study was designed to examine how healthcare providers in eastern North Carolina experience rural clinical practice and to gain a general understanding of their access to relevant continuing medical education. The study was guided by three research questions: What is the experience of rural healthcare professionals who are serving patient populations in eastern North Carolina? What role does rurality play in accessing relevant and accredited continuing medical education? What actions should continuing medical education providers take to better serve their rural-based constituents? The theoretical framework for this study was adult learning theory, which is guided by four pillars: learner autonomy, hands-on education, problem-solving approach, and content relevance. As a basic qualitative study, data collection was conducted via interprofessional focus group interviews and document reviews. The findings from the interprofessional focus groups addressed all three research questions of this study, and a document review of post-event survey data was conducted to address the third research question specifically. After several rounds of descriptive coding of both the focus group transcripts and the post-event survey data, six overarching themes were constructed during thematic analysis: healthcare provider shortages, opportunities to leverage in rural communities, resource scarcity, policy roadblocks, educational optimizations, and COVID-19 changes. When planning CME programs for rural healthcare providers, organizers should consider the following topics based on the results from both qualitative data collection methods: diabetes, cardiovascular health, pediatric/school heath, agricultural education, mental/behavioral health, and environmental health. In addition to the topic area findings, the logistical implications for CME professionals to consider for future practice include shortened course agendas, autonomous registration capabilities, and the continuous offering of required courses to reduce the out-of-office burden for rural healthcare environments. [The dissertation citations contained here are published with the permission of ProQuest LLC. Further reproduction is prohibited without permission. Copies of dissertations may be obtained by Telephone (800) 1-800-521-0600. Web page: http://www.proquest.com/en-US/products/dissertations/individuals.shtml.]",
+      "subject": [
+        "Medical Education",
+        "Continuing Education",
+        "Rural Areas",
+        "Medical Students",
+        "Clinical Experience",
+        "Access to Education",
+        "Barriers",
+        "Policy",
+        "Resources",
+        "COVID-19",
+        "Pandemics",
+        "Health Promotion",
+        "Diabetes",
+        "Pediatrics",
+        "Agricultural Education",
+        "Mental Health",
+        "Physical Health"
+      ],
+      "publicationtype": [
+        "Dissertations/Theses - Doctoral Dissertations"
+      ],
+      "publicationdateyear": 2024,
+      "language": [
+        "English"
+      ],
+      "publisher": "ProQuest LLC. 789 East Eisenhower Parkway, P.O. Box 1346, Ann Arbor, MI 48106. Tel: 800-521-0600; Web site: http://www.proquest.com/en-US/products/dissertations/individuals.shtml",
+      "isbn": [
+        "979-8-3825-8030-2"
+      ],
+      "peerreviewed": "F"
+    },
+    {
+      "id": "EJ623512",
+      "title": "Reflective Practice: Revisiting Pedagogy and Reaffirming Core Value.",
+      "author": [
+        "Gaebler, Jan"
+      ],
+      "description": "This report discusses the major issues addressed at a two-day conference of Australian and Canadian library and information science educators. Topics include education for the future; core competencies; institutional accreditation; trends in professional education; distance education; economic factors; management education; practical experience; computer literacy; and continuing professional development. (LRW)",
+      "subject": [
+        "Accreditation (Institutions)",
+        "Administrator Education",
+        "Competence",
+        "Computer Literacy",
+        "Conferences",
+        "Core Curriculum",
+        "Distance Education",
+        "Economic Factors",
+        "Educational Trends",
+        "Foreign Countries",
+        "Futures (of Society)",
+        "Information Science Education",
+        "Library Schools",
+        "Practicums",
+        "Professional Continuing Education",
+        "Professional Development"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Descriptive"
+      ],
+      "publicationdateyear": 2000,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0004-9670"
+      ],
+      "peerreviewed": "T"
+    },
+    {
+      "id": "ED514076",
+      "title": "Teacher Recertification: A Historical Analysis of the Illinois Process",
+      "author": [
+        "Brodbeck, Nancy Negley"
+      ],
+      "description": "License renewal and recertification have long been standard practice in service professions. Ten years ago, a new law called for policy revision and mandated that Illinois teachers acquire continuing professional development to maintain certification. This study provides a historical perspective of the Illinois teacher recertification process, exploring its genesis and its metamorphosis. The nine stakeholders interviewed in this study represent different levels of responsibility in state education agencies, ranging from state- to local-level involvements. An online search of each of the fifty states' department of education websites yielded certification information or contact information to state certification divisions. Each state's certificate renewal requirements were secured and printed, and when not available online, were solicited through telephone contact and received by mail. A review of literature led to the comparison of certificate renewal to that of other professional relicensure practices. The American Medical Association and the American Bar Association were researched to determine what types of continuing education are required to maintain licensure in the fields of medicine and law. Telephone interviews were conducted with nine people, six of whom helped design and write the Illinois &quot;Certificate Renewal Manual&quot; (Illinois State Board of Education &amp; Illinois State Teachers Certification Board, 2000). The other three interviews were conducted with representatives of those responsible for implementing and overseeing the teacher recertification process at the regional and local levels. Study participants were selected from urban, suburban, and rural areas from northern, southern, and central Illinois.  Two dominant themes emerged from the interviews. First, the initial recertification plan was time consuming. Teachers were spending considerable time with paperwork, which took time away from instructional preparation. Second, the process was labor intensive, involving layers of increased bureaucracy, reporting, and record keeping. The research completed in this study confirms the need for change to the initial recertification process that occurred in 2004. Although these changes were viewed positively by teachers and the state agencies responsible for monitoring the process, they lessened the connection between classroom instruction and relevant professional development activities. Implications for administrative roles in teacher recertification are noted, and recommendations for a best practice model of teacher recertification are suggested.    [The dissertation citations contained here are published with the permission of ProQuest LLC. Further reproduction is prohibited without permission. Copies of dissertations may be obtained by Telephone (800) 1-800-521-0600. Web page: http://www.proquest.com/en-US/products/dissertations/individuals.shtml.]",
+      "subject": [
+        "Teaching (Occupation)",
+        "Certification",
+        "Time Perspective",
+        "Faculty Development",
+        "Continuing Education",
+        "State Departments of Education",
+        "State Agencies",
+        "Telecommunications",
+        "Educational History",
+        "Teacher Education"
+      ],
+      "publicationtype": [
+        "Dissertations/Theses - Doctoral Dissertations"
+      ],
+      "publicationdateyear": 2009,
+      "language": [
+        "English"
+      ],
+      "publisher": "ProQuest LLC. 789 East Eisenhower Parkway, P.O. Box 1346, Ann Arbor, MI 48106. Tel: 800-521-0600; Web site: http://www.proquest.com/en-US/products/dissertations/individuals.shtml",
+      "isbn": [
+        "ISBN-978-1-1096-1338-4"
+      ],
+      "peerreviewed": "F"
+    },
+    {
+      "id": "EJ759217",
+      "title": "Continuing Medical Education Reform for Competency-Based Education and Assessment",
+      "author": [
+        "Nahrwold, David L."
+      ],
+      "description": "The development of competency-based education and evaluation for residents and practicing physicians by the Accreditation Council for Graduate Medical Education and the American Board of Medical Specialties (ABMS), respectively, includes the competency of practice-based learning and improvement. Efforts to implement this and the other competencies have been a powerful stimulus for continuing medical education (CME) reform, the goal of which is to improve the outcomes of care. The ABMS member boards and their counterpart specialty societies, members of the Council of Medical Specialty Societies (CMSS), have formed dyads to set standards and provide education to that end. Focused on the patient, the report of the Conjoint Committee on Continuing Medical Education contains the recommendations necessary to deliver competency-based continuing education to physicians. To implement them will be a major challenge. The CME community must consider the need to provide CME across the major health professions to address the fact that most care is delivered within systems composed of many health professionals. The use of microsystems as a model for the delivery, study, and validation of this interdisciplinary CME holds great promise.",
+      "subject": [
+        "Professional Continuing Education",
+        "Medical Education",
+        "Competency Based Education",
+        "Educational Change",
+        "Evaluation",
+        "Physicians"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Evaluative"
+      ],
+      "publicationdateyear": 2005,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "ED113289",
+      "title": "What's Going on in Teacher Education--The View from Washington.",
+      "author": [
+        "Pomeroy, Edward C."
+      ],
+      "description": "Higher education, along with its national voice, the American Association of Colleges for Teacher Education (AACTE), has reached a critical point in teacher education and must deal with a variety of important issues if collegiate-based teacher education is to continue. The major challenge that higher education faces is that of governance. Many constituencies in the education community, but particularly teacher organizations, are voicing legitimate interests in professional preparation--a matter which until recently was completely under the influence of college-based educators. Accreditation is the second major issue to which higher education and AACTE must respond. Accreditation has developed as a means of quality control in teacher education largely through the efforts of member  institutions of AACTE. Currently, however, questions concerning who will set standards and what will be judged are increasing. A third major concern is collaboration. The sharing of governance in teacher education is an idea whose time has come, and collegiate institutions must ensure they are involved. Government relations is another important issue, and higher education must retain its place in teacher education by taking effective action at both state and federal levels to strengthen its power base. AACTE is responding forcefully at both levels. A fifth area of concern is continuing professional development, including supply and demand and governance of inservice education. (PB)",
+      "subject": [
+        "Accreditation (Institutions)",
+        "Agency Cooperation",
+        "Cooperative Planning",
+        "Educational Change",
+        "Educational Innovation",
+        "Federal Government",
+        "Governance",
+        "Inservice Teacher Education",
+        "Institutional Cooperation",
+        "Professional Continuing Education",
+        "State Government",
+        "Teacher Education",
+        "Trend Analysis"
+      ],
+      "publicationtype": [
+        "Speeches/Meeting Papers"
+      ],
+      "publicationdateyear": 1975,
+      "peerreviewed": "F"
+    },
+    {
+      "id": "ED187163",
+      "title": "Attitudes and Preferences of Pennsylvania Primary Care Physicians Regarding Continuing Medical Education.",
+      "author": [
+        "Mansfield, Phyllis",
+        "And Others"
+      ],
+      "description": "Primary care physicians in Pennsylvania were asked to give their attitudes and preferences regarding continuing medical education (CME) in an effort to expand and develop physician-oriented CME programs for the Hershey Continuing Education department at Penn State. A 32-item questionnaire was mailed to 952 primary care physicians practicing in Pennsylvania as of May, 1979. The 254 responses constituted a return rate of 26 percent. Less than one fourth of the respondents were opposed to mandatory CME for any purpose, while CME as a requirement for Pennsylvania Medical Society membership and for specialty society membership was favored by at least half of the respondents. Mandatory CME for other purposes, such as malpractice insurance, was considered desirable by between one third  and one half of the respondents. Generally, family practitioners were more favorable than other specialists towards mandatory CME. Three fourths of the respondents identified \"time away from practice\" as a major obstacle to CME participation, while direct costs and availability were each identified as major obstacles by at least half of the respondents. The study recommends that CME programs should be short (one day or less), close to home, and held on days when physicians are not normally working (such as Saturday or Sunday). There was also a perceived need to begin developing CME programs on the cardiovascular and endocrine body systems. Appendices include a bibliography and a copy of the survey questionnaire. (DC)",
+      "subject": [
+        "Attitudes",
+        "Certification",
+        "Family Practice (Medicine)",
+        "Higher Education",
+        "Mandatory Continuing Education",
+        "Medical Care Evaluation",
+        "Medical Education",
+        "Medicine",
+        "Needs Assessment",
+        "Occupational Surveys",
+        "Physicians",
+        "Primary Health Care",
+        "Professional Continuing Education",
+        "Questionnaires",
+        "Resource Centers",
+        "State Licensing Boards",
+        "State Surveys"
+      ],
+      "publicationtype": [
+        "Reports - Evaluative",
+        "Numerical/Quantitative Data",
+        "Guides - Non-Classroom"
+      ],
+      "publicationdateyear": 1980,
+      "language": [
+        "English"
+      ],
+      "publisher": "Planning Studies in Continuing Education, Pennsylvania State University, 235 Grange Bldg., University Park, PA 16802",
+      "peerreviewed": "F"
+    },
+    {
+      "id": "EJ759210",
+      "title": "Continuing Medical Education in the United States: Why It Needs Reform and How We Propose to Accomplish It",
+      "author": [
+        "Spivey, Bruce E."
+      ],
+      "description": "As the continuing medical education (CME) enterprise evolved over the last half century, a variety of rules, national and state regulations, and reporting requirements developed, with a resultant substantial variation in what is required of a physician. That CME needs fundamental reform is not news to those who read the literature. Yet many of the physicians who are served by the current CME system are comfortable with it. Following an initial report of the Council of Medical Specialty Societies, representatives of major stakeholders in CME met voluntarily over 3 years to explore, agree on, and finally propose changes to the present CME system. Their belief in the need for change and their recommendations achieved a collegial outcome; fundamental systemwide changes must occur in CME. This involves educational methods and physician performance, particularly in self-assessment. It also involves the leadership of organized medicine in accreditation, certification, credentialing, licensure, and credit recording, reporting, and funding. The multiple parties involved who control various aspects of CME agreed to focus on the physician end user and to create a revised CME system that would allow simplified and identical reporting of the CME experience and credits for individual physicians. The system also would offer a simplified and more rational approach to credit. Recommendations and action plans to accomplish the objectives were agreed on and have been assigned to organizations according to commitment and relevant historical interest.",
+      "subject": [
+        "Physicians",
+        "Educational Methods",
+        "Educational Change",
+        "Credits",
+        "Professional Continuing Education",
+        "Medical Education",
+        "Self Evaluation (Individuals)",
+        "Performance Based Assessment",
+        "Participation",
+        "Population Groups",
+        "Federal Regulation",
+        "State Regulation",
+        "Reports",
+        "Certification",
+        "Credentials",
+        "Licensing Examinations (Professions)"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Descriptive"
+      ],
+      "publicationdateyear": 2005,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ789815",
+      "title": "Where Are We At? An Empirical Study of Levels and Methods of Evaluating Continuing Professional Development",
+      "author": [
+        "Muijs, Daniel",
+        "Lindsay, Geoff"
+      ],
+      "description": "Continuing professional development (CPD) is increasingly becoming recognised as important for all professionals in order to maintain and develop their competence. Many professions, especially in the health field, require evidence of CPD in order for professionals to be granted continuing registration as practitioners. Given its accreditation as well as developmental uses, it is important that CPD is evaluated. The present study examines the usefulness of a hierarchical model for the evaluation of CPD for teachers. The data were derived from a sample of 223 CPD coordinators and 416 teachers from a randomly selected sample of 1000 schools in England. Questionnaire data were analysed using Rasch modelling. The results suggest a reasonable fit with the model, with participant satisfaction being the most commonly evaluated outcome while participants' use of new skills and student outcomes were the least likely to be evaluated, together with value for money according to teachers only. The implications for teachers' CPD are discussed. (Contains 7 tables.)",
+      "subject": [
+        "Student Evaluation",
+        "Participant Satisfaction",
+        "Foreign Countries",
+        "Professional Development",
+        "Program Evaluation",
+        "Professional Continuing Education",
+        "Career Development",
+        "Evaluation Methods",
+        "Teacher Attitudes"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Evaluative"
+      ],
+      "publicationdateyear": 2008,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0141-1926"
+      ],
+      "publisher": "Routledge. Available from: Taylor & Francis, Ltd.  325 Chestnut Street Suite 800, Philadelphia, PA 19106. Tel: 800-354-1420; Fax: 215-625-2940; Web site: http://www.tandf.co.uk/journals/default.html",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "ED627004",
+      "title": "Contemporary Topics in Graduate Medical Education. Volume 2",
+      "author": [
+        "Stawicki, Stanislaw P., Ed."
+      ],
+      "description": "Graduate medical education (GME) continues its decades-long evolution. Evidence-based approaches are increasingly transforming the way we educate, evaluate, and promote GME trainees. Key to this transformation is our ability to recognize that &quot;medical education&quot; constitutes a true lifelong continuum, beginning with pre-medical education, then proceeding to medical school, residency (and potentially subsequent fellowship) training, and then finally the so-called maintenance of certification that continues throughout one's entire professional career. This book explores a broad range of important topics, including the novel concept of &quot;coping intelligence,&quot; the important role of &quot;work-life integration,&quot; professional coaching and mentorship, professional development and career-long learning, patient-provider relationship, the impact of the COVID-19 pandemic on medical education, as well as the introduction of modern technologies to ameliorate the effects of social distancing. The book further discusses two important aspects of GME program management: the process of establishing new GME programs as well as the highly intricate process of merging residency programs. Different aspects and perspectives are incorporated, including those of residents, faculty, and program leadership. The book ends with chapters on diversity, equity and inclusion, and the importance of community-based medical education. [This book was co-edited by Michael S. Firstenberg, Thomas Papadimos, and James P. Orlando.]",
+      "subject": [
+        "Graduate Medical Education",
+        "Coping",
+        "Emotional Intelligence",
+        "Coaching (Performance)",
+        "Family Work Relationship",
+        "Professional Development",
+        "Career Development",
+        "Physician Patient Relationship",
+        "COVID-19",
+        "Pandemics",
+        "Information Technology",
+        "Diversity",
+        "Equal Education",
+        "Inclusion",
+        "Community Education",
+        "Mentors",
+        "Accreditation (Institutions)",
+        "Hospitals",
+        "Organizational Change",
+        "Sex Fairness",
+        "Interviews",
+        "Medical Students"
+      ],
+      "publicationtype": [
+        "Books",
+        "Collected Works - General"
+      ],
+      "publicationdateyear": 2022,
+      "language": [
+        "English"
+      ],
+      "publisher": "IntechOpen. The Shard 25th floor, 32 London Bridge Street, London, SE19SG, UK  Tel: +44-20-3457-0462; e-mail: info@intechopen.com; Web site: https://www.intechopen.com",
+      "isbn": [
+        "978-1-83881-051-1"
+      ],
+      "peerreviewed": "T"
+    },
+    {
+      "id": "ED430111",
+      "title": "Continuing Professional Education in Transition. Visions for the Professions and New Strategies for Lifelong Learning.",
+      "author": [
+        "Young, William H., Ed."
+      ],
+      "description": "This book contains 22 chapters, each by separate authors, about the present and changing state of continuing professional education. The following are included: \"Introduction\" (William H. Young); \"Visioning in Continuing Professional Education via Paradigm Shifts in Research Activities\" (Thomas A. Lifvendahl); \"Wellness for Professionals\" (Michele Hamil); \"Continuing Education for the Professions\" (Jane R. Flagello); \"The Infusion/Utilization of Critical Thinking Skills in Professional Practice\" (Arnold Bickham); \"On Their Own: Professionals Need Entrepreneurship Education\" (Zira J. Smith); \"Implications and Impact of Emerging Communications Technologies\" (Brenda G. Young); \"The Role of Continuing Professional Education in a Virtual Organization\" (Deborah Lavin Colky, Michael  Colky); \"The Problems and the Promise of Diversity in the Professions\" (LaVerne Gyant); \"Systematic Efforts in Continuing Professional Education Focusing on Mandatory Continuing Professional Education\" (William H. Young); \"Continuing Medical Education in Transition\" (Katherine Pijanowski); \"The Lamp Burns Brightly: Trends in Continuing Education for Nursing\" (Anne M. Devney); \"Emerging Issues in Social Work\" (Sandra J. Mills); \"Continuing Education in Dietetics\" (Janet Regan-Klich); \"The Ministry\" (Monty L. Winters); \"Continuing Professional Education for Teachers\" (Daniel J. Cavallini); \"Current Issues in Continuing Legal Education\" (Patrick J. S. Waring); \"Continuing Professional Education and Policing\" (Thomas Arnold, Gene Scaramella); \"Continuing Professional Military Education\" (Tony  Latham); \"Continuing Professional Education in Real Estate\" (Margot B. Weinstein); \"Critical Issues Facing Engineering\" (Richard Eugene Clehouse); \"Continuing Education for Information Systems Professionals\" (David D. Branigan); \"A National Board Certification Process for K-12 Educators\" (Rita E. Clehouse); and \"Conclusion\" (William H. Young). (KC)",
+      "subject": [
+        "Career Change",
+        "Educational Trends",
+        "Employment Patterns",
+        "Employment Practices",
+        "Employment Qualifications",
+        "Futures (of Society)",
+        "Higher Education",
+        "Individual Development",
+        "Inservice Education",
+        "Lifelong Learning",
+        "Management Development",
+        "Professional Continuing Education",
+        "Professional Development",
+        "Professional Occupations",
+        "Teacher Improvement"
+      ],
+      "publicationtype": [
+        "Books",
+        "Collected Works - General"
+      ],
+      "publicationdateyear": 1998,
+      "language": [
+        "English"
+      ],
+      "publisher": "Krieger Publishing Company, P.O. Box 9542, Melbourne, FL 32902; Tel: 800-724-0025 (Toll Free); Fax: 407-951-3671; Web site: http://www.web4u.com/krieger-publishing/ ($49.50).",
+      "isbn": [
+        "ISBN-0-89464-997-3"
+      ],
+      "peerreviewed": "F"
+    },
+    {
+      "id": "EJ941170",
+      "title": "Confidence-Based Learning CME: Overcoming Barriers in Irritable Bowel Syndrome with Constipation",
+      "author": [
+        "Cash, Brooks",
+        "Mitchner, Natasha A.",
+        "Ravyn, Dana"
+      ],
+      "description": "Introduction: Performance of health care professionals depends on both medical knowledge and the certainty with which they possess it. Conventional continuing medical education interventions assess the correctness of learners' responses but do not determine the degree of confidence with which they hold incorrect information. This study describes the use of confidence-based learning (CBL) in an activity designed to enhance learners' knowledge, confidence in their knowledge, and clinical competence with regard to constipation-predominant IBS (IBS-C), a frequently underdiagnosed and misdiagnosed condition. Methods: The online CBL activity included multiple-choice questions in 2 modules: Burden of Care (BOC; 28 questions) and Patient Scenarios (PS; 9 case-based questions). After formative assessment, targeted feedback was provided, and the learner focused on material with demonstrated knowledge and/or confidence gaps. The process was repeated until 85% of questions were answered correctly and confidently (ie, mastery was attained). Results: Of 275 participants (24% internal medicine, 13% gastroenterology, 32% family medicine, and 31% other), 249 and 167 completed the BOC and PS modules, respectively. Among all participants, 61.8% and 98.2% achieved mastery in the BOC and PS modules, respectively. Baseline mastery levels between specialties were significantly different in the BOC module (p = 0.002); no significant differences were evident between specialties in final mastery levels. Approximately one-third of learners were confident and wrong in topics of epidemiology, defining IBS and constipation, and treatments in the first iteration. No significant difference was observed between specialties for the PS module in either the first or last iterations. Discussion: Learners achieved mastery in topics pertaining to IBS-C regardless of baseline knowledge or specialty. These data indicate that CME activities employing CBL can be used to address knowledge and confidence gaps. (Contains 7 figures and 3 tables.)",
+      "subject": [
+        "Medical Education",
+        "Professional Continuing Education",
+        "Physicians",
+        "Mandatory Continuing Education",
+        "Confidence Testing",
+        "Mastery Learning",
+        "Feedback (Response)",
+        "Internal Medicine",
+        "Nutrition",
+        "Biochemistry",
+        "Physiology",
+        "Diseases",
+        "Family Practice (Medicine)",
+        "Epidemiology"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2011,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ879754",
+      "title": "The Growth, Characteristics, and Future of Online CME",
+      "author": [
+        "Harris, John M., Jr.",
+        "Sklar, Bernard M.",
+        "Amend, Robert W.",
+        "Novalis-Marine, Cheryl"
+      ],
+      "description": "Introduction: Physician use of online continuing medical education (CME) is growing, but there are conflicting data on the uptake of online CME and few details on this market.   Methods: Analyses of 11 years of data from the Accreditation Council for Continuing Medical Education (ACCME) and a survey of 272 publicly available CME Web sites.   Results: The data suggest that online CME was 6.9%-8.8% of CME consumed in 2008. If previous exponential growth continues, online CME is likely to be 50% of all CME consumed within 7-10 years. Most (60%) online CME is produced by medical publishing and education companies. The online CME marketplace is consolidating, with 16% of surveyed sites providing 76% of available credits. Currently, 70% of online CME is offered at $10 or less per credit. Most online CME uses low-technology educational approaches, such as pure text and repurposed live lectures. Discussion: Online CME use is growing rapidly and is likely to be half of all CME consumed by practicing physicians within a few years. The pattern is consistent with Christensen's model of \"disruptive innovation\", whereby an innovative technology eventually displaces an incumbent technology by first providing a relatively low-quality, low-cost product that meets the needs of unserved customers. The technologies being developed for online CME may facilitate broader changes in medical education as well. (Contains 3 tables and 1 figure.)",
+      "subject": [
+        "Medical Education",
+        "Professional Continuing Education",
+        "Physicians",
+        "Credits",
+        "Internet",
+        "Online Courses",
+        "Educational Trends"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2010,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ915504",
+      "title": "Recent Trends in American Board of Psychiatry and Neurology Psychiatric Subspecialties",
+      "author": [
+        "Faulkner, Larry R.",
+        "Juul, Dorthea",
+        "Andrade, Naleen N.",
+        "Brooks, Beth Ann",
+        "Colenda, Christopher C.",
+        "Guynn, Robert W.",
+        "Mrazek, David A.",
+        "Reus, Victor I.",
+        "Schneidman, Barbara S.",
+        "Shaw, Kailie R."
+      ],
+      "description": "Objective: This article reviews the current status and recent trends in the American Board of Psychiatry and Neurology (ABPN) psychiatric subspecialties and discusses the implications of those trends as well as several key questions whose answers may well determine subspecialty viability. Methods: Data are presented on specialty and subspecialty programs; graduates; and ABPN certification candidates and diplomates drawn from several sources, including the records of the ABPN, the websites of the Accreditation Council for Graduate Medical Education and the American Medical Association, and the annual medical education issues of JAMA. Results: Fewer than half of psychiatry graduates pursue subspecialty training. While most recent specialty graduates attempt to become certified by the ABPN, many subspecialists elect not to do so. There have been recent decreases in the number of fellowship programs and trainees in geriatric psychiatry and addiction psychiatry. The pass rates for fellowship graduates are superior to those for the \"grandfathers\" in all of the newer psychiatric subspecialties. Lower percentages of subspecialists than specialists participate in maintenance of certification, and maintenance of certification pass rates are high. Conclusion: The initial interest in training and certification in some of the ABPN subspecialties appears to have slowed, and the long-term viability of those subspecialties may well depend on the answers to a number of complicated social, economic, and political questions in the new health care era.",
+      "subject": [
+        "Graduate Medical Education",
+        "Graduates",
+        "Psychiatry",
+        "Neurology",
+        "Professional Associations",
+        "Certification",
+        "Fellowships",
+        "Addictive Behavior",
+        "Geriatrics",
+        "Maintenance",
+        "Trend Analysis",
+        "Specialists"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Evaluative"
+      ],
+      "publicationdateyear": 2011,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-1042-9670"
+      ],
+      "publisher": "American Psychiatric Publishing, Inc. 1000 Wilson Boulevard Suite 1825, Arlington, VA 22209-3901. Tel: 800-368-5777; Tel: 703-907-7856; Fax: 703-907-1092; e-mail: appi@psych.org; Web site: http://ap.psychiatryonline.org",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ1117473",
+      "title": "A Vision of You-Topia: Personalising Professional Development of Teaching in a Diverse Academic Workforce",
+      "author": [
+        "Thomas, Lisa",
+        "Harden-Thew, Kathryn",
+        "Delahunty, Janine",
+        "Dean, Bonnie Amelia"
+      ],
+      "description": "The higher education (HE) sector in Australia is in a state of flux due to a range of social, political and economic factors. Increased competition, greater student diversity, tautening of industry exigencies, reduced funding, and rapid technological advances are key drivers of change in this environment. Within this period of transformation, HE institutions remain steadfast in maintaining quality teaching and learning practices. Challenges are therefore presented on the traditional role and function of the teaching academic, creating opportunities to explore how staff can be better prepared to teach into the new era of HE. Professional development for learning and teaching is one approach that can support staff to enhance teaching practice. Professional development programs however that fail to meet the contemporary needs of HE or consider the academic's professional requirements, may be at risk of becoming extraneous. A move towards a more flexible approach to professional development may be necessary to meet these requirements to provide appropriate, timely support for teachers. This paper problematises approaches to professional development which adopt a &quot;one-size-fits-all&quot; model and introduces a new, innovative program &quot;Continuing Professional Development (Learning &amp; Teaching)&quot; (CPD [L&amp;T]) at the University XXXXXX. The CPD (L&amp;T) model supports the professional development of all teaching staff--from casual teacher to professor level, academic and professional staff. The model is externally referenced and features self-nominated activities for accreditation. CPD (L&amp;T) enables multiple, ongoing methods of engagement across a professional's teaching career, supporting a new, &quot;You-topic&quot; vision of professional development in learning and teaching.",
+      "subject": [
+        "Diversity (Faculty)",
+        "Foreign Countries",
+        "Developmental Programs",
+        "Models",
+        "Higher Education",
+        "Teaching Methods",
+        "Faculty Development"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Descriptive"
+      ],
+      "publicationdateyear": 2016,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "EISSN-1449-9789"
+      ],
+      "publisher": "University of Wollongong. Available from: Centre for Educational Development and Interactive Resources. Northfields Avenue, Wollongong, NSW 2522, Australia. Tel: +61-2-4221-3140; Fax: +61-2-4225-8312; e-mail: jutlp@uow.edu.au; Web site: http://ro.uow.edu.au/jutlp",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ1076267",
+      "title": "Challenges in Implementing National Systems of Competency Validation with Regard to Adult Learning Professionals: Perspectives from Romania and India",
+      "author": [
+        "Sava, Simona Lidia",
+        "Shah, S. Y."
+      ],
+      "description": "Validation of prior learning (VPL), also referred to as recognition, validation and accreditation of prior learning (RVA), is becoming an increasingly important political issue at both European and international levels. In 2012, the European Council, the UNESCO Institute for Lifelong Learning (UIL) and the Organisation for Economic Co-operation and Development (OECD) launched strategic documents and guidelines for supporting its wide implementation. A wide range of resources and experiences to learn from are already available for improving policy making and the quality and credibility of VPL practices. An intrinsic part of quality assurance concerns the level of training of practitioners accompanying the VPL process. Addressing the need for improved practices of adult educators' continuing professional development as well as improved validation processes, this paper presents and analyses practitioners' experiences with a piloted portfolio tool designed to support the validation of pedagogic competencies of trainers in adult education. While the pilot study was carried out in 20 European and 2 non-European countries, this article picks out and compares feedback from participants in Romania and India, which are both striving to catch up in terms of accreditation of non-formal and informal learning. Based on their findings, the authors' reflections focus in particular on evident challenges for educational policy making in these two very different countries. They also consider related policy measures needed for improving the educational contexts in both countries, both in terms of validation practices and in terms of the professional development of practitioners applying such practices, in line with international trends.",
+      "subject": [
+        "Prior Learning",
+        "Adult Educators",
+        "Guidelines",
+        "Quality Assurance",
+        "Policy Formation",
+        "Educational Policy",
+        "Portfolios (Background Materials)",
+        "Comparative Analysis",
+        "Feedback (Response)",
+        "Foreign Countries",
+        "Adult Learning",
+        "Informal Education",
+        "Accreditation (Institutions)"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Evaluative"
+      ],
+      "publicationdateyear": 2015,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0020-8566"
+      ],
+      "publisher": "Springer. 233 Spring Street, New York, NY 10013. Tel: 800-777-4643; Tel: 212-460-1500; Fax: 212-348-4505; e-mail: service-ny@springer.com; Web site: http://www.springerlink.com",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ807163",
+      "title": "Functional Mentoring: A Practical Approach with Multilevel Outcomes",
+      "author": [
+        "Thorndyke, Luanne E.",
+        "Gusic, Maryellen E.",
+        "Milner, Robert J."
+      ],
+      "description": "Introduction: Mentoring is a central component of professional development. Evaluation of &quot;successful&quot; mentoring programs, however, has been limited and mainly focused on measures of satisfaction with the relationship. In today's environment, mentoring programs must produce tangible outcomes to demonstrate success. To address this issue, the authors advance the framework of &quot;functional mentoring&quot; combined with measurement of outcomes at multiple levels. Methods: The mentoring program is embedded within an intensive, continuing medical education (CME) accredited faculty development program. Survey methodology is used to collect qualitative and quantitative data at the start, midpoint, and end of the program and longitudinally. Participants in 4 years of the program were surveyed. Results: In 4 years, 165 faculty participated in the program. Respondents were highly satisfied with the pairings: 85% of junior faculty believed their mentor had a significant effect on their projects. Junior faculty reported a significant enhancement of skills related to initiating and negotiating a new mentoring relationship (85%) and stated that their project would have a significant impact on their career (92%) and on the department or institution (86%). Discussion: The success of this mentoring program is demonstrated at multiple levels. The key outcome of functional mentoring is the project. Projects are aligned with professional responsibilities and with institutional missions. The project contributes to the individual's dossier and adds value to the institution. &quot;Functional mentoring&quot; is a practical approach that allows measurable results at multiple levels. (Contains 3 figures and 4 tables.)",
+      "subject": [
+        "Medical Education",
+        "Mentors",
+        "Faculty Development",
+        "Program Effectiveness",
+        "Program Evaluation",
+        "College Faculty",
+        "Professional Continuing Education",
+        "Data Collection",
+        "Teacher Surveys",
+        "Qualitative Research",
+        "Statistical Analysis",
+        "Longitudinal Studies",
+        "Outcomes of Education"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2008,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "EJ767062",
+      "title": "Developing an Instrument to Measure Bias in CME",
+      "author": [
+        "Takhar, Jatinder",
+        "Dixon, Dave",
+        "Donahue, Jill",
+        "Marlow, Bernard",
+        "Campbell, Craig",
+        "Silver, Ivan",
+        "Eadie, Jason",
+        "Monette, Celine",
+        "Rohan, Ivan",
+        "Sriharan, Abi",
+        "Raymond, Kathryn",
+        "Macnab, Jennifer"
+      ],
+      "description": "Introduction: The pharmaceutical industry, by funding over 60% of programs in the United States and Canada, plays a major role in continuing medical education (CME), but there are concerns about bias in such CME programs. Bias is difficult to define, and currently no tool is available to measure it. Methods: Representatives from industry and academia collaborated to develop a tool to illuminate and measure bias in CME. The tool involved the rating of 14 statements (1 = strongly disagree, 4 = strongly agree) and was used to evaluate 17 live CME events. Cronbach's alpha was used to assess the internal consistency of the scale. Results: Cronbach's alpha for the total score was 0.82, indicating excellent internal consistency. Incomplete or biased data, data presented in an unbalanced manner, and experience not integrated with evidence-based medicine were found to correlate strongly with the total score. Use of trade names showed a low correlation with the total, and nondeclaration of conflict of interest correlated negatively with the total. These associations suggest that whereas sponsor companies may declare conflicts of interest, such a declaration may not ensure an unbiased presentation. Discussion: The tool and the data from this study can be used to raise awareness about bias in CME. Policymakers can use this tool to ensure that CME providers meet the standards for education, and CME providers can use the tool for conducting random audits of events they have accredited.",
+      "subject": [
+        "Foreign Countries",
+        "Industry",
+        "Conflict of Interest",
+        "Medical Education",
+        "Professional Continuing Education",
+        "Bias",
+        "Pharmacy",
+        "Test Construction",
+        "Test Use",
+        "Ethics",
+        "Marketing",
+        "Vendors"
+      ],
+      "publicationtype": [
+        "Journal Articles",
+        "Reports - Research"
+      ],
+      "publicationdateyear": 2007,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "ISSN-0894-1912"
+      ],
+      "publisher": "John Wiley & Sons, Inc. Subscription Department, 111 River Street, Hoboken, NJ 07030-5774. Tel: 800-825-7550; Tel: 201-748-6645; Fax: 201-748-6021; e-mail: subinfo@wiley.com; Web site: http://www3.interscience.wiley.com/browse/?type=JOURNAL",
+      "peerreviewed": "T"
+    },
+    {
+      "id": "ED525630",
+      "title": "Examining the Use of Distance-Mediated Case Conferencing for Case-Based Training in Clinical Cancer Genetics",
+      "author": [
+        "Blazer, Kathleen R."
+      ],
+      "subject": [
+        "Feedback (Response)",
+        "Medical Education",
+        "Quasiexperimental Design",
+        "Intervention",
+        "Self Efficacy",
+        "Physicians",
+        "Nurses",
+        "Discussion Groups",
+        "Cancer",
+        "Genetics",
+        "Case Method (Teaching Technique)",
+        "Distance Education",
+        "Professional Continuing Education",
+        "Workshops",
+        "Blended Learning",
+        "Web Based Instruction",
+        "Training Methods",
+        "Comparative Analysis",
+        "Surveys",
+        "Cost Effectiveness",
+        "Clinical Diagnosis",
+        "Pretests Posttests",
+        "Instructional Effectiveness"
+      ],
+      "publicationtype": [
+        "Dissertations/Theses - Doctoral Dissertations"
+      ],
+      "publicationdateyear": 2010,
+      "language": [
+        "English"
+      ],
+      "publisher": "ProQuest LLC. 789 East Eisenhower Parkway, P.O. Box 1346, Ann Arbor, MI 48106. Tel: 800-521-0600; Web site: http://www.proquest.com/en-US/products/dissertations/individuals.shtml",
+      "isbn": [
+        "ISBN-978-1-1245-0632-6"
+      ],
+      "peerreviewed": "F",
+      "description": "Individuals with a cancer-predisposing genetic trait have a lifetime risk to develop cancer approaching 100 percent, and cancer often strikes early in age, before standard recommended cancer screening begins. Identifying hereditary cancer predisposition through genetic cancer risk assessment (GCRA) allows for intensified measures to prevent cancers or detect them at an earlier, more treatable stage. There is a surge in demand for GCRA services across the nation, but few clinicians with adequate training to provide GCRA services.    The City of Hope Cancer Center conducts a multimodal GCRA training course for physicians (MDs), advanced practice nurses (APNs) and genetic counselors (GCs), delivered through nine weeks of distance didactics and five days of face-to-face case-based workshops, followed by 12 months of prescribed Web-based professional development activities. As currently designed, the course cannot meet increasing demands for cancer genetics training.    This study employed a quasi-experimental design with a nested process component to compare knowledge, case-based skills and professional self-efficacy outcomes of clinicians who engaged in case-based training concurrently with distance-mediated didactic learning through Web-based case conferencing (intervention group) with outcomes of clinicians who participated in the established course design, with case-based learning conducted through face-to-face workshops (comparison group). The process component employed survey and roundtable discussion group methods to gain insights about the Web conference learning experience from the perspectives of the intervention group participants. A preliminary cost analysis was also conducted to compare the expense of face-to-face workshops with those of Web-based case conferences.    Ninety-six clinicians participated in the study. The comparison group (n = 44) and the intervention group (n = 52) were each comprised of two cohorts who participated in the course in the years 2009 and 2010, respectively. The majority of participants in both groups were female (86 and 89 percent, respectively), Caucasian (82 and 73 percent, respectively) and had some GCRA practice experience (84 and 94 percent, respectively). No statistically significant differences were found between cohorts or groups in composition of practice discipline (MDs, APNs and GCs), practice setting, years in clinical practice, previous GCRA experience, or in baseline knowledge, case-based skills or professional self-efficacy scores.    Results of comparative analysis revealed statistically significant pre-to-post increases in both comparison and intervention groups on knowledge, case-based skills and professional self-efficacy scores (p less than 0.000 for each variable). Pre-to-post between-group comparisons were statistically significant on percent change in knowledge (p less than 0.015) and in post-knowledge score (p less than 0.000). Pre-to-post changes in case-based skills and professional self-efficacy scores were comparable between groups, with no statistically significant differences (p less than 0.33 and p less than 0.30, respectively). Results support (and in knowledge outcomes, exceed) the hypothesis that intervention group outcomes would be equivalent to comparison group outcomes on established course pre-post assessments.    Findings from the process analysis revealed that the Working Group learning experience generated new learning and reinforced existing knowledge in a broad spectrum of GCRA-related knowledge and skills domains. Engagement in Working Group helped participants identify, reflect upon and articulate individual knowledge and skills deficits. These findings, combined with feedback on limitations, connectedness and communication during Working Group participation, will inform the development of a practical, more accessible new course design that incorporates Working Group Web conferencing as a key source of distance-mediated case-based training aligned with the highest standards of accountability in continuing medical education (CME). Further research to examine the effectiveness of this and other Web-based case conference and tumor hoard environments will enhance the learning potential of CME-accredited distance-mediated case conferencing, and will contribute to the body of theoretically- grounded approaches to continuing medical education and professional development.    [The dissertation citations contained here are published with the permission of ProQuest LLC. Further reproduction is prohibited without permission. Copies of dissertations may be obtained by Telephone (800) 1-800-521-0600. Web page: http://www.proquest.com/en-US/products/dissertations/individuals.shtml.]"
+    },
+    {
+      "id": "ED516406",
+      "title": "Dimensions of Leadership among Community College Health Career Program Department Chairs and Implications for Leadership Development",
+      "author": [
+        "Platz-Wiechert, Lynn Marie"
+      ],
+      "description": "Given the growth in community colleges, the projected need for health career workers, and the central position of the department chair in higher education, this study explored dimensions of leadership as identified by health career department chairs in five Illinois community colleges. Areas of study included: (a) professional profiles of health career department chairs and chairs' perceptions of, (b) important leadership skills, (c) significant challenges, (d) useful job strategies, and (e) leadership training needs.    A mixed-method approach was applied using both quantitative and qualitative research methods. Surveys, a modification of a 1992 community college chair survey instrument, were sent to health career department chairs of five Illinois community colleges with follow-up interviews of three new chairs (1-5 years of experience), three practiced chairs (6-10 years), and three veteran chairs (11-20 years).    While most chairs surveyed indicated that they planned to remain in the chair role at their current community college, indicating a level of stability in program leadership, a considerable number projected retirement within the next five years. Most either rose through the ranks or came to the chairship from professional roles in the field; neither path included formal preparation for the chair role. Health career department chairs identified an extensive list of skills they believe must be effectively developed to be a successful chair. These skills included administrative skills and leadership, interpersonal skills, and individual skills that are required on a daily basis to face challenges. Chairs identified fifteen challenges that are very important or important. To reduce the negative impact of these challenges, health career department chairs identified eight strategies that are useful in their current position. Particular to health career department chairs were skills related to the ability to discuss social issues; challenges in the areas of student diversity, technology, developing and maintaining clinical affiliations, and the increasing influence and impact of accrediting bodies; and job strategies such as curriculum reviews. Chairs also offered suggestions for initial and continuing professional development that would enhance their effectiveness.    [The dissertation citations contained here are published with the permission of ProQuest LLC. Further reproduction is prohibited without permission. Copies of dissertations may be obtained by Telephone (800) 1-800-521-0600. Web page: http://www.proquest.com/en-US/products/dissertations/individuals.shtml.]",
+      "subject": [
+        "Educational Needs",
+        "Qualitative Research",
+        "Community Colleges",
+        "Leadership Training",
+        "Student Diversity",
+        "Program Effectiveness",
+        "Accreditation (Institutions)",
+        "Statistical Analysis",
+        "Department Heads",
+        "Instructional Leadership",
+        "Correlation",
+        "Profiles",
+        "Administrator Attitudes",
+        "Teacher Attitudes",
+        "Teacher Surveys",
+        "Measures (Individuals)",
+        "Interviews",
+        "Retirement",
+        "Interpersonal Competence",
+        "Technology Uses in Education",
+        "Curriculum Development",
+        "Social Problems",
+        "Allied Health Occupations Education",
+        "Clinical Experience",
+        "Clinics"
+      ],
+      "publicationtype": [
+        "Dissertations/Theses - Doctoral Dissertations"
+      ],
+      "publicationdateyear": 2010,
+      "language": [
+        "English"
+      ],
+      "publisher": "ProQuest LLC. 789 East Eisenhower Parkway, P.O. Box 1346, Ann Arbor, MI 48106. Tel: 800-521-0600; Web site: http://www.proquest.com/en-US/products/dissertations/individuals.shtml",
+      "isbn": [
+        "ISBN-978-1-1240-2629-9"
+      ],
+      "peerreviewed": "F"
+    },
+    {
+      "id": "ED589485",
+      "title": "The Relationship between Suicide Assessment Knowledge and Self-Efficacy among Practicing School Counselors",
+      "author": [
+        "Gallo, Laura L."
+      ],
+      "description": "Suicide is the second leading cause of death in the 14-24 year age group in the United States. However, awareness and discussions regarding suicides for this age group are not widely heard or found. In addition, many practitioners are not adequately trained to assess suicide risk. School counselors are often on the front lines of identifying students at risk for emotional issues and possible suicidal ideation (ASCA, 2010). The following research questions guided this study: a) Does a school counselor's knowledge in identifying students at risk for suicide affect their willingness to conduct suicide risk assessments? b) Does a school counselor's self-efficacy in conducting a suicide risk assessment affect their willingness to carry out the assessment with a student? c) Do school counselors who graduated from CACREP institutions after 2009 report increased knowledge in identifying suicidal students than those who graduated from non-CACREP institutions or from those who graduated before 2009? d) Do school counselors who graduated from CACREP institutions after 2009 report higher self-efficacy in counseling suicidal students than those who graduated from non-CACREP institutions or those who graduated before 2009? e) In which ways, if any, do the following counselor characteristic variables: type of graduate training and institution, years of experience, number of suicide assessments conducted, and participation in crisis response team, contribute to suicide risk knowledge and self-efficacy in conducting suicide risk assessments? This study examined the relationship between three variables (knowledge of suicide risk, self-efficacy in conducting suicide risk assessments, and willingness to carry out suicide risk assessments with students) for practicing school counselors through the use of a demographic questionnaire, the Suicide Intervention Response Inventory-II, and the Crisis Leader Efficacy in Assessing and Deciding Scale. A total of 200 high school counselors from across the United States participated in the study. All participants were anonymous. The statistical analyses were completed using the Software Program for Statistical Analysis (SPSS) using correlational matrices, hierarchical regressions, and one-way ANOVA analyses. Results revealed 71% of school counselors from the sample were performing suicide risk assessment every month however only 50% believed their graduate training adequately prepared them to assess for suicide. Results also showed self-efficacy was directly related to the number of suicide assessments school counselors conducted each month. In addition, the school counselor's willingness to conduct assessments, membership on a crisis team, and comfort identifying and assessing suicidal students related to their self-efficacy as well. Recommendations for school counselors include: continuing professional development related to suicide, securing administrative support to perform suicide assessment, and improving crisis response teams. Recommendations for counselor educators include: providing appropriate feedback, using evidence-based teaching methods, and increasing suicide related issues into coursework. Areas for future research are also discussed. [The dissertation citations contained here are published with the permission of ProQuest LLC. Further reproduction is prohibited without permission. Copies of dissertations may be obtained by Telephone (800) 1-800-521-0600. Web page: http://www.proquest.com/en-US/products/dissertations/individuals.shtml.]",
+      "subject": [
+        "Suicide",
+        "Risk Assessment",
+        "Counselor Training",
+        "Self Efficacy",
+        "School Counselors",
+        "At Risk Students",
+        "Counselor Attitudes",
+        "Graduates",
+        "Accreditation (Institutions)",
+        "Counselor Characteristics",
+        "Graduate Study",
+        "Professional Development",
+        "Crisis Intervention",
+        "Feedback (Response)",
+        "Evidence Based Practice",
+        "Teaching Methods",
+        "Course Content"
+      ],
+      "publicationtype": [
+        "Dissertations/Theses - Doctoral Dissertations"
+      ],
+      "publicationdateyear": 2016,
+      "language": [
+        "English"
+      ],
+      "issn": [
+        "EISSN-"
+      ],
+      "publisher": "ProQuest LLC. 789 East Eisenhower Parkway, P.O. Box 1346, Ann Arbor, MI 48106. Tel: 800-521-0600; Web site: http://www.proquest.com/en-US/products/dissertations/individuals.shtml",
+      "isbn": [
+        "978-1-3399-8352-3"
+      ],
+      "peerreviewed": "F"
+    }
+  ]
+}
