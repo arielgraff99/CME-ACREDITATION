@@ -1,0 +1,77 @@
+[
+  {
+    "study_id": "McDonald_2018_REC03574",
+    "record_id": "REC_03574",
+    "url": "https://link.springer.com/content/pdf/10.1007/s11606-018-4376-z.pdf",
+    "kind": "pdf",
+    "utc": "2026-12-22T22:40:21Z",
+    "http_status": 200,
+    "final_url": "https://link.springer.com/content/pdf/10.1007/s11606-018-4376-z.pdf",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 3038,
+    "result": "BOT_CHECK_STOPPED_DO_NOT_BYPASS",
+    "citation_pdf_url": null,
+    "sample_pdf_href": null,
+    "title_snippet": "Client Challenge",
+    "note": "Springer returned 'Client Challenge'; Europe PMC returned HTTP 500; NCBI BioC OA empty; efetch XML was abstract-only (deleted). Free to read in a normal browser."
+  },
+  {
+    "study_id": "Barnes_2007_REC00017",
+    "record_id": "REC_00017",
+    "url": "https://jdc.jefferson.edu/cgi/viewcontent.cgi?article=1000&context=cme",
+    "kind": "pdf",
+    "utc": "2026-12-22T22:40:22Z",
+    "result": "HTTP_ERROR",
+    "http_status": 403,
+    "error": "HTTP 403: Forbidden"
+  },
+  {
+    "study_id": "Rayburn_2019_REC00942",
+    "record_id": "REC_00942",
+    "url": "https://links.lww.com/ACADMED/A764",
+    "kind": "pdf",
+    "utc": "2026-12-22T22:40:22Z",
+    "http_status": 200,
+    "final_url": "https://cdn-links.lww.com/permalink/acadmed/a/acadmed_2019_10_11_mcmahon_acadmed-d-18-02146_sdc1.pdf",
+    "content_type": "application/pdf",
+    "bytes": 99909,
+    "result": "SUPPLEMENT_ONLY_DOWNLOADED_NOT_FULLTEXT",
+    "pdf_file": "data/fulltexts/REC_00942_SDC1_supplement.pdf",
+    "txt_file": "data/fulltexts/REC_00942_SDC1_supplement.txt",
+    "pages": 2,
+    "extracted_chars": 3344,
+    "sha256_pdf": "87e358f7f61e279fc2ca260ad5bc93d8e34aae7c9d959d5406c23411d28a0c0b",
+    "sha256_txt": "6cfeca8263f262248f92fbb138f67269a8970795df030681ab511c12ab234746",
+    "note": "2-page Supplemental Digital Appendix 1 (CME activity definitions), not the main article."
+  },
+  {
+    "study_id": "Wakeling_2019_REC03998",
+    "record_id": "REC_03998",
+    "url": "https://pearl.plymouth.ac.uk/context/pms-research/article/1473/viewcontent/Wakeling_20et_20al_20Reflective_20practice_20Accepted_20Version.pdf",
+    "kind": "pdf",
+    "utc": "2026-12-22T22:40:22Z",
+    "result": "HTTP_ERROR",
+    "http_status": 403,
+    "error": "HTTP 403: Forbidden"
+  },
+  {
+    "study_id": "AlKhuja_2026_REC00325",
+    "record_id": "REC_00325",
+    "url": "https://doi.org/10.20944/preprints202608.1862.v1",
+    "kind": "landing",
+    "utc": "2026-12-22T22:40:23Z",
+    "result": "HTTP_ERROR",
+    "http_status": 403,
+    "error": "HTTP 403: Forbidden"
+  },
+  {
+    "study_id": "Sarana_2026_REC04556",
+    "record_id": "REC_04556",
+    "url": "https://doi.org/10.56871/mhco.2026.48.48.003",
+    "kind": "landing",
+    "utc": "2026-12-22T22:40:23Z",
+    "result": "HTTP_ERROR",
+    "http_status": 404,
+    "error": "HTTP 404: Not Found"
+  }
+]

@@ -1,0 +1,1605 @@
+{
+  "audit_utc": "2026-12-22T22:39:59Z",
+  "total_checked": 26,
+  "oa_reported_count": 6,
+  "closed_count": 20,
+  "pmc_fetched_count": 0,
+  "oa_candidates_summary": [
+    {
+      "study_id": "AlKhuja_2026_REC00325",
+      "year": 2026,
+      "journal": "Preprints.org",
+      "oa_status": "green",
+      "pmcid": null,
+      "pmc_fetched": false,
+      "unpaywall_pdf": null,
+      "unpaywall_landing": "https://doi.org/10.20944/preprints202608.1862.v1",
+      "unpaywall_host_type": "repository",
+      "unpaywall_version": "submittedVersion",
+      "openalex_oa_url": "https://doi.org/10.20944/preprints202608.1862.v1",
+      "epmc_is_oa": "N"
+    },
+    {
+      "study_id": "Barnes_2007_REC00017",
+      "year": 2007,
+      "journal": "Journal of Continuing Education in the Health Professions",
+      "oa_status": "green",
+      "pmcid": null,
+      "pmc_fetched": false,
+      "unpaywall_pdf": "https://jdc.jefferson.edu/cgi/viewcontent.cgi?article=1000&context=cme",
+      "unpaywall_landing": "https://jdc.jefferson.edu/cme/1",
+      "unpaywall_host_type": "repository",
+      "unpaywall_version": "submittedVersion",
+      "openalex_oa_url": "https://jdc.jefferson.edu/cgi/viewcontent.cgi?article=1000&context=cme",
+      "epmc_is_oa": "N"
+    },
+    {
+      "study_id": "McDonald_2018_REC03574",
+      "year": 2018,
+      "journal": "Journal of General Internal Medicine",
+      "oa_status": "bronze",
+      "pmcid": "PMC6082195",
+      "pmc_fetched": false,
+      "unpaywall_pdf": "https://link.springer.com/content/pdf/10.1007/s11606-018-4376-z.pdf",
+      "unpaywall_landing": "https://doi.org/10.1007/s11606-018-4376-z",
+      "unpaywall_host_type": "publisher",
+      "unpaywall_version": "publishedVersion",
+      "openalex_oa_url": "https://link.springer.com/content/pdf/10.1007/s11606-018-4376-z.pdf",
+      "epmc_is_oa": "N"
+    },
+    {
+      "study_id": "Rayburn_2019_REC00942",
+      "year": 2019,
+      "journal": "Academic Medicine",
+      "oa_status": "bronze",
+      "pmcid": null,
+      "pmc_fetched": false,
+      "unpaywall_pdf": "https://links.lww.com/ACADMED/A764",
+      "unpaywall_landing": "https://doi.org/10.1097/acm.0000000000003043",
+      "unpaywall_host_type": "publisher",
+      "unpaywall_version": "publishedVersion",
+      "openalex_oa_url": "https://links.lww.com/ACADMED/A764",
+      "epmc_is_oa": "N"
+    },
+    {
+      "study_id": "Sarana_2026_REC04556",
+      "year": 2026,
+      "journal": "Medicine and health care organization",
+      "oa_status": "gold",
+      "pmcid": null,
+      "pmc_fetched": false,
+      "unpaywall_pdf": null,
+      "unpaywall_landing": "https://doi.org/10.56871/mhco.2026.48.48.003",
+      "unpaywall_host_type": "publisher",
+      "unpaywall_version": "publishedVersion",
+      "openalex_oa_url": "https://doi.org/10.56871/mhco.2026.48.48.003",
+      "epmc_is_oa": null
+    },
+    {
+      "study_id": "Wakeling_2019_REC03998",
+      "year": 2019,
+      "journal": "Journal of Continuing Education in the Health Professions",
+      "oa_status": "green",
+      "pmcid": null,
+      "pmc_fetched": false,
+      "unpaywall_pdf": null,
+      "unpaywall_landing": "https://research.manchester.ac.uk/en/publications/3385907b-e54a-4000-ac8b-3f03d24e24df",
+      "unpaywall_host_type": "repository",
+      "unpaywall_version": "publishedVersion",
+      "openalex_oa_url": "https://research.manchester.ac.uk/en/publications/3385907b-e54a-4000-ac8b-3f03d24e24df",
+      "epmc_is_oa": "N"
+    }
+  ],
+  "records": [
+    {
+      "study_id": "AlKhuja_2026_REC00325",
+      "year": 2026,
+      "journal": "Preprints.org",
+      "doi": "10.20944/preprints202608.1862.v1",
+      "pmid": null,
+      "pmcid": null,
+      "is_oa_reported": true,
+      "oa_status": "green",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.20944/preprints202608.1862.v1%22&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "N",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Free",
+            "site": "DOI",
+            "url": "https://doi.org/10.20944/preprints202608.1862.v1"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.20944/preprints202608.1862.v1?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W7204278172",
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://doi.org/10.20944/preprints202608.1862.v1",
+        "any_repository_has_fulltext": true,
+        "oa_locations": [
+          {
+            "is_oa": true,
+            "version": "submittedVersion",
+            "license": "cc-by",
+            "pdf_url": null,
+            "landing_page_url": "https://doi.org/10.20944/preprints202608.1862.v1",
+            "source_name": "Preprints.org",
+            "source_type": "repository"
+          }
+        ]
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.20944%2Fpreprints202608.1862.v1?email=dr.ariel.graff@gmail.com",
+        "is_oa": true,
+        "oa_status": "green",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": "https://doi.org/10.20944/preprints202608.1862.v1",
+        "best_oa_host_type": "repository",
+        "best_oa_version": "submittedVersion",
+        "best_oa_license": "cc-by",
+        "oa_locations": [
+          {
+            "host_type": "repository",
+            "version": "submittedVersion",
+            "license": "cc-by",
+            "evidence": "deprecated",
+            "url_for_pdf": null,
+            "url_for_landing_page": "https://doi.org/10.20944/preprints202608.1862.v1",
+            "endpoint_id": null
+          }
+        ]
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Barnes_2007_REC00017",
+      "year": 2007,
+      "journal": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1002/chp.143",
+      "pmid": "18085603",
+      "pmcid": null,
+      "is_oa_reported": true,
+      "oa_status": "green",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A18085603%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1002/chp.143"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1002/chp.143?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W1992952929",
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://jdc.jefferson.edu/cgi/viewcontent.cgi?article=1000&context=cme",
+        "any_repository_has_fulltext": true,
+        "oa_locations": [
+          {
+            "is_oa": true,
+            "version": "submittedVersion",
+            "license": null,
+            "pdf_url": "https://jdc.jefferson.edu/cgi/viewcontent.cgi?article=1000&context=cme",
+            "landing_page_url": "https://jdc.jefferson.edu/cme/1",
+            "source_name": "The Medicine Forum",
+            "source_type": "journal"
+          }
+        ]
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1002%2Fchp.143?email=dr.ariel.graff@gmail.com",
+        "is_oa": true,
+        "oa_status": "green",
+        "best_oa_url_for_pdf": "https://jdc.jefferson.edu/cgi/viewcontent.cgi?article=1000&context=cme",
+        "best_oa_landing_page": "https://jdc.jefferson.edu/cme/1",
+        "best_oa_host_type": "repository",
+        "best_oa_version": "submittedVersion",
+        "best_oa_license": null,
+        "oa_locations": [
+          {
+            "host_type": "repository",
+            "version": "submittedVersion",
+            "license": null,
+            "evidence": "deprecated",
+            "url_for_pdf": "https://jdc.jefferson.edu/cgi/viewcontent.cgi?article=1000&context=cme",
+            "url_for_landing_page": "https://jdc.jefferson.edu/cme/1",
+            "endpoint_id": "9ee8fd05fec9ff060f5"
+          }
+        ]
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Beydon_2010_REC04044",
+      "year": 2010,
+      "journal": "Annales Fran\u00e7aises d'Anesth\u00e9sie et de R\u00e9animation",
+      "doi": "10.1016/j.annfar.2010.08.013",
+      "pmid": "20934299",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A20934299%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.annfar.2010.08.013"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.annfar.2010.08.013?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2037827262",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1016%2Fj.annfar.2010.08.013?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Dietze_2024_REC00245",
+      "year": 2024,
+      "journal": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1097/ceh.0000000000000577",
+      "pmid": "39330999",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39330999%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "N",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1097/CEH.0000000000000577"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1097/ceh.0000000000000577?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W4402902948",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1097%2Fceh.0000000000000577?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Fiks_2016_REC08689",
+      "year": 2016,
+      "journal": "Pediatrics",
+      "doi": "10.1542/peds.2015-0675",
+      "pmid": "26908681",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A26908681%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "pdf",
+            "availability": "Free",
+            "site": "Unpaywall",
+            "url": "https://pediatrics.aappublications.org/content/pediatrics/137/3/e20150675.full.pdf"
+          },
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1542/peds.2015-0675"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1542/peds.2015-0675?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2322048484",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1542%2Fpeds.2015-0675?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Fore_1992_REC02995",
+      "year": 1992,
+      "journal": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1002/chp.4750120311",
+      "pmid": null,
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": false,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002/chp.4750120311%22&format=json&resultType=core&pageSize=2"
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1002/chp.4750120311?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2156743013",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1002%2Fchp.4750120311?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Gosain_2011_REC01028",
+      "year": 2011,
+      "journal": "Plastic & Reconstructive Surgery",
+      "doi": "10.1097/prs.0b013e3182268d5d",
+      "pmid": "21921774",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A21921774%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "N",
+        "fullTextUrlList": [
+          {
+            "style": "html",
+            "availability": "Free",
+            "site": "Unpaywall",
+            "url": "https://journals.lww.com/plasreconsurg/Fulltext/2011/10000/Maintenance_of_Certification_in_Plastic_Surgery_.38.aspx"
+          },
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1097/PRS.0b013e3182268d5d"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1097/prs.0b013e3182268d5d?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2315727724",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1097%2Fprs.0b013e3182268d5d?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Gray_2014_REC05352",
+      "year": 2014,
+      "journal": "JAMA",
+      "doi": "10.1001/jama.2014.12716",
+      "pmid": "25490325",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25490325%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1001/jama.2014.12716"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1001/jama.2014.12716?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2113099304",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1001%2Fjama.2014.12716?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Gray_2018_REC08674",
+      "year": 2018,
+      "journal": "Annals of internal medicine",
+      "doi": "10.7326/m16-2643",
+      "pmid": "29893788",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A29893788%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.7326/M16-2643"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.7326/m16-2643?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2808207346",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.7326%2Fm16-2643?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Holmboe_2008_REC05894",
+      "year": 2008,
+      "journal": "Archives of internal medicine",
+      "doi": "10.1001/archinte.168.13.1396",
+      "pmid": "18625919",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A18625919%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "abs",
+            "availability": "Free",
+            "site": "archinte.ama-assn.org",
+            "url": "http://archinte.ama-assn.org/cgi/content/abstract/168/13/1396"
+          },
+          {
+            "style": "html",
+            "availability": "Subscription required",
+            "site": "archinte.ama-assn.org",
+            "url": "http://archinte.ama-assn.org/cgi/content/full/168/13/1396"
+          },
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1001/archinte.168.13.1396"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1001/archinte.168.13.1396?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W1993584675",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1001%2Farchinte.168.13.1396?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Kawczak_2009_REC00981",
+      "year": 2009,
+      "journal": "Academic Medicine",
+      "doi": "10.1097/acm.0b013e3181c42f80",
+      "pmid": "20042829",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A20042829%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "html",
+            "availability": "Free",
+            "site": "Unpaywall",
+            "url": "https://journals.lww.com/academicmedicine/Fulltext/2010/01000/The_Effect_of_Industry_Support_on_Participants_.26.aspx"
+          },
+          {
+            "style": "abs",
+            "availability": "Free",
+            "site": "www.academicmedicine.org",
+            "url": "http://content.wkhealth.com/linkback/openurl?issn=1040-2446&volume=85&issue=1&spage=80"
+          },
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1097/ACM.0b013e3181c42f80"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1097/acm.0b013e3181c42f80?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2129439170",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1097%2Facm.0b013e3181c42f80?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Kempen_2014_REC00985",
+      "year": 2014,
+      "journal": "Anesthesia & Analgesia",
+      "doi": "10.1213/ane.0000000000000061",
+      "pmid": "24842183",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A24842183%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "N",
+        "fullTextUrlList": [
+          {
+            "style": "html",
+            "availability": "Free",
+            "site": "Unpaywall",
+            "url": "https://journals.lww.com/anesthesia-analgesia/Fulltext/2014/06000/Maintenance_of_Certification_and_Licensure_.30.aspx"
+          },
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1213/ANE.0000000000000061"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1213/ane.0000000000000061?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2333938277",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1213%2Fane.0000000000000061?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Kole_2026_REC08203",
+      "year": 2026,
+      "journal": "Academic radiology",
+      "doi": "10.1016/j.acra.2026.04.031",
+      "pmid": "42140782",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42140782%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "N",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.acra.2026.04.031"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.acra.2026.04.031?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W7161251297",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1016%2Fj.acra.2026.04.031?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Lee_2007_REC03621",
+      "year": 2007,
+      "journal": "PubMed",
+      "doi": null,
+      "pmid": "17401773",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A17401773%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": []
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/pmid:17401773?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2161245229",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": false,
+        "reason": "no_doi"
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "McDonald_2018_REC03574",
+      "year": 2018,
+      "journal": "Journal of General Internal Medicine",
+      "doi": "10.1007/s11606-018-4376-z",
+      "pmid": "29516388",
+      "pmcid": "PMC6082195",
+      "is_oa_reported": true,
+      "oa_status": "bronze",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC6082195&format=json&resultType=core&pageSize=2",
+        "pmcid": "PMC6082195",
+        "isOpenAccess": "N",
+        "inPMC": "Y",
+        "hasPDF": "Y",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "pdf",
+            "availability": "Free",
+            "site": "Unpaywall",
+            "url": "https://link.springer.com/content/pdf/10.1007/s11606-018-4376-z.pdf"
+          },
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s11606-018-4376-z"
+          },
+          {
+            "style": "html",
+            "availability": "Free",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6082195"
+          },
+          {
+            "style": "pdf",
+            "availability": "Free",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6082195?pdf=render"
+          },
+          {
+            "style": "doi",
+            "availability": "Free",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s11606-018-4376-z"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1007/s11606-018-4376-z?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2793612186",
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://link.springer.com/content/pdf/10.1007/s11606-018-4376-z.pdf",
+        "any_repository_has_fulltext": true,
+        "oa_locations": [
+          {
+            "is_oa": true,
+            "version": "publishedVersion",
+            "license": null,
+            "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11606-018-4376-z.pdf",
+            "landing_page_url": "https://doi.org/10.1007/s11606-018-4376-z",
+            "source_name": "Journal of General Internal Medicine",
+            "source_type": "journal"
+          },
+          {
+            "is_oa": true,
+            "version": "publishedVersion",
+            "license": null,
+            "pdf_url": null,
+            "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6082195/",
+            "source_name": "PubMed Central",
+            "source_type": "repository"
+          }
+        ]
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1007%2Fs11606-018-4376-z?email=dr.ariel.graff@gmail.com",
+        "is_oa": true,
+        "oa_status": "bronze",
+        "best_oa_url_for_pdf": "https://link.springer.com/content/pdf/10.1007/s11606-018-4376-z.pdf",
+        "best_oa_landing_page": "https://doi.org/10.1007/s11606-018-4376-z",
+        "best_oa_host_type": "publisher",
+        "best_oa_version": "publishedVersion",
+        "best_oa_license": null,
+        "oa_locations": [
+          {
+            "host_type": "publisher",
+            "version": "publishedVersion",
+            "license": null,
+            "evidence": "deprecated",
+            "url_for_pdf": "https://link.springer.com/content/pdf/10.1007/s11606-018-4376-z.pdf",
+            "url_for_landing_page": "https://doi.org/10.1007/s11606-018-4376-z",
+            "endpoint_id": null
+          },
+          {
+            "host_type": "repository",
+            "version": "publishedVersion",
+            "license": null,
+            "evidence": "deprecated",
+            "url_for_pdf": null,
+            "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6082195/",
+            "endpoint_id": "ac9de7698155b820de7"
+          }
+        ]
+      },
+      "pmc_fetch": {
+        "ok": false,
+        "method": "ncbi_eutils_pmc_xml",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6082195&retmode=xml",
+        "status": 200,
+        "chars": 2078,
+        "bytes_raw": 10020,
+        "sha256": "5950e1e79a73b7a0801ea1044dd1d8378dfeaf76a05ddc3563a7640cd3471a18",
+        "utc_timestamp": "2026-12-22T22:39:46Z",
+        "prior_attempts": [
+          {
+            "method": "europe_pmc_xml",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6082195/fullTextXML",
+            "status": 500,
+            "error": "HTTP 500: "
+          },
+          {
+            "method": "ncbi_bioc_oa",
+            "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6082195/unicode",
+            "status": 200,
+            "error": ""
+          }
+        ],
+        "note": "Removed abstract-only efetch XML (2,078 chars, no full-text <body>). Full article is freely readable at Springer/PMC in a standard browser."
+      }
+    },
+    {
+      "study_id": "Quigg_2009_REC00024",
+      "year": 2009,
+      "journal": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1002/chp.20042",
+      "pmid": "19998446",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A19998446%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1002/chp.20042"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1002/chp.20042?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2006111744",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1002%2Fchp.20042?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Rayburn_2019_REC00942",
+      "year": 2019,
+      "journal": "Academic Medicine",
+      "doi": "10.1097/acm.0000000000003043",
+      "pmid": "31626001",
+      "pmcid": null,
+      "is_oa_reported": true,
+      "oa_status": "bronze",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A31626001%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "pdf",
+            "availability": "Free",
+            "site": "Unpaywall",
+            "url": "http://links.lww.com/ACADMED/A764"
+          },
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1097/ACM.0000000000003043"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1097/acm.0000000000003043?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2981263306",
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://links.lww.com/ACADMED/A764",
+        "any_repository_has_fulltext": false,
+        "oa_locations": [
+          {
+            "is_oa": true,
+            "version": "publishedVersion",
+            "license": null,
+            "pdf_url": "https://links.lww.com/ACADMED/A764",
+            "landing_page_url": "https://doi.org/10.1097/acm.0000000000003043",
+            "source_name": "Academic Medicine",
+            "source_type": "journal"
+          }
+        ]
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1097%2Facm.0000000000003043?email=dr.ariel.graff@gmail.com",
+        "is_oa": true,
+        "oa_status": "bronze",
+        "best_oa_url_for_pdf": "https://links.lww.com/ACADMED/A764",
+        "best_oa_landing_page": "https://doi.org/10.1097/acm.0000000000003043",
+        "best_oa_host_type": "publisher",
+        "best_oa_version": "publishedVersion",
+        "best_oa_license": null,
+        "oa_locations": [
+          {
+            "host_type": "publisher",
+            "version": "publishedVersion",
+            "license": null,
+            "evidence": "deprecated",
+            "url_for_pdf": "https://links.lww.com/ACADMED/A764",
+            "url_for_landing_page": "https://doi.org/10.1097/acm.0000000000003043",
+            "endpoint_id": null
+          }
+        ]
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Sandhu_2015_REC03076",
+      "year": 2015,
+      "journal": "Annals of Internal Medicine",
+      "doi": "10.7326/m15-1011",
+      "pmid": "26216046",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A26216046%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.7326/M15-1011"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.7326/m15-1011?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W1924590431",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.7326%2Fm15-1011?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Sarana_2026_REC04556",
+      "year": 2026,
+      "journal": "Medicine and health care organization",
+      "doi": "10.56871/mhco.2026.48.48.003",
+      "pmid": null,
+      "pmcid": null,
+      "is_oa_reported": true,
+      "oa_status": "gold",
+      "europe_pmc": {
+        "found": false,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.56871/mhco.2026.48.48.003%22&format=json&resultType=core&pageSize=2"
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.56871/mhco.2026.48.48.003?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W7204274452",
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://doi.org/10.56871/mhco.2026.48.48.003",
+        "any_repository_has_fulltext": false,
+        "oa_locations": [
+          {
+            "is_oa": true,
+            "version": "publishedVersion",
+            "license": "cc-by",
+            "pdf_url": null,
+            "landing_page_url": "https://doi.org/10.56871/mhco.2026.48.48.003",
+            "source_name": "Medicine and health care organization",
+            "source_type": "journal"
+          }
+        ]
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.56871%2Fmhco.2026.48.48.003?email=dr.ariel.graff@gmail.com",
+        "is_oa": true,
+        "oa_status": "gold",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": "https://doi.org/10.56871/mhco.2026.48.48.003",
+        "best_oa_host_type": "publisher",
+        "best_oa_version": "publishedVersion",
+        "best_oa_license": "cc-by",
+        "oa_locations": [
+          {
+            "host_type": "publisher",
+            "version": "publishedVersion",
+            "license": "cc-by",
+            "evidence": "deprecated",
+            "url_for_pdf": null,
+            "url_for_landing_page": "https://doi.org/10.56871/mhco.2026.48.48.003",
+            "endpoint_id": null
+          }
+        ]
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Sheth_2022_REC03236",
+      "year": 2022,
+      "journal": "American Journal of Ophthalmology",
+      "doi": "10.1016/j.ajo.2022.11.001",
+      "pmid": "36370838",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A36370838%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.ajo.2022.11.001"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ajo.2022.11.001?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W4308601319",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1016%2Fj.ajo.2022.11.001?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Simpkins_2007_REC06154",
+      "year": 2007,
+      "journal": "Archives of internal medicine",
+      "doi": null,
+      "pmid": "17998498",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A17998498%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1001/archinte.167.20.2240"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/pmid:17998498?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2084230458",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": false,
+        "reason": "no_doi"
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Tabas_2011_REC00921",
+      "year": 2011,
+      "journal": "Archives of Internal Medicine",
+      "doi": "10.1001/archinternmed.2011.179",
+      "pmid": "21555662",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A21555662%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1001/archinternmed.2011.179"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1001/archinternmed.2011.179?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W1992945952",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1001%2Farchinternmed.2011.179?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Tofade_2012_REC02925",
+      "year": 2012,
+      "journal": "Journal of Pharmacy Practice",
+      "doi": "10.1177/0897190012452311",
+      "pmid": "22869909",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A22869909%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1177/0897190012452311"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1177/0897190012452311?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2110603762",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1177%2F0897190012452311?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Wakeling_2019_REC03998",
+      "year": 2019,
+      "journal": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1097/ceh.0000000000000236",
+      "pmid": "30730475",
+      "pmcid": null,
+      "is_oa_reported": true,
+      "oa_status": "green",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30730475%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "N",
+        "fullTextUrlList": [
+          {
+            "style": "pdf",
+            "availability": "Open access",
+            "site": "Unpaywall",
+            "url": "https://research-repository.griffith.edu.au/bitstream/10072/418334/2/Archer2850584-Accepted.pdf"
+          },
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1097/CEH.0000000000000236"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1097/ceh.0000000000000236?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2913115794",
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://research.manchester.ac.uk/en/publications/3385907b-e54a-4000-ac8b-3f03d24e24df",
+        "any_repository_has_fulltext": true,
+        "oa_locations": [
+          {
+            "is_oa": true,
+            "version": "publishedVersion",
+            "license": "other-oa",
+            "pdf_url": null,
+            "landing_page_url": "https://research.manchester.ac.uk/en/publications/3385907b-e54a-4000-ac8b-3f03d24e24df",
+            "source_name": "Research Explorer (The University of Manchester)",
+            "source_type": "repository"
+          },
+          {
+            "is_oa": true,
+            "version": "submittedVersion",
+            "license": null,
+            "pdf_url": "https://pearl.plymouth.ac.uk/context/pms-research/article/1473/viewcontent/Wakeling_20et_20al_20Reflective_20practice_20Accepted_20Version.pdf",
+            "landing_page_url": "https://pearl.plymouth.ac.uk/pms-research/474",
+            "source_name": "PEARL (University of Plymouth)",
+            "source_type": "repository"
+          }
+        ]
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1097%2Fceh.0000000000000236?email=dr.ariel.graff@gmail.com",
+        "is_oa": true,
+        "oa_status": "green",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": "https://research.manchester.ac.uk/en/publications/3385907b-e54a-4000-ac8b-3f03d24e24df",
+        "best_oa_host_type": "repository",
+        "best_oa_version": "publishedVersion",
+        "best_oa_license": "other-oa",
+        "oa_locations": [
+          {
+            "host_type": "repository",
+            "version": "publishedVersion",
+            "license": "other-oa",
+            "evidence": "deprecated",
+            "url_for_pdf": null,
+            "url_for_landing_page": "https://research.manchester.ac.uk/en/publications/3385907b-e54a-4000-ac8b-3f03d24e24df",
+            "endpoint_id": "a2159379ba58b1a63fd"
+          },
+          {
+            "host_type": "repository",
+            "version": "submittedVersion",
+            "license": null,
+            "evidence": "deprecated",
+            "url_for_pdf": "https://pearl.plymouth.ac.uk/context/pms-research/article/1473/viewcontent/Wakeling_20et_20al_20Reflective_20practice_20Accepted_20Version.pdf",
+            "url_for_landing_page": "https://pearl.plymouth.ac.uk/pms-research/474",
+            "endpoint_id": "qtpqmhfltdpvzwmt5t5p"
+          }
+        ]
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Xu_2019_REC08623",
+      "year": 2019,
+      "journal": "American journal of medical quality : the official journal of the American College of Medical Quality",
+      "doi": "10.1177/1062860618822752",
+      "pmid": "30654617",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30654617%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "Y",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1177/1062860618822752"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1177/1062860618822752?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2910638185",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1177%2F1062860618822752?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    },
+    {
+      "study_id": "Zhou_2018_REC03115",
+      "year": 2018,
+      "journal": "Anesthesiology",
+      "doi": "10.1097/aln.0000000000002326",
+      "pmid": "29965814",
+      "pmcid": null,
+      "is_oa_reported": false,
+      "oa_status": "closed",
+      "europe_pmc": {
+        "found": true,
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A29965814%20AND%20SRC%3AMED&format=json&resultType=core&pageSize=2",
+        "pmcid": null,
+        "isOpenAccess": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasTextMinedTerms": "N",
+        "fullTextUrlList": [
+          {
+            "style": "doi",
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.1097/ALN.0000000000002326"
+          }
+        ]
+      },
+      "openalex": {
+        "found": true,
+        "url": "https://api.openalex.org/works/https://doi.org/10.1097/aln.0000000000002326?mailto=dr.ariel.graff@gmail.com",
+        "openalex_id": "https://openalex.org/W2810769316",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false,
+        "oa_locations": []
+      },
+      "unpaywall": {
+        "found": true,
+        "url": "https://api.unpaywall.org/v2/10.1097%2Faln.0000000000002326?email=dr.ariel.graff@gmail.com",
+        "is_oa": false,
+        "oa_status": "closed",
+        "best_oa_url_for_pdf": null,
+        "best_oa_landing_page": null,
+        "best_oa_host_type": null,
+        "best_oa_version": null,
+        "best_oa_license": null,
+        "oa_locations": []
+      },
+      "pmc_fetch": null
+    }
+  ],
+  "oa_supplement_downloaded_count": 1
+}
