@@ -1,43 +1,43 @@
 {
-  "utc_timestamp": "2026-12-21T20:04:20Z",
+  "utc_timestamp": "2026-12-22T13:41:22Z",
   "prisma_2020_counts": {
     "db_raw_total": 10991,
     "duplicates_removed": 2067,
     "unique_screened": 8924,
     "with_abstract": 6810,
-    "s1_excluded": 6236,
-    "s1_e1": 3390,
-    "s1_e2": 1783,
-    "s1_e3": 1063,
-    "s1_advanced": 2688,
-    "core_ad_total": 425,
-    "stratum_e": 921,
+    "s1_excluded": 5940,
+    "s1_e1": 3320,
+    "s1_e2": 1746,
+    "s1_e3": 874,
+    "s1_advanced": 2984,
+    "core_ad_total": 430,
+    "stratum_e": 933,
     "no_abs_oa_check": 176,
-    "s2a_excluded": 1166,
-    "s2a_ft6": 929,
-    "s2a_ft4": 129,
-    "s2a_ft5": 64,
-    "s2a_ft3": 29,
+    "s2a_excluded": 1445,
+    "s2a_ft6": 1043,
+    "s2a_ft4": 220,
+    "s2a_ft5": 135,
+    "s2a_ft3": 32,
     "s2a_ft2": 15,
-    "s2a_remaining": 1522,
+    "s2a_remaining": 1539,
     "oa_fulltexts_downloaded": 28,
-    "deep_reviewed_total": 63,
-    "deep_reviewed_db": 60,
+    "deep_reviewed_total": 80,
+    "deep_reviewed_db": 77,
     "deferred_queue": 1462,
-    "deep_excluded_total": 20,
-    "deep_excl_summary": "FT2: 2 | FT4: 2 | FT5: 6 | FT6: 10",
-    "included_total": 43,
-    "inc_primary": 36,
+    "deep_excluded_total": 32,
+    "deep_excl_summary": "FT2: 3 | FT3: 2 | FT4: 3 | FT5: 9 | FT6: 15",
+    "included_total": 48,
+    "inc_primary": 41,
     "inc_sr": 6,
     "inc_grey": 1,
     "inc_ft": 22,
-    "inc_abs": 21,
+    "inc_abs": 26,
     "grey_reports_n": 8,
     "grey_pdfs_n": 5,
     "citation_chased_n": 3
   },
   "source_streams": {
-    "peer_reviewed_primary": 36,
+    "peer_reviewed_primary": 41,
     "prior_systematic_review": 6,
     "grey_literature_accreditor_report": 1
   },
@@ -71,7 +71,7 @@
         0,
         0,
         0,
-        95
+        104
       ],
       [
         0,
@@ -81,7 +81,7 @@
         0,
         0,
         0,
-        19
+        20
       ]
     ],
     "domains": [
@@ -133,16 +133,16 @@
       [
         18,
         2,
-        27,
-        18,
-        33
+        29,
+        21,
+        37
       ],
       [
         0,
         3,
         2,
         2,
-        16
+        17
       ]
     ]
   },
@@ -150,31 +150,31 @@
     "accreditor_affiliated": {
       "null_no_effect": 7,
       "benefit_favorable": 26,
-      "descriptive_financial_metric": 24,
-      "harm_or_unfavorable_cost": 6,
-      "mixed_unclear": 6
+      "descriptive_financial_metric": 27,
+      "harm_or_unfavorable_cost": 7,
+      "mixed_unclear": 7
     },
     "independent_or_unspecified": {
       "null_no_effect": 8,
-      "harm_or_unfavorable_cost": 24,
+      "harm_or_unfavorable_cost": 25,
       "benefit_favorable": 26,
-      "descriptive_financial_metric": 25,
-      "mixed_unclear": 15
+      "descriptive_financial_metric": 27,
+      "mixed_unclear": 17
     }
   },
   "exploratory_coi_fisher_exact": {
     "contingency_table": {
       "accreditor_fav_vs_harm": [
         26,
-        6
+        7
       ],
       "independent_fav_vs_harm": [
         26,
-        24
+        25
       ]
     },
-    "odds_ratio": 4.0,
-    "p_value": 0.0096,
+    "odds_ratio": 3.57,
+    "p_value": 0.0122,
     "caveat": "Exploratory descriptive test at the outcome level; outcomes are clustered within studies and not statistically independent."
   },
   "coi_figure_data": {
@@ -188,11 +188,11 @@
         "independent_or_unspecified": 2
       },
       "domain_3_administrative_governance": {
-        "accreditor_affiliated": 11,
-        "independent_or_unspecified": 17
+        "accreditor_affiliated": 14,
+        "independent_or_unspecified": 19
       },
       "domain_4_monetary_commercial": {
-        "accreditor_affiliated": 2,
+        "accreditor_affiliated": 3,
         "independent_or_unspecified": 7
       }
     },
@@ -200,16 +200,16 @@
       "Accreditor-Affiliated\nPrimary Studies": {
         "benefit_favorable": 26,
         "null_no_effect": 7,
-        "harm_or_unfavorable_cost": 6,
-        "mixed_unclear": 6,
-        "descriptive_financial_metric": 24
+        "harm_or_unfavorable_cost": 7,
+        "mixed_unclear": 7,
+        "descriptive_financial_metric": 27
       },
       "Independent / Unspecified\nPrimary Studies": {
         "benefit_favorable": 26,
         "null_no_effect": 8,
-        "harm_or_unfavorable_cost": 24,
-        "mixed_unclear": 15,
-        "descriptive_financial_metric": 25
+        "harm_or_unfavorable_cost": 25,
+        "mixed_unclear": 17,
+        "descriptive_financial_metric": 27
       }
     }
   },
@@ -303,6 +303,11 @@
     "Kempen_2014_REC00985",
     "Gosain_2011_REC01028",
     "Antwi_2021_HRH",
-    "Mwaka_2026_BMJOpen"
+    "Mwaka_2026_BMJOpen",
+    "Fore_1992_REC02995",
+    "Tofade_2012_REC02925",
+    "Wakeling_2019_REC03998",
+    "Sarana_2026_REC04556",
+    "Beydon_2010_REC04044"
   ]
 }

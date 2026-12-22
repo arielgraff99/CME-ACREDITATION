@@ -1,0 +1,19 @@
+{
+  "batch_id": "batch_07_excluded",
+  "utc_timestamp": "2026-12-22T13:36:30Z",
+  "note": "Deep-review exclusions among the 17 records advancing past Stage 2A from the 296 Amendment #2 Stage 1 v2 rescues.",
+  "records": [
+    {"record_id": "REC_00032", "ft_code": "FT3_WRONG_POPULATION", "title": "Where Are We At? An Empirical Study of Levels and Methods of Evaluating Continuing Professional Development", "reason": "School teachers (223 CPD coordinators, 416 teachers in England), not healthcare professionals."},
+    {"record_id": "REC_00118", "ft_code": "FT5_SURROGATE_ONLY_L1_L4", "title": "Upskilling in Healthy Longevity Medicine and Its Association With Physicians' Implementation Intent and Self-Reported Clinical Confidence", "reason": "Cross-sectional self-reported confidence/intent survey (n=113, 19.2% response) with no objective L5-L7 clinical, resource, regulatory, or financial outcomes."},
+    {"record_id": "REC_01115", "ft_code": "FT6_NO_EMPIRICAL_DATA", "title": "Structures and functions of physician regulatory authorities in English-speaking countries: implications for physician licensure governance in Korea", "reason": "Narrative policy overview of 4 regulators without extractable empirical or financial outcomes."},
+    {"record_id": "REC_01175", "ft_code": "FT6_NO_EMPIRICAL_DATA", "title": "Developing and implementing an effective framework for collaboration: the experience of the CS2day collaborative.", "reason": "Descriptive organizational framework essay without extractable empirical data."},
+    {"record_id": "REC_01680", "ft_code": "FT6_NO_EMPIRICAL_DATA", "title": "Psychosocial Training Goes Online", "reason": "News/feature note describing APOS online curriculum launch without empirical data."},
+    {"record_id": "REC_02248", "ft_code": "FT6_NO_EMPIRICAL_DATA", "title": "A PROFESSIONAL SOCIETY", "reason": "Commentary/meeting report without empirical data."},
+    {"record_id": "REC_03217", "ft_code": "FT2_DUPLICATE_OR_ABSTRACT", "title": "Eportfolio – A convenient portal for participation in Continuing Professional Development activities in the State of Qatar", "reason": "Conference abstract (QFARC) reporting qualitative claim of 'high rates of satisfaction' without sample size, response rate, or any numeric outcome."},
+    {"record_id": "REC_03651", "ft_code": "FT5_SURROGATE_ONLY_L1_L4", "title": "Public health physicians' knowledge of core skills and current policy: clinical audit by questionnaire", "reason": "MCQ knowledge audit only (Moore L3) without L5-L7, resource, regulatory, or financial outcomes."},
+    {"record_id": "REC_04095", "ft_code": "FT3_WRONG_POPULATION", "title": "Formación en Medicina del Dolor en América Latina.", "reason": "Landscape survey of pain medicine specialty training programs rather than accredited CME/CPD/MOC outcomes."},
+    {"record_id": "REC_04469", "ft_code": "FT6_NO_EMPIRICAL_DATA", "title": "Can US Medical Schools Teach About Structural Racism?", "reason": "Policy commentary primarily on LCME medical school curriculum with no empirical CME accreditation data."},
+    {"record_id": "REC_04660", "ft_code": "FT4_NOT_ACCREDITED_EXPOSURE", "title": "Instructions for Obtaining Journal CME credit", "reason": "Boilerplate journal CME credit instruction notice."},
+    {"record_id": "REC_05441", "ft_code": "FT5_SURROGATE_ONLY_L1_L4", "title": "Development and evaluation of a pharmacogenomics educational program for pharmacists.", "reason": "Pre/post pharmacogenomics MCQ knowledge test only (Moore L3)."}
+  ]
+}

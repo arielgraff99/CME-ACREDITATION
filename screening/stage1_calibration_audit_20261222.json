@@ -1,0 +1,122 @@
+{
+  "utc_timestamp": "2026-12-22T13:03:09Z",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/18CttUFlSTnDENO8YdfDpgwGRvRBYVWr0GWjf7b2UK2Y/edit?usp=sharing",
+  "source_file_modified_utc": "2026-12-22T12:59:11.802Z",
+  "calibration_seed": 20261221,
+  "n_scored": 100,
+  "confusion_matrix_ref_calibration_sheet": {
+    "TP": 32,
+    "FP": 18,
+    "FN": 7,
+    "TN": 43
+  },
+  "percent_agreement_binary": 75.0,
+  "cohen_kappa_binary": 0.5,
+  "cohen_kappa_multiclass": 0.5357,
+  "pabak_binary": 0.5,
+  "sensitivity_recall_pct": 82.05,
+  "false_negative_rate_pct": 17.95,
+  "specificity_pct": 70.49,
+  "ppv_pct": 64.0,
+  "npv_pct": 86.0,
+  "targets": {
+    "kappa_gte_0_80": false,
+    "sensitivity_gte_95_pct": false
+  },
+  "false_negatives": [
+    {
+      "calib_idx": 26,
+      "record_id": "REC_04175",
+      "title": "Overcoming remoteness in CME videoteleconferencing: “I want my MD TV”",
+      "auto_code": "E3_OPINION_NO_DATA",
+      "reviewer_notes": "Qualitative study of a CME program accredited by the Medical Society of the State of New York awarding Category 1 CME credits."
+    },
+    {
+      "calib_idx": 37,
+      "record_id": "REC_02890",
+      "title": "Evaluation of continuing professional development portfolios for pharmacist license renewal",
+      "auto_code": "E2_NO_ACCREDITATION_LINK",
+      "reviewer_notes": "Evaluates CPD portfolios explicitly linked to pharmacist license renewal."
+    },
+    {
+      "calib_idx": 38,
+      "record_id": "REC_01187",
+      "title": "The Interface of Personality Traits and Anxiety Disorders.",
+      "auto_code": "E3_OPINION_NO_DATA",
+      "reviewer_notes": "Journal-based CME activity accredited by ACCME (3.0 Category 1 credits) with COI disclosure policy."
+    },
+    {
+      "calib_idx": 39,
+      "record_id": "REC_01609",
+      "title": "Optimising the impact of education for community pharmacy in Australia",
+      "auto_code": "E2_NO_ACCREDITATION_LINK",
+      "reviewer_notes": "Empirical study examining mandatory pharmacist CPD across Australia and registering authorities."
+    },
+    {
+      "calib_idx": 46,
+      "record_id": "REC_05232",
+      "title": "Role of simulation in U.S. physician licensure and certification.",
+      "auto_code": "E2_NO_ACCREDITATION_LINK",
+      "reviewer_notes": "Examines simulation in U.S. physician licensure/certification alongside traditional CME exercises."
+    },
+    {
+      "calib_idx": 79,
+      "record_id": "REC_02894",
+      "title": "ACCREDITATION OF THE HEALTH PROFESSIONAL AS A LAUNCH PAD FOR CONTINUING MEDICAL EDUCATION.",
+      "auto_code": "E3_OPINION_NO_DATA",
+      "reviewer_notes": "Russian (GT-supported); examines health professional accreditation as the foundation for continuous medical education (CME)."
+    },
+    {
+      "calib_idx": 91,
+      "record_id": "REC_04143",
+      "title": "Remedial Medical Education",
+      "auto_code": "E2_NO_ACCREDITATION_LINK",
+      "reviewer_notes": "Reviews remedial/personalized CME linked to state organizations and medical license suspension/revocation."
+    }
+  ],
+  "false_positives_count": 18,
+  "exclusion_code_mismatches_both_exclude": [
+    {
+      "calib_idx": 22,
+      "record_id": "REC_02003",
+      "human_code": "E3_OPINION_NO_DATA",
+      "auto_code": "E2_NO_ACCREDITATION_LINK",
+      "title": "The future of anaesthesiology"
+    },
+    {
+      "calib_idx": 31,
+      "record_id": "REC_02173",
+      "human_code": "E2_NO_ACCREDITATION_LINK",
+      "auto_code": "E1_NOT_CME_CPD_MOC",
+      "title": "Interpersonal Conflicts and Communication among Medical Residents, Nurses and Technologists"
+    },
+    {
+      "calib_idx": 68,
+      "record_id": "REC_02056",
+      "human_code": "E1_NOT_CME_CPD_MOC",
+      "auto_code": "E3_OPINION_NO_DATA",
+      "title": "A curriculum framework for continuing professional development in culinary studies"
+    },
+    {
+      "calib_idx": 73,
+      "record_id": "REC_06906",
+      "human_code": "E2_NO_ACCREDITATION_LINK",
+      "auto_code": "E3_OPINION_NO_DATA",
+      "title": "Management and leadership (continuing education credit)."
+    },
+    {
+      "calib_idx": 82,
+      "record_id": "REC_08298",
+      "human_code": "E2_NO_ACCREDITATION_LINK",
+      "auto_code": "E3_OPINION_NO_DATA",
+      "title": "Long term effects of smoking cessation program for cardiac patients ... (continuing education credit)."
+    },
+    {
+      "calib_idx": 96,
+      "record_id": "REC_03307",
+      "human_code": "E2_NO_ACCREDITATION_LINK",
+      "auto_code": "E3_OPINION_NO_DATA",
+      "title": "The tao of continuing medical education: Eastern traditions and modern education"
+    }
+  ]
+}

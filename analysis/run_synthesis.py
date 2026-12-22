@@ -217,10 +217,12 @@ def plot_prisma(prisma: dict) -> None:
         f"OA full texts retrieved: {prisma['oa_fulltexts_downloaded']} | Abstract-only: {prisma['inc_abs']}\n"
         f"Deferred queue (paywalled/Stratum E): {prisma['deferred_queue']:,}",
         fc="#EBF2FA")
+    deep_parts = prisma['deep_excl_summary'].split(' | ')
+    deep_line = '\n'.join([' | '.join(deep_parts[:3]), ' | '.join(deep_parts[3:])]) if len(deep_parts) > 3 else prisma['deep_excl_summary']
     box(48, 18.5, 22, 11.5,
         f"Excluded during deep review\n(n = {prisma['deep_excluded_total']})\n"
-        f"{prisma['deep_excl_summary']}",
-        fc="#FDF3F2", ec="#A94442")
+        f"{deep_line}",
+        fc="#FDF3F2", ec="#A94442", fs=7.9)
     arrow(43.6, 24.2, 47.4, 24.2)
 
     # Included boxes
@@ -623,7 +625,10 @@ def plot_accreditor_affiliation_bias(studies: list[dict]) -> dict:
     ax2.set_title("B. Outcome Direction by Author Affiliation")
     ax2.legend(ncol=3, fontsize=7.6, frameon=False, loc="upper center", bbox_to_anchor=(0.48, -0.18))
 
-    fig.text(0.5, -0.04, "*Multi-domain studies contribute to each domain reported; excludes 6 prior systematic reviews (1 accreditor-affiliated: Vuguziga 2026). Overall: 17/43 (39.5%) accreditor-affiliated.",
+    n_aff = sum(1 for s in studies if s["funding_and_coi"]["accreditor_affiliated_authors"])
+    n_tot = len(studies)
+    n_sr = sum(1 for s in studies if s.get("source_stream") == "prior_systematic_review")
+    fig.text(0.5, -0.04, f"*Multi-domain studies contribute to each domain reported; excludes {n_sr} prior systematic reviews (1 accreditor-affiliated: Vuguziga 2026). Overall: {n_aff}/{n_tot} ({n_aff/n_tot*100:.1f}%) accreditor-affiliated.",
              ha="center", fontsize=7.6, color="#555555", style="italic")
     fig.tight_layout()
     save_fig(fig, "fig7_accreditor_affiliation_bias")

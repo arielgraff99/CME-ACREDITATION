@@ -1,0 +1,473 @@
+[
+  {
+    "study_id": "Fore_1992_REC02995",
+    "citation": {
+      "title": "A survey of continuing medical education verification for license renewal",
+      "authors": ["Robert C. Fore"],
+      "year": 1992,
+      "journal_or_outlet": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1002/chp.4750120311",
+      "pmid": null,
+      "pmcid": null,
+      "url": "https://doi.org/10.1002/chp.4750120311",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": ["tier_1_direct_accreditation", "tier_3_admin_monetary_structure"],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "pre_2000"
+    },
+    "population": {
+      "professions": ["physicians"],
+      "specialty": "regulatory / state medical licensing boards",
+      "country_or_region": "United States",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 22
+    },
+    "intervention": {
+      "program_type": "mandatory_cme_policy",
+      "accrediting_body": "US state medical licensing boards (22 surveyed)",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "Cross-state comparison of CME credit verification and audit methods across 22 state boards"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "State boards accepting self-attestation only on license renewal applications",
+        "metric_type": "percentage",
+        "effect_estimate": 63.6,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Fourteen states (63.6%) accept attestations; 3 (13.6%) require lists plus attestation; 4 (18.2%) list only; 1 (4.6%) audit only."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "State boards employing an audit to verify CME compliance",
+        "metric_type": "percentage",
+        "effect_estimate": 77.3,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Seventeen states (77.3%) employ an audit (annually, biennially, triennially, or on an ongoing basis)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of auditing state boards auditing 10% or fewer physicians",
+        "metric_type": "percentage",
+        "effect_estimate": 76.5,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "Most states (76.5%) audit 10 percent or fewer physicians (reporting 75-100 percent compliance); commonest problems are poor recordkeeping/documentation and lack of time and personnel."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "OpenAlex raw_affiliation_strings: 'Assistant Dean for Graduate and Continuing Medical Education Mercer University School of Medicine Director of CME Medical Center of Central Georgia Macon, GA 31201'. Academic medical center CME director; not a state medical licensing board."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_02995",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+      "outcome_quotes": [
+        "Fourteen states (63.6%) accept attestations on the renewal application; three states (13.6%) require lists of CME activities along with the attestation and application; four states (18.2%) require a list of CME activities and no attestation; and one state (4.6%) relies on the audit process alone for verification.",
+        "Seventeen states (77.3%) employ an audit to verify compliance with CME requirements.",
+        "Most states (76.5%) audit 10 percent or fewer physicians and report a compliance rate of 75–100 percent."
+      ]
+    }
+  },
+  {
+    "study_id": "Tofade_2012_REC02925",
+    "citation": {
+      "title": "Evaluation of pharmacist continuing professional development portfolios.",
+      "authors": ["Toyin S. Tofade", "John N. Hedrick", "Stephen C. Dedrick", "Stephen M. Caiola"],
+      "year": 2012,
+      "journal_or_outlet": "Journal of Pharmacy Practice",
+      "doi": "10.1177/0897190012452311",
+      "pmid": "22869909",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22869909/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": ["tier_1_direct_accreditation", "tier_3_admin_monetary_structure"],
+    "study_design": {
+      "design_category": "financial_or_regulatory_audit",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": ["pharmacists"],
+      "specialty": "licensed pharmacists",
+      "country_or_region": "United States (North Carolina)",
+      "income_group": "HIC",
+      "n_clinicians": 30,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": null
+    },
+    "intervention": {
+      "program_type": "accredited_cpd_ce",
+      "accrediting_body": "North Carolina Board of Pharmacy (NCBOP) / ACPE",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "CPD portfolio adopted in place of annual 15-hour CE requirement for re-licensure"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Audited pharmacist CPD portfolios meeting >=15 hours of learning reported (verbatim 'Eighty percent')",
+        "metric_type": "percentage",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Abstract reports verbatim 'Eighty percent of portfolios had at least 15 hours of learning reported' (24/30; word-spelled in source, left null in numeric slot per strict digit-provenance rule)."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Audited CPD portfolios rated 'adequate' or 'comprehensive' overall",
+        "metric_type": "percentage",
+        "effect_estimate": 60.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Overall assessment of 'adequate' or 'comprehensive' noted for 60% of 30 portfolios; Measurable and Specific objective sections scored lowest (average 3 on 1-5 scale); average 5 learning objectives per individual."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": false,
+      "coi_notes": "OpenAlex raw_affiliation_strings list University of Maryland School of Pharmacy, UNC Eshelman School of Pharmacy, and University of Virginia Health System (academic institutions). NCBOP staff randomly selected the 30 portfolios."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_02925",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+      "outcome_quotes": [
+        "Eighty percent of portfolios had at least 15 hours of learning reported. Portfolio assessments indicated an average of 5 learning objectives per individual. Based on the scale of 1 to 5, the Measurable and Specific sections of the objectives scored the lowest with an average score of 3 on both sections.",
+        "An overall assessment of \"adequate\" or \"comprehensive\" was noted for 60% of the portfolios."
+      ]
+    }
+  },
+  {
+    "study_id": "Wakeling_2019_REC03998",
+    "citation": {
+      "title": "Reflective Practice for Patient Benefit: An Analysis of Doctors' Appraisal Portfolios in Scotland",
+      "authors": ["Judy Wakeling", "Sarah Holmes", "Alan Boyd", "John Tredinnick-Rowe", "Niall Cameron", "Martin Marshall", "Marie Bryce", "Julian C Archer"],
+      "year": 2019,
+      "journal_or_outlet": "Journal of Continuing Education in the Health Professions",
+      "doi": "10.1097/ceh.0000000000000236",
+      "pmid": "30730475",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30730475/",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "en",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": ["tier_1_direct_accreditation", "tier_3_admin_monetary_structure"],
+    "study_design": {
+      "design_category": "mixed_methods",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": ["physicians"],
+      "specialty": "practicing doctors & appraisers",
+      "country_or_region": "United Kingdom (Scotland)",
+      "income_group": "HIC",
+      "n_clinicians": 26,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 18
+    },
+    "intervention": {
+      "program_type": "revalidation",
+      "accrediting_body": "UK General Medical Council (GMC) / NHS Education for Scotland",
+      "mandatory_vs_voluntary": "mandatory",
+      "commercial_support_present": "unspecified",
+      "comparator": "None (in-depth case study of 18 portfolios plus 17 doctor and 9 appraiser interviews)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Limited written reflection, litigation fears, and low perceived value of patient feedback in revalidation portfolios",
+        "metric_type": "qualitative_theme",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "harm_or_unfavorable_cost",
+        "notes": "18 online portfolios examined plus interviews with 17 doctors and 9 appraisers (n=26 total). Portfolios showed little written reflection; most doctors unenthusiastic about documenting reflection and feared litigation use; patient feedback seen as less valuable/uncritical."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "accrediting_body",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "OpenAlex raw_affiliation_strings: 'The study was funded by the General Medical Council (GMC) (however, the research was independent of the GMC)'; authors include Research Lead-Medical & National Appraisal Advisor at NHS Education for Scotland, Specialty Training Manager at Revalidation Support Unit (Wales Deanery), and Vice Chair RCGP."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_03998",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+      "outcome_quotes": [
+        "Portfolios generally showed little written reflection, and most doctors were unenthusiastic about documenting reflective practice.",
+        "Reflecting on patient feedback was seen as less valuable because feedback tended to be uncritical."
+      ]
+    }
+  },
+  {
+    "study_id": "Sarana_2026_REC04556",
+    "citation": {
+      "title": "On the issue of attestation of specialists in the healthcare system of St. Petersburg (history, analysis, and current trends; attestation of doctors in 'Healthcare Organization and Public Health')",
+      "authors": ["Andrey M. Sarana", "Nikolay I. Vishnyakov", "Irina G. Nagnoynaya", "Elena V. Smirnova"],
+      "year": 2026,
+      "journal_or_outlet": "Medicine and health care organization",
+      "doi": "10.56871/mhco.2026.48.48.003",
+      "pmid": null,
+      "pmcid": null,
+      "url": "https://doi.org/10.56871/mhco.2026.48.48.003",
+      "source_database": "OpenAlex"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "ru",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": true
+    },
+    "analytical_tiers": ["tier_3_admin_monetary_structure"],
+    "study_design": {
+      "design_category": "financial_or_regulatory_audit",
+      "follow_up_months": null,
+      "era_bucket": "2015_present"
+    },
+    "population": {
+      "professions": ["physicians"],
+      "specialty": "healthcare organization and public health / multi-specialty",
+      "country_or_region": "Russian Federation (St. Petersburg)",
+      "income_group": "LMIC",
+      "n_clinicians": 16213,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 31
+    },
+    "intervention": {
+      "program_type": "mixed",
+      "accrediting_body": "Ministry of Health of the Russian Federation / St. Petersburg Health Committee (31 commissions)",
+      "mandatory_vs_voluntary": "mixed",
+      "commercial_support_present": "unspecified",
+      "comparator": "None (descriptive regulatory audit; distinguishes mandatory accreditation vs voluntary qualification attestation)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Physicians certified across 31 St. Petersburg attestation commissions (5-year window)",
+        "metric_type": "count",
+        "effect_estimate": 16213,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "16,213 doctors certified across 31 commissions, including 541 specializing in health organization & public health (5 years) and 134 attestation cases analyzed in 2024."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "accreditor_regulator",
+        "outcome_name": "Share of 2024 Healthcare Organization & Public Health attestations assigned highest qualification category",
+        "metric_type": "percentage",
+        "effect_estimate": 66.5,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Of 134 cases in 2024: 10.4% assigned II category, 23.1% I category, and 66.5% highest category. Engagement problems in voluntary attestation remain insufficiently solved."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "OpenAlex raw_affiliation_strings: 'Комитет по здравоохранению Санкт-Петербурга' (St. Petersburg Health Committee, operator of the 31 attestation commissions evaluated), plus Medical Information and Analytical Center and First St. Petersburg State Medical University."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_04556",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+      "outcome_quotes": [
+        "The work of 31 attestation commissions of the St. Petersburg Health Committee was analyzed, in which 16213 doctors were certified, including 541 doctors specializing in health organization and public health (“HP HO”) for 5 years.",
+        "Of all those certified in this specialty in 2024, 10.4% were assigned the II qualification category, 23.1% of the I category, and 66.5% of the highest category."
+      ]
+    }
+  },
+  {
+    "study_id": "Beydon_2010_REC04044",
+    "citation": {
+      "title": "[High fidelity simulation in Anesthesia and Intensive Care: context and opinion of performing centres--a survey by the French College of Anesthesiologists and Intensivists].",
+      "authors": ["L. Beydon", "B. Dureuil", "N. Nathan", "V. Piriou", "A. Steib", "Collège français des anesthésistes réanimateurs (Cfar)"],
+      "year": 2010,
+      "journal_or_outlet": "Annales Françaises d'Anesthésie et de Réanimation",
+      "doi": "10.1016/j.annfar.2010.08.013",
+      "pmid": "20934299",
+      "pmcid": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20934299/",
+      "source_database": "PubMed/MEDLINE"
+    },
+    "source_stream": "peer_reviewed_primary",
+    "translation": {
+      "source_language": "fr",
+      "translation_used": false,
+      "numeric_tables_verified_against_original": false
+    },
+    "analytical_tiers": ["tier_3_admin_monetary_structure"],
+    "study_design": {
+      "design_category": "cross_sectional",
+      "follow_up_months": null,
+      "era_bucket": "2000_2014"
+    },
+    "population": {
+      "professions": ["physicians"],
+      "specialty": "anesthesiology and intensive care simulation centers",
+      "country_or_region": "France",
+      "income_group": "HIC",
+      "n_clinicians": null,
+      "n_patients_or_encounters": null,
+      "n_providers_or_activities": 18
+    },
+    "intervention": {
+      "program_type": "accredited_cme_credits",
+      "accrediting_body": "Collège français des anesthésistes réanimateurs (Cfar)",
+      "mandatory_vs_voluntary": "unspecified",
+      "commercial_support_present": "yes",
+      "comparator": "None (national survey of 21 simulation centers; 18 responded)"
+    },
+    "outcomes": [
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Survey response rate of French high-fidelity simulation centers (18/21)",
+        "metric_type": "percentage",
+        "effect_estimate": 86.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "mixed_unclear",
+        "notes": "Eighteen of 21 centers answered (86%; all university hospitals); mostly used for resident training and only marginally able to train non-resident senior anesthesiologists for CME."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "Share of French simulation centers benefiting from manufacturers' equipment lending (verbatim 'one third')",
+        "metric_type": "percentage",
+        "effect_estimate": null,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "Abstract reports verbatim 'one third of centres benefit from manufacturers' lending' (exact rounded decimal not printed in source, left null per strict digit-provenance rule)."
+      }
+    ],
+    "funding_and_coi": {
+      "funder_category": "not_reported",
+      "accreditor_affiliated_authors": true,
+      "coi_notes": "OpenAlex raw_affiliation_strings: 'Commission accréditation du Cfar', 'Commission formation initiale du Cfar', 'Commission pédagogique du Cfar', 'Conseil scientifique du Cfar', and 'Présidente du Cfar' (evaluating accreditation criteria for their own college)."
+    },
+    "quality_appraisal": {
+      "instrument": "MMAT_2018",
+      "overall_rating": "Pending full text (abstract-only appraisal)"
+    },
+    "_provenance": {
+      "record_id": "REC_04044",
+      "source_type": "abstract_only_fulltext_unavailable",
+      "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+      "outcome_quotes": [
+        "Eighteen of 21 centres answered (86%; all university hospitals).",
+        "Funding is achieved via multiple sources and one third of centres benefit from manufacturers' lending."
+      ]
+    }
+  }
+]

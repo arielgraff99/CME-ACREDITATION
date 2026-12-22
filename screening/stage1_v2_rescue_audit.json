@@ -1,0 +1,4231 @@
+{
+  "utc_timestamp": "2026-12-22T13:33:37Z",
+  "version": "stage1_v2_amendment_2",
+  "total_rescued_from_exclude": 296,
+  "rescued_by_prev_code": {
+    "E3_OPINION_NO_DATA": 218,
+    "E2_NO_ACCREDITATION_LINK": 62,
+    "E1_NOT_CME_CPD_MOC": 16
+  },
+  "rescued_non_english": 42,
+  "transition_counts": {
+    "E1_NOT_CME_CPD_MOC -> E1_NOT_CME_CPD_MOC": 3320,
+    "E1_NOT_CME_CPD_MOC -> E2_NO_ACCREDITATION_LINK": 46,
+    "E1_NOT_CME_CPD_MOC -> E3_OPINION_NO_DATA": 8,
+    "E1_NOT_CME_CPD_MOC -> INCLUDE_FT": 13,
+    "E1_NOT_CME_CPD_MOC -> UNCERTAIN_INCLUDE_FT": 3,
+    "E2_NO_ACCREDITATION_LINK -> E2_NO_ACCREDITATION_LINK": 1700,
+    "E2_NO_ACCREDITATION_LINK -> E3_OPINION_NO_DATA": 21,
+    "E2_NO_ACCREDITATION_LINK -> INCLUDE_FT": 61,
+    "E2_NO_ACCREDITATION_LINK -> UNCERTAIN_INCLUDE_FT": 1,
+    "E3_OPINION_NO_DATA -> E3_OPINION_NO_DATA": 845,
+    "E3_OPINION_NO_DATA -> INCLUDE_FT": 184,
+    "E3_OPINION_NO_DATA -> UNCERTAIN_INCLUDE_FT": 34,
+    "INCLUDE_FT -> INCLUDE_FT": 2578,
+    "UNCERTAIN_INCLUDE_FT -> INCLUDE_FT": 2,
+    "UNCERTAIN_INCLUDE_FT -> UNCERTAIN_INCLUDE_FT": 108
+  },
+  "rescued_records": [
+    {
+      "record_id": "REC_00025",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "English",
+      "year": 2024,
+      "title": "Continuing Medical Education for Rural Learners: Addressing Knowledge and Access Gaps in Eastern North Carolina",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00032",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "English",
+      "year": 2008,
+      "title": "Where Are We At? An Empirical Study of Levels and Methods of Evaluating Continuing Professional Development",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00040",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "English",
+      "year": 2008,
+      "title": "Functional mentoring: a practical approach with multilevel outcomes.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00063",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "fre",
+      "year": 2020,
+      "title": "D\u00e9veloppement professionnel continu (DPC) et \u00e9mergence de la recertification en France. \u00c9volution l\u00e9gislative et commentaires",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00067",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2025,
+      "title": "China's national continuing medical education program for general practitioners: a cross-sectional survey (2016-2023).",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00079",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2025,
+      "title": "IFEM model framework for the accreditation of training sites for emergency medicine specialists.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00080",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2017,
+      "title": "Roles and Responsibilities in the Provision of Accredited Continuing Medical Education/Continuing Professional Development.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00089",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2026,
+      "title": "The New Gravity: How Generative AI Remapped Innovation and What Academia Must Do Next.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00096",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2026,
+      "title": "Contraceptive care for patients with bigger bodies in the US: Evaluation of a provider training intervention.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00101",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2026,
+      "title": "AI literacy as a core competency for health professionals: A consolidated framework for implementation research (CFIR)-Informed perspective.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00104",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2022,
+      "title": "Net Promoter Score (NPS): What Does Net Promoter Score Offer in the Evaluation of Continuing Medical Education?",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00118",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2026,
+      "title": "Upskilling in Healthy Longevity Medicine and Its Association With Physicians' Implementation Intent and Self-Reported Clinical Confidence: Cross-Sectional Observational Study.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00143",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2021,
+      "title": "Ten recommendations to improve pharmacy practice in low and middle-income countries (LMICs).",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_00144",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2020,
+      "title": "GP awareness, practice, knowledge and confidence: evaluation of the first nation-wide dementia-focused continuing medical education program in Australia.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00155",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2016,
+      "title": "The Haiti Medical Education Project: development and analysis of a competency based continuing medical education course in Haiti through distance learning.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00172",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2022,
+      "title": "Extracorporeal Shock Wave Therapy on Spasticity After Upper Motor Neuron Injury: A Systematic Review and Meta-analysis.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary",
+        "Prior_SR"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00173",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2024,
+      "title": "Assessing Knowledge, Competence, and Performance Following Web-Based Education on Early Breast Cancer Management: Health Care Professional Questionnaire Study and Anonymized Patient Records Analysis.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00181",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2020,
+      "title": "A proposal for the future of medical education accreditation in Korea.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00187",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2015,
+      "title": "Family physicians enhance end-of-life care: evaluation of a new continuing medical education learning module in British Columbia.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00207",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2018,
+      "title": "Learners' experiences of an enhanced surgical skills training program for family physicians.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00211",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2019,
+      "title": "Regulation of nursing professionals in Cambodia and Vietnam: a review of the evolution and key influences.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00226",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2011,
+      "title": "Digital slides and ACGME resident competencies in anatomic pathology: An altered paradigm for acquisition and assessment.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00228",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "eng",
+      "year": 2005,
+      "title": "The Royal Australian and New Zealand College of Psychiatrists.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00312",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2013,
+      "title": "Continuing professional development in mental health professions: does it really make a difference?",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00340",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2022,
+      "title": "Musculoskeletal and Neurological Pain Symptoms Among Hospitalized COVID-19 Patients.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00405",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2011,
+      "title": "Multimodal approaches to optimize outcomes of chronic opioid therapy in the management of chronic pain.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00408",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "ko",
+      "year": 2015,
+      "title": "\uc601\uad6d\uc758 NHS \ubcd1\uc6d0\uc57d\uc0ac \uc218\ub828 \ud604\ud669",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_00443",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Transformational Leadership: A Key Competency for Future Dentists",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_00465",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "The TOGETHER Model: A Next-Generation Integrated Framework for Communication in Healthcare.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00482",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2023,
+      "title": "Association of Selected State Policies and Requirements for Buprenorphine Treatment With Per Capita Months of Treatment",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D2_resource_econ",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00518",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "EBCP Expert consensus statement on basic qualifications and competencies for clinical perfusionists in Europe developed in collaboration with EACTS and EACTAIC: Knowledge, skills, and competencies required for contemporary clinical perfusion practice",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00523",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "ENHANCING HEALTHCARE QUALITY THROUGH EFFECTIVE COMMUNICATION AND TEAMWORK AMONG HEALTHCARE PROFESSIONALS",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00590",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2015,
+      "title": "A Study on Creating Awareness of Adverse Drug Reactions in Community Pharmacists in Bangalore",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00699",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "Can a doctor be too old to practice medicine?",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary",
+        "Prior_SR"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00843",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2016,
+      "title": "Disclosures, What Is Necessary and Sufficient?",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_00897",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2005,
+      "title": "ETHICS CHARTER FROM AMERICAN ACADEMY OF PAIN MEDICINE",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00930",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1999,
+      "title": "Portfolios in continuing medical education \u2013 effective and efficient?",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00937",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2017,
+      "title": "The Leadership Case for Investing in Continuing Professional Development.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_00957",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1997,
+      "title": "Portfolio\u2010based learning: continuing medical education for general practitioners \u2014 a mid\u2010point evaluation",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_00967",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2006,
+      "title": "Teaching and continuing professional development: an Italian experience.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01056",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2020,
+      "title": "Non-Compliance with Continuing Professional Development Requirements: Perspectives of Emergency Medical Care Practitioners in a Resource-Poor Setting",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01076",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2024,
+      "title": "Abstract B104: Identifying gaps in equitable cancer care: insights from US-based oncology professionals engaged in continuing medical education",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01081",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2020,
+      "title": "Is the Accreditation in Medical Education an Opportunity or a Burden?",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01086",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2004,
+      "title": "Improving access to learning in the workplace using technology in an accredited course.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D2_resource_econ",
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_01100",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "STRATEGIC IDENTIFICATION IMPLEMENTATION IN DEVELOPING THE PROFESSIONALISM OF HUMAN RESOURCES, TEACHING AND EDUCATIONAL PERSONNEL, QUALITY MANAGEMENT, AND ACCREDITATION",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01114",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Fillers, Filters and the Certificate; A Unified Competency-Based Governance Model for Inclusive and Accountable Aesthetic Practice",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01115",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Structures and functions of physician regulatory authorities in English-speaking countries: implications for physician licensure governance in Korea",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01156",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "ja",
+      "year": 2016,
+      "title": "A Trained-in-Japan Anesthesiologist Going Through Anesthesia Training in the United States : What Adjustments Should be Made for Upcoming Renewal in Anesthesia Board Certification in Japan?",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_01175",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2011,
+      "title": "Developing and implementing an effective framework for collaboration: the experience of the CS2day collaborative.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01187",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2005,
+      "title": "The Interface of Personality Traits and Anxiety Disorders.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01198",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2005,
+      "title": "Generalized anxiety disorder in medical practice",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01377",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "Gestione della qualit\u00e0, rischio clinico, e accreditamento: il ruolo delle societ\u00e0 scientifiche e dell\u2019infermiere specialista",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01415",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2004,
+      "title": "Short report: satisfaction with on-line CME. Evaluation of the ruralMDcme website.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01468",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "Human Capital and the CAP: The Case for Radical Policy Reform",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01474",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "it",
+      "year": 2000,
+      "title": "The cardiology community and health reform. Some reflections to open a debate",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_01481",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "uk",
+      "year": 2026,
+      "title": "Mental health care in Ukraine under martial law: international standards and national legislation",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_01511",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2006,
+      "title": "Human resource solutions--the Gateway Paper proposed health reforms in Pakistan.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01519",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2019,
+      "title": "Cambodia's health professionals and the ASEAN Mutual Recognition Arrangements: registration, education and mobility.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01525",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2023,
+      "title": "Guidelines for Best Practice for Staffing of ART Laboratories and Professional Development of IVF Scientists",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01549",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Modernising Veterinary Regulation in India: A Framework for Establishing a National Veterinary Commission",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01561",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2019,
+      "title": "Improving psychologists' adherence to evidence\u2010based practice guidelines for treating musculoskeletal injuries: A feasibility study",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01609",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2006,
+      "title": "Optimising the impact of education for community pharmacy in Australia",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01618",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2003,
+      "title": "Introductory note: The Planning Education Commission's report",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01628",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Building capacity in institutional voids: carbon competency development among quantity surveyors in Nigeria\u2019s weak institutional environment",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01638",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "Professionalism and the school librarian",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01651",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "it",
+      "year": 2000,
+      "title": "The ANMCO (National Association of Hospital Cardiologists) in a changing health care system. Consensus development of the Organizing Symposium of the XXXI National Congress of Cardiology--ANMCO; Florence, May 21, 2000",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_01680",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2004,
+      "title": "Psychosocial Training Goes Online",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01750",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "Evidence-Based Practice by Psychologists Treating Secondary Psychological Injuries Within State Insurance Regulatory Authority Governed Frameworks",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01751",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2005,
+      "title": "MEETING THE CPD NEEDS OF THE E-LIBRARIAN",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01800",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2015,
+      "title": "Global health and nursing and midwifery leadership",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01808",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2012,
+      "title": "Editor's Response",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_01828",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2006,
+      "title": "EPs Are Fed Up with LLSA",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_01855",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2009,
+      "title": "OpenAnesthesia.org: Graduate Medical Education on the World Wide Web",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_01914",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2020,
+      "title": "Howard University College of Medicine",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02013",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2021,
+      "title": "43rd ANNUAL CARRELL-KRUSEN NEUROMUSCULAR SYMPOSIUM, Dallas, Texas, Thursday\u2013Friday, February 18\u201319, 2021: Meeting Convener: Susan T. Iannaccone, MD, FAAN",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02026",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2002,
+      "title": "SRP Annual General Meeting: The Changing Role of the Radiation Protection Professional (Cardiff, 16-17 April 2002)",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary",
+        "Prior_SR"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02032",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2022,
+      "title": "A Paradigm Shift: Engagement of Clinical Chemistry and Laboratory Medicine Trainees by Innovative Teaching Methods",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D2_resource_econ",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02106",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "LIVED EXPERIENCES OF CPA TEACHERS IN A STATE UNIVERSITY ON CONTINUING PROFESSIONAL DEVELOPMENT COMPLIANCE",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02221",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "es",
+      "year": 2026,
+      "title": "Sistema de formaci\u00f3n continua para autoridades regulatorias de medicamentos: propuesta aplicada en El Salvador",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02248",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1993,
+      "title": "A PROFESSIONAL SOCIETY",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02429",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "The Drug Industry",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_02518",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2009,
+      "title": "Assessment of human resources management practices in Lebanese hospitals.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02603",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "Over-the-counter drug development in developing countries",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D2_resource_econ",
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_02751",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2008,
+      "title": "Training Regulators in Africa",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_02793",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2021,
+      "title": "Going Virtual Amid a Pandemic: Perspectives on a Web-Based Hospital Medicine Conference",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_02794",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2004,
+      "title": "Contracts: Partners, Proprietorship, Employees, and Shareholders",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_02795",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2003,
+      "title": "British Biologists Form Biosciences Federation",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02864",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "zh",
+      "year": 2009,
+      "title": "Accreditation of continuing medical education in America",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_02890",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2012,
+      "title": "Evaluation of continuing professional development portfolios for pharmacist license renewal",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02894",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "ru",
+      "year": 2016,
+      "title": "ACCREDITATION OF THE HEALTH PROFESSIONAL AS A LAUNCH PAD FOR CONTINUING MEDICAL EDUCATION.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_02924",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "es",
+      "year": 2017,
+      "title": "[Continuing medical education in gastroenterology and recertification in Peru].",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_02925",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2012,
+      "title": "Evaluation of pharmacist continuing professional development portfolios.",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02938",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2016,
+      "title": "How to record and evidence continuing professional development for revalidation.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02963",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2017,
+      "title": "Continuing professional development of doctors.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02973",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2020,
+      "title": "A Proposal for the Future of Medical Education Accreditation",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02978",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "hr",
+      "year": 2000,
+      "title": "Continuing medical education in Croatia and the European Union",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_02981",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2009,
+      "title": "The development of a model for continuing professional development for professional nurses in South Africa",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02992",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2014,
+      "title": "The relationship between physician participation in continuing professional development programs and physician in-practice peer assessments.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_02995",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1992,
+      "title": "A survey of continuing medical education verification for license renewal",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03014",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1990,
+      "title": "A Formal Audit of Continuing Medical Education Activity for License Renewal",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03022",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "en",
+      "year": 1971,
+      "title": "The role of licensing boards and certification boards in continuing medical education",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03023",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "Continuing professional development",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03035",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2020,
+      "title": "Global trends in continuing medical education and continuing development: A proposal for implementation in Korea",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03051",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1994,
+      "title": "Maryland medical license renewals, 1994: continuing medical education requirements.",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03095",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2016,
+      "title": "CONTINUING PROFESSIONAL DEVELOPMENT: THE ROLE OF PARTNERSHIP",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03107",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2014,
+      "title": "The needs assessment in continuing medical education",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03128",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2017,
+      "title": "Assessing the need and type of continuing professional development (CPD) for nurses trained and working in Nepal",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03141",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "pt",
+      "year": 1990,
+      "title": "Continuing medical education: a call and a challenge",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03154",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2005,
+      "title": "Continuing Professional Development in Emergency Medicine",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03160",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2014,
+      "title": "Introduction of a Continuing Professional Development Tool for Preceptors: Lessons Learned",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03168",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "American Nurses Credentialing Center Accreditation: Professional Development and Practice Summit\u2122-Leading Learning.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03175",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "es",
+      "year": 1999,
+      "title": "Continuing medical education and the professional career",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03190",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2020,
+      "title": "Continuing professional development for GPs in Myanmar: a pilot programme",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03217",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "Eportfolio \u2013 A convenient portal for participation in Continuing Professional Development activities in the State of Qatar",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03225",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2005,
+      "title": "Role of state medical boards in continuing medical education",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03252",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2005,
+      "title": "An Innovative Approach to Remedial Continuing Medical Education, 1992???2002",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03270",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2012,
+      "title": "Continuing professional development and lifelong learning : issues, impacts and outcomes",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_03298",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1980,
+      "title": "Continuing medical education tuition: a survey of charges.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_03316",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "ru",
+      "year": 2021,
+      "title": "QUALIFICATION ASSESSMENT OF MEDICAL SPECIALISTS IN ASPECT OF DEVELOPMENT OF CONTINUING MEDICAL EDUCATION",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03328",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2024,
+      "title": "Call to Action: Leveraging American Nurses Credentialing Center Nursing Continuing Professional Development Credit for Prior Learning\u2014Part 2",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03329",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2003,
+      "title": "Evaluation of a Continuing Medical Education Website For Tobacco Cessation",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03339",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2017,
+      "title": "CONTINUING PROFESSIONAL DEVELOPMENT PROGRAM IN HAMAD MEDICAL CORPORATION: OVERVIEW OF LABORATORY AND NURSING STAFFS CURRENT PRACTICE AND FUTURE PREFERENCES",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03348",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2022,
+      "title": "ANCC Endorses and Adopts the Standards for Integrity and Independence in Accredited Continuing Education",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03352",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "de",
+      "year": 1999,
+      "title": "[Concept for continuing medical education of the European Union of Medical Specialists--EUMS].",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03359",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2012,
+      "title": "Continuing Professional Development Evaluation: Two Rapid Review Courses inNephrology and Rheumatology",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03361",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "The work of the National Society of Pediatric Hematologists and Oncologists in the System of Continuing Medical Education",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03387",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2001,
+      "title": "Creating and applying criteria to evaluate online continuing medical education",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03399",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2000,
+      "title": "WWW-based Continuing Medical Education: How Do General Practitioners Use it ?",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03417",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2014,
+      "title": "Evaluation of Continuing Medical Education (CME) Systems across the 27 European Countries",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03428",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1981,
+      "title": "Objectives of recertification.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03445",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2024,
+      "title": "Continuing Professional Development Program in Health Facilities in Rwanda: A Qualitative Study on the Perceptions of Health Professionals",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03447",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1972,
+      "title": "Documentation of Continuing Medical Education An Idea Whose Time Has Come",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03462",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "es",
+      "year": 1993,
+      "title": "Recertification of specialists",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03476",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2021,
+      "title": "Adoption of e-portfolios for Registered Nurses & Midwives Professional Registration and Revalidation in Ireland: An Opinion Paper",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03486",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Integrating the ANCC DEAR Model\u2122 Into ANCC NCPD Accreditation Premier Award Criteria\u2122",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03489",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2013,
+      "title": "Collaborative learning and stakeholder engagement: lessons and implications of the revitalization of the Continuing Professional Development policy for health workers in Nigeria",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03512",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2015,
+      "title": "Nursing and Midwifery Council revalidation.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03533",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "The Why Behind the \u201cGY\u201d: Why Educators in Nursing Continuing Professional Development Must Understand Ontology, Epistemology, Pedagogy, Andragogy, and Heutagogy",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03541",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "Potential impact of continuing medical education programming on knowledge about legislation impacting healthcare professions",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03560",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2024,
+      "title": "The effectiveness of online versus face-to-face continuing professional development (CPD) for doctors during the COVID-19 pandemic",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D2_resource_econ"
+      ]
+    },
+    {
+      "record_id": "REC_03585",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "de",
+      "year": 2009,
+      "title": "[Supply of and participation in CME activities in the area served the north rhine chamber of physicians in Germany].",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03586",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2003,
+      "title": "Continuing professional development (CPD): GPs' perceptions of post-graduate education-approved (PGEA) meetings and personal professional development plans (PDPs)",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03625",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2013,
+      "title": "Recertification: What do specialists think about skill assessment?",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03646",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "Box-ticking and Olympic high jumping \u2013 Physicians\u2019 perceptions and acceptance of national physician validation systems",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03651",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2001,
+      "title": "Public health physicians' knowledge of core skills and current policy: clinical audit by questionnaire",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03654",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2023,
+      "title": "Stakeholder Involvement in Lifelong Learning: Lessons Learnt from Various Countries and Approaches to Recertification and CPD",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary",
+        "Prior_SR"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03662",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2006,
+      "title": "Assessment of Pediatricians by a Regulatory Authority",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03667",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2022,
+      "title": "Is it possible to introduce an interview to the Korean Medical Licensing Examination to assess professional attributes?: a survey-based observational study.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03702",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2006,
+      "title": "Implementing Assessment of Practicing Physicians: The Development and Benefits of a Collaborative Model",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03709",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2022,
+      "title": "What are the pedagogical modalities preferred by community pharmacists for their continuing professional education?",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03712",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2019,
+      "title": "The future of CPD for general practitioners, registered pharmacy staff and general practice nurses in Scotland - qualitative responses from a national survey",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03717",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "Difficulty With Board Certification in Urology Is Associated With Adverse Medical License Actions.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_03741",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2017,
+      "title": "Can Source Triangulation Be Used to Overcome Limitations of Self-Assessments? Assessing Educational Needs and Professional Competence of Pharmacists Practicing in Qatar",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03779",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Developing a regional primary care focused trauma-informed care education strategy through primary healthcare collaboration: Initial findings",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03790",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "es",
+      "year": 2015,
+      "title": "Experiencia estrat\u00e9gica internacional para el desarrollo profesional continuo y su impacto en la atenci\u00f3n primaria de salud",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03801",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "ko",
+      "year": 2013,
+      "title": "\uc758\uc0ac\uc5f0\uc218\uad50\uc721\uae30\uad00 \uc778\uc99d\ubc29\uc548\uc5d0 \uad00\ud55c \uc5f0\uad6c",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03808",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "ja",
+      "year": 2013,
+      "title": "\u30aa\u30fc\u30b9\u30c8\u30e9\u30ea\u30a2\u306e\u770b\u8b77\u5e2b\u514d\u8a31\u767b\u9332\u66f4\u65b0\u5236\u5ea6\u306e\u8abf\u67fb\u7d50\u679c",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03810",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "fr",
+      "year": 2011,
+      "title": "Apprentissage tout au long de la vie pour les m\u00e9decins sp\u00e9cialistes en Europe : formation m\u00e9dicale continue, d\u00e9veloppement professionnel continu et qualifications",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_03828",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "uk",
+      "year": 2021,
+      "title": "\u0406\u0421\u0422\u041e\u0420\u0418\u0427\u041d\u0406 \u0410\u0421\u041f\u0415\u041a\u0422\u0418 \u0420\u041e\u0417\u0412\u0418\u0422\u041a\u0423 \u041d\u0410\u0426\u0406\u041e\u041d\u0410\u041b\u042c\u041d\u041e\u0413\u041e \u0417\u0410\u041a\u041b\u0410\u0414\u0423 \u041c\u0415\u0414\u0418\u0427\u041d\u041e\u0407 \u041f\u0406\u0421\u041b\u042f\u0414\u0418\u041f\u041b\u041e\u041c\u041d\u041e\u0407 \u0422\u0410 \u0411\u0415\u0417\u041f\u0415\u0420\u0415\u0420\u0412\u041d\u041e\u0407 \u041e\u0421\u0412\u0406\u0422\u0418 \u0423\u041a\u0420\u0410\u0407\u041d\u0418",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03831",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "ru",
+      "year": 2017,
+      "title": "\u041d\u0415\u041f\u0420\u0415\u0420\u042b\u0412\u041d\u041e\u0415 \u041c\u0415\u0414\u0418\u0426\u0418\u041d\u0421\u041a\u041e\u0415 \u041e\u0411\u0420\u0410\u0417\u041e\u0412\u0410\u041d\u0418\u0415 \u041f\u041b\u0410\u0421\u0422\u0418\u0427\u0415\u0421\u041a\u041e\u0413\u041e \u0425\u0418\u0420\u0423\u0420\u0413\u0410 \u0412 \u0412\u0415\u041b\u0418\u041a\u041e\u0411\u0420\u0418\u0422\u0410\u041d\u0418\u0418",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03835",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2010,
+      "title": "The use of professional portfolios and profiles for career enhancement.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03836",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "de",
+      "year": 2002,
+      "title": "Zur Frage der st\u00e4ndigen medizinischen Fortbildung: Europ\u00e4ischer Akkreditierungsrat f\u00fcr St\u00e4ndige Medizinische Fortbildung",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03848",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2009,
+      "title": "Commentary: Urgently Needed: A Safe Place for Self-Assessment on the Path to Maintaining Competence and Improving Performance",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03862",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2020,
+      "title": "Engaging Learners in the Evaluation Process",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03865",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2008,
+      "title": "Self-assessment in CPD: Lessons from the UK undergraduate and postgraduate education domains",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03872",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Enhancing the competence of frontline health workers in Ethiopia: a focus on education, training, and regulation",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03882",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "es",
+      "year": 2005,
+      "title": "La acreditaci\u00f3n de la formaci\u00f3n m\u00e9dica continuada y la mejora de la calidad. Situaci\u00f3n actual en Espa\u00f1a y en el \u00e1mbito internacional",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_03884",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "From Rules to Virtues: Transforming Legal Ethics Education in Uganda",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03899",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2010,
+      "title": "Session 1C: The Pharmacy Profession 1",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03908",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2016,
+      "title": "An Online Knowledge Resource as a Continuing Pharmacy Education Tool to Support Reflective Learning in Miri Hospital",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03911",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2012,
+      "title": "Life-Long Learning and Self-Assessment",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03914",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1980,
+      "title": "Continuing Education Courses for Physicians",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03920",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2001,
+      "title": "Grand Rounds: What's in It for You?",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03921",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "Use of professional portfolios in nursing",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03926",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "Pilot to Program: The full integration of PebblePad eportfolio learning into a Bachelor of Nursing course",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03940",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "es",
+      "year": 2015,
+      "title": "La excelencia en educaci\u00f3n m\u00e9dica: ASPIRE",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03947",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "es",
+      "year": 2008,
+      "title": "Formaci\u00f3n de adultos, autonom\u00eda profesional y compromiso individual",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03951",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "zh",
+      "year": 2003,
+      "title": "Development and Utilization of the International Standards in Medical Education",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_03998",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2019,
+      "title": "Reflective Practice for Patient Benefit: An Analysis of Doctors' Appraisal Portfolios in Scotland",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04012",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "it",
+      "year": 2023,
+      "title": "Pubblicazioni scientifiche e crediti ECM",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04044",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "fr",
+      "year": 2010,
+      "title": "[High fidelity simulation in Anesthesia and Intensive Care: context and opinion of performing centres--a survey by the French College of Anesthesiologists and Intensivists].",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04047",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "zh",
+      "year": 2006,
+      "title": "The role of medical schools in lifelong medical education",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04049",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2021,
+      "title": "Choosing your methodology to answer your question",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04063",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2019,
+      "title": "CONTINUOUS PROFESSIONAL DEVELOPMENT OF HEALTHCARE WORKERS - ANALYSIS OF THE CURRENT STATE.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04064",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2003,
+      "title": "Networked professional development : towards a model for primary care.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04071",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "fr",
+      "year": 2015,
+      "title": "Bilan de l'ann\u00e9e 2013, 1re ann\u00e9e de D\u00e9veloppement Professionnel Continu en m\u00e9decine g\u00e9n\u00e9rale : enqu\u00eate observationnelle, par questionnaire, aupr\u00e8s de 614 m\u00e9decins g\u00e9n\u00e9ralistes de Dordogne et de Lot-et-Garonne",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04095",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Formaci\u00f3n en Medicina del Dolor en Am\u00e9rica Latina.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04119",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2013,
+      "title": "Recognition of Pain Medicine as a Vocational Scope of Practice in New Zealand",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04123",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "zh",
+      "year": 2009,
+      "title": "\u7f8e\u56fd\u7ee7\u7eed\u533b\u5b66\u6559\u80b2\u8ba4\u8bc1\u59d4\u5458\u4f1a\u5e74\u5ea6\u62a5\u544a\u5206\u6790-2007(1)",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04143",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1994,
+      "title": "Remedial Medical Education",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04156",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "zh",
+      "year": 2009,
+      "title": "\u7f8e\u56fd\u7ee7\u7eed\u533b\u5b66\u6559\u80b2\u8ba4\u8bc1\u59d4\u5458\u4f1a\u5e74\u5ea6\u62a5\u544a\u5206\u6790-2008(1)",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04163",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 1995,
+      "title": "Physician-assessment and physician-enhancement programs in Canada.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04171",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2007,
+      "title": "Are you FIT for FILE",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04175",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2000,
+      "title": "Overcoming remoteness in CME videoteleconferencing: \u201cI want my MD TV\u201d",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04176",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "ru",
+      "year": 2020,
+      "title": "Transitivity processes in the field of higher medical education in the risk environment",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04178",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "es",
+      "year": 2015,
+      "title": "Propuestas de mejora de las tecnolog\u00edas de la informaci\u00f3n y de la comunicaci\u00f3n en la formaci\u00f3n m\u00e9dica continuada",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04179",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2003,
+      "title": "Evaluation of an audience response system for the continuing education of health professionals.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04195",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Apheresis Medicine as a Multidisciplinary Subspecialty: International Models for Training, Quality, and Professional Societies",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_04196",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2010,
+      "title": "Commentary: One Strategy for Building Public Trust in Changing Times",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04203",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2017,
+      "title": "Current Status of the Resident Education Program and the Necessity of a General Competency Curriculum",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04207",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2019,
+      "title": "Development and Evaluation of an Online Ergonomics Educational Program for Healthcare Professionals",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04217",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2015,
+      "title": "Interdisciplinary CME: is the need evident? Results of the evaluation of CME articles in the Journal of the German Medical Association",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04222",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2021,
+      "title": "E-Learning Continuous Medical Education of Health Workers",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04228",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2011,
+      "title": "The Renewal of Medical Education in Iran: Progress and Challenge",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04246",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "es",
+      "year": 2014,
+      "title": "Marco normativo para la educaci\u00f3n m\u00e9dica continua. la importancia para el m\u00e9dico home\u00f3pata",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04261",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "ru",
+      "year": 2020,
+      "title": "Basic aspects of organizing medical training in the context of a coronavirus pandemic",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04271",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2024,
+      "title": "A Path to Equity Through Leadership Development in Health Professions Education: Early and Often?",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04312",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "it",
+      "year": 2024,
+      "title": "Offerta formativa Ecm in materia di dispositivi medici: una ricognizione nazionale per il triennio 2019-2021",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04327",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2024,
+      "title": "What Are We Teaching Medical Students and Physician Learners About the Social Determinants of Health? A Scoping Review",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary",
+        "Prior_SR"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04351",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2025,
+      "title": "Advancing Medical Education: A Structured Approach to Faculty Development in Gastroenterology",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04383",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2016,
+      "title": "Evaluation of technical and non-technical skills at the workplace",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04384",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2019,
+      "title": "How to arrange and conduct a successful CME event on airway management",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04417",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2008,
+      "title": "Team- and case-based learning to activate participants and enhance knowledge: An evaluation of seminars in Germany",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04430",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2024,
+      "title": "Harvard Medical School Global Mental Health: Trauma and Recovery Course: What is the Global Impact? Three Year\u2019s Results",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04469",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2023,
+      "title": "Can US Medical Schools Teach About Structural Racism?",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04494",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2026,
+      "title": "Analysis of the level of awareness and attitude of pharmacy assistants to the continuous professional development in Ukraine",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04533",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2005,
+      "title": "Dean and Surgeon",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04555",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2010,
+      "title": "Needs assessment as a strategic planning tool",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04556",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "ru",
+      "year": 2026,
+      "title": "\u041a \u0432\u043e\u043f\u0440\u043e\u0441\u0443 \u043e\u0431 \u0430\u0442\u0442\u0435\u0441\u0442\u0430\u0446\u0438\u0438 \u0441\u043f\u0435\u0446\u0438\u0430\u043b\u0438\u0441\u0442\u043e\u0432 \u0441\u0438\u0441\u0442\u0435\u043c\u044b \u0437\u0434\u0440\u0430\u0432\u043e\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f \u0421\u0430\u043d\u043a\u0442-\u041f\u0435\u0442\u0435\u0440\u0431\u0443\u0440\u0433\u0430 (\u0438\u0441\u0442\u043e\u0440\u0438\u044f, \u0430\u043d\u0430\u043b\u0438\u0437 \u0438 \u0441\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u044b\u0435 \u0442\u0435\u043d\u0434\u0435\u043d\u0446\u0438\u0438; \u0430\u0442\u0442\u0435\u0441\u0442\u0430\u0446\u0438\u044f \u0432\u0440\u0430\u0447\u0435\u0439 \u043f\u043e \u0441\u043f\u0435\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u0438 \u00ab\u041e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0446\u0438\u044f \u0437\u0434\u0440\u0430\u0432\u043e\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f \u0438 \u043e\u0431\u0449\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0435 \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u0435\u00bb",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04560",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2018,
+      "title": "Continuing education in pain management: using a competency framework to guide professional development",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary",
+        "Prior_SR"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04618",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "de",
+      "year": 2001,
+      "title": "Der zuk\u00fcnftige Internist nach US-Vorbild?",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04639",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2021,
+      "title": "Preferred Approach to Clinical Performance Improvement among Physicians at the University College Hospital, Ibadan Nigeria",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_04660",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2008,
+      "title": "Instructions for Obtaining Journal CME credit",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04682",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2016,
+      "title": "More on How USMLE Step 1 Scores Are Challenging Academic Medicine",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04700",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2003,
+      "title": "IOM: Education of Health Professionals Needs Overhaul",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04748",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "de",
+      "year": 2010,
+      "title": "[The future for CME articles].",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_04799",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2010,
+      "title": "Legal Notes: Physician Profiling Fails to Prevent or Predict Malpractice",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_04801",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2014,
+      "title": "Transfusion medicine education: an integral foundation of effective blood management",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D2_resource_econ",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04841",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2023,
+      "title": "Generational Evolution, Industry Influence and Ethical Practice",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_04857",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2012,
+      "title": "Instructions for Authors",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary",
+        "Prior_SR"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04885",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2013,
+      "title": "Instructions for Authors",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04886",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "en",
+      "year": 2015,
+      "title": "Instructions for Authors",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary",
+        "Prior_SR"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_04972",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2000,
+      "title": "Teaching the process of developing a professional portfolio.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05091",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2021,
+      "title": "Board Certification in Physical Medicine and Rehabilitation: A New Approach for a New Era.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_05144",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2020,
+      "title": "From Competence to Continuing Competency.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05195",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2021,
+      "title": "Lifelong Learning in Psychiatry and the Role of Certification.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_05209",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2009,
+      "title": "Continuing competency: what's ahead?",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05274",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2011,
+      "title": "Re-licensing of general practitioners using the current UK revalidation proposals: a cross sectional study.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05295",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2017,
+      "title": "Ixcellence Network\u00ae: an international educational network to improve current practice in the management of cervical dystonia or spastic paresis by botulinum toxin injection.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05304",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2006,
+      "title": "Addressing the need for HIV specialists: the AAHIVM perspective.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05324",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2004,
+      "title": "The American Board of Orthodontics: Diplomate recertification.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05390",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2013,
+      "title": "Mandatory continuing professional education in pharmacy: the Singapore experience.",
+      "candidate_tiers": [
+        "Tier_1_direct"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_05408",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2024,
+      "title": "An evaluation of dental continuing professional development programs in the USA and Canada.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_05433",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2009,
+      "title": "Continuing education course to attain collaborative comprehensive medication review competencies.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05439",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2014,
+      "title": "Ensuring content integrity when using commercial support.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_05441",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2013,
+      "title": "Development and evaluation of a pharmacogenomics educational program for pharmacists.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05458",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2020,
+      "title": "Opioid-Related Education Provided by Continuing Education Divisions at US Pharmacy Schools.",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05506",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2007,
+      "title": "Legal medicine and the medical establishment.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05781",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2025,
+      "title": "Perception and intention of dentists toward clinical volunteering for continuing education credits for license renewal.",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05792",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2006,
+      "title": "[Dentists on continuing dental education].",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05828",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2017,
+      "title": "Establishment of a dental license regulation authority is required in Korea: results of the Delphi technique.",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_05983",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2015,
+      "title": "A framework to support the revalidation process.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06029",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2026,
+      "title": "Point-of-care ultrasound training in infectious diseases: Educational models, challenges, and multi-sectoral roles.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06035",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "UNCERTAIN_INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2005,
+      "title": "Certificate of authenticity? CPE credential gains in popularity and status, but don't expect a physician-executive 'specialty' anytime soon.",
+      "candidate_tiers": [
+        "Unclear_check_FT"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_06037",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2015,
+      "title": "Predictors of Delayed Accreditation of Echocardiography Laboratories: An Analysis of the Intersocietal Accreditation Commission Database.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06055",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2011,
+      "title": "A competency framework in cardiothoracic surgery for training and revalidation - an international comparison.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_06058",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2014,
+      "title": "Retooling the RN workforce in long-term care: nursing certification as a pathway to quality improvement.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_06079",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2009,
+      "title": "The professional portfolio: an evidence-based assessment method.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06128",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 1998,
+      "title": "Continuing competence in the health professions.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06138",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 1998,
+      "title": "Accreditation of continuing education: the critical elements.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06168",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2026,
+      "title": "Teaching and training in ultrasound-guided regional anaesthesia.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06214",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2010,
+      "title": "E-portfolios for the aspiring professional.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06404",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 1994,
+      "title": "A comprehensive fetal monitoring program for nursing practice and education.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06417",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2015,
+      "title": "Online Continuing Education for Expanding Clinicians' Roles in Breastfeeding Support.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06758",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2004,
+      "title": "Patterns of continuing professional education in registered dietitians and dietetic technicians, registered.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_06980",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 1992,
+      "title": "Continuing professional education for qualified nurses: a review of the literature.",
+      "candidate_tiers": [
+        "Tier_1_direct"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_07020",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2020,
+      "title": "Continuing Board Certification: Seeing Our Way Forward.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_07029",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2016,
+      "title": "Primary Biliary Cholangitis: Medical and Specialty Pharmacy Management Update.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D2_resource_econ"
+      ]
+    },
+    {
+      "record_id": "REC_07099",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2017,
+      "title": "An international survey of MRI qualification and certification frameworks with an emphasis on identifying elements of good practice.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08167",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 1997,
+      "title": "Mandatory continuing professional education: trends and issues.",
+      "candidate_tiers": [
+        "Tier_1_direct"
+      ],
+      "candidate_domains": []
+    },
+    {
+      "record_id": "REC_08175",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2008,
+      "title": "Quality assurance, benchmarking, assessment and mutual international recognition of qualifications.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08190",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2014,
+      "title": "Trends in the history of certification and recertification of the American Board of Internal Medicine.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_08258",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2006,
+      "title": "Does requiring continuing education units for professional licensing renewal assure quality patient care?",
+      "candidate_tiers": [
+        "Tier_1_direct",
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08263",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2013,
+      "title": "Professional and educational needs of hospice and palliative care social workers.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08439",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2016,
+      "title": "Changes to postgraduate medical education in the 21st century.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08451",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2001,
+      "title": "[Evaluation of continuing medical training in private sector French cardiologists in 1999].",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08518",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2002,
+      "title": "The Italian way to Continuing Education in Medicine.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08582",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2001,
+      "title": "[Immediate evaluation of continuous medical education].",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08610",
+      "prev_code": "E1_NOT_CME_CPD_MOC",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2023,
+      "title": "\"We don't need no education\" - a qualitative study of barriers to continuous medical education among Danish general practitioners.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D2_resource_econ",
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08616",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 1984,
+      "title": "A state-wide assessment of training needs of community mental health administrators.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08708",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2026,
+      "title": "Preparing PharmD Graduates for AI-Enabled Practice: A Competency Framework to Complement Existing ACPE Standards.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08719",
+      "prev_code": "E2_NO_ACCREDITATION_LINK",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2023,
+      "title": "An American Board of Surgery Pilot of Video Assessment of Surgeon Technical Performance in Surgery.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource"
+      ],
+      "candidate_domains": [
+        "D1_clinical"
+      ]
+    },
+    {
+      "record_id": "REC_08723",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2017,
+      "title": "Supporting children's nurses through Nursing and Midwifery Council revalidation.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08768",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2011,
+      "title": "Evaluation of an inter-professional educational intervention to improve the use of arthritis best practices in primary care.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08800",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2023,
+      "title": "The applicability of interprofessional education for collaborative people-centered practice and care to health plans and workforce issues: A thematic global case review.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov",
+        "D4_monetary"
+      ]
+    },
+    {
+      "record_id": "REC_08802",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2000,
+      "title": "The health agency training program: continuing education courses in biostatistics and epidemiology.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08813",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 1996,
+      "title": "Evaluation of a continuing professional education opportunity via an on-line service.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08824",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2026,
+      "title": "Building the infection prevention workforce: development, implementation and evaluation of Texas Epidemic Public Health Institute infection prevention and control 300 series.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08825",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2022,
+      "title": "[Interprofessional continuing education and reskilling in midwifery].",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08836",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2013,
+      "title": "Military- and sports-related mild traumatic brain injury: clinical presentation, management, and long-term consequences.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08849",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2019,
+      "title": "Process Evaluation of the Diabetes Canada Guidelines Dissemination Strategy Using the Reach Effectiveness Adoption Implementation Maintenance (RE-AIM) Framework.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08862",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2017,
+      "title": "The nursing profession in Sri Lanka: time for policy changes.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08885",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2016,
+      "title": "Degeneration and Instability and the Relation to Patients' Function Late After Lumbar Disc Surgery: Data from a 12-Year Follow-Up.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08894",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2017,
+      "title": "Hand Robotic Therapy in Children with Hemiparesis: A Pilot Study.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08899",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2019,
+      "title": "Subtle Motor Signs in Children With Chronic Traumatic Brain Injury.",
+      "candidate_tiers": [
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D3_admin_gov"
+      ]
+    },
+    {
+      "record_id": "REC_08919",
+      "prev_code": "E3_OPINION_NO_DATA",
+      "new_decision": "INCLUDE_FT",
+      "language": "unspecified",
+      "year": 2020,
+      "title": "Learn Today-Apply Tomorrow: The SMART Pharmacist Program.",
+      "candidate_tiers": [
+        "Tier_2_clinical_resource",
+        "Tier_3_admin_monetary"
+      ],
+      "candidate_domains": [
+        "D1_clinical",
+        "D3_admin_gov"
+      ]
+    }
+  ]
+}

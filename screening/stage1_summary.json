@@ -1,28 +1,29 @@
 {
-  "utc_timestamp": "2026-12-21T19:22:45Z",
+  "utc_timestamp": "2026-12-22T13:33:37Z",
+  "version": "v2 (Amendment #2)",
   "total_screened": 8924,
   "decision_counts": {
-    "EXCLUDE": 6236,
-    "INCLUDE_FT": 2578,
-    "UNCERTAIN_INCLUDE_FT": 110
+    "EXCLUDE": 5940,
+    "INCLUDE_FT": 2838,
+    "UNCERTAIN_INCLUDE_FT": 146
   },
   "exclusion_code_counts": {
-    "E1_NOT_CME_CPD_MOC": 3390,
-    "E3_OPINION_NO_DATA": 1063,
-    "E2_NO_ACCREDITATION_LINK": 1783
+    "E1_NOT_CME_CPD_MOC": 3320,
+    "E3_OPINION_NO_DATA": 874,
+    "E2_NO_ACCREDITATION_LINK": 1746
   },
   "candidate_tier_counts": {
-    "Tier_1_direct": 1092,
-    "Tier_2_clinical_resource": 1245,
-    "Prior_SR": 108,
-    "Tier_3_admin_monetary": 1715,
-    "Unclear_check_FT": 110
+    "Tier_1_direct": 1121,
+    "Tier_2_clinical_resource": 1284,
+    "Tier_3_admin_monetary": 2090,
+    "Prior_SR": 116,
+    "Unclear_check_FT": 142
   },
   "candidate_domain_counts": {
-    "D1_clinical": 1135,
-    "D3_admin_gov": 1333,
-    "D4_monetary": 909,
-    "D2_resource_econ": 300
+    "D1_clinical": 1167,
+    "D3_admin_gov": 1795,
+    "D4_monetary": 921,
+    "D2_resource_econ": 307
   },
   "calibration_sample_size": 100,
   "calibration_seed": 20261221

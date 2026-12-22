@@ -1,14 +1,15 @@
 {
-  "utc_timestamp": "2026-12-21T20:01:10Z",
+  "utc_timestamp": "2026-12-22T13:38:03Z",
   "batch_files_checked": [
     "data/extracted/batch_01_landmarks.json",
     "data/extracted/batch_02_fulltexts_a.json",
     "data/extracted/batch_03_fulltexts_b.json",
     "data/extracted/batch_04_fulltexts_c.json",
     "data/extracted/batch_05_tier1_quant.json",
-    "data/extracted/batch_06_fulltexts_d.json"
+    "data/extracted/batch_06_fulltexts_d.json",
+    "data/extracted/batch_07_amendment2_rescued.json"
   ],
-  "total_records": 43,
+  "total_records": 48,
   "total_errors": 0,
   "total_warnings": 14,
   "records_with_errors": 0,
@@ -294,6 +295,36 @@
         "NUMERIC_NOT_IN_QUOTE outcomes[1].effect_estimate=0 (found in source text, not snippet)",
         "NUMERIC_NOT_IN_QUOTE outcomes[2].effect_estimate=0 (found in source text, not snippet)"
       ]
+    },
+    {
+      "study_id": "Fore_1992_REC02995",
+      "record_id": "REC_02995",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Tofade_2012_REC02925",
+      "record_id": "REC_02925",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Wakeling_2019_REC03998",
+      "record_id": "REC_03998",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Sarana_2026_REC04556",
+      "record_id": "REC_04556",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "study_id": "Beydon_2010_REC04044",
+      "record_id": "REC_04044",
+      "errors": [],
+      "warnings": []
     }
   ]
 }

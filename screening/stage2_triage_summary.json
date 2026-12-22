@@ -1,24 +1,24 @@
 {
-  "utc_timestamp": "2026-12-21T19:45:37Z",
-  "input_from_stage1": 2688,
+  "utc_timestamp": "2026-12-22T13:34:31Z",
+  "input_from_stage1": 2984,
   "stage2_status_counts": {
-    "EXCLUDE": 1166,
-    "ADVANCE_DEEP_REVIEW": 1346,
+    "EXCLUDE": 1445,
+    "ADVANCE_DEEP_REVIEW": 1363,
     "CANDIDATE_NO_ABSTRACT_CHECK_OA": 176
   },
   "ft_exclusion_counts": {
-    "FT6_NO_EMPIRICAL_DATA": 929,
-    "FT3_WRONG_POPULATION": 29,
-    "FT5_SURROGATE_ONLY_L1_L4": 64,
-    "FT4_NOT_ACCREDITED_EXPOSURE": 129,
+    "FT6_NO_EMPIRICAL_DATA": 1043,
+    "FT3_WRONG_POPULATION": 32,
+    "FT5_SURROGATE_ONLY_L1_L4": 135,
+    "FT4_NOT_ACCREDITED_EXPOSURE": 220,
     "FT2_DUPLICATE_OR_ABSTRACT": 15
   },
   "priority_stratum_counts": {
-    "Excluded": 1166,
+    "Excluded": 1445,
     "Stratum_D_Prior_SR": 32,
-    "Stratum_C_Tier3_Admin_Monetary": 93,
+    "Stratum_C_Tier3_Admin_Monetary": 98,
     "Stratum_A_Tier1_Direct": 235,
-    "Stratum_E_Abstract_Only_Secondary": 921,
+    "Stratum_E_Abstract_Only_Secondary": 933,
     "Stratum_B_Tier2_Clinical_Resource": 65,
     "Stratum_NoAbs_OA_Check": 176
   },
@@ -26,9 +26,9 @@
     "Stratum_A_Tier1_Direct": 22,
     "Stratum_B_Tier2_Clinical_Resource": 14,
     "Stratum_C_Tier3_Admin_Monetary": 14,
-    "Stratum_E_Abstract_Only_Secondary": 103,
+    "Stratum_E_Abstract_Only_Secondary": 105,
     "Stratum_D_Prior_SR": 14,
     "Stratum_NoAbs_OA_Check": 2
   },
-  "total_pmcid_oa_candidates": 169
+  "total_pmcid_oa_candidates": 171
 }
