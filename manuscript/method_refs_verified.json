@@ -1,0 +1,418 @@
+{
+  "Moore2009": {
+    "pmid": "19288562",
+    "authors": [
+      "Moore DE Jr",
+      "Green JS",
+      "Gallis HA"
+    ],
+    "year": "2009",
+    "title": "Achieving desired results and improved outcomes: integrating planning and assessment throughout learning activities",
+    "journal": "J Contin Educ Health Prof",
+    "volume": "29",
+    "issue": "1",
+    "pages": "1-15",
+    "doi": "10.1002/chp.20001"
+  },
+  "PRISMA2020": {
+    "pmid": "33782057",
+    "authors": [
+      "Page MJ",
+      "McKenzie JE",
+      "Bossuyt PM",
+      "Boutron I",
+      "Hoffmann TC",
+      "Mulrow CD",
+      "Shamseer L"
+    ],
+    "year": "2021",
+    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "journal": "BMJ",
+    "volume": "372",
+    "issue": "",
+    "pages": "n71",
+    "doi": "10.1136/bmj.n71"
+  },
+  "PRISMAP2015": {
+    "pmid": "25555855",
+    "authors": [
+      "Shamseer L",
+      "Moher D",
+      "Clarke M",
+      "Ghersi D",
+      "Liberati A",
+      "Petticrew M",
+      "Shekelle P",
+      "Stewart LA",
+      "PRISMA-P Group"
+    ],
+    "year": "2015",
+    "title": "Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015: elaboration and explanation",
+    "journal": "BMJ",
+    "volume": "350",
+    "issue": "",
+    "pages": "g7647",
+    "doi": "10.1136/bmj.g7647"
+  },
+  "SWiM2020": {
+    "pmid": "31948937",
+    "authors": [
+      "Campbell M",
+      "McKenzie JE",
+      "Sowden A",
+      "Katikireddi SV",
+      "Brennan SE",
+      "Ellis S",
+      "Hartmann-Boyce J",
+      "Ryan R",
+      "Shepperd S",
+      "Thomas J",
+      "Welch V",
+      "Thomson H"
+    ],
+    "year": "2020",
+    "title": "Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline",
+    "journal": "BMJ",
+    "volume": "368",
+    "issue": "",
+    "pages": "l6890",
+    "doi": "10.1136/bmj.l6890"
+  },
+  "RoB2_2019": {
+    "pmid": "31462531",
+    "authors": [
+      "Sterne JAC",
+      "Savović J",
+      "Page MJ",
+      "Elbers RG",
+      "Blencowe NS",
+      "Boutron I",
+      "Cates CJ",
+      "Cheng HY",
+      "Corbett MS",
+      "Eldridge SM",
+      "Emberson JR",
+      "Hernán MA",
+      "Hopewell S",
+      "Hróbjartsson A",
+      "Junqueira DR",
+      "Jüni P",
+      "Kirkham JJ",
+      "Lasserson T",
+      "Li T",
+      "McAleenan A",
+      "Reeves BC",
+      "Shepperd S",
+      "Shrier I",
+      "Stewart LA",
+      "Tilling K",
+      "White IR",
+      "Whiting PF",
+      "Higgins JPT"
+    ],
+    "year": "2019",
+    "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials",
+    "journal": "BMJ",
+    "volume": "366",
+    "issue": "",
+    "pages": "l4898",
+    "doi": "10.1136/bmj.l4898"
+  },
+  "ROBINSI_2016": {
+    "pmid": "27733354",
+    "authors": [
+      "Sterne JA",
+      "Hernán MA",
+      "Reeves BC",
+      "Savović J",
+      "Berkman ND",
+      "Viswanathan M",
+      "Henry D",
+      "Altman DG",
+      "Ansari MT",
+      "Boutron I",
+      "Carpenter JR",
+      "Chan AW",
+      "Churchill R",
+      "Deeks JJ",
+      "Hróbjartsson A",
+      "Kirkham J",
+      "Jüni P",
+      "Loke YK",
+      "Pigott TD",
+      "Ramsay CR",
+      "Regidor D",
+      "Rothstein HR",
+      "Sandhu L",
+      "Santaguida PL",
+      "Schünemann HJ",
+      "Shea B",
+      "Shrier I",
+      "Tugwell P",
+      "Turner L",
+      "Valentine JC",
+      "Waddington H",
+      "Waters E",
+      "Wells GA",
+      "Whiting PF",
+      "Higgins JP"
+    ],
+    "year": "2016",
+    "title": "ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions",
+    "journal": "BMJ",
+    "volume": "355",
+    "issue": "",
+    "pages": "i4919",
+    "doi": "10.1136/bmj.i4919"
+  },
+  "AMSTAR2_2017": {
+    "pmid": "28935701",
+    "authors": [
+      "Shea BJ",
+      "Reeves BC",
+      "Wells G",
+      "Thuku M",
+      "Hamel C",
+      "Moran J",
+      "Moher D",
+      "Tugwell P",
+      "Welch V",
+      "Kristjansson E",
+      "Henry DA"
+    ],
+    "year": "2017",
+    "title": "AMSTAR 2: a critical appraisal tool for systematic reviews that include randomised or non-randomised studies of healthcare interventions, or both",
+    "journal": "BMJ",
+    "volume": "358",
+    "issue": "",
+    "pages": "j4008",
+    "doi": "10.1136/bmj.j4008"
+  },
+  "CHEERS2022": {
+    "pmid": "35017145",
+    "authors": [
+      "Husereau D",
+      "Drummond M",
+      "Augustovski F",
+      "de Bekker-Grob E",
+      "Briggs AH",
+      "Carswell C",
+      "Caulley L",
+      "Chaiyakunapruk N",
+      "Greenberg D",
+      "Loder E",
+      "Mauskopf J",
+      "Mullins CD",
+      "Petrou S",
+      "Pwu RF",
+      "Staniszewska S",
+      "CHEERS 2022 ISPOR Good Research Practices Task Force"
+    ],
+    "year": "2022",
+    "title": "Consolidated Health Economic Evaluation Reporting Standards 2022 (CHEERS 2022) statement: updated reporting guidance for health economic evaluations",
+    "journal": "BMJ",
+    "volume": "376",
+    "issue": "",
+    "pages": "e067975",
+    "doi": "10.1136/bmj-2021-067975"
+  },
+  "ECOBIAS2015": {
+    "pmid": "26588001",
+    "authors": [
+      "Adarkwah CC",
+      "van Gils PF",
+      "Hiligsmann M",
+      "Evers SM"
+    ],
+    "year": "2016",
+    "title": "Risk of bias in model-based economic evaluations: the ECOBIAS checklist",
+    "journal": "Expert Rev Pharmacoecon Outcomes Res",
+    "volume": "16",
+    "issue": "4",
+    "pages": "513-23",
+    "doi": "10.1586/14737167.2015.1103185"
+  },
+  "GRADE2008": {
+    "pmid": "18436948",
+    "authors": [
+      "Guyatt GH",
+      "Oxman AD",
+      "Vist GE",
+      "Kunz R",
+      "Falck-Ytter Y",
+      "Alonso-Coello P",
+      "Schünemann HJ",
+      "GRADE Working Group"
+    ],
+    "year": "2008",
+    "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations",
+    "journal": "BMJ",
+    "volume": "336",
+    "issue": "7650",
+    "pages": "924-6",
+    "doi": "10.1136/bmj.39489.470347.AD"
+  },
+  "Evalue2017": {
+    "pmid": "28693043",
+    "authors": [
+      "VanderWeele TJ",
+      "Ding P"
+    ],
+    "year": "2017",
+    "title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+    "journal": "Ann Intern Med",
+    "volume": "167",
+    "issue": "4",
+    "pages": "268-274",
+    "doi": "10.7326/M16-2607"
+  },
+  "HK2001": {
+    "pmid": "11782040",
+    "authors": [
+      "Hartung J",
+      "Knapp G"
+    ],
+    "year": "2001",
+    "title": "A refined method for the meta-analysis of controlled clinical trials with binary outcome",
+    "journal": "Stat Med",
+    "volume": "20",
+    "issue": "24",
+    "pages": "3875-89",
+    "doi": "10.1002/sim.1009"
+  },
+  "MMAT2018": {
+    "pmid": "29464873",
+    "authors": [
+      "Hong QN",
+      "Gonzalez-Reyes A",
+      "Pluye P"
+    ],
+    "year": "2018",
+    "title": "Improving the usefulness of a tool for appraising the quality of qualitative, quantitative and mixed methods studies, the Mixed Methods Appraisal Tool (MMAT)",
+    "journal": "J Eval Clin Pract",
+    "volume": "24",
+    "issue": "3",
+    "pages": "459-467",
+    "doi": "10.1111/jep.12884"
+  },
+  "Lee2007_Fix": {
+    "pmid": "17401773",
+    "authors": [
+      "Lee AL",
+      "Gordon AE",
+      "Shaughnessy AF"
+    ],
+    "year": "2007",
+    "title": "What should physicians know about hypertension? The implicit knowledge requirements in the maintenance of certification self-assessment module",
+    "journal": "Fam Med",
+    "volume": "39",
+    "issue": "4",
+    "pages": "280–283",
+    "doi": null
+  },
+  "Rover2015_mKH": {
+    "pmid": "26573817",
+    "authors": [
+      "Röver C",
+      "Knapp G",
+      "Friede T"
+    ],
+    "year": "2015",
+    "title": "Hartung-Knapp-Sidik-Jonkman approach and its modification for random-effects meta-analysis with few studies",
+    "journal": "BMC Med Res Methodol",
+    "volume": "15",
+    "issue": "",
+    "pages": "99",
+    "doi": "10.1186/s12874-015-0091-1"
+  },
+  "Rover2023_bayesmeta": {
+    "pmid": "36566650",
+    "authors": [
+      "Röver C",
+      "Friede T"
+    ],
+    "year": "2023",
+    "title": "Using the bayesmeta R package for Bayesian random-effects meta-regression",
+    "journal": "Comput Methods Programs Biomed",
+    "volume": "229",
+    "issue": "",
+    "pages": "107303",
+    "doi": "10.1016/j.cmpb.2022.107303"
+  },
+  "Tipton2015": {
+    "pmid": "24773356",
+    "authors": [
+      "Tipton E"
+    ],
+    "year": "2015",
+    "title": "Small sample adjustments for robust variance estimation with meta-regression",
+    "journal": "Psychol Methods",
+    "volume": "20",
+    "issue": "3",
+    "pages": "375-93",
+    "doi": "10.1037/met0000011"
+  },
+  "Wong2013_RAMESES": {
+    "pmid": "23360677",
+    "authors": [
+      "Wong G",
+      "Greenhalgh T",
+      "Westhorp G",
+      "Buckingham J",
+      "Pawson R"
+    ],
+    "year": "2013",
+    "title": "RAMESES publication standards: realist syntheses",
+    "journal": "BMC Med",
+    "volume": "11",
+    "issue": "",
+    "pages": "21",
+    "doi": "10.1186/1741-7015-11-21"
+  },
+  "HernanRobins2016": {
+    "pmid": "26994063",
+    "authors": [
+      "Hernán MA",
+      "Robins JM"
+    ],
+    "year": "2016",
+    "title": "Using Big Data to Emulate a Target Trial When a Randomized Trial Is Not Available",
+    "journal": "Am J Epidemiol",
+    "volume": "183",
+    "issue": "8",
+    "pages": "758-64",
+    "doi": "10.1093/aje/kwv254"
+  },
+  "Venkataramani2016_RD": {
+    "pmid": "26977086",
+    "authors": [
+      "Venkataramani AS",
+      "Bor J",
+      "Jena AB"
+    ],
+    "year": "2016",
+    "title": "Regression discontinuity designs in healthcare research",
+    "journal": "BMJ",
+    "volume": "352",
+    "issue": "",
+    "pages": "i1216",
+    "doi": "10.1136/bmj.i1216"
+  },
+  "Zhao2025_ASCM": {
+    "pmid": "40217180",
+    "authors": [
+      "Zhao F",
+      "Gidwani R",
+      "Wang MC",
+      "Chen L",
+      "Nianogo RA"
+    ],
+    "year": "2025",
+    "title": "An application of the augmented synthetic control method within a target trial framework: the case of the soda tax policy in California",
+    "journal": "BMC Public Health",
+    "volume": "25",
+    "issue": "1",
+    "pages": "1368",
+    "doi": "10.1186/s12889-025-22526-5"
+  }
+}

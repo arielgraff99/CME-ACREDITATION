@@ -1,0 +1,732 @@
+{
+  "utc_timestamp": "2026-12-24T17:31:24Z",
+  "amendment": "Amendment 3 (post-lock exploratory sensitivity analyses)",
+  "cluster_adjusted_coi_analysis": {
+    "n_outcomes_binary": 83,
+    "n_studies_with_fav_or_harm": 29,
+    "n_studies_affiliated": 14,
+    "n_studies_independent": 15,
+    "cluster_size_summary": {
+      "min": 1,
+      "median": 3.0,
+      "mean": 2.86,
+      "max": 9
+    },
+    "study_table": [
+      {
+        "study_id": "AlEssa_2026_REC00047",
+        "aff": 0,
+        "n_fav": 0,
+        "n_harm": 1,
+        "n_total": 1,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Barnes_2007_REC00017",
+        "aff": 0,
+        "n_fav": 3,
+        "n_harm": 0,
+        "n_total": 3,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Brimmer_2009_REC00216",
+        "aff": 0,
+        "n_fav": 3,
+        "n_harm": 0,
+        "n_total": 3,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Carroll_2021_REC00071",
+        "aff": 1,
+        "n_fav": 0,
+        "n_harm": 3,
+        "n_total": 3,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Dale_2016_BMCFamPract",
+        "aff": 0,
+        "n_fav": 0,
+        "n_harm": 3,
+        "n_total": 3,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Feldacker_2017_REC00159",
+        "aff": 0,
+        "n_fav": 0,
+        "n_harm": 4,
+        "n_total": 4,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Fiks_2016_REC08689",
+        "aff": 0,
+        "n_fav": 3,
+        "n_harm": 0,
+        "n_total": 3,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Fore_1992_REC02995",
+        "aff": 0,
+        "n_fav": 0,
+        "n_harm": 1,
+        "n_total": 1,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Gray_2014_REC05352",
+        "aff": 1,
+        "n_fav": 1,
+        "n_harm": 0,
+        "n_total": 1,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Gray_2018_REC08674",
+        "aff": 1,
+        "n_fav": 5,
+        "n_harm": 0,
+        "n_total": 5,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Gutacker_2019_BMCMed",
+        "aff": 0,
+        "n_fav": 0,
+        "n_harm": 4,
+        "n_total": 4,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Holmboe_2008_REC05894",
+        "aff": 1,
+        "n_fav": 2,
+        "n_harm": 0,
+        "n_total": 2,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Kole_2026_REC08203",
+        "aff": 1,
+        "n_fav": 2,
+        "n_harm": 0,
+        "n_total": 2,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Lee_2007_REC03621",
+        "aff": 0,
+        "n_fav": 0,
+        "n_harm": 1,
+        "n_total": 1,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Liu_2024_FrontMed",
+        "aff": 0,
+        "n_fav": 1,
+        "n_harm": 2,
+        "n_total": 3,
+        "prop_fav": 0.3333333333333333,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "McDonald_2018_REC03574",
+        "aff": 1,
+        "n_fav": 3,
+        "n_harm": 0,
+        "n_total": 3,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Morgan_2023_JMedRadiatSci",
+        "aff": 1,
+        "n_fav": 1,
+        "n_harm": 2,
+        "n_total": 3,
+        "prop_fav": 0.3333333333333333,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Norcini_2022_BMJOpen",
+        "aff": 1,
+        "n_fav": 9,
+        "n_harm": 0,
+        "n_total": 9,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Quigg_2009_REC00024",
+        "aff": 0,
+        "n_fav": 0,
+        "n_harm": 1,
+        "n_total": 1,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Ruadze_2021_BMJOpen",
+        "aff": 1,
+        "n_fav": 0,
+        "n_harm": 1,
+        "n_total": 1,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Sandhu_2015_REC03076",
+        "aff": 0,
+        "n_fav": 0,
+        "n_harm": 4,
+        "n_total": 4,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Sapir_2015_REC00202",
+        "aff": 0,
+        "n_fav": 9,
+        "n_harm": 0,
+        "n_total": 9,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Sherman_2024_REC02879",
+        "aff": 0,
+        "n_fav": 0,
+        "n_harm": 1,
+        "n_total": 1,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Sheth_2022_REC03236",
+        "aff": 1,
+        "n_fav": 2,
+        "n_harm": 0,
+        "n_total": 2,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Simpkins_2007_REC06154",
+        "aff": 1,
+        "n_fav": 1,
+        "n_harm": 1,
+        "n_total": 2,
+        "prop_fav": 0.5,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Wakeling_2019_REC03998",
+        "aff": 1,
+        "n_fav": 0,
+        "n_harm": 1,
+        "n_total": 1,
+        "prop_fav": 0.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Walshe_2017_JRSM",
+        "aff": 0,
+        "n_fav": 3,
+        "n_harm": 2,
+        "n_total": 5,
+        "prop_fav": 0.6,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Xu_2019_REC08623",
+        "aff": 1,
+        "n_fav": 1,
+        "n_harm": 0,
+        "n_total": 1,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      },
+      {
+        "study_id": "Zhou_2018_REC03115",
+        "aff": 1,
+        "n_fav": 2,
+        "n_harm": 0,
+        "n_total": 2,
+        "prop_fav": 1.0,
+        "source_stream": "peer_reviewed_primary"
+      }
+    ],
+    "unadjusted_outcome_level_fisher": {
+      "table_aff_fav_harm": [
+        29,
+        8
+      ],
+      "table_ind_fav_harm": [
+        22,
+        24
+      ],
+      "odds_ratio": 3.955,
+      "p_value": 0.0063
+    },
+    "study_level_dominant_fisher": {
+      "ties_excluded": {
+        "n_studies_included": 28,
+        "table_aff_fav_harm": [
+          9,
+          4
+        ],
+        "table_ind_fav_harm": [
+          5,
+          10
+        ],
+        "odds_ratio": 4.5,
+        "p_value": 0.1283
+      },
+      "ties_coded_harm": {
+        "n_studies_included": 29,
+        "table_aff_fav_harm": [
+          9,
+          5
+        ],
+        "table_ind_fav_harm": [
+          5,
+          10
+        ],
+        "odds_ratio": 3.6,
+        "p_value": 0.1431
+      },
+      "ties_coded_fav": {
+        "n_studies_included": 29,
+        "table_aff_fav_harm": [
+          10,
+          4
+        ],
+        "table_ind_fav_harm": [
+          5,
+          10
+        ],
+        "odds_ratio": 5.0,
+        "p_value": 0.0656
+      }
+    },
+    "study_level_proportion_favorable": {
+      "mean_affiliated": 0.7024,
+      "median_affiliated": 1.0,
+      "mean_independent": 0.3289,
+      "median_independent": 0.0,
+      "mean_difference": 0.3735,
+      "cluster_bootstrap_95ci_diff": [
+        0.0503,
+        0.6798
+      ],
+      "mann_whitney_U": 150.0,
+      "mann_whitney_p": 0.034,
+      "study_permutation_p_two_sided": 0.0347
+    },
+    "outcome_level_cluster_permutation": {
+      "n_permutations": 20000,
+      "seed": 20261224,
+      "two_sided_p": 0.1246
+    },
+    "outcome_level_cluster_bootstrap": {
+      "n_bootstraps": 20000,
+      "seed": 20261224,
+      "odds_ratio": 3.955,
+      "percentile_95ci_or": [
+        0.775,
+        36.637
+      ],
+      "bootstrap_se_log_or": 0.9732,
+      "bootstrap_wald_p": 0.1577
+    },
+    "gee_exchangeable_logistic": {
+      "odds_ratio": 4.68,
+      "ci95_or": [
+        1.105,
+        19.828
+      ],
+      "robust_se_log_or": 0.7366,
+      "p_value": 0.0361,
+      "working_intracluster_corr_alpha": 0.8588,
+      "note": "Sandwich SEs can be mildly anti-conservative with moderate cluster counts (~25 clusters)."
+    },
+    "cluster_robust_glm_logistic": {
+      "odds_ratio": 3.955,
+      "ci95_or": [
+        0.721,
+        21.703
+      ],
+      "robust_se_log_or": 0.8687,
+      "p_value": 0.1135,
+      "note": "Independence working correlation with finite-sample corrected Huber-White cluster SEs."
+    },
+    "sensitivity_excluding_mcmahon_2025_grey": {
+      "n_studies": 29,
+      "table_aff_fav_harm": [
+        29,
+        8
+      ],
+      "table_ind_fav_harm": [
+        22,
+        24
+      ],
+      "unadj_or": 3.955,
+      "unadj_p": 0.0063,
+      "gee_or": 4.68,
+      "gee_ci95_or": [
+        1.105,
+        19.828
+      ],
+      "gee_p": 0.0361
+    },
+    "leave_one_study_out_top5_influential": [
+      {
+        "omitted_study": "Sapir_2015_REC00202",
+        "aff": 0,
+        "n_fav": 9,
+        "n_harm": 0,
+        "or_without": 6.692,
+        "p_unadj_without": 0.0004,
+        "delta_or": 2.738
+      },
+      {
+        "omitted_study": "Carroll_2021_REC00071",
+        "aff": 1,
+        "n_fav": 0,
+        "n_harm": 3,
+        "or_without": 6.327,
+        "p_unadj_without": 0.0008,
+        "delta_or": 2.373
+      },
+      {
+        "omitted_study": "Norcini_2022_BMJOpen",
+        "aff": 1,
+        "n_fav": 9,
+        "n_harm": 0,
+        "or_without": 2.727,
+        "p_unadj_without": 0.0562,
+        "delta_or": -1.227
+      },
+      {
+        "omitted_study": "Morgan_2023_JMedRadiatSci",
+        "aff": 1,
+        "n_fav": 1,
+        "n_harm": 2,
+        "or_without": 5.091,
+        "p_unadj_without": 0.0022,
+        "delta_or": 1.136
+      },
+      {
+        "omitted_study": "Gray_2018_REC08674",
+        "aff": 1,
+        "n_fav": 5,
+        "n_harm": 0,
+        "or_without": 3.273,
+        "p_unadj_without": 0.0203,
+        "delta_or": -0.682
+      }
+    ],
+    "leave_one_study_out_or_range": [
+      2.727,
+      6.692
+    ],
+    "leave_one_study_out_p_range": [
+      0.0004,
+      0.0562
+    ]
+  },
+  "bayesian_d3_disciplinary_meta_analysis": {
+    "k": 3,
+    "input_studies": [
+      {
+        "label": "McDonald 2018 \u2014 ABIM IM (did not pass vs passed; aHR)",
+        "est": 2.09,
+        "lo": 1.83,
+        "hi": 2.39
+      },
+      {
+        "label": "Sheth 2022 \u2014 ABO Ophth (did not maintain vs maintained; HR)",
+        "est": 2.34,
+        "lo": 1.73,
+        "hi": 3.18
+      },
+      {
+        "label": "Zhou 2018 \u2014 ABA Anesth (did not complete vs completed; HR)",
+        "est": 4.61,
+        "lo": 3.27,
+        "hi": 6.51
+      }
+    ],
+    "mu_prior": "Normal(0, 4^2) on log-HR scale",
+    "frequentist_reml_reference": {
+      "pooled_hr": 2.776,
+      "ci95_wald": [
+        1.729,
+        4.457
+      ],
+      "ci95_hksj_and_mkh": [
+        0.971,
+        7.933
+      ],
+      "q_hksj_scaling_factor": 1.0208,
+      "mkh_equals_hk": true,
+      "tau2": 0.1559,
+      "I2_pct": 88.7,
+      "prediction_interval_95": [
+        0.008,
+        1011.638
+      ]
+    },
+    "bayesian_prior_sensitivity": [
+      {
+        "prior": "Half-Normal(0.5)",
+        "hr_median": 2.733,
+        "hr_95cri": [
+          1.478,
+          5.195
+        ],
+        "tau_median": 0.4232,
+        "tau_95cri": [
+          0.1569,
+          1.0001
+        ],
+        "pr_hr_gt_1": 0.996,
+        "pr_hr_gt_1_5": 0.9731,
+        "pr_hr_gt_2": 0.8839,
+        "predictive_hr_95pi": [
+          0.804,
+          9.551
+        ],
+        "pr_new_board_hr_gt_1": 0.9573
+      },
+      {
+        "prior": "Half-Normal(1.0)",
+        "hr_median": 2.74,
+        "hr_95cri": [
+          1.123,
+          6.683
+        ],
+        "tau_median": 0.5392,
+        "tau_95cri": [
+          0.1785,
+          1.6256
+        ],
+        "pr_hr_gt_1": 0.9821,
+        "pr_hr_gt_1_5": 0.9391,
+        "pr_hr_gt_2": 0.835,
+        "predictive_hr_95pi": [
+          0.46,
+          16.323
+        ],
+        "pr_new_board_hr_gt_1": 0.9163
+      },
+      {
+        "prior": "Half-Cauchy(0.5)",
+        "hr_median": 2.73,
+        "hr_95cri": [
+          1.263,
+          5.958
+        ],
+        "tau_median": 0.4441,
+        "tau_95cri": [
+          0.1561,
+          1.5993
+        ],
+        "pr_hr_gt_1": 0.987,
+        "pr_hr_gt_1_5": 0.9564,
+        "pr_hr_gt_2": 0.8651,
+        "predictive_hr_95pi": [
+          0.584,
+          12.875
+        ],
+        "pr_new_board_hr_gt_1": 0.9387
+      },
+      {
+        "prior": "Uniform(0, 2.0)",
+        "hr_median": 2.741,
+        "hr_95cri": [
+          0.914,
+          8.057
+        ],
+        "tau_median": 0.645,
+        "tau_95cri": [
+          0.1926,
+          1.8328
+        ],
+        "pr_hr_gt_1": 0.9688,
+        "pr_hr_gt_1_5": 0.9124,
+        "pr_hr_gt_2": 0.8027,
+        "predictive_hr_95pi": [
+          0.302,
+          24.341
+        ],
+        "pr_new_board_hr_gt_1": 0.8862
+      }
+    ],
+    "leave_one_out_k2": [
+      {
+        "omitted": "McDonald 2018 \u2014 ABIM IM (did not pass vs passed; aHR)",
+        "hn_0.5": {
+          "prior": "Half-Normal(0.5)",
+          "hr_median": 3.222,
+          "hr_95cri": [
+            1.401,
+            7.322
+          ],
+          "tau_median": 0.4359,
+          "tau_95cri": [
+            0.097,
+            1.0905
+          ],
+          "pr_hr_gt_1": 0.9923,
+          "pr_hr_gt_1_5": 0.9681,
+          "pr_hr_gt_2": 0.9084,
+          "predictive_hr_95pi": [
+            0.78,
+            13.138
+          ],
+          "pr_new_board_hr_gt_1": 0.9583
+        },
+        "hn_1.0": {
+          "prior": "Half-Normal(1.0)",
+          "hr_median": 3.206,
+          "hr_95cri": [
+            0.829,
+            11.405
+          ],
+          "tau_median": 0.6375,
+          "tau_95cri": [
+            0.138,
+            1.9457
+          ],
+          "pr_hr_gt_1": 0.9636,
+          "pr_hr_gt_1_5": 0.9151,
+          "pr_hr_gt_2": 0.8377,
+          "predictive_hr_95pi": [
+            0.309,
+            30.527
+          ],
+          "pr_new_board_hr_gt_1": 0.8997
+        }
+      },
+      {
+        "omitted": "Sheth 2022 \u2014 ABO Ophth (did not maintain vs maintained; HR)",
+        "hn_0.5": {
+          "prior": "Half-Normal(0.5)",
+          "hr_median": 2.963,
+          "hr_95cri": [
+            1.238,
+            7.276
+          ],
+          "tau_median": 0.501,
+          "tau_95cri": [
+            0.1909,
+            1.1396
+          ],
+          "pr_hr_gt_1": 0.9881,
+          "pr_hr_gt_1_5": 0.9507,
+          "pr_hr_gt_2": 0.8607,
+          "predictive_hr_95pi": [
+            0.652,
+            13.814
+          ],
+          "pr_new_board_hr_gt_1": 0.9405
+        },
+        "hn_1.0": {
+          "prior": "Half-Normal(1.0)",
+          "hr_median": 2.966,
+          "hr_95cri": [
+            0.724,
+            11.574
+          ],
+          "tau_median": 0.7177,
+          "tau_95cri": [
+            0.2272,
+            2.0093
+          ],
+          "pr_hr_gt_1": 0.9526,
+          "pr_hr_gt_1_5": 0.8894,
+          "pr_hr_gt_2": 0.7895,
+          "predictive_hr_95pi": [
+            0.253,
+            33.134
+          ],
+          "pr_new_board_hr_gt_1": 0.8755
+        }
+      },
+      {
+        "omitted": "Zhou 2018 \u2014 ABA Anesth (did not complete vs completed; HR)",
+        "hn_0.5": {
+          "prior": "Half-Normal(0.5)",
+          "hr_median": 2.159,
+          "hr_95cri": [
+            1.283,
+            3.725
+          ],
+          "tau_median": 0.1796,
+          "tau_95cri": [
+            0.0075,
+            0.8594
+          ],
+          "pr_hr_gt_1": 0.9908,
+          "pr_hr_gt_1_5": 0.95,
+          "pr_hr_gt_2": 0.7141,
+          "predictive_hr_95pi": [
+            0.882,
+            5.419
+          ],
+          "pr_new_board_hr_gt_1": 0.9659
+        },
+        "hn_1.0": {
+          "prior": "Half-Normal(1.0)",
+          "hr_median": 2.16,
+          "hr_95cri": [
+            0.871,
+            5.283
+          ],
+          "tau_median": 0.2643,
+          "tau_95cri": [
+            0.0099,
+            1.5947
+          ],
+          "pr_hr_gt_1": 0.9658,
+          "pr_hr_gt_1_5": 0.9019,
+          "pr_hr_gt_2": 0.6785,
+          "predictive_hr_95pi": [
+            0.446,
+            10.311
+          ],
+          "pr_new_board_hr_gt_1": 0.9228
+        }
+      }
+    ]
+  },
+  "illustrative_breakeven_thresholds": {
+    "sandhu_2015_usd_per_phys_yr": 2692.0,
+    "qalys_needed_per_phys_yr_at_50k_wtp": 0.0538,
+    "qalys_needed_per_phys_yr_at_100k_wtp": 0.0269,
+    "accme_2024_income_usd": 3660000000.0,
+    "qalys_equivalent_at_50k_wtp_annual": 73200.0,
+    "qalys_equivalent_at_100k_wtp_annual": 36600.0,
+    "note": "Illustrative arithmetic threshold only (not a cost-effectiveness evaluation or empirical finding)."
+  }
+}
