@@ -3,7 +3,9 @@
     "study_id": "Fore_1992_REC02995",
     "citation": {
       "title": "A survey of continuing medical education verification for license renewal",
-      "authors": ["Robert C. Fore"],
+      "authors": [
+        "Robert C. Fore"
+      ],
       "year": 1992,
       "journal_or_outlet": "Journal of Continuing Education in the Health Professions",
       "doi": "10.1002/chp.4750120311",
@@ -18,14 +20,19 @@
       "translation_used": false,
       "numeric_tables_verified_against_original": false
     },
-    "analytical_tiers": ["tier_1_direct_accreditation", "tier_3_admin_monetary_structure"],
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
     "study_design": {
       "design_category": "cross_sectional",
       "follow_up_months": null,
       "era_bucket": "pre_2000"
     },
     "population": {
-      "professions": ["physicians"],
+      "professions": [
+        "physicians"
+      ],
       "specialty": "regulatory / state medical licensing boards",
       "country_or_region": "United States",
       "income_group": "HIC",
@@ -114,7 +121,12 @@
     "study_id": "Tofade_2012_REC02925",
     "citation": {
       "title": "Evaluation of pharmacist continuing professional development portfolios.",
-      "authors": ["Toyin S. Tofade", "John N. Hedrick", "Stephen C. Dedrick", "Stephen M. Caiola"],
+      "authors": [
+        "Toyin S. Tofade",
+        "John N. Hedrick",
+        "Stephen C. Dedrick",
+        "Stephen M. Caiola"
+      ],
       "year": 2012,
       "journal_or_outlet": "Journal of Pharmacy Practice",
       "doi": "10.1177/0897190012452311",
@@ -129,14 +141,19 @@
       "translation_used": false,
       "numeric_tables_verified_against_original": false
     },
-    "analytical_tiers": ["tier_1_direct_accreditation", "tier_3_admin_monetary_structure"],
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
     "study_design": {
       "design_category": "financial_or_regulatory_audit",
       "follow_up_months": null,
       "era_bucket": "2000_2014"
     },
     "population": {
-      "professions": ["pharmacists"],
+      "professions": [
+        "pharmacists"
+      ],
       "specialty": "licensed pharmacists",
       "country_or_region": "United States (North Carolina)",
       "income_group": "HIC",
@@ -208,7 +225,16 @@
     "study_id": "Wakeling_2019_REC03998",
     "citation": {
       "title": "Reflective Practice for Patient Benefit: An Analysis of Doctors' Appraisal Portfolios in Scotland",
-      "authors": ["Judy Wakeling", "Sarah Holmes", "Alan Boyd", "John Tredinnick-Rowe", "Niall Cameron", "Martin Marshall", "Marie Bryce", "Julian C Archer"],
+      "authors": [
+        "Judy Wakeling",
+        "Sarah Holmes",
+        "Alan Boyd",
+        "John Tredinnick-Rowe",
+        "Niall Cameron",
+        "Martin Marshall",
+        "Marie Bryce",
+        "Julian C Archer"
+      ],
       "year": 2019,
       "journal_or_outlet": "Journal of Continuing Education in the Health Professions",
       "doi": "10.1097/ceh.0000000000000236",
@@ -223,14 +249,19 @@
       "translation_used": false,
       "numeric_tables_verified_against_original": false
     },
-    "analytical_tiers": ["tier_1_direct_accreditation", "tier_3_admin_monetary_structure"],
+    "analytical_tiers": [
+      "tier_1_direct_accreditation",
+      "tier_3_admin_monetary_structure"
+    ],
     "study_design": {
       "design_category": "mixed_methods",
       "follow_up_months": null,
       "era_bucket": "2015_present"
     },
     "population": {
-      "professions": ["physicians"],
+      "professions": [
+        "physicians"
+      ],
       "specialty": "practicing doctors & appraisers",
       "country_or_region": "United Kingdom (Scotland)",
       "income_group": "HIC",
@@ -250,7 +281,7 @@
         "domain": "domain_3_administrative_governance",
         "moore_level": "system_admin_economic_non_moore",
         "economic_perspective": "clinician_provider",
-        "outcome_name": "Limited written reflection, litigation fears, and low perceived value of patient feedback in revalidation portfolios",
+        "outcome_name": "Limited written reflection in appraisal portfolios (litigation fear framed as author policy context, not Results quote)",
         "metric_type": "qualitative_theme",
         "effect_estimate": null,
         "ci_lower": null,
@@ -260,33 +291,43 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "harm_or_unfavorable_cost",
-        "notes": "18 online portfolios examined plus interviews with 17 doctors and 9 appraisers (n=26 total). Portfolios showed little written reflection; most doctors unenthusiastic about documenting reflection and feared litigation use; patient feedback seen as less valuable/uncritical."
+        "notes": "18 online portfolios examined plus interviews with 17 doctors and 9 appraisers (n=26 total). Portfolios showed little written reflection; most doctors unenthusiastic about documenting reflection and feared litigation use; patient feedback seen as less valuable/uncritical. | FT: 156,610 surveyed -> 26,171 resp -> 18 Scottish portfolios (17 appraisees + 9 appraisers). MSF 7/18, patient feedback 5/18, D4 nearly half empty. 'Litigation fear' appears ONLY in Abstract/Intro/Discussion/Conclusion as Bawa-Garba context (MPS clarified reflections not in court evidence), NOT quoted in Results."
       }
     ],
     "funding_and_coi": {
       "funder_category": "accrediting_body",
       "accreditor_affiliated_authors": true,
-      "coi_notes": "OpenAlex raw_affiliation_strings: 'The study was funded by the General Medical Council (GMC) (however, the research was independent of the GMC)'; authors include Research Lead-Medical & National Appraisal Advisor at NHS Education for Scotland, Specialty Training Manager at Revalidation Support Unit (Wales Deanery), and Vice Chair RCGP."
+      "coi_notes": "Accepted ms (PEARL) omits Funding/COI/Acknowledgements and blinds ethics ('University of X'); GMC funding note retained from external metadata only. Cover page confirms Judy Wakeling & Niall Cameron at NHS Education for Scotland (operates SOAR appraisal platform)."
     },
     "quality_appraisal": {
       "instrument": "MMAT_2018",
-      "overall_rating": "Pending full text (abstract-only appraisal)"
+      "overall_rating": "Moderate-to-high risk of bias (2/5 MMAT Yes)"
     },
     "_provenance": {
       "record_id": "REC_03998",
-      "source_type": "abstract_only_fulltext_unavailable",
-      "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/drive_inbox_20261224/REC_03998_PDF_TEXT.txt",
       "outcome_quotes": [
         "Portfolios generally showed little written reflection, and most doctors were unenthusiastic about documenting reflective practice.",
-        "Reflecting on patient feedback was seen as less valuable because feedback tended to be uncritical."
-      ]
+        "Reflecting on patient feedback was seen as less valuable because feedback tended to be uncritical.",
+        "18 Scottish portfolios were actually obtained",
+        "seven appraisees submitted colleague multi-source feedback"
+      ],
+      "fulltext_pdf_sha256": "58250adbcdccab0e58273836391d30807c282c770fc7f4dc5007e74b524f6010",
+      "fulltext_verified_date": "2026-12-24",
+      "fulltext_note": "Green OA accepted manuscript PDF (Plymouth PEARL repository, JCEHP 2019, 32 pp)."
     }
   },
   {
     "study_id": "Sarana_2026_REC04556",
     "citation": {
       "title": "On the issue of attestation of specialists in the healthcare system of St. Petersburg (history, analysis, and current trends; attestation of doctors in 'Healthcare Organization and Public Health')",
-      "authors": ["Andrey M. Sarana", "Nikolay I. Vishnyakov", "Irina G. Nagnoynaya", "Elena V. Smirnova"],
+      "authors": [
+        "Andrey M. Sarana",
+        "Nikolay I. Vishnyakov",
+        "Irina G. Nagnoynaya",
+        "Elena V. Smirnova"
+      ],
       "year": 2026,
       "journal_or_outlet": "Medicine and health care organization",
       "doi": "10.56871/mhco.2026.48.48.003",
@@ -301,14 +342,18 @@
       "translation_used": false,
       "numeric_tables_verified_against_original": true
     },
-    "analytical_tiers": ["tier_3_admin_monetary_structure"],
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
     "study_design": {
       "design_category": "financial_or_regulatory_audit",
       "follow_up_months": null,
       "era_bucket": "2015_present"
     },
     "population": {
-      "professions": ["physicians"],
+      "professions": [
+        "physicians"
+      ],
       "specialty": "healthcare organization and public health / multi-specialty",
       "country_or_region": "Russian Federation (St. Petersburg)",
       "income_group": "LMIC",
@@ -380,7 +425,14 @@
     "study_id": "Beydon_2010_REC04044",
     "citation": {
       "title": "[High fidelity simulation in Anesthesia and Intensive Care: context and opinion of performing centres--a survey by the French College of Anesthesiologists and Intensivists].",
-      "authors": ["L. Beydon", "B. Dureuil", "N. Nathan", "V. Piriou", "A. Steib", "Collège français des anesthésistes réanimateurs (Cfar)"],
+      "authors": [
+        "L. Beydon",
+        "B. Dureuil",
+        "N. Nathan",
+        "V. Piriou",
+        "A. Steib",
+        "Collège français des anesthésistes réanimateurs (Cfar)"
+      ],
       "year": 2010,
       "journal_or_outlet": "Annales Françaises d'Anesthésie et de Réanimation",
       "doi": "10.1016/j.annfar.2010.08.013",
@@ -395,14 +447,18 @@
       "translation_used": false,
       "numeric_tables_verified_against_original": false
     },
-    "analytical_tiers": ["tier_3_admin_monetary_structure"],
+    "analytical_tiers": [
+      "tier_3_admin_monetary_structure"
+    ],
     "study_design": {
       "design_category": "cross_sectional",
       "follow_up_months": null,
       "era_bucket": "2000_2014"
     },
     "population": {
-      "professions": ["physicians"],
+      "professions": [
+        "physicians"
+      ],
       "specialty": "anesthesiology and intensive care simulation centers",
       "country_or_region": "France",
       "income_group": "HIC",

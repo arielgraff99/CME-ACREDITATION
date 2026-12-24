@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-22T13:41:22Z",
+  "utc_timestamp": "2026-12-24T15:50:17Z",
   "n": 48,
   "records": [
     {
@@ -35,7 +35,7 @@
       ],
       "study_design": {
         "design_category": "difference_in_differences",
-        "follow_up_months": null,
+        "follow_up_months": 48,
         "era_bucket": "2000_2014"
       },
       "population": {
@@ -45,8 +45,8 @@
         "specialty": "general internal medicine",
         "country_or_region": "United States",
         "income_group": "HIC",
-        "n_clinicians": null,
-        "n_patients_or_encounters": null,
+        "n_clinicians": 1930,
+        "n_patients_or_encounters": 154045,
         "n_providers_or_activities": null
       },
       "intervention": {
@@ -71,7 +71,7 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "null_no_effect",
-          "notes": "Abstract reports cohorts separately (totals not printed verbatim): MOC-required n = 956 internists (84 215 beneficiaries) vs MOC-grandfathered n = 974 internists (69 830 beneficiaries). Pre-MOC (1999-2000) ACSHs/1000: 37.9 vs 37.0; post-MOC (2002-2005): 61.8 vs 61.4."
+          "notes": "Abstract reports cohorts separately (totals not printed verbatim): MOC-required n = 956 internists (84 215 beneficiaries) vs MOC-grandfathered n = 974 internists (69 830 beneficiaries). Pre-MOC (1999-2000) ACSHs/1000: 37.9 vs 37.0; post-MOC (2002-2005): 61.8 vs 61.4. | FT: 88% MOC completion in required vs <1% grandfathered; acute ACSH 0.3 (-1.1 to 1.6, P=.70), chronic -0.2 (-1.5 to 1.2, P=.80), all-cause hosp -0.5 (-3.8 to 2.8, P=.78), ED -3.2 (-6.8 to 0.3, P=.07)."
         },
         {
           "domain": "domain_2_resource_utilization_efficiency",
@@ -87,26 +87,32 @@
           "price_year": 2013,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Adjusted to 2013 dollars; reported as 2.5% of overall mean cost. Pre-MOC annual per-beneficiary cost: $5157 (MOC-required) vs $5133 (MOC-grandfathered); post-MOC: $7633 vs $7793."
+          "notes": "Adjusted to 2013 dollars; reported as 2.5% of overall mean cost. Pre-MOC annual per-beneficiary cost: $5157 (MOC-required) vs $5133 (MOC-grandfathered); post-MOC: $7633 vs $7793. | FT: CPI-U 2013 USD; baseline $5,156.7 vs $5,132.6; overall mean $6,813.6; excludes post-acute costs; sens range -$172 (-$280 to -$64) to -$85 (-$139 to -$30), P=.002; ambulatory -$84.1 (P<.001), inpatient -$81.9 (P=.05), imaging -$12.9 (P<.001), lab -$5.9 (P<.001).",
+          "currency": "USD"
         }
       ],
       "funding_and_coi": {
-        "funder_category": "not_reported",
+        "funder_category": "accrediting_body",
         "accreditor_affiliated_authors": true,
-        "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"Accreditation Council for Graduate Medical Education, Chicago, Illinois; American Board of Internal Medicine, Philadelphia, Pennsylvania\". Funding category left unchanged pending full-text COI statement.]"
+        "coi_notes": "FT verified (JAMA 2014 p.2357): Funded by ABIM (financial and material support); 4/8 authors ABIM employees (Gray, Vandergrift, Lynn, Lipner); Holmboe at ACGME (ABIM employee at study inception) + Mosby-Elsevier textbook royalties."
       },
       "quality_appraisal": {
         "instrument": "ROBINS_I",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Moderate"
       },
       "_provenance": {
         "record_id": "REC_05352",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_05352_PDF_TEXT.txt",
         "outcome_quotes": [
           "The MOC requirement was not statistically associated with cohort differences in the growth of the annual ACSH rate (per 1000 beneficiaries, 0.1 [95% CI, -1.7 to 1.9]; P = .92), but was associated with a cohort difference in the annual, per-beneficiary cost growth of -$167 (95% CI, -$270.5 to -$63.5; P = .002; 2.5% of overall mean cost).",
-          "Other outcomes included health care cost measures (adjusted to 2013 dollars). RESULTS: Annual incidence of ACSHs (per 1000 beneficiaries) increased from the pre-MOC period (37.9 for MOC-required beneficiaries vs 37.0 for MOC-grandfathered beneficiaries) to the post-MOC period (61.8 for MOC-required beneficiaries vs 61.4 for MOC-grandfathered beneficiaries) for both cohorts, as did annual per-beneficiary health care costs (pre-MOC period, $5157 for MOC-required beneficiaries vs $5133 for MOC-grandfathered beneficiaries; post-MOC period, $7633 for MOC-required beneficiaries vs $7793 for MOC-grandfathered beneficiaries). The MOC requirement was not statistically associated with cohort differences in the growth of the annual ACSH rate (per 1000 beneficiaries, 0.1 [95% CI, -1.7 to 1.9]; P = .92), but was associated with a cohort difference in the annual, per-beneficiary cost growth of -$167 (95% CI, -$270.5 to -$63.5; P = .002; 2.5% of overall mean cost)."
-        ]
+          "Other outcomes included health care cost measures (adjusted to 2013 dollars). RESULTS: Annual incidence of ACSHs (per 1000 beneficiaries) increased from the pre-MOC period (37.9 for MOC-required beneficiaries vs 37.0 for MOC-grandfathered beneficiaries) to the post-MOC period (61.8 for MOC-required beneficiaries vs 61.4 for MOC-grandfathered beneficiaries) for both cohorts, as did annual per-beneficiary health care costs (pre-MOC period, $5157 for MOC-required beneficiaries vs $5133 for MOC-grandfathered beneficiaries; post-MOC period, $7633 for MOC-required beneficiaries vs $7793 for MOC-grandfathered beneficiaries). The MOC requirement was not statistically associated with cohort differences in the growth of the annual ACSH rate (per 1000 beneficiaries, 0.1 [95% CI, -1.7 to 1.9]; P = .92), but was associated with a cohort difference in the annual, per-beneficiary cost growth of -$167 (95% CI, -$270.5 to -$63.5; P = .002; 2.5% of overall mean cost).",
+          "84 215 beneficiaries attributed to 956 MOC-required general internists and 69 830 beneficiaries attributed to 974 MOC-grandfathered general internists",
+          "−167.0 (−270.5 to −63.5) .002"
+        ],
+        "fulltext_pdf_sha256": "ad003fcf29e8ab553d8a7be3a3b6f760441fb2fbfe9bb3e3c149a1084925bfb6",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "U of T institutional PDF (JAMA 2014;312(22):2348-2357, 10 pp)."
       },
       "_batch": "batch_01_landmarks.json"
     },
@@ -258,13 +264,13 @@
         "country_or_region": "United States",
         "income_group": "HIC",
         "n_clinicians": 14598,
-        "n_patients_or_encounters": null,
+        "n_patients_or_encounters": 1884842,
         "n_providers_or_activities": null
       },
       "intervention": {
         "program_type": "moc_mol_recertification",
-        "accrediting_body": "unspecified",
-        "mandatory_vs_voluntary": "unspecified",
+        "accrediting_body": "American Board of Medical Specialties (ABMS) Member Boards",
+        "mandatory_vs_voluntary": "mixed",
         "commercial_support_present": "unspecified",
         "comparator": "Surgeons not board-certified or not completing MOC requirements"
       },
@@ -275,15 +281,16 @@
           "economic_perspective": "patient",
           "outcome_name": "Surgical complication rates associated with completion of MOC (orthopedic surgery and urology)",
           "metric_type": null,
-          "effect_estimate": null,
-          "ci_lower": null,
-          "ci_upper": null,
+          "effect_estimate": 1.23,
+          "ci_lower": 0.92,
+          "ci_upper": 1.64,
           "p_value": null,
           "currency_original": null,
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "null_no_effect",
-          "notes": "National Medicare claims (2009-2013): 1.9 million elective procedures (exact integer count not stated in abstract) across 8 elective procedures by 14 598 surgeons (64% orthopedics, 17% general surgery, 11% urology, 7% neurosurgery). Numeric estimate for MOC completion not reported in abstract."
+          "notes": "National Medicare claims (2009-2013): 1.9 million elective procedures (exact integer count not stated in abstract) across 8 elective procedures by 14 598 surgeons (64% orthopedics, 17% general surgery, 11% urology, 7% neurosurgery). Numeric estimate for MOC completion not reported in abstract. | FT Table 2 p.550 (ortho+urology, MOC vs time-unlimited): outlier (highest decile complication) adj OR 1.23 (0.92-1.64), NS; exemplar (lowest decile) adj OR 1.05 (0.77-1.49), NS.",
+          "effect_measure_type": "OR"
         },
         {
           "domain": "domain_1_direct_patient_care",
@@ -299,26 +306,31 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Initial board certification (distinct from MOC completion). Exact p-value not stated in abstract."
+          "notes": "Initial board certification (distinct from MOC completion). Exact p-value not stated in abstract. | FT Table 2: initial BC vs not BC exemplar OR 1.09 (0.88-1.34), NS; TKR diff -0.03% (P<.01), lap chole -0.06% (P<.01)."
         }
       ],
       "funding_and_coi": {
-        "funder_category": "not_reported",
+        "funder_category": "accrediting_body",
         "accreditor_affiliated_authors": true,
-        "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"American Board of Medical Specialties, Chicago, IL\". Funding category left unchanged pending full-text COI statement.]"
+        "coi_notes": "FT verified (Am J Med Qual 2019 p.551): David Price, MD is SVP R&E Foundation & Exec Dir Multispecialty Portfolio Program at ABMS; funded by ABMS R&E Foundation Visiting Scholars program."
       },
       "quality_appraisal": {
         "instrument": "ROBINS_I",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Serious"
       },
       "_provenance": {
         "record_id": "REC_08623",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_08623_PDF_TEXT.txt",
         "outcome_quotes": [
           "The analysis included 1.9 million procedures performed by 14 598 surgeons (64% orthopedics, 17% general surgery, 11% urology, 7% neurosurgery). Board-certified surgeons were less likely to be outliers (odds ratio 0.79 [0.66-0.94]). However, completion of MOC was not associated with differences in complication rates in orthopedic surgery or urology.",
-          "Board-certified surgeons were less likely to be outliers (odds ratio 0.79 [0.66-0.94])."
-        ]
+          "Board-certified surgeons were less likely to be outliers (odds ratio 0.79 [0.66-0.94]).",
+          "1 884 842 procedures performed by 14 598 surgeons",
+          "Obtained MOC 1.05 (0.77-1.49) 1.23 (0.92-1.64)"
+        ],
+        "fulltext_pdf_sha256": "63ddd06c214c06c30fd28fbb91b2c57f98083b49c23e223382b778b801bf8a4a",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "U of T institutional PDF (Am J Med Qual 2019;34(6):545-552, 8 pp)."
       },
       "_batch": "batch_01_landmarks.json"
     },
@@ -491,14 +503,14 @@
         "specialty": "general internal medicine",
         "country_or_region": "United States",
         "income_group": "HIC",
-        "n_clinicians": null,
-        "n_patients_or_encounters": null,
+        "n_clinicians": 3602,
+        "n_patients_or_encounters": 220340,
         "n_providers_or_activities": null
       },
       "intervention": {
         "program_type": "moc_mol_recertification",
         "accrediting_body": "American Board of Internal Medicine (ABIM)",
-        "mandatory_vs_voluntary": "unspecified",
+        "mandatory_vs_voluntary": "mandatory",
         "commercial_support_present": "unspecified",
         "comparator": "General internists scoring in the lowest quartile on the ABIM MOC examination"
       },
@@ -510,14 +522,14 @@
           "outcome_name": "Diabetes care composite process measure (HbA1c testing, lipid testing, retinal screening): top vs lowest MOC exam quartile",
           "metric_type": "odds_ratio",
           "effect_estimate": 1.17,
-          "ci_lower": 1.07,
+          "ci_lower": 1.08,
           "ci_upper": 1.27,
           "p_value": null,
           "currency_original": null,
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Medicare patients; hierarchical generalized linear models adjusted for panel size, visit frequency, patient comorbidity/age/ethnicity, and physician training/practice type. Sample sizes not reported in abstract."
+          "notes": "Medicare patients; hierarchical generalized linear models adjusted for panel size, visit frequency, patient comorbidity/age/ethnicity, and physician training/practice type. Sample sizes not reported in abstract. | FT Table 4 p.1402 prints 1.17 (1.08-1.27) vs Abstract 1.07-1.27; 3 unequal percentile groups (<25th, 25-75th, >75th), not quartiles; 2x HbA1c test; 2002-2003 claims vs 2000-2005 exams."
         },
         {
           "domain": "domain_1_direct_patient_care",
@@ -553,23 +565,28 @@
         }
       ],
       "funding_and_coi": {
-        "funder_category": "not_reported",
+        "funder_category": "accrediting_body",
         "accreditor_affiliated_authors": true,
-        "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"American Board of Internal Medicine, 510 Walnut St, Ste 1700, Philadelphia, PA 19106, USA. eholmboe@abim.org\". Funding category left unchanged pending full-text COI statement.]"
+        "coi_notes": "FT verified (Arch Intern Med 2008 p.1403): Supported by grant from ABIM; Qualidigm paid by ABIM Foundation; 3/7 authors (Holmboe, Lipner, Starkey) ABIM employees."
       },
       "quality_appraisal": {
         "instrument": "ROBINS_I",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Serious"
       },
       "_provenance": {
         "record_id": "REC_05894",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_05894_PDF_TEXT.txt",
         "outcome_quotes": [
           "Physicians scoring in the top quartile were more likely to perform processes of care for diabetes (composite measure odds ratio [OR], 1.17; 95% confidence interval [CI], 1.07-1.27) and mammography screening (OR, 1.14; 95% CI, 1.08-1.21) than physicians in the lowest physician quartile, even after adjustment for multiple factors.",
           "Physicians scoring in the top quartile were more likely to perform processes of care for diabetes (composite measure odds ratio [OR], 1.17; 95% confidence interval [CI], 1.07-1.27) and mammography screening (OR, 1.14; 95% CI, 1.08-1.21) than physicians in the lowest physician quartile, even after adjustment for multiple factors.",
-          "There was no significant difference among the groups in lipid testing of patients with cardiovascular disease (OR, 1.00; 95% CI, 0.91-1.10)."
-        ]
+          "There was no significant difference among the groups in lipid testing of patients with cardiovascular disease (OR, 1.00; 95% CI, 0.91-1.10).",
+          "final study sample of 3602 physicians and a total of 220 340 beneficiaries",
+          ">75th percentile 1.17 (1.08-1.27) 1.14 (1.08-1.21) 1.00 (0.91-1.10)"
+        ],
+        "fulltext_pdf_sha256": "027b27870c9c8c5656f359dae13c617b7f469ce6a72a6c1024812faa9b705d12",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "U of T institutional PDF (Arch Intern Med 2008;168(13):1396-1403, 8 pp)."
       },
       "_batch": "batch_01_landmarks.json"
     },
@@ -604,7 +621,7 @@
       ],
       "study_design": {
         "design_category": "cluster_rct",
-        "follow_up_months": null,
+        "follow_up_months": 6,
         "era_bucket": "2000_2014"
       },
       "population": {
@@ -614,14 +631,14 @@
         "specialty": "internal medicine",
         "country_or_region": "United States",
         "income_group": "HIC",
-        "n_clinicians": null,
-        "n_patients_or_encounters": null,
+        "n_clinicians": 40,
+        "n_patients_or_encounters": 741,
         "n_providers_or_activities": null
       },
       "intervention": {
         "program_type": "moc_mol_recertification",
         "accrediting_body": "American Board of Internal Medicine (ABIM)",
-        "mandatory_vs_voluntary": "mandatory",
+        "mandatory_vs_voluntary": "mixed",
         "commercial_support_present": "unspecified",
         "comparator": "Control group (8 practices, 21 internists) not assigned to complete the asthma practice improvement module (PIM)"
       },
@@ -640,7 +657,7 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "null_no_effect",
-          "notes": "Abstract reports group counts separately (totals not printed verbatim): 8 practices (19 internists) intervention vs 8 practices (21 internists) control. Patient count not stated in abstract."
+          "notes": "Abstract reports group counts separately (totals not printed verbatim): 8 practices (19 internists) intervention vs 8 practices (21 internists) control. Patient count not stated in abstract. | FT: ITT unadj OR 0.97 (0.64-1.48), adj OR 1.00 (0.64-1.56); PP adj OR 0.93 (0.37-2.35). Text 16 practices (Fig p.2242 prints 17); Methods n=741 (Table 3 sums 749). Only 5/19 (26%) completed PIM plan."
         },
         {
           "domain": "domain_1_direct_patient_care",
@@ -680,36 +697,42 @@
           "economic_perspective": "patient",
           "outcome_name": "Self-reported asthma severity measures (secondary outcome)",
           "metric_type": "unadjusted_p_value_only",
-          "effect_estimate": null,
+          "effect_estimate": 0.03,
           "ci_lower": null,
           "ci_upper": null,
-          "p_value": 0.03,
+          "p_value": 0.09,
           "currency_original": null,
           "price_year": null,
           "value_2026_usd_ppp": null,
-          "direction_of_effect": "benefit_favorable",
-          "notes": "Lower self-reported asthma severity measures in intervention group (unadjusted P = .03); effect size not reported in abstract. Per-protocol analysis supported this association."
+          "direction_of_effect": "null_no_effect",
+          "notes": "Lower self-reported asthma severity measures in intervention group (unadjusted P = .03); effect size not reported in abstract. Per-protocol analysis supported this association. | FT Table 5 p.2245: ASUI ITT unadj +0.03 (P=.03), ADJUSTED +0.03 (P=.09, null!). Explicitly NOT prespecified at NCT00115284 registration."
         }
       ],
       "funding_and_coi": {
-        "funder_category": "not_reported",
-        "accreditor_affiliated_authors": false,
-        "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+        "funder_category": "mixed",
+        "accreditor_affiliated_authors": true,
+        "coi_notes": "FLIP false->true on full-text PDF audit (missed by OpenAlex): Dr. Eric Holmboe is ABIM employee and coinvestigator (analysis, interpretation, revision); funded by ABIM Foundation + NIH (NHLBI, NIAID, NIDDK). Trial reg NCT00115284."
       },
       "quality_appraisal": {
         "instrument": "RoB_2",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "High risk of bias (secondary/survey; Some concerns for primary ICS)"
       },
       "_provenance": {
         "record_id": "REC_06154",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_06154_PDF_TEXT.txt",
         "outcome_quotes": [
           "Eight practices (19 internists) were randomized to the intervention group and 8 practices (21 internists) to the control group. For the primary outcome, ICS fill rates, patients seen by intervention group physicians were not more likely to fill an ICS prescription in the postintervention period than patients seen by control group physicians (adjusted odd ratio [AOR], 1.00; 95% confidence interval [CI], 0.64-1.56).",
           "Patients seen for asthma by intervention group physicians were less likely to receive a written action plan than patients seen by control group physicians (AOR, 0.67; 95% CI, 0.48-0.93);",
           "however, they were more likely to discuss potential asthma triggers (AOR, 1.62; 95% CI, 1.08-2.42)",
-          "and had lower self-reported asthma severity measures (unadjusted P = .03)."
-        ]
+          "and had lower self-reported asthma severity measures (unadjusted P = .03).",
+          "ASUI score 0.03 .03 0.03 .09",
+          "not prespecified at the time of study registration",
+          "Of the 19 physicians in the intervention group, only 5 (26%) completed the PIM"
+        ],
+        "fulltext_pdf_sha256": "63395a72adcc6c7ffec1a1fa7310adfa188113df1dda4fa2efd67727729a7ca9",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "U of T institutional PDF (Arch Intern Med 2007;167(20):2240-2248, 9 pp)."
       },
       "_batch": "batch_01_landmarks.json"
     },
@@ -774,26 +797,28 @@
           "ci_upper": 66383,
           "p_value": null,
           "currency_original": "USD",
-          "price_year": null,
+          "price_year": 2015,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "harm_or_unfavorable_cost",
-          "notes": "Range: $16 725 (general internists) to $40 495 (hematologists-oncologists). Time costs account for 90% of MOC costs. Price year not stated in abstract; pending full-text verification."
+          "notes": "Range: $16 725 (general internists) to $40 495 (hematologists-oncologists). Time costs account for 90% of MOC costs. Price year not stated in abstract; pending full-text verification. | FT Table 2: highest sub-subspecialty is cardiac EP $52,196 ($9,773-$115,916), interventional cardiology $51,537, ahead of hem-onc $40,495.",
+          "currency": "USD"
         },
         {
           "domain": "domain_3_administrative_governance",
           "moore_level": "system_admin_economic_non_moore",
           "economic_perspective": "societal",
-          "outcome_name": "Cumulative 10-year total cost of 2015 ABIM MOC (USD billions)",
+          "outcome_name": "Cumulative 10-year total cost of 2015 ABIM MOC (USD millions)",
           "metric_type": "total_10yr_cost_usd_billions",
-          "effect_estimate": 5.7,
-          "ci_lower": null,
-          "ci_upper": null,
+          "effect_estimate": 5679,
+          "ci_lower": 3043,
+          "ci_upper": 8275,
           "p_value": null,
           "currency_original": "USD",
-          "price_year": null,
+          "price_year": 2015,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "harm_or_unfavorable_cost",
-          "notes": "Time horizon 10 years (2015 to 2024). Reported verbatim as $5.7 billion. Price year not stated in abstract."
+          "notes": "Time horizon 10 years (2015 to 2024). Reported verbatim as $5.7 billion. Price year not stated in abstract. | FT Table 2 exact: $5,679M ($3,043-$8,275M), 2015 USD, 3%/yr discount, 10,000 MC runs. Break-even savings: $2,692/physician/yr ($1,442-$3,922). Erratum M16-1772 transposed Fig 1 bars only.",
+          "currency": "USD"
         },
         {
           "domain": "domain_3_administrative_governance",
@@ -804,28 +829,30 @@
           "effect_estimate": 1.2,
           "ci_lower": null,
           "ci_upper": null,
-          "p_value": null,
+          "p_value": 0.001,
           "currency_original": "USD",
-          "price_year": null,
+          "price_year": 2015,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "harm_or_unfavorable_cost",
-          "notes": "Reported verbatim as '$1.2 billion more than 2013 MOC'. Price year not stated in abstract."
+          "notes": "Reported verbatim as '$1.2 billion more than 2013 MOC'. Price year not stated in abstract.",
+          "currency": "USD"
         },
         {
           "domain": "domain_3_administrative_governance",
           "moore_level": "system_admin_economic_non_moore",
           "economic_perspective": "clinician_provider",
-          "outcome_name": "Cumulative 10-year physician time cost for 2015 ABIM MOC (USD billions)",
+          "outcome_name": "Cumulative 10-year physician time cost for 2015 ABIM MOC (USD millions)",
           "metric_type": "total_10yr_time_cost_usd_billions",
-          "effect_estimate": 5.1,
-          "ci_lower": null,
-          "ci_upper": null,
+          "effect_estimate": 5118,
+          "ci_lower": 2482,
+          "ci_upper": 7714,
           "p_value": null,
           "currency_original": "USD",
-          "price_year": null,
+          "price_year": 2015,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "harm_or_unfavorable_cost",
-          "notes": "Resulting from 32.7 million physician-hours spent on MOC over 10 years. Price year not stated in abstract."
+          "notes": "Resulting from 32.7 million physician-hours spent on MOC over 10 years. Price year not stated in abstract. | FT Table 2 exact: $5,118M ($2,482-$7,714M); 32.7M hrs (15.8-49.4M; 37.1M undiscounted); +6.8M hrs vs 2013 (P<.001).",
+          "currency": "USD"
         },
         {
           "domain": "domain_4_monetary_commercial",
@@ -838,10 +865,11 @@
           "ci_upper": null,
           "p_value": null,
           "currency_original": "USD",
-          "price_year": null,
+          "price_year": 2015,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "descriptive_financial_metric",
-          "notes": "Reported verbatim as '$561 million in testing costs'. Price year not stated in abstract."
+          "notes": "Reported verbatim as '$561 million in testing costs'. Price year not stated in abstract.",
+          "currency": "USD"
         }
       ],
       "funding_and_coi": {
@@ -851,19 +879,24 @@
       },
       "quality_appraisal": {
         "instrument": "CHEERS_2022_ECOBIAS",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Low risk of bias (cost-only model)"
       },
       "_provenance": {
         "record_id": "REC_03076",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_03076_PDF_TEXT.txt",
         "outcome_quotes": [
           "Internists will incur an average of $23 607 (95% CI, $5380 to $66 383) in MOC costs over 10 years, ranging from $16 725 for general internists to $40 495 for hematologists-oncologists. Time costs account for 90% of MOC costs.",
           "Cumulatively, 2015 MOC will cost $5.7 billion over 10 years, $1.2 billion more than 2013 MOC.",
           "Cumulatively, 2015 MOC will cost $5.7 billion over 10 years, $1.2 billion more than 2013 MOC.",
           "This includes $5.1 billion in time costs (resulting from 32.7 million physician-hours spent on MOC) and $561 million in testing costs.",
-          "This includes $5.1 billion in time costs (resulting from 32.7 million physician-hours spent on MOC) and $561 million in testing costs."
-        ]
+          "This includes $5.1 billion in time costs (resulting from 32.7 million physician-hours spent on MOC) and $561 million in testing costs.",
+          "$2692 (CI, $1442 to $3922) per physician per year",
+          "5679 (3043–8275)"
+        ],
+        "fulltext_pdf_sha256": "b56943a7c0c88089ec583e6dc06ecfccd9494b6284baa2f6c4602c1ce97a6c30",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "U of T institutional PDF (Ann Intern Med 2015;163:401-408 + Erratum, 10 pp)."
       },
       "_batch": "batch_01_landmarks.json"
     },
@@ -875,7 +908,7 @@
           "Derek T. Dietze",
           "Jeff Frimpter"
         ],
-        "year": 2024,
+        "year": 2025,
         "journal_or_outlet": "Journal of Continuing Education in the Health Professions",
         "doi": "10.1097/ceh.0000000000000577",
         "pmid": "39330999",
@@ -907,7 +940,7 @@
         "income_group": "unspecified",
         "n_clinicians": null,
         "n_patients_or_encounters": null,
-        "n_providers_or_activities": null
+        "n_providers_or_activities": 32
       },
       "intervention": {
         "program_type": "accredited_cme_credits",
@@ -979,28 +1012,33 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "descriptive_financial_metric",
-          "notes": "n = 19 of 32 (59%) mentioned costs without supporting data."
+          "notes": "n = 19 of 32 (59%) mentioned costs without supporting data. | FT: Table 1 header prints N=12 despite 13 rows/text; Ramundo 2020 classified C2 with 'no hard cost outcomes'; Le Corvoisier 2013 & Ferrat 2016 share same RCT."
         }
       ],
       "funding_and_coi": {
         "funder_category": "not_reported",
         "accreditor_affiliated_authors": false,
-        "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+        "coi_notes": "FT verified (JCEHP Summer 2025; ©2024 epub): No funding statement; authors declare no COI but head private CME/outcomes consultancies (Metrics for Learning; Integrative Life Sciences) and self-include Ref 16 by Dietze."
       },
       "quality_appraisal": {
         "instrument": "AMSTAR_2",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Critically low"
       },
       "_provenance": {
         "record_id": "REC_00245",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_00245_PDF_TEXT.txt",
         "outcome_quotes": [
           "A total of 668 database records were screened, 125 (19%) underwent full-text review, and 25 of 125 (20%) were accepted; 7 of 351 (2%) gray literature sources were accepted for a total of 32 included records. The most common reason for rejection was not being an accredited activity. Of the 32 records, 27 (84%) were related to Concept 1 only, 3 (9%) to Concept 2 only, and 2 (6%) to both Concepts 1 and 2.",
           "Of the 32 records, 27 (84%) were related to Concept 1 only, 3 (9%) to Concept 2 only, and 2 (6%) to both Concepts 1 and 2.",
           "Of the 32 records, 27 (84%) were related to Concept 1 only, 3 (9%) to Concept 2 only, and 2 (6%) to both Concepts 1 and 2.",
-          "Approximately half (n = 19, 59%) mentioned costs without supporting data."
-        ]
+          "Approximately half (n = 19, 59%) mentioned costs without supporting data.",
+          "One reviewer (J.F.) completed the title/abstract screening",
+          "Assessment of study quality (ie, risk of bias) was not planned"
+        ],
+        "fulltext_pdf_sha256": "8e9d63317205a082717b7fe1f6be6094f9cc19a4d85db79f7d12d7488d50fbcd",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "U of T institutional PDF (JCEHP Summer 2025;45(3):170-177; ©2024 epub, 8 pp)."
       },
       "_batch": "batch_01_landmarks.json"
     },
@@ -1013,7 +1051,7 @@
           "Kate Regnier",
           "Graham T. McMahon"
         ],
-        "year": 2019,
+        "year": 2020,
         "journal_or_outlet": "Academic Medicine",
         "doi": "10.1097/acm.0000000000003043",
         "pmid": "31626001",
@@ -1044,7 +1082,7 @@
         "income_group": "HIC",
         "n_clinicians": null,
         "n_patients_or_encounters": null,
-        "n_providers_or_activities": null
+        "n_providers_or_activities": 688
       },
       "intervention": {
         "program_type": "accredited_cme_credits",
@@ -1116,7 +1154,7 @@
           "price_year": 2017,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "descriptive_financial_metric",
-          "notes": "Self-reported ACCME 2017 data."
+          "notes": "Self-reported ACCME 2017 data. | FT discrepancy: Abstract p.623 prints 14% ads/exhibits; Results text p.626 prints 13%. Nominal USD; no expenses collected."
         },
         {
           "domain": "domain_3_administrative_governance",
@@ -1132,29 +1170,34 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "descriptive_financial_metric",
-          "notes": "IQR: 66-266; 44% courses and 31% regularly scheduled series (RSS). Median learner interactions: 29,824 (IQR: 8,464-46,255)."
+          "notes": "IQR: 66-266; 44% courses and 31% regularly scheduled series (RSS). Median learner interactions: 29,824 (IQR: 8,464-46,255). | FT discrepancy: Abstract prints IQR 66-266; Results p.625 prints IQR 72-268. Also 2015 vs 2016 resident/fellow break mismatch."
         }
       ],
       "funding_and_coi": {
         "funder_category": "not_reported",
         "accreditor_affiliated_authors": true,
-        "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"Data: All data are from the Accreditation Council for Continuing Medical Education and are used with permission. Additional data can be accessed at http://www.a; G.T. McMahonis president and chief executive officer, Accreditation Council for Continuing Medical Education, Chicago, Illinois; ORCID:; K. Regnieris executive vice president, Accreditation Council for Continuing Medical Education, Chicago, Illinois; W.F. Rayburnis distinguished professor and associate dean, Continuing Medical Education and Professional Development, University of New Mexico School of Medicin; should be addressed to Graham T. McMahon, Accreditation Council for CME, 401 North Michigan Ave., Suite 1850, Chicago, IL 60611\". Funding category left unchanged pending full-text COI statement.]"
+        "coi_notes": "FT verified (Acad Med 2020 p.623-628; epub Oct 15 2019): All 3 authors hold ACCME leadership/board roles (Rayburn Board Chair/member, Regnier EVP, McMahon CEO); Disclosures state 'None reported'."
       },
       "quality_appraisal": {
         "instrument": "MMAT_2018",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Moderate-to-high risk of bias (Moderate descriptive quality)"
       },
       "_provenance": {
         "record_id": "REC_00942",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_00942_PDF_TEXT.txt",
         "outcome_quotes": [
           "In 2017, each school reported a median annual income of $1.0 million (IQR: $0.2 million - $2.9 million) from CME activities, comprising 44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits.",
           "In 2017, each school reported a median annual income of $1.0 million (IQR: $0.2 million - $2.9 million) from CME activities, comprising 44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits.",
           "In 2017, each school reported a median annual income of $1.0 million (IQR: $0.2 million - $2.9 million) from CME activities, comprising 44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits.",
           "In 2017, each school reported a median annual income of $1.0 million (IQR: $0.2 million - $2.9 million) from CME activities, comprising 44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits.",
-          "In 2017, each school generated a median of 132 activities (interquartile range [IQR]: 66-266), of which 44% were courses and 31% were regularly scheduled series (RSS), and a median of 29,824 learner interactions (IQR: 8,464-46,255)."
-        ]
+          "In 2017, each school generated a median of 132 activities (interquartile range [IQR]: 66-266), of which 44% were courses and 31% were regularly scheduled series (RSS), and a median of 29,824 learner interactions (IQR: 8,464-46,255).",
+          "44% from registration fees, 39% from commercial support, and 14% from advertising and exhibits",
+          "44% from registration fees, 39% from commercial support, and 13% from advertising and exhibits"
+        ],
+        "fulltext_pdf_sha256": "0939d76ac6996b76bda1f682c7edc24c0881d469af20a025513207b181e8aad1",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "U of T institutional PDF (Acad Med 2020;95(4):623-628; epub Oct 15 2019, 6 pp)."
       },
       "_batch": "batch_01_landmarks.json"
     },
@@ -5195,7 +5238,7 @@
         "specialty": "General internal medicine",
         "country_or_region": "United States",
         "income_group": "HIC",
-        "n_clinicians": 47971,
+        "n_clinicians": 45400,
         "n_patients_or_encounters": null,
         "n_providers_or_activities": null
       },
@@ -5221,23 +5264,23 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Adjusted HR 2.09 (95% CI 1.83 to 2.39) compares physicians who did NOT pass the IM MOC exam within 10 years against those who passed, indicating lower disciplinary risk among passers (adjusted for training, certification, demographic, and regulatory variables including state CME requirements)."
+          "notes": "Adjusted HR 2.09 (95% CI 1.83 to 2.39) compares physicians who did NOT pass the IM MOC exam within 10 years against those who passed, indicating lower disciplinary risk among passers (adjusted for training, certification, demographic, and regulatory variables including state CME requirements). | FT: N=45,400 analyzed (47,971 eligible minus 2,571 excluded), 351,492 PY, 949 disciplined. Unadj HR 2.40 (2.11-2.73); PD prof sens aHR 2.1 (1.80-2.44); init score sens 2.05 (1.78-2.35); PAR 35% (28-39%). 4,591 late passers (>10y) remained coded 'not passed'."
         },
         {
           "domain": "domain_3_administrative_governance",
           "moore_level": "system_admin_economic_non_moore",
           "economic_perspective": "accreditor_regulator",
-          "outcome_name": "Risk of state medical board disciplinary action by state medical board CME requirements",
+          "outcome_name": "Risk of state medical board disciplinary action by state CME requirement Z-score index (FSMB 2015)",
           "metric_type": "adjusted_HR",
           "effect_estimate": 1.02,
           "ci_lower": 0.94,
-          "ci_upper": 1.16,
+          "ci_upper": 1.09,
           "p_value": null,
           "currency_original": null,
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "null_no_effect",
-          "notes": "Disciplinary actions did not vary by state CME requirements."
+          "notes": "Disciplinary actions did not vary by state CME requirements. | CRITICAL FT DISCREPANCY: Results text & Table 2 p.1295 report aHR 1.02 (95% CI 0.94-1.09); published Abstract p.1292 misprints 0.94-1.16 (log-CI symmetry confirms 1.09). Exposure is standardized 2015 FSMB Z-score index (+10 pts for extra reqs), not raw credit-hours."
         },
         {
           "domain": "domain_3_administrative_governance",
@@ -5253,7 +5296,7 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Abstract reports p < 0.001 (threshold recorded as 0.001); negative tau-b denotes declining disciplinary actions with increasing MOC examination scores."
+          "notes": "Abstract reports p < 0.001 (threshold recorded as 0.001); negative tau-b denotes declining disciplinary actions with increasing MOC examination scores. | FT: N=34,700 first-attempt IM MOC exams (Nov 2004-May 2015)."
         },
         {
           "domain": "domain_3_administrative_governance",
@@ -5264,33 +5307,38 @@
           "effect_estimate": null,
           "ci_lower": null,
           "ci_upper": null,
-          "p_value": null,
+          "p_value": 0.003,
           "currency_original": null,
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Qualitative statement only in abstract; specific severity counts, effect size, and p-value pending full-text review."
+          "notes": "Qualitative statement only in abstract; specific severity counts, effect size, and p-value pending full-text review. | FT p.1295: among 949 disciplined (384 passed vs 565 not passed), less severe 45.0% vs 34.1%, very severe 20.3% vs 24.7%; Cochran-Armitage Z=3.01, P=0.003."
         }
       ],
       "funding_and_coi": {
         "funder_category": "not_reported",
         "accreditor_affiliated_authors": true,
-        "coi_notes": "Author affiliation not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"American Board of Internal Medicine, Philadelphia, PA, USA\". Funding category left unchanged pending full-text COI statement.]"
+        "coi_notes": "FT verbatim p.1297: 'All authors are employed by the American Board of Internal Medicine.' (5/5 ABIM employees; no separate funding statement printed)."
       },
       "quality_appraisal": {
         "instrument": "ROBINS_I",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Serious"
       },
       "_provenance": {
         "record_id": "REC_03574",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "open_access_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_03574_PDF_TEXT.txt",
         "outcome_quotes": [
           "The risk for discipline among physicians who did not pass the IM MOC examination within the 10 year requirement window was more than double than that of those who did pass the examination (adjusted HR 2.09; 95% CI, 1.83 to 2.39).",
           "Disciplinary actions did not vary by state CME requirements (adjusted HR 1.02; 95% CI, 0.94 to 1.16)",
           "declined with increasing MOC examination scores (Kendall's tau-b coefficient = - 0.98 for trend, p < 0.001).",
-          "Among disciplined physicians, actions were less severe among those passing the IM MOC examination within the 10-year requirement window than among those who did not pass the examination."
-        ]
+          "Among disciplined physicians, actions were less severe among those passing the IM MOC examination within the 10-year requirement window than among those who did not pass the examination.",
+          "State CME requirement index 1.02 (0.94, 1.09)",
+          "The unadjusted HR for not passing the MOC exam within 10 years is 2.40 (2.11, 2.73)"
+        ],
+        "fulltext_pdf_sha256": "c0c0d9143c13eefac2d1cae6e602a90eafb1f21fac4b574b112afdab08fcf5d6",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "Bronze OA publisher PDF (J Gen Intern Med 2018;33(8):1292-1298, PMC6082195, 7 pp)."
       },
       "_batch": "batch_05_tier1_quant.json"
     },
@@ -5332,7 +5380,7 @@
         "specialty": "Radiation oncology",
         "country_or_region": "United States",
         "income_group": "HIC",
-        "n_clinicians": null,
+        "n_clinicians": 3989,
         "n_patients_or_encounters": null,
         "n_providers_or_activities": null
       },
@@ -5401,12 +5449,12 @@
           "effect_estimate": null,
           "ci_lower": null,
           "ci_upper": null,
-          "p_value": null,
+          "p_value": 0.001,
           "currency_original": null,
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Mean TDI 2.9 for MOC participants vs 3.3 for nonparticipants (shorter treatment courses). Authors explicitly note TDI is a practice-level surrogate derived from professional treatment-management billing codes, not a direct measure of delivered fractions. CI and p-value not reported in abstract."
+          "notes": "Mean TDI 2.9 for MOC participants vs 3.3 for nonparticipants (shorter treatment courses). Authors explicitly note TDI is a practice-level surrogate derived from professional treatment-management billing codes, not a direct measure of delivered fractions. CI and p-value not reported in abstract. | FT: 2.9 vs 3.3, P<0.001; excl SRS/SBRT/IORT: 3.1 vs 3.5, P<0.001."
         },
         {
           "domain": "domain_2_resource_utilization_efficiency",
@@ -5414,15 +5462,17 @@
           "economic_perspective": "payer_health_system",
           "outcome_name": "Multivariable Medicare professional costs per physician, MOC participants vs nonparticipants",
           "metric_type": "usd_per_physician",
-          "effect_estimate": null,
-          "ci_lower": null,
-          "ci_upper": null,
-          "p_value": null,
+          "effect_estimate": -4.9,
+          "ci_lower": -10.0,
+          "ci_upper": 0.4,
+          "p_value": 0.07,
           "currency_original": "USD",
           "price_year": 2022,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "null_no_effect",
-          "notes": "Non-significant lower Medicare professional costs per physician for MOC participants: $107,000 vs $113,000 (2022 CMS Medicare Part B Public Use File). Difference, CI, and exact p-value not reported in abstract."
+          "notes": "Non-significant lower Medicare professional costs per physician for MOC participants: $107,000 vs $113,000 (2022 CMS Medicare Part B Public Use File). Difference, CI, and exact p-value not reported in abstract. | MAJOR FT DISCREPANCY: Abstract '$107,000 vs $113,000' does NOT appear in Results/Tables. Actual unadj mean: $305,548±$15,404 vs $359,863±$39,834. Table 4 adj log-linear: -4.9% (-10.0% to 0.4%, P=0.070). Non-facility vs facility +299.1% global billing artifact.",
+          "effect_measure_type": "percent_change",
+          "currency": "USD"
         },
         {
           "domain": "domain_2_resource_utilization_efficiency",
@@ -5431,37 +5481,43 @@
           "outcome_name": "Multivariable Medicare costs per radiation treatment course, MOC participants vs nonparticipants",
           "metric_type": "percent_difference",
           "effect_estimate": -10.31,
-          "ci_lower": null,
-          "ci_upper": null,
-          "p_value": null,
+          "ci_lower": -14.85,
+          "ci_upper": -5.53,
+          "p_value": 0.0001,
           "currency_original": "USD",
           "price_year": 2022,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Abstract reports significantly lower (-10.31%) Medicare costs per radiation treatment course for MOC participants in multivariable analysis (2022 CMS Medicare Part B Public Use File); CI and exact p-value not reported in abstract."
+          "notes": "Abstract reports significantly lower (-10.31%) Medicare costs per radiation treatment course for MOC participants in multivariable analysis (2022 CMS Medicare Part B Public Use File); CI and exact p-value not reported in abstract. | FT: 2022 CMS Part B PUF; 94.8% (841/887) of MOC- vs 2.3% (86/3,707) of MOC+ are pre-1995 lifetime holders (unadjusted collinearity).",
+          "currency": "USD"
         }
       ],
       "funding_and_coi": {
-        "funder_category": "not_reported",
-        "accreditor_affiliated_authors": false,
-        "coi_notes": "Author affiliation not stated in abstract; pending full-text check"
+        "funder_category": "unfunded",
+        "accreditor_affiliated_authors": true,
+        "coi_notes": "FLIP false->true on full-text PDF audit (invisible to OpenAlex): First author Thomas P. Kole discloses ABR relationship including 'board membership' and volunteer member of ABR Radiation Oncology Genitourinary Oral Exam Committee (p.3165). No specific grant."
       },
       "quality_appraisal": {
         "instrument": "ROBINS_I",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Critical"
       },
       "_provenance": {
         "record_id": "REC_08203",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_08203_PDF_TEXT.txt",
         "outcome_quotes": [
           "Nearly all (98.7%) time-limited ABR radiation oncology diplomates identified participated in MOC",
           "whereas 9.3% of lifetime certificate holders voluntarily participated.",
           "MOC participants more frequently used advanced radiation techniques including intensity modulated radiation therapy (IMRT) and stereotactic body radiation therapy.",
           "Mean TDI was lower for MOC participants vs nonparticipants (2.9 vs 3.3).",
           "Multivariable analysis demonstrated non-significant lower Medicare professional costs per physician for MOC participants ($107,000 vs $113,000)",
-          "and significantly lower (-10.31%) Medicare costs per radiation treatment course."
-        ]
+          "and significantly lower (-10.31%) Medicare costs per radiation treatment course.",
+          "Participating (MOC+) | -0.0507 (0.0280) | -4.9% | -10.0% to 0.4% | 0.070",
+          "−10.31%; 95% CI, −14.85% to −5.53%; p < 0.0001"
+        ],
+        "fulltext_pdf_sha256": "028797db3a9f90a4c28068ef12d96977330fa926f579119a199d289cb80f3b1b",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "U of T institutional PDF (Acad Radiol 2026;33:3156-3166, 11 pp)."
       },
       "_batch": "batch_05_tier1_quant.json"
     },
@@ -5753,7 +5809,7 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "descriptive_financial_metric",
-          "notes": "12 studies (4.6% reported verbatim in preprint abstract; note denominator discrepancy pending full-text check). Of these 12 comparative studies, 6 were randomized trials."
+          "notes": "12 studies (4.6% reported verbatim in preprint abstract; note denominator discrepancy pending full-text check). Of these 12 comparative studies, 6 were randomized trials. | FT denominator resolved: 12/263 primary empirical studies = 4.6% (95% CI 2.7-7.9); 3.34% of all 359."
         },
         {
           "domain": "domain_3_administrative_governance",
@@ -5849,7 +5905,7 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "harm_or_unfavorable_cost",
-          "notes": "One study independently measured engagement and competence over a single register; every pharmacist who failed the external competence review had previously passed the engagement review (sample sizes not stated in abstract)."
+          "notes": "One study independently measured engagement and competence over a single register; every pharmacist who failed the external competence review had previously passed the engagement review (sample sizes not stated in abstract). | FT Irish register (Kennedy 2019): ~3,000 reviewed for engagement (96.2%), ~200 competence (97.5%); all failing competence passed portfolio."
         },
         {
           "domain": "domain_1_direct_patient_care",
@@ -5865,22 +5921,22 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "mixed_unclear",
-          "notes": "Relies on self-reported behavior from a single unblinded trial involving 100 pharmacists (reported across three papers), with effects diminishing over three years. No pharmacy trial directly compared these approaches against patient outcomes."
+          "notes": "Relies on self-reported behavior from a single unblinded trial involving 100 pharmacists (reported across three papers), with effects diminishing over three years. No pharmacy trial directly compared these approaches against patient outcomes. | FT comparator fix (McConnell, n=91): cycle + reinforcement workshops vs cycle alone (NOT vs traditional accrual CE)."
         }
       ],
       "funding_and_coi": {
-        "funder_category": "not_reported",
+        "funder_category": "unfunded",
         "accreditor_affiliated_authors": false,
-        "coi_notes": "Author affiliation not stated in abstract; pending full-text check"
+        "coi_notes": "FT verified (Preprints.org p.22-23): Funding None; authors declare no competing interests. Academic institution (MBRU / Dubai Health), not pharmacy regulator."
       },
       "quality_appraisal": {
         "instrument": "AMSTAR_2",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Critically low"
       },
       "_provenance": {
         "record_id": "REC_00325",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "open_access_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_00325_PDF_TEXT.txt",
         "outcome_quotes": [
           "Following an extensive search and a detailed audit, 359 studies met the inclusion criteria, of which 201 (56.0%) were published after 2020.",
           "The majority were surveys conducted at a single time point (129, 35.9%)",
@@ -5892,8 +5948,13 @@
           "Only 4 of the 12 comparative studies considered the cycle itself; the remaining 8 compared different continuing education formats.",
           "No study evaluated the impact of introducing, removing, or varying a requirement against any outcome.",
           "One study independently measured engagement and competence over a single register and found that every pharmacist who failed the external competence review had previously passed the engagement review.",
-          "This conclusion relies on self-reported behavior from a single, unblinded trial involving 100 pharmacists, reported across three papers, with effects diminishing over three years. No pharmacy trial has directly compared these approaches against patient outcomes"
-        ]
+          "This conclusion relies on self-reported behavior from a single, unblinded trial involving 100 pharmacists, reported across three papers, with effects diminishing over three years. No pharmacy trial has directly compared these approaches against patient outcomes",
+          "4.6% (95% CI 2.7 to 7.9) of the 263 primary empirical studies",
+          "model name, version, provider, and temperature were not recorded at runtime"
+        ],
+        "fulltext_pdf_sha256": "e329eea9ac2d1932971fc46d56511b1e21f5e44ee1712d5d988cf340f1ffd539",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "CC-BY OA preprint PDF (Preprints.org 10.20944/preprints202608.1862.v1, 33 pp)."
       },
       "_batch": "batch_05_tier1_quant.json"
     },
@@ -6928,7 +6989,7 @@
           "domain": "domain_3_administrative_governance",
           "moore_level": "system_admin_economic_non_moore",
           "economic_perspective": "clinician_provider",
-          "outcome_name": "Limited written reflection, litigation fears, and low perceived value of patient feedback in revalidation portfolios",
+          "outcome_name": "Limited written reflection in appraisal portfolios (litigation fear framed as author policy context, not Results quote)",
           "metric_type": "qualitative_theme",
           "effect_estimate": null,
           "ci_lower": null,
@@ -6938,26 +6999,31 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "harm_or_unfavorable_cost",
-          "notes": "18 online portfolios examined plus interviews with 17 doctors and 9 appraisers (n=26 total). Portfolios showed little written reflection; most doctors unenthusiastic about documenting reflection and feared litigation use; patient feedback seen as less valuable/uncritical."
+          "notes": "18 online portfolios examined plus interviews with 17 doctors and 9 appraisers (n=26 total). Portfolios showed little written reflection; most doctors unenthusiastic about documenting reflection and feared litigation use; patient feedback seen as less valuable/uncritical. | FT: 156,610 surveyed -> 26,171 resp -> 18 Scottish portfolios (17 appraisees + 9 appraisers). MSF 7/18, patient feedback 5/18, D4 nearly half empty. 'Litigation fear' appears ONLY in Abstract/Intro/Discussion/Conclusion as Bawa-Garba context (MPS clarified reflections not in court evidence), NOT quoted in Results."
         }
       ],
       "funding_and_coi": {
         "funder_category": "accrediting_body",
         "accreditor_affiliated_authors": true,
-        "coi_notes": "OpenAlex raw_affiliation_strings: 'The study was funded by the General Medical Council (GMC) (however, the research was independent of the GMC)'; authors include Research Lead-Medical & National Appraisal Advisor at NHS Education for Scotland, Specialty Training Manager at Revalidation Support Unit (Wales Deanery), and Vice Chair RCGP."
+        "coi_notes": "Accepted ms (PEARL) omits Funding/COI/Acknowledgements and blinds ethics ('University of X'); GMC funding note retained from external metadata only. Cover page confirms Judy Wakeling & Niall Cameron at NHS Education for Scotland (operates SOAR appraisal platform)."
       },
       "quality_appraisal": {
         "instrument": "MMAT_2018",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Moderate-to-high risk of bias (2/5 MMAT Yes)"
       },
       "_provenance": {
         "record_id": "REC_03998",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+        "source_type": "open_access_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_03998_PDF_TEXT.txt",
         "outcome_quotes": [
           "Portfolios generally showed little written reflection, and most doctors were unenthusiastic about documenting reflective practice.",
-          "Reflecting on patient feedback was seen as less valuable because feedback tended to be uncritical."
-        ]
+          "Reflecting on patient feedback was seen as less valuable because feedback tended to be uncritical.",
+          "18 Scottish portfolios were actually obtained",
+          "seven appraisees submitted colleague multi-source feedback"
+        ],
+        "fulltext_pdf_sha256": "58250adbcdccab0e58273836391d30807c282c770fc7f4dc5007e74b524f6010",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "Green OA accepted manuscript PDF (Plymouth PEARL repository, JCEHP 2019, 32 pp)."
       },
       "_batch": "batch_07_amendment2_rescued.json"
     },

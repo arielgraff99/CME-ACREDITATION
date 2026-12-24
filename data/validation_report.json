@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-22T13:38:03Z",
+  "utc_timestamp": "2026-12-24T15:49:43Z",
   "batch_files_checked": [
     "data/extracted/batch_01_landmarks.json",
     "data/extracted/batch_02_fulltexts_a.json",
@@ -11,7 +11,7 @@
   ],
   "total_records": 48,
   "total_errors": 0,
-  "total_warnings": 14,
+  "total_warnings": 26,
   "records_with_errors": 0,
   "details": [
     {
@@ -30,7 +30,10 @@
       "study_id": "Xu_2019_REC08623",
       "record_id": "REC_08623",
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].effect_estimate=1.23 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].ci_upper=1.64 (found in source text, not snippet)"
+      ]
     },
     {
       "study_id": "Zhou_2018_REC03115",
@@ -54,7 +57,14 @@
       "study_id": "Sandhu_2015_REC03076",
       "record_id": "REC_03076",
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[1].effect_estimate=5679 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[1].ci_lower=3043 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[1].ci_upper=8275 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[3].effect_estimate=5118 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[3].ci_lower=2482 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[3].ci_upper=7714 (found in source text, not snippet)"
+      ]
     },
     {
       "study_id": "Dietze_2024_REC00245",
@@ -238,7 +248,12 @@
       "study_id": "Kole_2026_REC08203",
       "record_id": "REC_08203",
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[4].effect_estimate=-4.9 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[4].ci_upper=0.4 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[5].ci_lower=-14.85 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[5].ci_upper=-5.53 (found in source text, not snippet)"
+      ]
     },
     {
       "study_id": "Gray_2018_REC08674",

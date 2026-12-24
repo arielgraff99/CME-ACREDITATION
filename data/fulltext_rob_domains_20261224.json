@@ -1,0 +1,110 @@
+{
+  "Gray_2014_REC05352": {
+    "instrument": "ROBINS_I",
+    "overall": "Moderate",
+    "domains": {
+      "D1_confounding": "Moderate",
+      "D2_selection": "Moderate",
+      "D3_classification": "Low",
+      "D4_deviations": "Low",
+      "D5_missing_data": "Low",
+      "D6_measurement": "Low",
+      "D7_reporting": "Moderate"
+    },
+    "rationale": "Strong 1991 vs 1989 natural experiment with PSM balance (age std diff -0.344); residual time-varying practice confounders, overlapping attribution windows, no preregistered protocol, ABIM funding/authorship."
+  },
+  "Holmboe_2008_REC05894": {
+    "instrument": "ROBINS_I",
+    "overall": "Serious",
+    "domains": {
+      "D1_confounding": "Serious",
+      "D2_selection": "Moderate",
+      "D3_classification": "Moderate",
+      "D4_deviations": "Low",
+      "D5_missing_data": "Moderate",
+      "D6_measurement": "Moderate",
+      "D7_reporting": "Moderate"
+    },
+    "rationale": "Large baseline physician imbalances (US grad 57.2% vs 87.6%, solo 32.0% vs 10.7%), temporal misalignment (2000-2005 exams vs 2002-2003 claims), Table 2/3 discrepancies, ABIM funding/employment."
+  },
+  "Simpkins_2007_REC06154": {
+    "instrument": "RoB_2_cluster",
+    "overall": "High risk of bias (secondary/survey outcomes; Some concerns for claims-based primary ICS)",
+    "domains": {
+      "D1a_randomization": "Some concerns",
+      "D1b_recruitment_timing": "Some concerns",
+      "D2_deviations": "Some concerns",
+      "D3_missing_data": "High (survey) / Low (claims)",
+      "D4_measurement": "Some concerns (survey) / Low (claims)",
+      "D5_selection_reported_result": "High (secondary/ASUI) / Some concerns (primary)"
+    },
+    "rationale": "Severe non-adherence (5/19 completed plan), differential survey missingness (70.8% vs 63.7%), ASUI not prespecified at NCT00115284 (adj P=.09 vs abstract P=.03), 16 vs 17 cluster typo, ABIM employee co-author & ABIM Foundation funding."
+  },
+  "Xu_2019_REC08623": {
+    "instrument": "ROBINS_I",
+    "overall": "Serious",
+    "domains": {
+      "D1_confounding": "Serious",
+      "D2_selection": "Serious",
+      "D3_classification": "Moderate",
+      "D4_deviations": "Low",
+      "D5_missing_data": "Serious",
+      "D6_measurement": "Moderate",
+      "D7_reporting": "Moderate"
+    },
+    "rationale": "MOC vs time-unlimited confounded by era/age (24.1% vs 58.0% >=21y practice), CMS truncated 1-10 complications, 26.8% unknown years of practice in time-unlimited arm, ProPublica claims limitations, ABMS SVP co-author & funding."
+  },
+  "Sandhu_2015_REC03076": {
+    "instrument": "CHEERS_2022_ECOBIAS",
+    "overall": "Low risk of bias (cost-only model; High reporting quality)",
+    "rationale": "Explicit societal perspective, 10-yr horizon, 3% discount rate, 2015 USD, 1-way/3-way/PSA/break-even sensitivity analyses, independent UCSF/VA funding; caveats: cost-only, unmeasured time input, Fig 1 erratum M16-1772."
+  },
+  "Rayburn_2019_REC00942": {
+    "instrument": "MMAT_2018_AACODS",
+    "overall": "Moderate-to-high risk of bias (Moderate descriptive quality; AACODS Low objectivity)",
+    "rationale": "Mandatory 20-yr national ACCME census (688 orgs, 131 med schools in 2017) offset by ACCME leadership COI, nominal USD without expenses, longitudinal breaks, and 4-5 internal PDF discrepancies."
+  },
+  "Dietze_2024_REC00245": {
+    "instrument": "AMSTAR_2",
+    "overall": "Critically low",
+    "rationale": "5 critical flaws (no protocol, PubMed-only English narrow search, no excluded list, explicitly omitted RoB, no RoB interpretation) + single reviewer (JF) + missing funding statement + Ref 16 self-inclusion."
+  },
+  "McDonald_2018_REC03574": {
+    "instrument": "ROBINS_I",
+    "overall": "Serious",
+    "domains": {
+      "D1_confounding": "Serious",
+      "D2_selection": "Moderate",
+      "D3_classification": "Moderate",
+      "D4_deviations": "Moderate",
+      "D5_missing_data": "Low",
+      "D6_measurement": "Low",
+      "D7_reporting": "Moderate"
+    },
+    "rationale": "Unmeasured attrition/volume/practice setting & static 2015 CME index, time-fixed misclassification of 4,591 late passers, Abstract/Table 2 CI mismatch (1.16 vs 1.09), 5/5 ABIM employees."
+  },
+  "Kole_2026_REC08203": {
+    "instrument": "ROBINS_I",
+    "overall": "Critical",
+    "domains": {
+      "D1_confounding": "Critical",
+      "D2_selection": "Moderate",
+      "D3_classification": "Low",
+      "D4_deviations": "Low/NI",
+      "D5_missing_data": "Low-Moderate",
+      "D6_measurement": "Serious",
+      "D7_reporting": "Moderate-Serious"
+    },
+    "rationale": "Critical confounding (94.8% MOC- vs 2.3% MOC+ pre-1995 lifetime holders, zero stage/diagnosis/intent adjustment, global billing +299.1%), abstract '$107k vs $113k' absent from body, first-author ABR board membership COI."
+  },
+  "AlKhuja_2026_REC00325": {
+    "instrument": "AMSTAR_2",
+    "overall": "Critically low",
+    "rationale": "Preprint (not peer-reviewed), unregistered, single PubMed free-text search (3/8 truncated at 200), no RoB, single-pass unrecorded LLM ('reproducibility defect'), 72 vs 73 ungated, May/July vs Aug date mismatch."
+  },
+  "Wakeling_2019_REC03998": {
+    "instrument": "MMAT_2018",
+    "overall": "Moderate-to-high risk of bias (2/5 qualitative criteria Yes; 3/5 Can't tell/Partial)",
+    "rationale": "Clear RQs and triangulation, but small single-nation volunteer sample (18/24 opt-ins), no saturation/reflexivity reporting despite NES/SOAR operator authors, missing Funding/COI in accepted ms, litigation fear unsubstantiated in Results."
+  }
+}

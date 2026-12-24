@@ -1,0 +1,112 @@
+{
+  "AlKhuja_2026_REC00325": {
+    "record_id": "REC_00325",
+    "pdf_file": "preprints202608.1862.v1.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_00325_PDF_TEXT.txt",
+    "pages": 33,
+    "pdf_bytes": 2292774,
+    "pdf_sha256": "e329eea9ac2d1932971fc46d56511b1e21f5e44ee1712d5d988cf340f1ffd539",
+    "txt_chars": 125557,
+    "txt_sha256": "d4de7b64f5e47d078e7dbcc117c2966efe505eb8a3af688848fe0ef44de51f19"
+  },
+  "Kole_2026_REC08203": {
+    "record_id": "REC_08203",
+    "pdf_file": "Kole_2026.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_08203_PDF_TEXT.txt",
+    "pages": 11,
+    "pdf_bytes": 2328227,
+    "pdf_sha256": "028797db3a9f90a4c28068ef12d96977330fa926f579119a199d289cb80f3b1b",
+    "txt_chars": 47599,
+    "txt_sha256": "4c5b73b4006ce1c3941180225ba04b4989fd4c224b749903872f5235f9ef4d19"
+  },
+  "Dietze_2024_REC00245": {
+    "record_id": "REC_00245",
+    "pdf_file": "00005141-202504530-00005.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_00245_PDF_TEXT.txt",
+    "pages": 8,
+    "pdf_bytes": 1792811,
+    "pdf_sha256": "8e9d63317205a082717b7fe1f6be6094f9cc19a4d85db79f7d12d7488d50fbcd",
+    "txt_chars": 48543,
+    "txt_sha256": "42cec38ea405f319eeb6509d430ae43a06b6fecac1a3406b1402e3970e874b6e"
+  },
+  "Xu_2019_REC08623": {
+    "record_id": "REC_08623",
+    "pdf_file": "00008488-201911000-00003.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_08623_PDF_TEXT.txt",
+    "pages": 8,
+    "pdf_bytes": 530451,
+    "pdf_sha256": "63ddd06c214c06c30fd28fbb91b2c57f98083b49c23e223382b778b801bf8a4a",
+    "txt_chars": 35588,
+    "txt_sha256": "9e44ea24fb377c0dfa341b77ad7a85a13d17ccd5858b51fe11cf9626d9bb5cef"
+  },
+  "Rayburn_2019_REC00942": {
+    "record_id": "REC_00942",
+    "pdf_file": "20200400.0-00037.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_00942_PDF_TEXT.txt",
+    "pages": 6,
+    "pdf_bytes": 919241,
+    "pdf_sha256": "0939d76ac6996b76bda1f682c7edc24c0881d469af20a025513207b181e8aad1",
+    "txt_chars": 31439,
+    "txt_sha256": "89a94a30e4029e0eee09ad64a66b3fa75925f140d845320be0142e23fe8a9caa"
+  },
+  "Wakeling_2019_REC03998": {
+    "record_id": "REC_03998",
+    "pdf_file": "Wakeling_2019.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_03998_PDF_TEXT.txt",
+    "pages": 32,
+    "pdf_bytes": 1024158,
+    "pdf_sha256": "58250adbcdccab0e58273836391d30807c282c770fc7f4dc5007e74b524f6010",
+    "txt_chars": 53807,
+    "txt_sha256": "cdae022ff34df49f20388003cf1505ec026e0d367c712c2c6f395948865e9e54"
+  },
+  "McDonald_2018_REC03574": {
+    "record_id": "REC_03574",
+    "pdf_file": "11606_2018_Article_4376.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_03574_PDF_TEXT.txt",
+    "pages": 7,
+    "pdf_bytes": 620670,
+    "pdf_sha256": "c0c0d9143c13eefac2d1cae6e602a90eafb1f21fac4b574b112afdab08fcf5d6",
+    "txt_chars": 38639,
+    "txt_sha256": "ea86e570fb2572439fcf845031ab53e822521a66b1578444846e8d9a51f02604"
+  },
+  "Sandhu_2015_REC03076": {
+    "record_id": "REC_03076",
+    "pdf_file": "Sandhu_2015.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_03076_PDF_TEXT.txt",
+    "pages": 10,
+    "pdf_bytes": 242544,
+    "pdf_sha256": "b56943a7c0c88089ec583e6dc06ecfccd9494b6284baa2f6c4602c1ce97a6c30",
+    "txt_chars": 48107,
+    "txt_sha256": "21cf8cd21d04bada6e3cef2afc5a255900eb38cb99f70ff413f3b49d838f384e"
+  },
+  "Gray_2014_REC05352": {
+    "record_id": "REC_05352",
+    "pdf_file": "joi140124.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_05352_PDF_TEXT.txt",
+    "pages": 10,
+    "pdf_bytes": 548286,
+    "pdf_sha256": "ad003fcf29e8ab553d8a7be3a3b6f760441fb2fbfe9bb3e3c149a1084925bfb6",
+    "txt_chars": 51089,
+    "txt_sha256": "a1a1196b4a23878434c9759df91a4db4b638454097400cd63579ee01893b39fa"
+  },
+  "Holmboe_2008_REC05894": {
+    "record_id": "REC_05894",
+    "pdf_file": "ioi80025_1396_1403.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_05894_PDF_TEXT.txt",
+    "pages": 8,
+    "pdf_bytes": 149994,
+    "pdf_sha256": "027b27870c9c8c5656f359dae13c617b7f469ce6a72a6c1024812faa9b705d12",
+    "txt_chars": 42873,
+    "txt_sha256": "784175e9317e426bc0ec64ff77d6b06fbf286e1fa2d8e325c467f074faa2f8b5"
+  },
+  "Simpkins_2007_REC06154": {
+    "record_id": "REC_06154",
+    "pdf_file": "ioi70150_2240_2248.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_06154_PDF_TEXT.txt",
+    "pages": 9,
+    "pdf_bytes": 161098,
+    "pdf_sha256": "63395a72adcc6c7ffec1a1fa7310adfa188113df1dda4fa2efd67727729a7ca9",
+    "txt_chars": 54143,
+    "txt_sha256": "4bb217f0e59f09effdd799beac24c2a80860d1c3776220d47863f5dfeb28de6f"
+  }
+}

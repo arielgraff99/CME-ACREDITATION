@@ -718,7 +718,9 @@ def main() -> None:
     # Counts for PRISMA
     ft_exc_counts = Counter(e.get("ft_code", "OTHER") for e in excluded)
     src_streams = Counter(s.get("source_stream") for s in studies)
-    ft_count = sum(1 for s in studies if (s.get("_provenance") or {}).get("source_type") == "open_access_full_text")
+    ft_count = sum(1 for s in studies if (s.get("_provenance") or {}).get("source_type") in ("open_access_full_text", "institutional_full_text"))
+    ft_oa_count = sum(1 for s in studies if (s.get("_provenance") or {}).get("source_type") == "open_access_full_text")
+    ft_inst_count = sum(1 for s in studies if (s.get("_provenance") or {}).get("source_type") == "institutional_full_text")
     abs_count = sum(1 for s in studies if (s.get("_provenance") or {}).get("source_type") == "abstract_only_fulltext_unavailable")
     citation_chased = sum(1 for s in studies if "citation_chased" in (s.get("citation", {}).get("source_database") or "").lower() or "UMbRELLA" in (s.get("_provenance", {}).get("fulltext_file") or "") or "CH_UMBR" in (s.get("_provenance", {}).get("record_id") or ""))
     deep_reviewed_total = len(studies) + len(excluded)

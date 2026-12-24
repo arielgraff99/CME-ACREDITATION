@@ -52,3 +52,6 @@ Thumbs.db
 *.swp
 *~
 .agents/hooks/*.log
+
+# Copyrighted institutional full-text PDFs & dumps (keep manifest JSON versioned)
+data/fulltexts/drive_inbox_20261224/

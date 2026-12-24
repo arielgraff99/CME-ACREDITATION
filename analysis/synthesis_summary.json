@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-22T13:41:22Z",
+  "utc_timestamp": "2026-12-24T15:50:17Z",
   "prisma_2020_counts": {
     "db_raw_total": 10991,
     "duplicates_removed": 2067,
@@ -20,7 +20,7 @@
     "s2a_ft3": 32,
     "s2a_ft2": 15,
     "s2a_remaining": 1539,
-    "oa_fulltexts_downloaded": 28,
+    "oa_fulltexts_downloaded": 29,
     "deep_reviewed_total": 80,
     "deep_reviewed_db": 77,
     "deferred_queue": 1462,
@@ -30,8 +30,8 @@
     "inc_primary": 41,
     "inc_sr": 6,
     "inc_grey": 1,
-    "inc_ft": 22,
-    "inc_abs": 26,
+    "inc_ft": 33,
+    "inc_abs": 15,
     "grey_reports_n": 8,
     "grey_pdfs_n": 5,
     "citation_chased_n": 3
@@ -117,8 +117,8 @@
     ],
     "matrix": [
       [
-        31,
-        8,
+        30,
+        9,
         1,
         0,
         0
@@ -148,48 +148,48 @@
   },
   "accreditor_affiliation_stratification": {
     "accreditor_affiliated": {
-      "null_no_effect": 7,
-      "benefit_favorable": 26,
-      "descriptive_financial_metric": 27,
-      "harm_or_unfavorable_cost": 7,
-      "mixed_unclear": 7
+      "null_no_effect": 10,
+      "benefit_favorable": 29,
+      "harm_or_unfavorable_cost": 8,
+      "descriptive_financial_metric": 29,
+      "mixed_unclear": 8
     },
     "independent_or_unspecified": {
-      "null_no_effect": 8,
-      "harm_or_unfavorable_cost": 25,
-      "benefit_favorable": 26,
-      "descriptive_financial_metric": 27,
-      "mixed_unclear": 17
+      "harm_or_unfavorable_cost": 24,
+      "descriptive_financial_metric": 25,
+      "null_no_effect": 6,
+      "benefit_favorable": 22,
+      "mixed_unclear": 16
     }
   },
   "exploratory_coi_fisher_exact": {
     "contingency_table": {
       "accreditor_fav_vs_harm": [
-        26,
-        7
+        29,
+        8
       ],
       "independent_fav_vs_harm": [
-        26,
-        25
+        22,
+        24
       ]
     },
-    "odds_ratio": 3.57,
-    "p_value": 0.0122,
+    "odds_ratio": 3.95,
+    "p_value": 0.0063,
     "caveat": "Exploratory descriptive test at the outcome level; outcomes are clustered within studies and not statistically independent."
   },
   "coi_figure_data": {
     "domain_counts": {
       "domain_1_direct_patient_care": {
-        "accreditor_affiliated": 5,
-        "independent_or_unspecified": 4
+        "accreditor_affiliated": 6,
+        "independent_or_unspecified": 3
       },
       "domain_2_resource_utilization_efficiency": {
-        "accreditor_affiliated": 1,
-        "independent_or_unspecified": 2
+        "accreditor_affiliated": 3,
+        "independent_or_unspecified": 0
       },
       "domain_3_administrative_governance": {
-        "accreditor_affiliated": 14,
-        "independent_or_unspecified": 19
+        "accreditor_affiliated": 15,
+        "independent_or_unspecified": 18
       },
       "domain_4_monetary_commercial": {
         "accreditor_affiliated": 3,
@@ -198,18 +198,18 @@
     },
     "outcome_direction_by_group": {
       "Accreditor-Affiliated\nPrimary Studies": {
-        "benefit_favorable": 26,
-        "null_no_effect": 7,
-        "harm_or_unfavorable_cost": 7,
-        "mixed_unclear": 7,
-        "descriptive_financial_metric": 27
+        "benefit_favorable": 29,
+        "null_no_effect": 10,
+        "harm_or_unfavorable_cost": 8,
+        "mixed_unclear": 8,
+        "descriptive_financial_metric": 29
       },
       "Independent / Unspecified\nPrimary Studies": {
-        "benefit_favorable": 26,
-        "null_no_effect": 8,
-        "harm_or_unfavorable_cost": 25,
-        "mixed_unclear": 17,
-        "descriptive_financial_metric": 27
+        "benefit_favorable": 22,
+        "null_no_effect": 6,
+        "harm_or_unfavorable_cost": 24,
+        "mixed_unclear": 16,
+        "descriptive_financial_metric": 25
       }
     }
   },
