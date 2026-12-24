@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-24T16:41:48Z",
+  "utc_timestamp": "2026-12-24T17:46:51Z",
   "batch_files_checked": [
     "data/extracted/batch_01_landmarks.json",
     "data/extracted/batch_02_fulltexts_a.json",
@@ -11,7 +11,7 @@
   ],
   "total_records": 48,
   "total_errors": 0,
-  "total_warnings": 38,
+  "total_warnings": 43,
   "records_with_errors": 0,
   "details": [
     {
@@ -39,7 +39,13 @@
       "study_id": "Zhou_2018_REC03115",
       "record_id": "REC_03115",
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "QUOTE_CHECK outcomes[4]: chunk not exact-matched in source: '48 physicians (0.8% of the 5,917 physicians issued time-limi'",
+        "QUOTE_CHECK outcomes[5]: chunk not exact-matched in source: 'drs. harman, sun, wang, and zhou are staff members of the am'",
+        "NUMERIC_NOT_IN_QUOTE outcomes[5].effect_estimate=1.09 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[5].ci_lower=0.35 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[5].ci_upper=3.44 (found in source text, not snippet)"
+      ]
     },
     {
       "study_id": "Holmboe_2008_REC05894",

@@ -196,5 +196,15 @@
     "txt_chars": 42266,
     "txt_sha256": "34e38d34fcbe048f995acfefff373c76679957a975bf7c999fb54306b046d7cb",
     "wave": "wave2_20261224"
+  },
+  "Zhou_2018_REC03115": {
+    "record_id": "REC_03115",
+    "pdf_file": "00000542-201810000-00036.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_03115_PDF_TEXT.txt",
+    "pages": 9,
+    "pdf_bytes": 555589,
+    "pdf_sha256": "4b9b7667d6ae60647042fe975a76f810dc2ece8c8f09fd3f6e0d0cfb666cd568",
+    "txt_chars": 45473,
+    "txt_sha256": "8ea2f5f7ea3110bce31d7da1d0760fc004ba1172bd16f754c073b991f67d8f69"
   }
 }

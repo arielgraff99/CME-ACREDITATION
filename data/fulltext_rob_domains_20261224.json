@@ -166,12 +166,26 @@
   },
   "Gosain_2011_REC01028": {
     "instrument": "grey_literature_AACODS",
-    "overall": "Low (MMAT does not pass screening \u2014 editorial/commentary)",
+    "overall": "Low (MMAT does not pass screening — editorial/commentary)",
     "rationale": "Explicitly labeled EDITORIAL advocating ABPS MOC with embedded descriptive counts; 3 reporting/rounding errors; Low objectivity and coverage (1 of 4 MOC components only)."
   },
   "Tofade_2012_REC02925": {
     "instrument": "MMAT_2018",
     "overall": "High risk of bias (1/5 criteria Yes)",
     "rationale": "Tiny effective sample (n=10 of 30 selected; 67% non-use among self-reported CPD adopters), mid-audit abandonment of independent review (no IRR), portfolio vs DB hour discrepancies (#1, #9), self-evaluation of NC pilot."
+  },
+  "Zhou_2018_REC03115": {
+    "instrument": "ROBINS_I",
+    "overall": "Serious",
+    "domains": {
+      "D1_confounding": "Serious",
+      "D2_selection": "Moderate-to-Serious",
+      "D3_classification": "Serious",
+      "D4_deviations": "Moderate",
+      "D5_missing_data": "Low-to-Moderate",
+      "D6_measurement": "Low-to-Moderate",
+      "D7_reporting": "Moderate"
+    },
+    "rationale": "9/9 (100%) ABA-affiliated authors (4 staff, 4 stipend Directors, 1 committee). Adjusts only for sex + US/IMG (omits age, baseline scores, health/substance use). Static 10-yr non-completion assigned retrospectively from Day 0 certification (immortal-time / time-zero bias). Blends administrative non-participation (78% multi-part deficits) with exam failure; isolated MOCA exam failure was null (1/48 [2.1%], HR 0.19, p=0.13). Abstract simplifies Model 2 reference group (2000-2005, not 1994-1999 non-volunteers) and omits null exam-only subgroup results."
   }
 }

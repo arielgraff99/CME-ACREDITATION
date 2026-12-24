@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-24T16:42:03Z",
+  "utc_timestamp": "2026-12-24T17:47:04Z",
   "n": 48,
   "records": [
     {
@@ -366,7 +366,7 @@
       "translation": {
         "source_language": "en",
         "translation_used": false,
-        "numeric_tables_verified_against_original": false
+        "numeric_tables_verified_against_original": true
       },
       "analytical_tiers": [
         "tier_1_direct_accreditation",
@@ -374,7 +374,7 @@
       ],
       "study_design": {
         "design_category": "cohort",
-        "follow_up_months": null,
+        "follow_up_months": 180,
         "era_bucket": "2015_present"
       },
       "population": {
@@ -405,28 +405,28 @@
           "effect_estimate": 1.15,
           "ci_lower": 0.95,
           "ci_upper": 1.39,
-          "p_value": null,
+          "p_value": 0.147,
           "currency_original": null,
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "null_no_effect",
-          "notes": "Cumulative incidence of license actions was 3.8% (587 of 15,486). HR compares non-time-limited cohort with time-limited cohort; introduction of time-limited certificates in 2000 was not associated with a significant change."
+          "notes": "FT Table 3 (Multivariable Model 1, adj. sex + medical school country only; omits age despite 35.6 vs 36.8 yr, p<0.0001): 1994-1999 non-time-limited (n=9,463; 420 cases, 4.4%) vs 2000-2005 time-limited ref (n=6,023; 167 cases, 2.8%); univariate HR 1.18 (0.98-1.42, p=0.084), aHR 1.15 (0.95-1.39, p=0.147). First-attempt primary cert pass rates differed (67.6% vs 64.7%, p=0.0002) and IMG share doubled (19% vs 39%, p<0.0001)."
         },
         {
           "domain": "domain_3_administrative_governance",
           "moore_level": "system_admin_economic_non_moore",
           "economic_perspective": "accreditor_regulator",
-          "outcome_name": "Postcertification prejudicial license actions: voluntary MOC participation vs non-participation within non-time-limited cohort",
+          "outcome_name": "Postcertification prejudicial license actions: 1994-1999 voluntary MOC vs 2000-2005 time-limited MOC ref",
           "metric_type": "hazard_ratio",
           "effect_estimate": 0.6,
           "ci_lower": 0.38,
           "ci_upper": 0.94,
-          "p_value": null,
+          "p_value": 0.025,
           "currency_original": null,
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Within the non-time-limited cohort, 10% (n = 953) voluntarily participated in MOC."
+          "notes": "CRITICAL ABSTRACT-VS-TABLE CLARIFICATION (Table 3, Multivariable Model 2, p.815): abstract implies comparison against 1994-1999 non-volunteers, whereas Table 3 actually uses the 2000-2005 time-limited cohort (n=6,023; 167 cases) as reference group (excludes 69 ABA volunteers required to do MOC). 1994-1999 voluntary MOC (n=953; 22 cases): aHR 0.60 (0.38-0.94, p=0.025); non-voluntary (n=8,441; 398 cases): aHR 1.22 (1.01-1.48, p=0.039). Clear self-selection."
         },
         {
           "domain": "domain_3_administrative_governance",
@@ -437,32 +437,86 @@
           "effect_estimate": 4.61,
           "ci_lower": 3.27,
           "ci_upper": 6.51,
-          "p_value": null,
+          "p_value": 0.0001,
           "currency_original": null,
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "benefit_favorable",
-          "notes": "Within the time-limited cohort, 90% (n = 5,329) completed MOC within 10 yr; n = 588 did not complete. HR = 4.61 reflects higher risk among non-completers vs completers (favorable association for meeting MOC requirements)."
+          "notes": "FT Table 4 (2000-2005 cohort, N=5,917 after excluding 122 + 21 pre-cert actions; adj. sex + medical school country only): 5,329 completers (99 cases, 1.9%; 15-yr KM 2.0% [1.6-2.4%]) vs 588 non-completers (48 cases, 8.2%; 15-yr KM 8.5% [6.2-11.2%]). Unadj HR 4.63 (3.28-6.54); aHR 4.61 (3.27-6.51, p<0.0001). CRITICAL: 456/588 (78%) had deficits in >1 MOC element (414 [70%] Part II, 521 [89%] Part III, 391 [66%] Part IV); static 10-yr exposure assigned retrospectively from Day 0 primary certification (time-zero misalignment / immortal-time risk)."
+        },
+        {
+          "domain": "domain_3_administrative_governance",
+          "moore_level": "system_admin_economic_non_moore",
+          "economic_perspective": "accreditor_regulator",
+          "outcome_name": "License actions among MOC non-completers: passed Part III exam (missed other part) vs did not take/pass exam",
+          "metric_type": "hazard_ratio",
+          "effect_estimate": 1.17,
+          "ci_lower": 0.5,
+          "ci_upper": 2.75,
+          "p_value": 0.72,
+          "currency_original": null,
+          "price_year": null,
+          "value_2026_usd_ppp": null,
+          "direction_of_effect": "null_no_effect",
+          "notes": "FT-only subgroup omitted from abstract (p.817): 6/67 (9.0%) actions in exam passers missing >=1 other requirement vs 42/521 (8.1%) in those who did not take or did not pass exam; univariate HR 1.17 (0.50-2.75, p=0.72)."
+        },
+        {
+          "domain": "domain_3_administrative_governance",
+          "moore_level": "system_admin_economic_non_moore",
+          "economic_perspective": "accreditor_regulator",
+          "outcome_name": "License actions among MOC non-completers: failed MOC solely due to Part III exam failure vs passed exam (missed other part)",
+          "metric_type": "hazard_ratio",
+          "effect_estimate": 0.19,
+          "ci_lower": 0.02,
+          "ci_upper": 1.6,
+          "p_value": 0.13,
+          "currency_original": null,
+          "price_year": null,
+          "value_2026_usd_ppp": null,
+          "direction_of_effect": "null_no_effect",
+          "notes": "FT-only subgroup omitted from abstract (p.817): among 48 physicians (0.8% of cohort) failing MOC solely because they failed the MOCA exam (met all other requirements), only 1 (2.1%) had a license action vs 6/67 (9.0%) who passed exam but missed another part; univariate HR 0.19 (0.02-1.60, p=0.13). Took & failed exam (n=134): 6 (4.5%), HR 0.43 (0.14-1.35, p=0.15)."
+        },
+        {
+          "domain": "domain_3_administrative_governance",
+          "moore_level": "system_admin_economic_non_moore",
+          "economic_perspective": "accreditor_regulator",
+          "outcome_name": "License actions among MOCA exam passers: multiple attempts vs single attempt",
+          "metric_type": "hazard_ratio",
+          "effect_estimate": 1.09,
+          "ci_lower": 0.35,
+          "ci_upper": 3.44,
+          "p_value": 0.88,
+          "currency_original": null,
+          "price_year": null,
+          "value_2026_usd_ppp": null,
+          "direction_of_effect": "null_no_effect",
+          "notes": "FT-only result (p.819): 3.2% of passers needed >1 attempt; univariate HR 1.09 (0.35-3.44, p=0.88). First-time exam pass rate averaged 94%."
         }
       ],
       "funding_and_coi": {
-        "funder_category": "not_reported",
+        "funder_category": "accrediting_body",
         "accreditor_affiliated_authors": true,
-        "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"Address correspondence to Dr. Sun: The American Board of Anesthesiology, 4208 Six Forks Road, Suite 1500, Raleigh, North Carolina 27609. . Information on purcha; From the American Board of Anesthesiology, Raleigh, North Carolina (Y.Z., H.S., A.M., M.T.K., A.J.P., T.W., A.E.H., D.O.W.) Department of Anesthesiology, Periop; From the American Board of Anesthesiology, Raleigh, North Carolina (Y.Z., H.S., A.M., M.T.K., A.J.P., T.W., A.E.H., D.O.W.); Department of Anesthesiology, Perio\". Funding category left unchanged pending full-text COI statement.]"
+        "coi_notes": "FT verified (Anesthesiology 2018;129(4):812-820, p.819): Research Support states 'Support was provided solely from institutional and/or departmental sources', yet 9/9 (100%) authors are ABA-affiliated: 4 salaried ABA staff members (Harman, Sun, Wang, Zhou), 4 ABA Directors receiving a stipend (Keegan, Macario, Patterson, Warner), and 1 ABA Research Committee member (Minhaj). All 3/3 US disciplinary HR cohorts are now verified at 100% board-affiliated authorship (20/20 authors)."
       },
       "quality_appraisal": {
         "instrument": "ROBINS_I",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Serious risk of bias (AI full-text pass; ROBINS-I)"
       },
       "_provenance": {
         "record_id": "REC_03115",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_03115_PDF_TEXT.txt",
         "outcome_quotes": [
           "The cumulative incidence of license actions was 3.8% (587 of 15,486). The incidence did not significantly differ after time-limited certificates were introduced (hazard ratio = 1.15; 95% CI, 0.95 to 1.39; for non-time-limited cohort compared with time-limited cohort).",
           "In the non-time-limited cohort, 10% (n = 953) voluntarily participated in maintenance of certification. Maintenance of certification participation was associated with a lower incidence of license actions (hazard ratio = 0.60; 95% CI, 0.38 to 0.94).",
-          "In the time-limited cohort, 90% (n = 5,329) completed maintenance of certification requirements within 10 yr of certificate issuance. Not completing maintenance of certification requirements (n = 588) was associated with a higher incidence of license actions (hazard ratio = 4.61; 95% CI, 3.27 to 6.51)."
-        ]
+          "In the time-limited cohort, 90% (n = 5,329) completed maintenance of certification requirements within 10 yr of certificate issuance. Not completing maintenance of certification requirements (n = 588) was associated with a higher incidence of license actions (hazard ratio = 4.61; 95% CI, 3.27 to 6.51).",
+          "6 (9.0%) license action cases in these physicians, compared with 42 (8.1%) cases in the 521 physicians who either did not take or did not pass the anesthesiology maintenance of certification examination (hazard ratio = 1.17; 95% CI, 0.50 to 2.75; P = 0.72, univariate).",
+          "48 physicians (0.8% of the 5,917 physicians issued time-limited certificates) who failed to complete maintenance of certification solely because they failed the anesthesiology maintenance of certification examination... There was 1 (2.1%) case among these 48 physicians (hazard ratio = 0.19; 95% CI, 0.02 to 1.60; P = 0.13, univariate",
+          "Drs. Harman, Sun, Wang, and Zhou are staff members of the American Board of Anesthesiology... Drs. Keegan, Macario, Patterson, and Warner are American Board of Anesthesiology Directors and receive a stipend... Dr. Minhaj is a nondirector member of the American Board of Anesthesiology Research Committee."
+        ],
+        "fulltext_pdf_sha256": "4b9b7667d6ae60647042fe975a76f810dc2ece8c8f09fd3f6e0d0cfb666cd568",
+        "fulltext_verified_date": "2026-12-24",
+        "fulltext_note": "U of T / institutional LWW PDF (Anesthesiology 2018;129(4):812-820, 9 pp, 45,473 chars)."
       },
       "_batch": "batch_01_landmarks.json"
     },
