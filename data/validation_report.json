@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-24T15:49:43Z",
+  "utc_timestamp": "2026-12-24T16:41:48Z",
   "batch_files_checked": [
     "data/extracted/batch_01_landmarks.json",
     "data/extracted/batch_02_fulltexts_a.json",
@@ -11,7 +11,7 @@
   ],
   "total_records": 48,
   "total_errors": 0,
-  "total_warnings": 26,
+  "total_warnings": 38,
   "records_with_errors": 0,
   "details": [
     {
@@ -82,7 +82,9 @@
       "study_id": "Tabas_2011_REC00921",
       "record_id": "REC_00921",
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].effect_estimate=82 (found in source text, not snippet)"
+      ]
     },
     {
       "study_id": "Kawczak_2009_REC00981",
@@ -107,7 +109,13 @@
       "record_id": "REC_08689",
       "errors": [],
       "warnings": [
-        "SAMPLE_SIZE_CHECK population.n_clinicians=27 not literal match in source text (check formatting/sum)"
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].effect_estimate=5.8 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].ci_lower=3.8 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].ci_upper=7.7 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[1].ci_lower=0.1 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[1].ci_upper=1.2 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[2].effect_estimate=5.5 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[2].ci_upper=10.3 (found in source text, not snippet)"
       ]
     },
     {
@@ -259,7 +267,11 @@
       "study_id": "Gray_2018_REC08674",
       "record_id": "REC_08674",
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[3].effect_estimate=1.4 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[3].ci_lower=-0.3 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[3].ci_upper=3.2 (found in source text, not snippet)"
+      ]
     },
     {
       "study_id": "AlKhuja_2026_REC00325",
@@ -288,7 +300,8 @@
       "record_id": "REC_01028",
       "errors": [],
       "warnings": [
-        "NUMERIC_NOT_IN_QUOTE outcomes[2].effect_estimate=85 (found in source text, not snippet)"
+        "NUMERIC_NOT_IN_QUOTE outcomes[2].effect_estimate=85 (found in source text, not snippet)",
+        "NUMERIC_NOT_IN_QUOTE outcomes[3].effect_estimate=50 (found in source text, not snippet)"
       ]
     },
     {
@@ -321,7 +334,9 @@
       "study_id": "Tofade_2012_REC02925",
       "record_id": "REC_02925",
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[0].effect_estimate=80 (found in source text, not snippet)"
+      ]
     },
     {
       "study_id": "Wakeling_2019_REC03998",

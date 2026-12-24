@@ -106,5 +106,72 @@
     "instrument": "MMAT_2018",
     "overall": "Moderate-to-high risk of bias (2/5 qualitative criteria Yes; 3/5 Can't tell/Partial)",
     "rationale": "Clear RQs and triangulation, but small single-nation volunteer sample (18/24 opt-ins), no saturation/reflexivity reporting despite NES/SOAR operator authors, missing Funding/COI in accepted ms, litigation fear unsubstantiated in Results."
+  },
+  "Sheth_2022_REC03236": {
+    "instrument": "ROBINS_I",
+    "overall": "Serious",
+    "domains": {
+      "D1_confounding": "Serious",
+      "D2_selection": "Serious",
+      "D3_classification": "Serious",
+      "D4_deviations": "Low",
+      "D5_missing_data": "Low",
+      "D6_measurement": "Moderate",
+      "D7_reporting": "Moderate"
+    },
+    "rationale": "Sex-only adjustment (omits age despite Methods claim), proxy time-zero (cert_date - 1 yr), static cumulative exposure (reverse causation risk), 6/6 ABO-affiliated authors."
+  },
+  "Fiks_2016_REC08689": {
+    "instrument": "ROBINS_I",
+    "overall": "Serious",
+    "domains": {
+      "D1_confounding": "Serious",
+      "D2_selection": "Serious",
+      "D3_classification": "Low",
+      "D4_deviations": "Moderate",
+      "D5_missing_data": "Low (EHR) / Moderate (survey)",
+      "D6_measurement": "Low (EHR) / Moderate (survey)",
+      "D7_reporting": "Moderate"
+    },
+    "rationale": "Voluntary opt-in (27/227), unadjusted DiD with 0% vs 18% NPs (P=0.01), bundled QI precludes isolating MOC credit, abstract-vs-Table-2 discrepancies (5.7 vs 5.8, 5.6 vs 5.5, 11 vs 10 practices), independent CHOP funding."
+  },
+  "Tabas_2011_REC00921": {
+    "instrument": "MMAT_2018",
+    "overall": "High risk of bias / Low-to-moderate descriptive quality (1/5 criteria Yes)",
+    "rationale": "Single HIV/AIDS CME provider convenience sample, 57% response rate + heavy item missingness (sex n=322/770), multiple internal reporting errors (Abstract 88% coffee-number error vs 82% bias, sex 37% vs 47.5%, NY/DC venue costs)."
+  },
+  "Quigg_2009_REC00024": {
+    "instrument": "MMAT_2018",
+    "overall": "Moderate-to-high risk of bias (2/5 criteria Yes)",
+    "rationale": "High internal response (12/14, 86%), but tiny single-committee/single-deck convenience sample, unvalidated slide-by-slide rubric without gold-standard defect key, missing 95% CIs."
+  },
+  "Barnes_2007_REC00017": {
+    "instrument": "MMAT_2018",
+    "overall": "Moderate risk of bias (1/5 criteria clearly Yes; strong completion 17/18)",
+    "rationale": "Convenience sample of 18 CME experts (13/18 ACCME surveyors/staff), simulated balanced cases, subjective expert gold standard, collapsed 4->2 tiers for Spearman rho, no CIs."
+  },
+  "Gray_2018_REC08674": {
+    "instrument": "ROBINS_I",
+    "overall": "Serious",
+    "domains": {
+      "D1_confounding": "Serious",
+      "D2_selection": "Moderate",
+      "D3_classification": "Low",
+      "D4_deviations": "Low",
+      "D5_missing_data": "Low",
+      "D6_measurement": "Moderate",
+      "D7_reporting": "Moderate"
+    },
+    "rationale": "Self-selected maintainers vs non-maintainers within 1991 cohort (differential retention 73.5% vs 54.5%), missing practice-setting/EHR covariates for non-maintainers, tiny E-values (1.05-1.25), 5/5 authors financially tied to ABIM."
+  },
+  "Gosain_2011_REC01028": {
+    "instrument": "grey_literature_AACODS",
+    "overall": "Low (MMAT does not pass screening \u2014 editorial/commentary)",
+    "rationale": "Explicitly labeled EDITORIAL advocating ABPS MOC with embedded descriptive counts; 3 reporting/rounding errors; Low objectivity and coverage (1 of 4 MOC components only)."
+  },
+  "Tofade_2012_REC02925": {
+    "instrument": "MMAT_2018",
+    "overall": "High risk of bias (1/5 criteria Yes)",
+    "rationale": "Tiny effective sample (n=10 of 30 selected; 67% non-use among self-reported CPD adopters), mid-audit abandonment of independent review (no IRR), portfolio vs DB hour discrepancies (#1, #9), self-evaluation of NC pilot."
   }
 }

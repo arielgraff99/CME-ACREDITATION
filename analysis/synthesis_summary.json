@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-24T15:50:17Z",
+  "utc_timestamp": "2026-12-24T16:42:03Z",
   "prisma_2020_counts": {
     "db_raw_total": 10991,
     "duplicates_removed": 2067,
@@ -30,8 +30,8 @@
     "inc_primary": 41,
     "inc_sr": 6,
     "inc_grey": 1,
-    "inc_ft": 33,
-    "inc_abs": 15,
+    "inc_ft": 41,
+    "inc_abs": 7,
     "grey_reports_n": 8,
     "grey_pdfs_n": 5,
     "citation_chased_n": 3

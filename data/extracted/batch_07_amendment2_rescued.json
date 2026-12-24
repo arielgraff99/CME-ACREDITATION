@@ -157,14 +157,14 @@
       "specialty": "licensed pharmacists",
       "country_or_region": "United States (North Carolina)",
       "income_group": "HIC",
-      "n_clinicians": 30,
+      "n_clinicians": 10,
       "n_patients_or_encounters": null,
       "n_providers_or_activities": null
     },
     "intervention": {
       "program_type": "accredited_cpd_ce",
       "accrediting_body": "North Carolina Board of Pharmacy (NCBOP) / ACPE",
-      "mandatory_vs_voluntary": "mandatory",
+      "mandatory_vs_voluntary": "mixed",
       "commercial_support_present": "unspecified",
       "comparator": "CPD portfolio adopted in place of annual 15-hour CE requirement for re-licensure"
     },
@@ -175,7 +175,7 @@
         "economic_perspective": "accreditor_regulator",
         "outcome_name": "Audited pharmacist CPD portfolios meeting >=15 hours of learning reported (verbatim 'Eighty percent')",
         "metric_type": "percentage",
-        "effect_estimate": null,
+        "effect_estimate": 80,
         "ci_lower": null,
         "ci_upper": null,
         "p_value": null,
@@ -183,7 +183,7 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "mixed_unclear",
-        "notes": "Abstract reports verbatim 'Eighty percent of portfolios had at least 15 hours of learning reported' (24/30; word-spelled in source, left null in numeric slot per strict digit-provenance rule)."
+        "notes": "Abstract reports verbatim 'Eighty percent of portfolios had at least 15 hours of learning reported' (24/30; word-spelled in source, left null in numeric slot per strict digit-provenance rule). | CRITICAL DENOMINATOR FIX: of 30 randomly selected pharmacists claiming CPD, ONLY 10 ACTUALLY USED CPD and submitted portfolios (20/30=67% did NOT use CPD!). 80%=8/10 using NCBOP DB overrides (#1: 5->10h, #9: 3->18h); raw portfolio >=15h was 7/10 (70%)."
       },
       {
         "domain": "domain_3_administrative_governance",
@@ -199,26 +199,32 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "mixed_unclear",
-        "notes": "Overall assessment of 'adequate' or 'comprehensive' noted for 60% of 30 portfolios; Measurable and Specific objective sections scored lowest (average 3 on 1-5 scale); average 5 learning objectives per individual."
+        "notes": "Overall assessment of 'adequate' or 'comprehensive' noted for 60% of 30 portfolios; Measurable and Specific objective sections scored lowest (average 3 on 1-5 scale); average 5 learning objectives per individual. | CRITICAL DENOMINATOR FIX: 60% = 6/10 submitted portfolios (2 comprehensive, 4 adequate, 3 insufficient, 1 incomplete), NOT 60% of 30. Mid-audit abandoned independent dual review for simultaneous wall-screen scoring (no IRR)."
       }
     ],
     "funding_and_coi": {
-      "funder_category": "not_reported",
+      "funder_category": "unfunded",
       "accreditor_affiliated_authors": false,
-      "coi_notes": "OpenAlex raw_affiliation_strings list University of Maryland School of Pharmacy, UNC Eshelman School of Pharmacy, and University of Virginia Health System (academic institutions). NCBOP staff randomly selected the 30 portfolios."
+      "coi_notes": "FT verified (J Pharm Pract 26(3):237-247, ©2012): No financial support; no COI declared. Academic team (UMD, UVA, UNC Eshelman) appointed by NCBOP to self-evaluate NC CPD pilot they developed."
     },
     "quality_appraisal": {
       "instrument": "MMAT_2018",
-      "overall_rating": "Pending full text (abstract-only appraisal)"
+      "overall_rating": "High risk of bias (1/5 MMAT Yes)"
     },
     "_provenance": {
       "record_id": "REC_02925",
-      "source_type": "abstract_only_fulltext_unavailable",
-      "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+      "source_type": "institutional_full_text",
+      "source_file": "data/fulltexts/drive_inbox_20261224/REC_02925_PDF_TEXT.txt",
       "outcome_quotes": [
         "Eighty percent of portfolios had at least 15 hours of learning reported. Portfolio assessments indicated an average of 5 learning objectives per individual. Based on the scale of 1 to 5, the Measurable and Specific sections of the objectives scored the lowest with an average score of 3 on both sections.",
-        "An overall assessment of \"adequate\" or \"comprehensive\" was noted for 60% of the portfolios."
-      ]
+        "An overall assessment of \"adequate\" or \"comprehensive\" was noted for 60% of the portfolios.",
+        "only 10 actually did so",
+        "80% had more than15 hours",
+        "60% had an overall assessment"
+      ],
+      "fulltext_pdf_sha256": "e0763192554bf30010493537afd2e432983c451bb391ca34b88a6fa2f3e281e9",
+      "fulltext_verified_date": "2026-12-24",
+      "fulltext_note": "U of T institutional PDF (J Pharm Pract 26(3):237-247, ©2012, 11 pp)."
     }
   },
   {

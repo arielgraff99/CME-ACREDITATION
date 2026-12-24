@@ -124,7 +124,7 @@
         "Meghan McGowan",
         "George B. Bartley"
       ],
-      "year": 2022,
+      "year": 2023,
       "journal_or_outlet": "American Journal of Ophthalmology",
       "doi": "10.1016/j.ajo.2022.11.001",
       "pmid": "36370838",
@@ -175,12 +175,12 @@
         "effect_estimate": 2.34,
         "ci_lower": 1.73,
         "ci_upper": 3.18,
-        "p_value": null,
+        "p_value": 0.001,
         "currency_original": null,
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "benefit_favorable",
-        "notes": "Of 9111 ophthalmologists certified 1992-2012, 8073 (88.6%) maintained and 1038 (11.4%) did not maintain certification; 234 total license actions identified. HR = 2.34 reflects higher risk among non-maintainers relative to maintainers (favorable direction for maintaining certification). Exact p-value not reported in abstract."
+        "notes": "Of 9111 ophthalmologists certified 1992-2012, 8073 (88.6%) maintained and 1038 (11.4%) did not maintain certification; 234 total license actions identified. HR = 2.34 reflects higher risk among non-maintainers relative to maintainers (favorable direction for maintaining certification). Exact p-value not reported in abstract. | CRITICAL FT FINDING: HR 2.34 (1.73-3.18), P<0.001 is adjusted for SEX ONLY (no age adjustment despite Methods claim, no time-varying exposure, proxy time-zero = cert_date - 1 yr, potential reverse causation). Group 2 (n=1,038): IR 2.53/1000 PY (1.89-3.31) vs Group 1 (n=8,073): IR 1.09/1000 PY (0.94-1.26); 187,092.10 PY total; Male HR 2.02 (1.43-2.86)."
       },
       {
         "domain": "domain_3_administrative_governance",
@@ -191,31 +191,36 @@
         "effect_estimate": 9.21,
         "ci_lower": null,
         "ci_upper": null,
-        "p_value": null,
+        "p_value": 0.01,
         "currency_original": null,
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "benefit_favorable",
-        "notes": "Reported as p <.01 (inequality only; exact p-value not stated in abstract). Ophthalmologists with a lapse in certification had higher severity of disciplinary actions."
+        "notes": "Reported as p <.01 (inequality only; exact p-value not stated in abstract). Ophthalmologists with a lapse in certification had higher severity of disciplinary actions. | FT Table 5: very severe 41.5% (22/53) vs 24.3% (44/181); somewhat severe 37.7% vs 34.3%; less severe 20.8% vs 41.4%; chi2(2, n=234)=9.21, p<.01. Typo: 181/234=77.4% (text prints 77.9%)."
       }
     ],
     "funding_and_coi": {
-      "funder_category": "not_reported",
+      "funder_category": "accrediting_body",
       "accreditor_affiliated_authors": true,
-      "coi_notes": "Abstract notes: 'Publication of this article is sponsored by the American Ophthalmological Society.' Study funding and author affiliations not stated in abstract; pending full-text check. [OpenAlex COI audit 2026-12-21T20:01:07Z: author affiliation updated false->true. Raw affiliation string(s): \"American Board of Ophthalmology (S.D.S., B.A.C., B.M., M.M., G.B.B .); Department of Ophthalmology (G.B.B.), Mayo Clinic, Rochester, Minnesota, USA\". Funding category left unchanged pending full-text COI statement.]"
+      "coi_notes": "FT verified (AJO 2023;247:1-8 p.7): Text states 'This study received no funding', yet 6/6 authors are ABO-affiliated: 1 Emeritus Director (BPS), 4 full-time salaried ABO employees, and CEO (GBB, Mayo remunerated by ABO); AOS sponsored publication."
     },
     "quality_appraisal": {
       "instrument": "ROBINS_I",
-      "overall_rating": "Pending full text (abstract-only appraisal)"
+      "overall_rating": "Serious"
     },
     "_provenance": {
       "record_id": "REC_03236",
-      "source_type": "abstract_only_fulltext_unavailable",
-      "source_file": null,
+      "source_type": "institutional_full_text",
+      "source_file": "data/fulltexts/drive_inbox_20261224/REC_03236_PDF_TEXT.txt",
       "outcome_quotes": [
         "Of 9111 ophthalmologists who earned initial board certification between 1992 and 2012, 8073 (88.6%) maintained their certification and 1038 (11.4%) did not maintain their certification. A total of 234 license actions were identified in the study group. Among ophthalmologists who did not maintain board certification, the risk of a license action was more than 2 times that of those who maintained board certification (hazard ratio = 2.34, 95% CI=1.73-3.18).",
-        "Ophthalmologists who had a lapse in their certification had a higher severity of disciplinary actions (χ2 = 9.21, p <.01) than ophthalmologists who maintained their certification."
-      ]
+        "Ophthalmologists who had a lapse in their certification had a higher severity of disciplinary actions (χ2 = 9.21, p <.01) than ophthalmologists who maintained their certification.",
+        "2.34 (1.73, 3.18)",
+        "incidence rate per 1000 person-years = 2.53, 95% CI 1.89-3.31"
+      ],
+      "fulltext_pdf_sha256": "5fc200c6cb7792a7e5be10ed1cb6693a91d5414905cf693dd1310129c651da16",
+      "fulltext_verified_date": "2026-12-24",
+      "fulltext_note": "U of T institutional PDF (Am J Ophthalmol 2023;247:1-8; ©2022 epub, 8 pp)."
     }
   },
   {
@@ -1236,9 +1241,9 @@
     },
     "intervention": {
       "program_type": "accredited_cme_credits",
-      "accrediting_body": "unspecified",
+      "accrediting_body": "ACCME-accredited provider (International AIDS Society-USA, IAS-USA)",
       "mandatory_vs_voluntary": "unspecified",
-      "commercial_support_present": "unspecified",
+      "commercial_support_present": "yes",
       "comparator": "None (cross-sectional survey; compares willingness to pay among participants perceiving vs not perceiving commercial bias)"
     },
     "outcomes": [
@@ -1248,7 +1253,7 @@
         "economic_perspective": "clinician_provider",
         "outcome_name": "Respondents believing commercial support introduces bias in CME",
         "metric_type": "percentage",
-        "effect_estimate": 88,
+        "effect_estimate": 82,
         "ci_lower": null,
         "ci_upper": null,
         "p_value": null,
@@ -1256,7 +1261,7 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "descriptive_financial_metric",
-        "notes": "Questionnaire delivered to 1347 participants at 5 live CME activities; 770 respondents (57% response rate). Greater amounts of commercial support perceived as introducing greater risk of bias."
+        "notes": "Questionnaire delivered to 1347 participants at 5 live CME activities; 770 respondents (57% response rate). Greater amounts of commercial support perceived as introducing greater risk of bias. | MAJOR INTERNAL PAPER ERROR: Abstract p.840 prints '88%' believing commercial support introduces bias, but Table 1/Comment p.843 show 512/627 (82%; physicians 300/351 [86%], others 212/276 [77%]) for 100% single-company support; '88% (678/770)' in Results p.842 is actually share underestimating the cost of coffee!"
       },
       {
         "domain": "domain_4_monetary_commercial",
@@ -1272,13 +1277,13 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "descriptive_financial_metric",
-        "notes": "770 respondents (57% response rate of 1347 surveyed)."
+        "notes": "770 respondents (57% response rate of 1347 surveyed). | FT Table 2 item 10: physicians 61/368 (17%), others 46/307 (15%); pooled 107/675 (15.9%)."
       },
       {
         "domain": "domain_4_monetary_commercial",
         "moore_level": "system_admin_economic_non_moore",
         "economic_perspective": "clinician_provider",
-        "outcome_name": "Respondents willing to pay increased registration fees to decrease or eliminate commercial support",
+        "outcome_name": "Respondents agreeing raising registration fees is effective way to decrease pharma/device support (%)",
         "metric_type": "percentage",
         "effect_estimate": 42,
         "ci_lower": null,
@@ -1288,27 +1293,32 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "descriptive_financial_metric",
-        "notes": "Participants perceiving bias more frequently agreed to increase registration fees (reported as '2- to 3-fold odds ratio', exact point estimate not stated in abstract)."
+        "notes": "Participants perceiving bias more frequently agreed to increase registration fees (reported as '2- to 3-fold odds ratio', exact point estimate not stated in abstract). | FT Table 2 item 8 construct differs from abstract ('willing to pay'): physicians 169/369 (46%), others 125/307 (41%); pooled 294/676 (43.5%). Table 4 adj OR for bias->fee: 2.43 (1.56-3.78, P<.01); bias->eliminate: 4.60 (2.16-9.83, P<.01)."
       }
     ],
     "funding_and_coi": {
       "funder_category": "not_reported",
       "accreditor_affiliated_authors": false,
-      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+      "coi_notes": "FT verified (Arch Intern Med 2011 p.846): Obtained funding (Baron; funder unnamed). IAS-USA receives pooled grants from 10 pharma companies (none used for this study); 2 authors (Jacobsen, Volberding) IAS-USA affiliated; no accreditor affiliation."
     },
     "quality_appraisal": {
       "instrument": "MMAT_2018",
-      "overall_rating": "Pending full text (abstract-only appraisal)"
+      "overall_rating": "High risk of bias (1/5 MMAT Yes)"
     },
     "_provenance": {
       "record_id": "REC_00921",
-      "source_type": "abstract_only_fulltext_unavailable",
-      "source_file": null,
+      "source_type": "institutional_full_text",
+      "source_file": "data/fulltexts/drive_inbox_20261224/REC_00921_PDF_TEXT.txt",
       "outcome_quotes": [
         "Of the 770 respondents (a 57% response rate), most (88%) believed that commercial support introduces bias, with greater amounts of support introducing greater risk of bias.",
         "Only 15%, however, supported elimination of commercial support from CME activities, and less than half (42%) were willing to pay increased registration fees to decrease or eliminate commercial support.",
-        "Only 15%, however, supported elimination of commercial support from CME activities, and less than half (42%) were willing to pay increased registration fees to decrease or eliminate commercial support."
-      ]
+        "Only 15%, however, supported elimination of commercial support from CME activities, and less than half (42%) were willing to pay increased registration fees to decrease or eliminate commercial support.",
+        "512 of 627 [82%]",
+        "88% (678 of 770) underestimated the cost of coffee"
+      ],
+      "fulltext_pdf_sha256": "75a414e0f5d71a2a70bafbd2a9acf73bc4e860edecc884244e6d473504a8221d",
+      "fulltext_verified_date": "2026-12-24",
+      "fulltext_note": "U of T institutional PDF (Arch Intern Med 2011;171(9):840-846, 7 pp)."
     }
   },
   {
@@ -1506,12 +1516,12 @@
         "effect_estimate": 0.115,
         "ci_lower": null,
         "ci_upper": null,
-        "p_value": null,
+        "p_value": 0.001,
         "currency_original": null,
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "harm_or_unfavorable_cost",
-        "notes": "Of 14 reviewers, 12 returned completed surveys (86%) evaluating a 29-slide lecture across 9 defect categories including COI/commercial bias, 1-sided data, misapplied data, and non-FDA-approved use. Authors conclude poor reliability; no individual category achieved kappa greater than 0.38."
+        "notes": "Of 14 reviewers, 12 returned completed surveys (86%) evaluating a 29-slide lecture across 9 defect categories including COI/commercial bias, 1-sided data, misapplied data, and non-FDA-approved use. Authors conclude poor reliability; no individual category achieved kappa greater than 0.38. | FT: observed agreement 0.36 vs chance 0.27 (P=.001); 12/14 (86%) AES reviewers, 29-slide deck, 606 total defects (incl. 50 'No defect'). Non-FDA-approved k=0.05 (P=.33), self-promotion k=0.04 (P=.25)."
       },
       {
         "domain": "domain_3_administrative_governance",
@@ -1533,20 +1543,25 @@
     "funding_and_coi": {
       "funder_category": "not_reported",
       "accreditor_affiliated_authors": false,
-      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+      "coi_notes": "FT verified (JCEHP 2009 p.242): Authors report no disclosures; no funding statement. Academic neurologists evaluating AES CME committee slide audit (provider, not ACCME)."
     },
     "quality_appraisal": {
       "instrument": "MMAT_2018",
-      "overall_rating": "Pending full text (abstract-only appraisal)"
+      "overall_rating": "Moderate-to-high risk of bias (2/5 MMAT Yes)"
     },
     "_provenance": {
       "record_id": "REC_00024",
-      "source_type": "abstract_only_fulltext_unavailable",
-      "source_file": null,
+      "source_type": "institutional_full_text",
+      "source_file": "data/fulltexts/drive_inbox_20261224/REC_00024_PDF_TEXT.txt",
       "outcome_quotes": [
         "The interrater kappa equaled 0.115 (poor reliability) for number of defects/slides. No individual categories achieved kappa greater than 0.38.",
-        "Of 14 reviewers, 12 returned completed surveys (86%) identifying a mean plus or minus standard deviation 1.6 plus or minus 1.1 defects/slide."
-      ]
+        "Of 14 reviewers, 12 returned completed surveys (86%) identifying a mean plus or minus standard deviation 1.6 plus or minus 1.1 defects/slide.",
+        "only 0.115, falling into the poor range",
+        "total of 606 defects (50.5 per reviewer)"
+      ],
+      "fulltext_pdf_sha256": "25f7be884a14cc5c2015add5443870d62ed28bf16c385c24bcf4e80715c6cabd",
+      "fulltext_verified_date": "2026-12-24",
+      "fulltext_note": "U of T institutional PDF (JCEHP 2009;29(4):242-245, 4 pp)."
     }
   },
   {
@@ -1591,13 +1606,13 @@
       "specialty": null,
       "country_or_region": "United States",
       "income_group": "HIC",
-      "n_clinicians": null,
+      "n_clinicians": 17,
       "n_patients_or_encounters": null,
-      "n_providers_or_activities": null
+      "n_providers_or_activities": 36
     },
     "intervention": {
       "program_type": "accredited_cme_credits",
-      "accrediting_body": "unspecified",
+      "accrediting_body": "Accreditation Council for Continuing Medical Education (ACCME)",
       "mandatory_vs_voluntary": "unspecified",
       "commercial_support_present": "unspecified",
       "comparator": "Expert assignment of standardized CME cases to four commercial-influence risk categories without the 12-item CACME tool"
@@ -1612,12 +1627,12 @@
         "effect_estimate": 0.9,
         "ci_lower": null,
         "ci_upper": null,
-        "p_value": null,
+        "p_value": 0.0001,
         "currency_original": null,
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "benefit_favorable",
-        "notes": "Sample sizes (number of CME professionals and standardized cases) not stated in abstract."
+        "notes": "Sample sizes (number of CME professionals and standardized cases) not stated in abstract. | FT Table 1: single-rater ICC = .9030, p=0.000 (n=36 cases)."
       },
       {
         "domain": "domain_3_administrative_governance",
@@ -1633,7 +1648,7 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "benefit_favorable",
-        "notes": "Reported verbatim as 'interrater reliability (94%)'."
+        "notes": "Reported verbatim as 'interrater reliability (94%)'. | FT: mean 94% (SD=9.27), range 85%-99% across 36 simulated cases."
       },
       {
         "domain": "domain_3_administrative_governance",
@@ -1644,12 +1659,12 @@
         "effect_estimate": 0.93,
         "ci_lower": null,
         "ci_upper": null,
-        "p_value": null,
+        "p_value": 0.01,
         "currency_original": null,
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "benefit_favorable",
-        "notes": "Reported as 'p less than 0.01' (inequality only; exact p-value not reported in abstract)."
+        "notes": "Reported as 'p less than 0.01' (inequality only; exact p-value not reported in abstract). | FT caveat: Spearman 0.932 (p<0.01, n=36) calculated after collapsing 4 risk tiers to 2 (low+mod vs high+very high)."
       },
       {
         "domain": "domain_3_administrative_governance",
@@ -1660,33 +1675,38 @@
         "effect_estimate": 0.59,
         "ci_lower": null,
         "ci_upper": null,
-        "p_value": null,
+        "p_value": 0.0263,
         "currency_original": null,
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "mixed_unclear",
-        "notes": "Reported verbatim as 'weighted kappa, 0.59'."
+        "notes": "Reported verbatim as 'weighted kappa, 0.59'. | FT Table 1: weighted kappa = 0.5866, p=0.0263 (n=408 ratings)."
       }
     ],
     "funding_and_coi": {
-      "funder_category": "not_reported",
+      "funder_category": "public_academic_independent",
       "accreditor_affiliated_authors": false,
-      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+      "coi_notes": "FT verified (Jefferson Digital Commons accepted ms pp.7,12-13): Funded by CACME + Alliance for CME Collaboration Award; 'no industry funding'. Authors academic CME leaders (not ACCME staff), BUT 11/18 (61%) raters were ACCME surveyors + 2/18 (11%) ACCME staff (13/18=72% ACCME-affiliated raters)."
     },
     "quality_appraisal": {
       "instrument": "MMAT_2018",
-      "overall_rating": "Pending full text (abstract-only appraisal)"
+      "overall_rating": "Moderate"
     },
     "_provenance": {
       "record_id": "REC_00017",
-      "source_type": "abstract_only_fulltext_unavailable",
-      "source_file": null,
+      "source_type": "open_access_full_text",
+      "source_file": "data/fulltexts/drive_inbox_20261224/REC_00017_PDF_TEXT.txt",
       "outcome_quotes": [
         "Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59).",
         "Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59).",
         "Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59).",
-        "Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59)."
-      ]
+        "Analysis demonstrated strong intraclass correlation across cases (0.90), interrater reliability (94%), and correlation between assessment of risk with and without the tool (Spearman coefficient, 0.93, p less than 0.01; weighted kappa, 0.59).",
+        "Eleven were ACCME surveyors and 2 were ACCME staff",
+        "0.5866 p = 0.0263 (n = 408)"
+      ],
+      "fulltext_pdf_sha256": "93e454e941fb8619080c0a846f80b315937645160585cc3e0db12447a8ef1a26",
+      "fulltext_verified_date": "2026-12-24",
+      "fulltext_note": "Green OA accepted manuscript PDF (Jefferson Digital Commons, JCEHP 2007, 20 pp)."
     }
   },
   {
@@ -1718,7 +1738,7 @@
     ],
     "study_design": {
       "design_category": "controlled_before_after",
-      "follow_up_months": 12,
+      "follow_up_months": 11,
       "era_bucket": "2015_present"
     },
     "population": {
@@ -1730,7 +1750,7 @@
       "income_group": "HIC",
       "n_clinicians": 27,
       "n_patients_or_encounters": null,
-      "n_providers_or_activities": 11
+      "n_providers_or_activities": 10
     },
     "intervention": {
       "program_type": "moc_mol_recertification",
@@ -1746,15 +1766,15 @@
         "economic_perspective": "patient",
         "outcome_name": "Increase in captured HPV vaccination opportunities: dose 1 at preventive visits (percentage points vs nonparticipants)",
         "metric_type": "percentage_point_difference",
-        "effect_estimate": 5.7,
-        "ci_lower": null,
-        "ci_upper": null,
+        "effect_estimate": 5.8,
+        "ci_lower": 3.8,
+        "ci_upper": 7.7,
         "p_value": null,
         "currency_original": null,
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "benefit_favorable",
-        "notes": "27 participating pediatricians from 11 practices vs 200 nonparticipants (adolescents 11 to <18 years old). Statistically significant increase reported; CIs and exact p-values not stated in abstract. No significant differences for other doses."
+        "notes": "27 participating pediatricians from 11 practices vs 200 nonparticipants (adolescents 11 to <18 years old). Statistically significant increase reported; CIs and exact p-values not stated in abstract. No significant differences for other doses. | FT Table 2 p.e4 prints DiD 5.8 pp (3.8 to 7.7) vs abstract 5.7; 10 practices in Methods (abstract 11); 11-mo intervention (Jan-Nov 2013 vs 2012 baseline); 0% NPs in MOC vs 18% non-MOC (P=0.01)."
       },
       {
         "domain": "domain_1_direct_patient_care",
@@ -1763,8 +1783,8 @@
         "outcome_name": "Increase in captured HPV vaccination opportunities: dose 1 at acute visits (percentage points vs nonparticipants)",
         "metric_type": "percentage_point_difference",
         "effect_estimate": 0.7,
-        "ci_lower": null,
-        "ci_upper": null,
+        "ci_lower": 0.1,
+        "ci_upper": 1.2,
         "p_value": null,
         "currency_original": null,
         "price_year": null,
@@ -1778,15 +1798,15 @@
         "economic_perspective": "patient",
         "outcome_name": "Increase in captured HPV vaccination opportunities: dose 2 at acute visits (percentage points vs nonparticipants)",
         "metric_type": "percentage_point_difference",
-        "effect_estimate": 5.6,
-        "ci_lower": null,
-        "ci_upper": null,
+        "effect_estimate": 5.5,
+        "ci_lower": 0.7,
+        "ci_upper": 10.3,
         "p_value": null,
         "currency_original": null,
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "benefit_favorable",
-        "notes": "Statistically significant increase reported; CIs and exact p-values not stated in abstract."
+        "notes": "Statistically significant increase reported; CIs and exact p-values not stated in abstract. | FT Table 2 prints 5.5 pp (0.7 to 10.3) vs abstract 5.6. Omitted from abstract (NS): Dose 2 prev +3.2 (-2.3 to 7.9), Dose 3 prev -2.4 (-6.5 to 2.5), Dose 3 acute +5.4 (-0.6 to 11.5)."
       },
       {
         "domain": "domain_3_administrative_governance",
@@ -1799,10 +1819,11 @@
         "ci_upper": null,
         "p_value": null,
         "currency_original": "USD",
-        "price_year": null,
+        "price_year": 2014,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "descriptive_financial_metric",
-        "notes": "Price year not stated in abstract; pending full-text verification."
+        "notes": "Price year not stated in abstract; pending full-text verification. | FT: total $17,887 ($17,064 participant time at BLS May 2014 $79/hr + $823 non-participant).",
+        "currency": "USD"
       },
       {
         "domain": "domain_3_administrative_governance",
@@ -1818,29 +1839,34 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "descriptive_financial_metric",
-        "notes": "Abstract also notes 'half would not have joined the project without the MOC requirement.'"
+        "notes": "Abstract also notes 'half would not have joined the project without the MOC requirement.' | FT Table 3 (n=22/27, 81%): 20/22 (91%) cited MOC credit as participation factor; 10/22 (45%) would have joined without MOC."
       }
     ],
     "funding_and_coi": {
-      "funder_category": "not_reported",
+      "funder_category": "public_academic_independent",
       "accreditor_affiliated_authors": false,
-      "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+      "coi_notes": "FT verified (Pediatrics 2016 p.e1): CHOP William Wikoff Smith Endowed Chair in Pediatric Genomics. Zero ABP affiliation, authorship, or funding; authors disclose no financial COI."
     },
     "quality_appraisal": {
       "instrument": "ROBINS_I",
-      "overall_rating": "Pending full text (abstract-only appraisal)"
+      "overall_rating": "Serious"
     },
     "_provenance": {
       "record_id": "REC_08689",
-      "source_type": "abstract_only_fulltext_unavailable",
-      "source_file": null,
+      "source_type": "institutional_full_text",
+      "source_file": "data/fulltexts/drive_inbox_20261224/REC_08689_PDF_TEXT.txt",
       "outcome_quotes": [
         "MOC participants significantly increased their captured opportunities relative to nonparticipating clinicians by 5.7 percentage points for HPV dose 1 at preventive visits and by 0.7 and 5.6 percentage points for doses 1 and 2, respectively, at acute visits. There were no significant differences for other doses.",
         "MOC participants significantly increased their captured opportunities relative to nonparticipating clinicians by 5.7 percentage points for HPV dose 1 at preventive visits and by 0.7 and 5.6 percentage points for doses 1 and 2, respectively, at acute visits.",
         "MOC participants significantly increased their captured opportunities relative to nonparticipating clinicians by 5.7 percentage points for HPV dose 1 at preventive visits and by 0.7 and 5.6 percentage points for doses 1 and 2, respectively, at acute visits.",
         "The estimated program cost was $662/participant.",
-        "Of the participating pediatricians, 96% felt the effort to participate was warranted, and half would not have joined the project without the MOC requirement."
-      ]
+        "Of the participating pediatricians, 96% felt the effort to participate was warranted, and half would not have joined the project without the MOC requirement.",
+        "5.8 percentage points [95% CI 3.8 to 7.7]",
+        "total cost of the MOC program was $17 887 ($662 per participant)"
+      ],
+      "fulltext_pdf_sha256": "2ae56c8850b69d008b7a0d3f8b74d54bae61bf5e2d322037098edbbd503f5a51",
+      "fulltext_verified_date": "2026-12-24",
+      "fulltext_note": "U of T institutional PDF (Pediatrics 2016;137(3):e20150675, 11 pp)."
     }
   }
 ]
