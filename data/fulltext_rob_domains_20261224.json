@@ -187,5 +187,18 @@
       "D7_reporting": "Moderate"
     },
     "rationale": "9/9 (100%) ABA-affiliated authors (4 staff, 4 stipend Directors, 1 committee). Adjusts only for sex + US/IMG (omits age, baseline scores, health/substance use). Static 10-yr non-completion assigned retrospectively from Day 0 certification (immortal-time / time-zero bias). Blends administrative non-participation (78% multi-part deficits) with exam failure; isolated MOCA exam failure was null (1/48 [2.1%], HR 0.19, p=0.13). Abstract simplifies Model 2 reference group (2000-2005, not 1994-1999 non-volunteers) and omits null exam-only subgroup results."
+  },
+  "Kempen_2014_REC00985": {
+    "instrument": "grey_literature_AACODS",
+    "overall": "Low quality (essay)",
+    "domains": {
+      "Authority": "Moderate (practising anesthesiologist; no regulatory/audit credentials)",
+      "Accuracy": "Low (single-author FOIA; unspecified '2 of 5' incompetency criteria; Table 1 image-only)",
+      "Coverage": "Low (single state, 1 FY, no MOC/CME stratification)",
+      "Objectivity": "Low (strongly polemical 'The Open Mind' essay opposing MOC/MOL; links to changeboardrecert.com)",
+      "Date": "High (FY2011 data; 2014 publication)",
+      "Significance": "Moderate (rare primary FOIA benchmark for US state-board action causes)"
+    },
+    "rationale": "Explicitly published as 'The Open Mind' advocacy essay opposing MOC/MOL. All 5 extracted Ohio FY2011 FOIA counts verified verbatim, yet single-author review lacks independent rater, case definitions, or MOC stratification, and leaves unexplained which 2 of 5 returned physicians were judged incompetent. Omits Funding/COI statements."
   }
 }

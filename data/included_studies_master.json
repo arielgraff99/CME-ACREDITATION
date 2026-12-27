@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-24T17:47:04Z",
+  "utc_timestamp": "2026-12-27T12:18:16Z",
   "n": 48,
   "records": [
     {
@@ -6182,7 +6182,7 @@
       "translation": {
         "source_language": "en",
         "translation_used": false,
-        "numeric_tables_verified_against_original": false
+        "numeric_tables_verified_against_original": true
       },
       "analytical_tiers": [
         "tier_3_admin_monetary_structure"
@@ -6225,7 +6225,7 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "descriptive_financial_metric",
-          "notes": "Embedded in a polemical essay opposing MOC/MOL; denominator stated verbatim as '>42,000 licensed physicians in Ohio' (recorded in n_clinicians as 42000). Note: latter portion of OpenAlex abstract text contains garbled reconstruction artifacts; only uncorrupted FOIA audit paragraph extracted. Secondary unverified figures cited separately in text include 2007 CME gross receipts of $2.5 billion and 2011 ABMS IRS 990 cumulative board income of $374 million (not extracted as primary outcomes)."
+          "notes": "FT verified (The Open Mind essay, p.1379): 'With 182 disciplinary actions from >42,000 licensed physicians in Ohio, incompetency remained clearly a rare instigating problem.' No MOC/CME stratification. Secondary external citations in essay (not primary data): 2007 CME gross receipts/registration fees $2.5B, 2011 ABMS IRS 990 income $374M (Table 1 embedded as image in HTML, not OCR text), 2014 ABA exam fee $3,650, 2009 ABP chair salary $1,241,588 vs $2,713,406 deficit."
         },
         {
           "domain": "domain_3_administrative_governance",
@@ -6289,29 +6289,32 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "descriptive_financial_metric",
-          "notes": "FOIA returned 6 records from 5 physicians for incompetency (1 retired, 3 sexual boundaries, 1 left state after 2 lawsuits/license cycle); author concluded only 2 were actually incompetent (0.005%). High risk of interpretive bias; embedded in advocacy essay."
+          "notes": "FT verified (p.1379): FOIA returned 6 records from 5 physicians (1 retired, 3 'sexual boundaries', 1 left state after '2 lawsuits/license cycle'). Author concludes 'only 2 of these disciplined physicians were actually incompetent... 0.005%' without specifying criteria or which 2 of the 5 physicians were classified incompetent. Single-author advocacy essay with no independent rater or MOC comparator."
         }
       ],
       "funding_and_coi": {
         "funder_category": "not_reported",
         "accreditor_affiliated_authors": false,
-        "coi_notes": "Author affiliation not stated in abstract; pending full-text check (author describes being a foreign-trained anesthesiologist certified in 1989 and recertified in 2005 opposing MOC/MOL mandates)."
+        "coi_notes": "FT verified (Anesth Analg 2014;118(6):1378-1386, 'The Open Mind' essay): DISCLOSURES block lists only Name (Paul Martin Kempen, MD, PhD), Contribution, Attestation, and Handling Editor (Steven L. Shafer, MD)—no explicit Funding or Competing Interests statement. Author is an independent practising anesthesiologist (certified 1989, recertified 2005) writing explicitly in opposition to MOC/MOL."
       },
       "quality_appraisal": {
         "instrument": "grey_literature_AACODS",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Low quality (essay with unverified FOIA count; AI full-text pass)"
       },
       "_provenance": {
         "record_id": "REC_00985",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_00985_FULLTEXT.txt",
         "outcome_quotes": [
           "With 182 disciplinary actions from >42,000 licensed physicians in Ohio, incompetency remained clearly a rare instigating problem.",
           "overwhelmingly due to alcohol or substance abuse (48%),",
           "criminal actions (17%),",
           "or bootstrap (referral) actions from other state boards (7%).",
           "When I specifically requested under the Freedom of Information Act all documents from the Medical Board’s fiscal year 2011 that documented any issue of incompetency, I was forwarded 6 records from 5 physicians. One doctor was retired (all information was protected). Three doctors had problems with “sexual boundaries.” One left the state and remained in active neurosurgical practice after reaching “state threshold of 2 lawsuits/license cycle.” With 182 disciplinary actions from >42,000 licensed physicians in Ohio, incompetency remained clearly a rare instigating problem. Review of the records indicated that only 2 of these disciplined physicians were actually incompetent among all licensed physicians, an incompetency rate of 0.005%."
-        ]
+        ],
+        "fulltext_pdf_sha256": "c4c2fe7acced5b93f2801e9713983dfbddba99a3ed2211aafce86675ddadb9e2",
+        "fulltext_verified_date": "2026-12-27",
+        "fulltext_note": "Ovid/LWW institutional HTML full text (Anesth Analg 2014;118(6):1378-1386, 'The Open Mind', 51,441 chars; Table 1 image-only)."
       },
       "_batch": "batch_05_tier1_quant.json"
     },

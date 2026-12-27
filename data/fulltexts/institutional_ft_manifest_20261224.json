@@ -206,5 +206,15 @@
     "pdf_sha256": "4b9b7667d6ae60647042fe975a76f810dc2ece8c8f09fd3f6e0d0cfb666cd568",
     "txt_chars": 45473,
     "txt_sha256": "8ea2f5f7ea3110bce31d7da1d0760fc004ba1172bd16f754c073b991f67d8f69"
+  },
+  "Kempen_2014_REC00985": {
+    "record_id": "REC_00985",
+    "pdf_file": "REC_00985_Kempen2014.html (Ovid/LWW HTML full text)",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_00985_FULLTEXT.txt",
+    "pages": 9,
+    "pdf_bytes": 199593,
+    "pdf_sha256": "c4c2fe7acced5b93f2801e9713983dfbddba99a3ed2211aafce86675ddadb9e2",
+    "txt_chars": 51441,
+    "txt_sha256": "5d3e2bc5ac44d283430a1a650e49eacc666ea91012a16fdceb892c660c091ccb"
   }
 }
