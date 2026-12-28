@@ -451,7 +451,7 @@
     "translation": {
       "source_language": "fr",
       "translation_used": false,
-      "numeric_tables_verified_against_original": false
+      "numeric_tables_verified_against_original": true
     },
     "analytical_tiers": [
       "tier_3_admin_monetary_structure"
@@ -494,15 +494,15 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "mixed_unclear",
-        "notes": "Eighteen of 21 centers answered (86%; all university hospitals); mostly used for resident training and only marginally able to train non-resident senior anesthesiologists for CME."
+        "notes": "FT verified (p.783-784): 18/21 (86%) French university-hospital (CHU) simulation centres responded (Dec 2009-Jan 2010; 52 closed + 2 open questions; 29 five-point Likert items). Note paper itself omits the questionnaire and contains minor print typos (p.784: '(n = 39%)' for 3-4 doctors; '20-50 % : (33%)' for annual external physician capacity). Capacity for external senior doctors/yr: 5-10 (17%), 10-20 (33%), 20-50 (33%), 50-100 (17%). Only 38% supported external audit before opening centres to outsiders; 24% supported mandatory simulation diploma; 28% (5/18) had full and 28% (5/18) partial maintenance budgets. Shared scenarios supported by 75%, shared learning objectives 93%, mandatory core scenarios 85%, 1-day module 72%. Cites Kurrek & Devitt 1997 Canadian cost benchmark (CAD 650,000 setup, CAD 320,000/yr salaries, 10% fee recovery)."
       },
       {
         "domain": "domain_4_monetary_commercial",
         "moore_level": "system_admin_economic_non_moore",
         "economic_perspective": "clinician_provider",
-        "outcome_name": "Share of French simulation centers benefiting from manufacturers' equipment lending (verbatim 'one third')",
+        "outcome_name": "Share of French simulation centres declaring total autonomy from manufacturer equipment loans (8/18; complement 10/18 use >=1 loan)",
         "metric_type": "percentage",
-        "effect_estimate": null,
+        "effect_estimate": 44.0,
         "ci_lower": null,
         "ci_upper": null,
         "p_value": null,
@@ -510,26 +510,61 @@
         "price_year": null,
         "value_2026_usd_ppp": null,
         "direction_of_effect": "descriptive_financial_metric",
-        "notes": "Abstract reports verbatim 'one third of centres benefit from manufacturers' lending' (exact rounded decimal not printed in source, left null per strict digit-provenance rule)."
+        "notes": "FT ABSTRACT-VS-FULL-TEXT DISCREPANCY (p.783): French abstract states 'plus d'un tiers' and English abstract 'one third', but Results p.783 report loans by item type: adult simulators 7/18 (39%), intubation heads 8/18 (44%), pediatric 4/18 (22%), central-line mannequins 3/18 (16%), echo-ALR 1/18 (5%)—with ONLY 8/18 (44%) declaring total autonomy from manufacturer loans (implied complement: 10/18 = 55.6% used at least one loan; verbatim printed figure 44% recorded as effect_estimate per strict digit-provenance rule). OMITTED FROM BOTH ABSTRACTS: 4/18 (22%) perceived 'tangible commercial pressure' ('pression commerciale tangible'), 11/18 (61%) said loans generated no COI, 11/18 (61%) favoured complete independence from industry, and 6/18 (33%) participated in events organised by industry."
+      },
+      {
+        "domain": "domain_4_monetary_commercial",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "French simulation centres perceiving tangible commercial pressure from manufacturers (4/18)",
+        "metric_type": "percentage",
+        "effect_estimate": 22.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "FT verified (p.783, omitted from both French and English abstracts): 4/18 (22%) perceived 'une pression commerciale tangible' from manufacturers; 11/18 (61%) reported loans did not generate COI; 11/18 (61%) favoured complete independence from industry."
+      },
+      {
+        "domain": "domain_3_administrative_governance",
+        "moore_level": "system_admin_economic_non_moore",
+        "economic_perspective": "clinician_provider",
+        "outcome_name": "French simulation centres supporting external audit before opening to external clinicians",
+        "metric_type": "percentage",
+        "effect_estimate": 38.0,
+        "ci_lower": null,
+        "ci_upper": null,
+        "p_value": null,
+        "currency_original": null,
+        "price_year": null,
+        "value_2026_usd_ppp": null,
+        "direction_of_effect": "descriptive_financial_metric",
+        "notes": "FT verified (p.784, omitted from abstract): 'L'idée de dépendre d'un audit extérieur pour s'ouvrir à l'extérieur est marginale (38 %)'; mandatory simulation diploma supported by only 24%; 60% preferred opening when feeling capable."
       }
     ],
     "funding_and_coi": {
-      "funder_category": "not_reported",
+      "funder_category": "public_academic_independent",
       "accreditor_affiliated_authors": true,
-      "coi_notes": "OpenAlex raw_affiliation_strings: 'Commission accréditation du Cfar', 'Commission formation initiale du Cfar', 'Commission pédagogique du Cfar', 'Conseil scientifique du Cfar', and 'Présidente du Cfar' (evaluating accreditation criteria for their own college)."
+      "coi_notes": "FT verified (Ann Fr Anesth Reanim 2010;29(11):782-786, French original): 5/5 authors hold CFAR leadership roles (Commission formation initiale, Commission accréditation, Commission pédagogique, Conseil scientifique, Présidente du Cfar). Yet Conflit d'intérêt (p.786) states: 'Les auteurs sont membres du Collège français des AR. Ils n'ont pas de conflit d'intérêt par rapport au thème traité dans cet article.' Funded internally by Pôle d'anesthésie réanimation, CHU d'Angers."
     },
     "quality_appraisal": {
       "instrument": "MMAT_2018",
-      "overall_rating": "Pending full text (abstract-only appraisal)"
+      "overall_rating": "Moderate-to-high RoB (small n=18 volunteer survey; AI full-text pass)"
     },
     "_provenance": {
       "record_id": "REC_04044",
-      "source_type": "abstract_only_fulltext_unavailable",
-      "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+      "source_type": "institutional_full_text",
+      "source_file": "data/fulltexts/drive_inbox_20261224/REC_04044_PDF_TEXT.txt",
       "outcome_quotes": [
         "Eighteen of 21 centres answered (86%; all university hospitals).",
         "Funding is achieved via multiple sources and one third of centres benefit from manufacturers' lending."
-      ]
+      ],
+      "fulltext_pdf_sha256": "3fafa455e5a1134945c11b15865bef96928df80e9ee2fa2abe70ee992bc18d21",
+      "fulltext_verified_date": "2026-12-28",
+      "fulltext_note": "Institutional 5-page French PDF (Ann Fr Anesth Reanim 2010;29(11):782-786; 32,910 bytes UTF-8 text; full text verified verbatim)."
     }
   }
 ]

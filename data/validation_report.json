@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-27T12:18:00Z",
+  "utc_timestamp": "2026-12-28T18:53:06Z",
   "batch_files_checked": [
     "data/extracted/batch_01_landmarks.json",
     "data/extracted/batch_02_fulltexts_a.json",
@@ -11,7 +11,7 @@
   ],
   "total_records": 48,
   "total_errors": 0,
-  "total_warnings": 43,
+  "total_warnings": 46,
   "records_with_errors": 0,
   "details": [
     {
@@ -360,7 +360,11 @@
       "study_id": "Beydon_2010_REC04044",
       "record_id": "REC_04044",
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "NUMERIC_NOT_IN_QUOTE outcomes[1].effect_estimate=44.0 (found in source text, not snippet)",
+        "QUOTE_MISSING outcomes[2]: No _provenance.outcome_quotes[2] provided",
+        "QUOTE_MISSING outcomes[3]: No _provenance.outcome_quotes[3] provided"
+      ]
     }
   ]
 }

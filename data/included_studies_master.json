@@ -1,5 +1,5 @@
 {
-  "utc_timestamp": "2026-12-27T12:18:16Z",
+  "utc_timestamp": "2026-12-28T18:53:21Z",
   "n": 48,
   "records": [
     {
@@ -1394,11 +1394,11 @@
         "title": "The effect of industry support on participants' perceptions of bias in continuing medical education.",
         "authors": [
           "Steven Kawczak",
-          "William P. Carey",
-          "Rocío López",
+          "William Carey",
+          "Rocio Lopez",
           "Donna Jackman"
         ],
-        "year": 2009,
+        "year": 2010,
         "journal_or_outlet": "Academic Medicine",
         "doi": "10.1097/acm.0b013e3181c42f80",
         "pmid": "20042829",
@@ -1410,7 +1410,7 @@
       "translation": {
         "source_language": "en",
         "translation_used": false,
-        "numeric_tables_verified_against_original": false
+        "numeric_tables_verified_against_original": true
       },
       "analytical_tiers": [
         "tier_3_admin_monetary_structure"
@@ -1453,7 +1453,7 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "descriptive_financial_metric",
-          "notes": "Range: 97.3% to 99.2% across 346 CME activities (95,429 participants in 2007; median 276 participants/activity, range 1 to 3,080). Four-point scale rating 'excellent' or 'good': mean 97.2% (range 95.8% to 99.3%). Authors describe as prospective analysis of CME activity database."
+          "notes": "FT verified (Tables 1-4, pp.81-82): 346 completed 2007 CME activities, 95,429 participants (range 1-3,080, median 276); evaluation response rate ~70% (omitted from abstract). Q2 ('yes' satisfactorily free from commercial bias): activity-type means 97.3% (RSS, 95% CL 96.2-98.4) to 99.2% (journal-related 97.0-100.0; other enduring 96.9-100.0); overall abstract mean 98.4%. Q1 (4-pt scale 'excellent'/'good'): 95.8% (RSS: 73.3%+22.5%) to 99.3% (journal: 78.3%+21.0%); 'fair'/'poor' 1.0%-6.8%; 'poor' 0% (dinner) to 0.7% (RSS). Despite abstract wording 'prospective analysis', Methods describe retrospective analysis of completed 2007 administrative evaluations."
         },
         {
           "domain": "domain_4_monetary_commercial",
@@ -1469,7 +1469,7 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "null_no_effect",
-          "notes": "None of the comparisons across funding groups showed statistically significant differences (exact p-value not reported in abstract)."
+          "notes": "FT verified (Table 1, 3, 4, pp.81-82): No commercial support = 149 activities (43.1%), 1,987 credits (53%), 52,044 participants (54.5%). Q2 'yes': 98.0% (95% CL 97.3-98.8). Q1 4-pt scale: Excellent 73.6% (71.0-76.3), Good 23.5% (21.3-25.7), Fair 2.5% (0.8-4.2), Poor 0.4% (0.1-0.6). ANOVA P>.05 (no exact F-statistic or p-value printed)."
         },
         {
           "domain": "domain_4_monetary_commercial",
@@ -1485,7 +1485,7 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "null_no_effect",
-          "notes": "No statistically significant difference vs no commercial support (exact p-value not reported in abstract)."
+          "notes": "FT verified (Table 1, 3, 4, pp.81-82): Single-source commercial support = 79 activities (22.8%), 124 credits (3.3%), 10,753 participants (11.3%). Q2 'yes': 98.5% (95% CL 97.5-99.5). Q1 4-pt scale: Excellent 73.0% (69.4-76.7), Good 25.5% (22.1-29.0), Fair 1.3% (0.6-2.0), Poor 0.1% (0.0-0.2). CRITICAL CONFOUNDING OMITTED FROM ABSTRACT: single-source activities received extra firewall oversight (independent content-expert review of slides/syllabus/subject matter + promotional color/branding review). ANOVA P>.05 (no exact p-value)."
         },
         {
           "domain": "domain_4_monetary_commercial",
@@ -1501,28 +1501,31 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "null_no_effect",
-          "notes": "No statistically significant difference vs no commercial support (exact p-value not reported in abstract)."
+          "notes": "FT verified (Table 1, 3, 4, pp.81-82): Multiple-source commercial support = 118 activities (34.1%), 1,638 credits (43.7%), 32,632 participants (34.2%). Total commercially supported = 197 (56.9%). Q2 'yes': 98.3% (95% CL 97.4-99.1). Q1 4-pt scale: Excellent 72.9% (70.2-75.6), Good 24.5% (22.1-26.9), Fair 2.4% (1.4-3.4), Poor 0.2% (0.1-0.2). ANOVA P>.05 (no exact p-value)."
         }
       ],
       "funding_and_coi": {
-        "funder_category": "not_reported",
+        "funder_category": "unfunded",
         "accreditor_affiliated_authors": false,
-        "coi_notes": "Author affiliation and funding source not stated in abstract; pending full-text check"
+        "coi_notes": "FT verified (Acad Med 2010;85(1):80-84, epub/indexed 2009): Funding/Support: None. Other disclosures: None. Ethical approval: Not applicable. All 4 authors are employees of Cleveland Clinic (3 at Center for Continuing Education [CCE], 1 at Quantitative Health Sciences). CCE is an ACCME-accredited provider ('accreditation with commendation'), NOT an accrediting body (accreditor_affiliated_authors=False), though institutional provider self-evaluation interest is notable as authors conclude 'the prohibition of commercial support for CME is not needed.'"
       },
       "quality_appraisal": {
         "instrument": "ROBINS_I",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Serious (AI full-text pass)"
       },
       "_provenance": {
         "record_id": "REC_00981",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": null,
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_00981_PDF_TEXT.txt",
         "outcome_quotes": [
           "When asked the yes/no question, \"Overall, was this activity satisfactorily free from commercial bias?\" 97.3% to 99.2% (mean: 98.4%) of participants answered \"yes.\"",
           "When analyzed by type of funding relative to commercial support--none (149), single source (79), or multiple source (118)--activities were deemed to be free of commercial bias by 98% (95% CI: 97.3, 98.8), 98.5% (97.5, 99.5), and 98.3% (97.4, 99.1) of participants, respectively. None of the comparisons showed statistically significant differences.",
           "When analyzed by type of funding relative to commercial support--none (149), single source (79), or multiple source (118)--activities were deemed to be free of commercial bias by 98% (95% CI: 97.3, 98.8), 98.5% (97.5, 99.5), and 98.3% (97.4, 99.1) of participants, respectively. None of the comparisons showed statistically significant differences.",
           "When analyzed by type of funding relative to commercial support--none (149), single source (79), or multiple source (118)--activities were deemed to be free of commercial bias by 98% (95% CI: 97.3, 98.8), 98.5% (97.5, 99.5), and 98.3% (97.4, 99.1) of participants, respectively. None of the comparisons showed statistically significant differences."
-        ]
+        ],
+        "fulltext_pdf_sha256": "371b5f59a136208355dd2cc4d13a74cf75a31af21daff6d08431bc5954fb7f73",
+        "fulltext_verified_date": "2026-12-28",
+        "fulltext_note": "Institutional 5-page PDF (Acad Med 2010;85(1):80-84; epub/indexed 2009; 31,173 bytes UTF-8 text; Tables 1-4 verified verbatim)."
       },
       "_batch": "batch_01_landmarks.json"
     },
@@ -7254,7 +7257,7 @@
       "translation": {
         "source_language": "fr",
         "translation_used": false,
-        "numeric_tables_verified_against_original": false
+        "numeric_tables_verified_against_original": true
       },
       "analytical_tiers": [
         "tier_3_admin_monetary_structure"
@@ -7297,15 +7300,15 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "mixed_unclear",
-          "notes": "Eighteen of 21 centers answered (86%; all university hospitals); mostly used for resident training and only marginally able to train non-resident senior anesthesiologists for CME."
+          "notes": "FT verified (p.783-784): 18/21 (86%) French university-hospital (CHU) simulation centres responded (Dec 2009-Jan 2010; 52 closed + 2 open questions; 29 five-point Likert items). Note paper itself omits the questionnaire and contains minor print typos (p.784: '(n = 39%)' for 3-4 doctors; '20-50 % : (33%)' for annual external physician capacity). Capacity for external senior doctors/yr: 5-10 (17%), 10-20 (33%), 20-50 (33%), 50-100 (17%). Only 38% supported external audit before opening centres to outsiders; 24% supported mandatory simulation diploma; 28% (5/18) had full and 28% (5/18) partial maintenance budgets. Shared scenarios supported by 75%, shared learning objectives 93%, mandatory core scenarios 85%, 1-day module 72%. Cites Kurrek & Devitt 1997 Canadian cost benchmark (CAD 650,000 setup, CAD 320,000/yr salaries, 10% fee recovery)."
         },
         {
           "domain": "domain_4_monetary_commercial",
           "moore_level": "system_admin_economic_non_moore",
           "economic_perspective": "clinician_provider",
-          "outcome_name": "Share of French simulation centers benefiting from manufacturers' equipment lending (verbatim 'one third')",
+          "outcome_name": "Share of French simulation centres declaring total autonomy from manufacturer equipment loans (8/18; complement 10/18 use >=1 loan)",
           "metric_type": "percentage",
-          "effect_estimate": null,
+          "effect_estimate": 44.0,
           "ci_lower": null,
           "ci_upper": null,
           "p_value": null,
@@ -7313,26 +7316,61 @@
           "price_year": null,
           "value_2026_usd_ppp": null,
           "direction_of_effect": "descriptive_financial_metric",
-          "notes": "Abstract reports verbatim 'one third of centres benefit from manufacturers' lending' (exact rounded decimal not printed in source, left null per strict digit-provenance rule)."
+          "notes": "FT ABSTRACT-VS-FULL-TEXT DISCREPANCY (p.783): French abstract states 'plus d'un tiers' and English abstract 'one third', but Results p.783 report loans by item type: adult simulators 7/18 (39%), intubation heads 8/18 (44%), pediatric 4/18 (22%), central-line mannequins 3/18 (16%), echo-ALR 1/18 (5%)—with ONLY 8/18 (44%) declaring total autonomy from manufacturer loans (implied complement: 10/18 = 55.6% used at least one loan; verbatim printed figure 44% recorded as effect_estimate per strict digit-provenance rule). OMITTED FROM BOTH ABSTRACTS: 4/18 (22%) perceived 'tangible commercial pressure' ('pression commerciale tangible'), 11/18 (61%) said loans generated no COI, 11/18 (61%) favoured complete independence from industry, and 6/18 (33%) participated in events organised by industry."
+        },
+        {
+          "domain": "domain_4_monetary_commercial",
+          "moore_level": "system_admin_economic_non_moore",
+          "economic_perspective": "clinician_provider",
+          "outcome_name": "French simulation centres perceiving tangible commercial pressure from manufacturers (4/18)",
+          "metric_type": "percentage",
+          "effect_estimate": 22.0,
+          "ci_lower": null,
+          "ci_upper": null,
+          "p_value": null,
+          "currency_original": null,
+          "price_year": null,
+          "value_2026_usd_ppp": null,
+          "direction_of_effect": "descriptive_financial_metric",
+          "notes": "FT verified (p.783, omitted from both French and English abstracts): 4/18 (22%) perceived 'une pression commerciale tangible' from manufacturers; 11/18 (61%) reported loans did not generate COI; 11/18 (61%) favoured complete independence from industry."
+        },
+        {
+          "domain": "domain_3_administrative_governance",
+          "moore_level": "system_admin_economic_non_moore",
+          "economic_perspective": "clinician_provider",
+          "outcome_name": "French simulation centres supporting external audit before opening to external clinicians",
+          "metric_type": "percentage",
+          "effect_estimate": 38.0,
+          "ci_lower": null,
+          "ci_upper": null,
+          "p_value": null,
+          "currency_original": null,
+          "price_year": null,
+          "value_2026_usd_ppp": null,
+          "direction_of_effect": "descriptive_financial_metric",
+          "notes": "FT verified (p.784, omitted from abstract): 'L'idée de dépendre d'un audit extérieur pour s'ouvrir à l'extérieur est marginale (38 %)'; mandatory simulation diploma supported by only 24%; 60% preferred opening when feeling capable."
         }
       ],
       "funding_and_coi": {
-        "funder_category": "not_reported",
+        "funder_category": "public_academic_independent",
         "accreditor_affiliated_authors": true,
-        "coi_notes": "OpenAlex raw_affiliation_strings: 'Commission accréditation du Cfar', 'Commission formation initiale du Cfar', 'Commission pédagogique du Cfar', 'Conseil scientifique du Cfar', and 'Présidente du Cfar' (evaluating accreditation criteria for their own college)."
+        "coi_notes": "FT verified (Ann Fr Anesth Reanim 2010;29(11):782-786, French original): 5/5 authors hold CFAR leadership roles (Commission formation initiale, Commission accréditation, Commission pédagogique, Conseil scientifique, Présidente du Cfar). Yet Conflit d'intérêt (p.786) states: 'Les auteurs sont membres du Collège français des AR. Ils n'ont pas de conflit d'intérêt par rapport au thème traité dans cet article.' Funded internally by Pôle d'anesthésie réanimation, CHU d'Angers."
       },
       "quality_appraisal": {
         "instrument": "MMAT_2018",
-        "overall_rating": "Pending full text (abstract-only appraisal)"
+        "overall_rating": "Moderate-to-high RoB (small n=18 volunteer survey; AI full-text pass)"
       },
       "_provenance": {
         "record_id": "REC_04044",
-        "source_type": "abstract_only_fulltext_unavailable",
-        "source_file": "data/sources_staged/batch_07_amendment2_rescued.json",
+        "source_type": "institutional_full_text",
+        "source_file": "data/fulltexts/drive_inbox_20261224/REC_04044_PDF_TEXT.txt",
         "outcome_quotes": [
           "Eighteen of 21 centres answered (86%; all university hospitals).",
           "Funding is achieved via multiple sources and one third of centres benefit from manufacturers' lending."
-        ]
+        ],
+        "fulltext_pdf_sha256": "3fafa455e5a1134945c11b15865bef96928df80e9ee2fa2abe70ee992bc18d21",
+        "fulltext_verified_date": "2026-12-28",
+        "fulltext_note": "Institutional 5-page French PDF (Ann Fr Anesth Reanim 2010;29(11):782-786; 32,910 bytes UTF-8 text; full text verified verbatim)."
       },
       "_batch": "batch_07_amendment2_rescued.json"
     }

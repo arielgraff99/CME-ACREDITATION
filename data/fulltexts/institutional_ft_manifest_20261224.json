@@ -216,5 +216,25 @@
     "pdf_sha256": "c4c2fe7acced5b93f2801e9713983dfbddba99a3ed2211aafce86675ddadb9e2",
     "txt_chars": 51441,
     "txt_sha256": "5d3e2bc5ac44d283430a1a650e49eacc666ea91012a16fdceb892c660c091ccb"
+  },
+  "Kawczak_2009_REC00981": {
+    "record_id": "REC_00981",
+    "pdf_file": "REC_00981_Kawczak2009.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_00981_PDF_TEXT.txt",
+    "pages": 5,
+    "pdf_bytes": 85873,
+    "pdf_sha256": "371b5f59a136208355dd2cc4d13a74cf75a31af21daff6d08431bc5954fb7f73",
+    "txt_chars": 30999,
+    "txt_sha256": "3846f4904770216b70ec886934a3e685d099eba49bcca8e97ff7a563397e099e"
+  },
+  "Beydon_2010_REC04044": {
+    "record_id": "REC_04044",
+    "pdf_file": "REC_04044_Beydon2010.pdf",
+    "txt_file": "data/fulltexts/drive_inbox_20261224/REC_04044_PDF_TEXT.txt",
+    "pages": 5,
+    "pdf_bytes": 306758,
+    "pdf_sha256": "3fafa455e5a1134945c11b15865bef96928df80e9ee2fa2abe70ee992bc18d21",
+    "txt_chars": 31608,
+    "txt_sha256": "a611db1511deae2db6bc4cff5b50e7795af6548113bf1cc001aef692f8a27aa0"
   }
 }
