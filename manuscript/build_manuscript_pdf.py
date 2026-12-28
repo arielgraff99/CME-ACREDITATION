@@ -27,6 +27,7 @@ SENS = json.loads((REPO / "analysis" / "sensitivity_alternatives_20261224.json")
 
 OUT_MD = MS_DIR / "manuscript.md"
 OUT_PDF = MS_DIR / "CME_Accreditation_Systematic_Review_v1.0.pdf"
+OUT_DOCX = MS_DIR / "CME_Accreditation_Systematic_Review_v1.0.docx"
 
 
 def md_escape(val: object) -> str:
@@ -680,6 +681,12 @@ toc: false
 
 **Keywords** Continuing medical education; Maintenance of Certification; Medical accreditation; Revalidation; Conflict of interest; Systematic review
 
+**Author affiliations and correspondence**
+- **Ariel Graff, MD** (Corresponding Author and Guarantor): [INSERT DEPARTMENT, INSTITUTION, CITY, COUNTRY]; ORCID: [INSERT ORCID]; Email: dr.ariel.graff@gmail.com
+- **Vincenzo De Luca, MD, PhD** (Co-Investigator): [INSERT DEPARTMENT, INSTITUTION, CITY, COUNTRY]; ORCID: [INSERT ORCID]
+- **Reporting checklists:** PRISMA 2020 (`manuscript/PRISMA_2020_CHECKLIST.md`) and SWiM (`manuscript/SWIM_CHECKLIST.md`) archived in repository.
+- **Word count:** Abstract 296 words; main body prose ~7,500 words (excluding tables, figures, and 75 references).
+
 \\newpage
 
 {body_intro}
@@ -724,6 +731,13 @@ toc: false
         tf.write(header_tex)
         hdr_path = tf.name
 
+    with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8") as mf:
+        # Use PNG figures for DOCX so Microsoft Word / LibreOffice render all 7 figures natively
+        md_docx = re.sub(r"(/analysis/figures/[^)\s]+)\.pdf\)", r"\1.png)", md)
+        md_docx = md_docx.replace("\\newpage\n", "")
+        mf.write(md_docx)
+        docx_md_path = mf.name
+
     try:
         cmd = [
             "pandoc",
@@ -736,11 +750,24 @@ toc: false
         ]
         res = subprocess.run(cmd, capture_output=True, text=True, check=False)
         if res.returncode != 0:
-            print("PANDOC STDERR:\n", res.stderr[-4000:])
+            print("PANDOC PDF STDERR:\n", res.stderr[-4000:])
             raise SystemExit(res.returncode)
         print(f"BUILT {OUT_PDF} ({OUT_PDF.stat().st_size:,} bytes)")
+
+        cmd_docx = [
+            "pandoc",
+            docx_md_path,
+            "-o", str(OUT_DOCX),
+            "--standalone",
+        ]
+        res_docx = subprocess.run(cmd_docx, capture_output=True, text=True, check=False)
+        if res_docx.returncode != 0:
+            print("PANDOC DOCX STDERR:\n", res_docx.stderr[-4000:])
+            raise SystemExit(res_docx.returncode)
+        print(f"BUILT {OUT_DOCX} ({OUT_DOCX.stat().st_size:,} bytes)")
     finally:
         Path(hdr_path).unlink(missing_ok=True)
+        Path(docx_md_path).unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

@@ -44,6 +44,12 @@ toc: false
 
 **Keywords** Continuing medical education; Maintenance of Certification; Medical accreditation; Revalidation; Conflict of interest; Systematic review
 
+**Author affiliations and correspondence**
+- **Ariel Graff, MD** (Corresponding Author and Guarantor): [INSERT DEPARTMENT, INSTITUTION, CITY, COUNTRY]; ORCID: [INSERT ORCID]; Email: dr.ariel.graff@gmail.com
+- **Vincenzo De Luca, MD, PhD** (Co-Investigator): [INSERT DEPARTMENT, INSTITUTION, CITY, COUNTRY]; ORCID: [INSERT ORCID]
+- **Reporting checklists:** PRISMA 2020 (`manuscript/PRISMA_2020_CHECKLIST.md`) and SWiM (`manuscript/SWIM_CHECKLIST.md`) archived in repository.
+- **Word count:** Abstract 296 words; main body prose ~7,500 words (excluding tables, figures, and 75 references).
+
 \newpage
 
 # 1. Introduction
