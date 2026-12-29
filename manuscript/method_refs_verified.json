@@ -82,7 +82,7 @@
     "pmid": "31462531",
     "authors": [
       "Sterne JAC",
-      "Savović J",
+      "Savovi\u0107 J",
       "Page MJ",
       "Elbers RG",
       "Blencowe NS",
@@ -92,11 +92,11 @@
       "Corbett MS",
       "Eldridge SM",
       "Emberson JR",
-      "Hernán MA",
+      "Hern\u00e1n MA",
       "Hopewell S",
-      "Hróbjartsson A",
+      "Hr\u00f3bjartsson A",
       "Junqueira DR",
-      "Jüni P",
+      "J\u00fcni P",
       "Kirkham JJ",
       "Lasserson T",
       "Li T",
@@ -122,9 +122,9 @@
     "pmid": "27733354",
     "authors": [
       "Sterne JA",
-      "Hernán MA",
+      "Hern\u00e1n MA",
       "Reeves BC",
-      "Savović J",
+      "Savovi\u0107 J",
       "Berkman ND",
       "Viswanathan M",
       "Henry D",
@@ -135,9 +135,9 @@
       "Chan AW",
       "Churchill R",
       "Deeks JJ",
-      "Hróbjartsson A",
+      "Hr\u00f3bjartsson A",
       "Kirkham J",
-      "Jüni P",
+      "J\u00fcni P",
       "Loke YK",
       "Pigott TD",
       "Ramsay CR",
@@ -145,7 +145,7 @@
       "Rothstein HR",
       "Sandhu L",
       "Santaguida PL",
-      "Schünemann HJ",
+      "Sch\u00fcnemann HJ",
       "Shea B",
       "Shrier I",
       "Tugwell P",
@@ -241,7 +241,7 @@
       "Kunz R",
       "Falck-Ytter Y",
       "Alonso-Coello P",
-      "Schünemann HJ",
+      "Sch\u00fcnemann HJ",
       "GRADE Working Group"
     ],
     "year": "2008",
@@ -307,13 +307,13 @@
     "journal": "Fam Med",
     "volume": "39",
     "issue": "4",
-    "pages": "280–283",
+    "pages": "280\u2013283",
     "doi": null
   },
   "Rover2015_mKH": {
     "pmid": "26573817",
     "authors": [
-      "Röver C",
+      "R\u00f6ver C",
       "Knapp G",
       "Friede T"
     ],
@@ -328,7 +328,7 @@
   "Rover2023_bayesmeta": {
     "pmid": "36566650",
     "authors": [
-      "Röver C",
+      "R\u00f6ver C",
       "Friede T"
     ],
     "year": "2023",
@@ -372,7 +372,7 @@
   "HernanRobins2016": {
     "pmid": "26994063",
     "authors": [
-      "Hernán MA",
+      "Hern\u00e1n MA",
       "Robins JM"
     ],
     "year": "2016",
@@ -414,5 +414,252 @@
     "issue": "1",
     "pages": "1368",
     "doi": "10.1186/s12889-025-22526-5"
+  },
+  "Donen1998": {
+    "pmid": "9580734",
+    "pmcid": "PMC1229227",
+    "authors": [
+      "Donen N"
+    ],
+    "year": "1998",
+    "title": "No to mandatory continuing medical education, yes to mandatory practice auditing and professional educational development",
+    "journal": "CMAJ",
+    "volume": "158",
+    "issue": "8",
+    "pages": "1044-1046",
+    "doi": ""
+  },
+  "Sharp2002": {
+    "pmid": "12063199",
+    "authors": [
+      "Sharp LK",
+      "Bashook PG",
+      "Lipsky MS",
+      "Horowitz SD",
+      "Miller SH"
+    ],
+    "year": "2002",
+    "title": "Specialty board certification and clinical outcomes: the missing link",
+    "journal": "Acad Med",
+    "volume": "77",
+    "issue": "6",
+    "pages": "534-542",
+    "doi": "10.1097/00001888-200206000-00011"
+  },
+  "Hayes2014": {
+    "pmid": "25490326",
+    "authors": [
+      "Hayes J",
+      "Jackson JL",
+      "McNutt GM",
+      "Hertz BJ",
+      "Ryan JJ",
+      "Pawlikowski SA"
+    ],
+    "year": "2014",
+    "title": "Association between physician time-unlimited vs time-limited internal medicine board certification and ambulatory patient care quality",
+    "journal": "JAMA",
+    "volume": "312",
+    "issue": "22",
+    "pages": "2358-2363",
+    "doi": "10.1001/jama.2014.13992"
+  },
+  "Price2018": {
+    "pmid": "29952770",
+    "authors": [
+      "Price DW",
+      "Biernacki H",
+      "Nora LM"
+    ],
+    "year": "2018",
+    "title": "Can Maintenance of Certification work? Associations of MOC and improvements in physicians' knowledge and practice",
+    "journal": "Acad Med",
+    "volume": "93",
+    "issue": "12",
+    "pages": "1872-1881",
+    "doi": "10.1097/ACM.0000000000002338"
+  },
+  "Forsetlund2021": {
+    "pmid": "34523128",
+    "pmcid": "PMC8441047",
+    "authors": [
+      "Forsetlund L",
+      "O'Brien MA",
+      "Fors\u00e9n L",
+      "Mwai L",
+      "Reinar LM",
+      "Okwen MP",
+      "Horsley T",
+      "Rose CJ"
+    ],
+    "year": "2021",
+    "title": "Continuing education meetings and workshops: effects on professional practice and healthcare outcomes",
+    "journal": "Cochrane Database Syst Rev",
+    "volume": "9",
+    "issue": "9",
+    "pages": "CD003030",
+    "doi": "10.1002/14651858.CD003030.pub3"
+  },
+  "IOM2010": {
+    "pmid": "",
+    "authors": [
+      "Institute of Medicine (US) Committee on Planning a Continuing Health Professional Education Institute"
+    ],
+    "year": "2010",
+    "title": "Redesigning Continuing Education in the Health Professions",
+    "journal": "Washington, DC: National Academies Press",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.17226/12704"
+  },
+  "Shipman2004": {
+    "pmid": "",
+    "authors": [
+      "Smith J (The Shipman Inquiry)"
+    ],
+    "year": "2004",
+    "title": "Fifth Report: Safeguarding Patients: Lessons from the Past \u2014 Proposals for the Future",
+    "journal": "London: The Stationery Office",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": ""
+  },
+  "CTOLR2019": {
+    "pmid": "",
+    "authors": [
+      "Connecticut General Assembly Office of Legislative Research"
+    ],
+    "year": "2019",
+    "title": "Anti-Maintenance of Certification Laws (OLR Research Report 2019-R-0222)",
+    "journal": "Hartford, CT: Connecticut General Assembly; 23 Oct 2019. https://www.cga.ct.gov/2019/rpt/pdf/2019-R-0222.pdf",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": ""
+  },
+  "ABIM2015": {
+    "pmid": "",
+    "authors": [
+      "American Board of Internal Medicine"
+    ],
+    "year": "2015",
+    "title": "ABIM announces immediate changes to MOC program [press release, 3 Feb 2015]",
+    "journal": "Philadelphia, PA: ABIM; 2015. https://www.abim.org/media/press-releases/abim-announces-immediate-changes-to-moc-program/",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": ""
+  },
+  "ABIM2024": {
+    "pmid": "",
+    "authors": [
+      "American Board of Internal Medicine"
+    ],
+    "year": "2024",
+    "title": "Physicians spoke and ABIM listened: 2-year MOC point requirement is eliminated [press release, 28 Oct 2024]",
+    "journal": "Philadelphia, PA: ABIM; 2024. https://www.abim.org/media/press-releases/physicians-spoke-and-abim-listened-2-year-moc-point-requirement-is-eliminated/",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": ""
+  },
+  "OntarioOReg346_11": {
+    "pmid": "",
+    "authors": [
+      "Government of Ontario"
+    ],
+    "year": "2011",
+    "title": "General Regulation (Quality Assurance), O. Reg. 346/11, s. 29, made under the Medicine Act, 1991, S.O. 1991, c. 30",
+    "journal": "Toronto, ON: e-Laws Ontario; 2011. https://www.cpso.on.ca/physicians-physician-assistants/professional-resources/continuing-professional-development/faqs-cpd-credits",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": ""
+  },
+  "CPSORenewal2026": {
+    "pmid": "",
+    "authors": [
+      "College of Physicians and Surgeons of Ontario"
+    ],
+    "year": "2026",
+    "title": "Annual Registration Renewal and Continuing Professional Development Requirements",
+    "journal": "Toronto, ON: CPSO; 2026. https://www.cpso.on.ca/physicians-physician-assistants/your-practice/annual-registration-renewal",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": ""
+  },
+  "RCPSC_AFS2025": {
+    "pmid": "",
+    "authors": [
+      "Royal College of Physicians and Surgeons of Canada"
+    ],
+    "year": "2025",
+    "title": "Audited Financial Statements for the Year Ended March 31, 2025",
+    "journal": "Ottawa, ON: RCPSC; 2025. https://www.royalcollege.ca/content/dam/document/about/royal-college-afs-2025-03-31-e.pdf",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": ""
+  },
+  "CIHI_Physicians2026": {
+    "pmid": "",
+    "authors": [
+      "Canadian Institute for Health Information"
+    ],
+    "year": "2026",
+    "title": "Supply, Distribution and Migration of Physicians in Canada and National Physician Database Payments Data (2024-2025)",
+    "journal": "Ottawa, ON: CIHI; 2026. https://www.cihi.ca/en/physicians",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": ""
+  },
+  "CallawaySantAnna2021": {
+    "pmid": "",
+    "authors": [
+      "Callaway B",
+      "Sant'Anna PHC"
+    ],
+    "year": "2021",
+    "title": "Difference-in-differences with multiple time periods",
+    "journal": "J Econom",
+    "volume": "225",
+    "issue": "2",
+    "pages": "200-230",
+    "doi": "10.1016/j.jeconom.2020.12.001"
+  },
+  "CameronGelbachMiller2008": {
+    "pmid": "",
+    "authors": [
+      "Cameron AC",
+      "Gelbach JB",
+      "Miller DL"
+    ],
+    "year": "2008",
+    "title": "Bootstrap-based improvements for inference with clustered errors",
+    "journal": "Rev Econ Stat",
+    "volume": "90",
+    "issue": "3",
+    "pages": "414-427",
+    "doi": "10.1162/rest.90.3.414"
+  },
+  "EUMobilityCME2024": {
+    "pmid": "39640915",
+    "pmcid": "PMC11619014",
+    "authors": [
+      "Sherman L",
+      "Halila H",
+      "Chappell K"
+    ],
+    "year": "2024",
+    "title": "An overview of continuing medical education/continuing professional development systems in Europe: a mixed methods assessment",
+    "journal": "J CME",
+    "volume": "13",
+    "issue": "1",
+    "pages": "2435729",
+    "doi": ""
   }
 }
